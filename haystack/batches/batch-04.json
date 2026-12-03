@@ -1,0 +1,439 @@
+{
+ "batch": 4,
+ "approved": false,
+ "app_store_url": "https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+ "note": "Hook-first voiceover batch (Dec 3, 2026): life-first hooks spoken in the first second, Haystack only at the end.",
+ "videos": [
+  {
+   "id": "31-mom-test",
+   "voice": "af_heart",
+   "music": 657,
+   "scenes": [
+    {
+     "clip": 4530,
+     "start": 2,
+     "dur": 2.2,
+     "text": "POV: you tell your mom you met someone",
+     "say": "POV: you tell your mom you met someone.",
+     "pos": "top"
+    },
+    {
+     "clip": 21632,
+     "start": 1,
+     "dur": 2.2,
+     "text": "First question: are they Adventist?",
+     "say": "First question. Are they Adventist?"
+    },
+    {
+     "clip": 5901,
+     "start": 4,
+     "dur": 2.2,
+     "text": "Second: which church?",
+     "say": "Second. Which church?"
+    },
+    {
+     "clip": 4205,
+     "start": 3,
+     "dur": 2.2,
+     "text": "Third: vegetarian or clean meats?",
+     "say": "Third. Vegetarian, or clean meats?"
+    }
+   ],
+   "end": {
+    "line": "Meet someone who passes the mom test.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "What's the FIRST thing your mom would ask? 😂👇\n\nHaystack is the Adventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #christiandating #seventhdayadventist",
+   "facebook": "What's the first thing YOUR mom would ask? 😂 Meet someone who passes the mom test on Haystack, the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "32-young-adult-math",
+   "voice": "am_michael",
+   "music": 1081,
+   "scenes": [
+    {
+     "clip": 5901,
+     "start": 2,
+     "dur": 2.2,
+     "text": "Adventist singles math",
+     "say": "Adventist singles math.",
+     "pos": "top"
+    },
+    {
+     "clip": 12587,
+     "start": 3,
+     "dur": 2.2,
+     "text": "Young adult class: 6 people",
+     "say": "Young adult class. Six people."
+    },
+    {
+     "clip": 21632,
+     "start": 4,
+     "dur": 2.2,
+     "text": "4 are your cousins",
+     "say": "Four are your cousins."
+    },
+    {
+     "clip": 48163,
+     "start": 1,
+     "dur": 2.2,
+     "text": "1 is the pastor's kid. 1 is you.",
+     "say": "One is the pastor's kid. And one is you."
+    }
+   ],
+   "end": {
+    "line": "Time to widen the circle.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "How many people are in YOUR young adult class? 👇 Be honest 😂\n\nMeet SDA singles beyond your home church on Haystack, the Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #youngadults #christiansingles",
+   "facebook": "Adventist singles math 😂 How many people are in your young adult class? Haystack helps Seventh-day Adventist singles meet beyond their home church. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "33-haystack-debate",
+   "voice": "af_heart",
+   "music": 292,
+   "scenes": [
+    {
+     "clip": 44495,
+     "start": 3,
+     "dur": 2.2,
+     "text": "This decides if we're compatible",
+     "say": "This decides if we're compatible.",
+     "pos": "top"
+    },
+    {
+     "clip": 4661,
+     "start": 1,
+     "dur": 2.2,
+     "text": "Haystacks: Fritos or tortilla chips?",
+     "say": "Haystacks. Fritos, or tortilla chips?"
+    },
+    {
+     "clip": 4624,
+     "start": 2,
+     "dur": 2.2,
+     "text": "Cheese on top or underneath?",
+     "say": "Cheese on top, or underneath?"
+    },
+    {
+     "clip": 45857,
+     "start": 0.5,
+     "dur": 2.2,
+     "text": "Wrong answer ends the date",
+     "say": "Choose wisely."
+    }
+   ],
+   "end": {
+    "line": "Find someone who builds haystacks right.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Fritos or tortilla chips? Wrong answers end the date 😤👇\n\nThe dating app named after the best potluck food: Haystack, for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #haystacks #potluck #adventistlife",
+   "facebook": "Settle this: Fritos or tortilla chips on your haystacks? Cheese on top or underneath? 😤 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "34-camp-meeting-crush",
+   "voice": "af_heart",
+   "music": 655,
+   "scenes": [
+    {
+     "clip": 48410,
+     "start": 6,
+     "dur": 2.2,
+     "text": "Your first crush was at camp meeting",
+     "say": "Raise your hand if your first crush was at camp meeting.",
+     "pos": "top"
+    },
+    {
+     "clip": 4664,
+     "start": 1,
+     "dur": 2.2,
+     "text": "You saw them once a year",
+     "say": "You saw them once a year."
+    },
+    {
+     "clip": 41581,
+     "start": 2,
+     "dur": 2.2,
+     "text": "Never got their last name",
+     "say": "Never got their last name."
+    },
+    {
+     "clip": 4205,
+     "start": 8,
+     "dur": 2.2,
+     "text": "Still wondering what happened",
+     "say": "And you still wonder what happened."
+    }
+   ],
+   "end": {
+    "line": "Don't wait for next summer.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Tag the camp meeting crush you never got the last name of 😂👇\n\nHaystack: the dating app for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #pathfinders #adventistlife",
+   "facebook": "Raise your hand if your first crush was at camp meeting 🙋 Who still wonders what happened? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "35-red-or-green",
+   "voice": "am_michael",
+   "music": 444,
+   "scenes": [
+    {
+     "clip": 4530,
+     "start": 5,
+     "dur": 2.2,
+     "text": "Red flag or green flag?",
+     "say": "Red flag or green flag?",
+     "pos": "top"
+    },
+    {
+     "clip": 4661,
+     "start": 3,
+     "dur": 2.2,
+     "text": "Skips potluck to go hiking",
+     "say": "They skip potluck to go hiking."
+    },
+    {
+     "clip": 48163,
+     "start": 2,
+     "dur": 2.2,
+     "text": "Knows every verse of Amazing Grace",
+     "say": "They know every verse of Amazing Grace."
+    },
+    {
+     "clip": 21632,
+     "start": 6,
+     "dur": 2.2,
+     "text": "Strong opinions about Special K loaf",
+     "say": "They have strong opinions about Special K loaf."
+    }
+   ],
+   "end": {
+    "line": "Comment your verdict.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Red flag or green flag? Rate all three 🚩💚👇\n\nMeet marriage-minded SDA singles on Haystack, the Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #redflags #greenflags #christiandating",
+   "facebook": "Red flag or green flag? 🚩💚 Skips potluck to go hiking. Knows every verse of Amazing Grace. Strong opinions about Special K loaf. Rate them below! Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "36-sabbath-afternoon",
+   "voice": "af_heart",
+   "music": 616,
+   "scenes": [
+    {
+     "clip": 4205,
+     "start": 10,
+     "dur": 2.2,
+     "text": "Your Sabbath afternoon says a lot about you",
+     "say": "Your Sabbath afternoon says a lot about you.",
+     "pos": "top"
+    },
+    {
+     "clip": 21632,
+     "start": 2,
+     "dur": 2.2,
+     "text": "A long nap?",
+     "say": "A long nap?"
+    },
+    {
+     "clip": 4530,
+     "start": 8,
+     "dur": 2.2,
+     "text": "A nature walk?",
+     "say": "A nature walk?"
+    },
+    {
+     "clip": 5901,
+     "start": 8,
+     "dur": 2.2,
+     "text": "Or a second potluck plate?",
+     "say": "Or a second potluck plate?"
+    }
+   ],
+   "end": {
+    "line": "Find someone who spends it like you.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Nap, nature walk, or second potluck plate? Which one are you? 👇\n\nHaystack matches SDA singles on faith, Sabbath and diet.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathrest #adventistlife",
+   "facebook": "Your Sabbath afternoon says a lot about you 😄 Nap, nature walk, or second potluck plate? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "37-stop-scrolling",
+   "voice": "af_heart",
+   "music": 16,
+   "scenes": [
+    {
+     "clip": 44495,
+     "start": 1,
+     "dur": 2.2,
+     "text": "If you're dating to marry, stop scrolling",
+     "say": "If you're dating to marry, stop scrolling.",
+     "pos": "top"
+    },
+    {
+     "clip": 5901,
+     "start": 10,
+     "dur": 2.2,
+     "text": "You want someone who keeps Sabbath",
+     "say": "You want someone who keeps Sabbath."
+    },
+    {
+     "clip": 48607,
+     "start": 4,
+     "dur": 2.2,
+     "text": "Who prays before dinner",
+     "say": "Who prays before dinner."
+    },
+    {
+     "clip": 5204,
+     "start": 2,
+     "dur": 2.2,
+     "text": "And is in it for forever",
+     "say": "And is in it for forever."
+    }
+   ],
+   "end": {
+    "line": "Comment ME if that's you.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Comment ME if you're dating to marry 💍👇\n\nHaystack is the marriage-minded dating app for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #datingtomarry #christiansingles #futurespouse",
+   "facebook": "If you're dating to marry, this is for you 💍 Someone who keeps Sabbath, prays before dinner, and is in it for forever. Comment ME if that's you! Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "38-delight-thyself",
+   "voice": "am_michael",
+   "music": 127,
+   "scenes": [
+    {
+     "clip": 48607,
+     "start": 10,
+     "dur": 2.2,
+     "text": "If you're praying for your future spouse",
+     "say": "If you're praying for your future spouse, this is your sign.",
+     "pos": "top"
+    },
+    {
+     "clip": 4205,
+     "start": 14,
+     "dur": 2.2,
+     "text": "They might be praying for you too",
+     "say": "They might be praying for you too."
+    },
+    {
+     "clip": 22192,
+     "start": 5,
+     "dur": 2.2,
+     "text": "\"Delight thyself also in the LORD\"",
+     "say": "Delight thyself also in the Lord."
+    },
+    {
+     "clip": 4624,
+     "start": 6,
+     "dur": 2.2,
+     "text": "\"and he shall give thee the desires of thine heart.\" Psalm 37:4",
+     "say": "And he shall give thee the desires of thine heart."
+    }
+   ],
+   "end": {
+    "line": "Keep praying. Keep your heart open.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Praying for your future spouse? Type AMEN 🙏👇\n\nHaystack: dating for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #futurespouse #prayer #christiansingles",
+   "facebook": "If you're praying for your future spouse, this is your sign 🙏 \"Delight thyself also in the LORD; and he shall give thee the desires of thine heart.\" Psalm 37:4. Type AMEN below. Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "39-rate-this-date",
+   "voice": "af_heart",
+   "music": 659,
+   "scenes": [
+    {
+     "clip": 4661,
+     "start": 4,
+     "dur": 2.2,
+     "text": "Rate this Adventist first date, 1 to 10",
+     "say": "Rate this Adventist first date. One to ten.",
+     "pos": "top"
+    },
+    {
+     "clip": 4664,
+     "start": 3,
+     "dur": 2.2,
+     "text": "Sunset vespers by the lake",
+     "say": "Sunset vespers by the lake."
+    },
+    {
+     "clip": 21632,
+     "start": 8,
+     "dur": 2.2,
+     "text": "Then haystacks at their mom's house",
+     "say": "Then haystacks at their mom's house."
+    },
+    {
+     "clip": 12587,
+     "start": 6,
+     "dur": 2.2,
+     "text": "Then Sabbath school together the next morning",
+     "say": "Then Sabbath school together, the next morning."
+    }
+   ],
+   "end": {
+    "line": "Comment your rating.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Rate this first date 1 to 10 👇 Be honest 😂\n\nPlan dates like this with SDA singles on Haystack, the Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #firstdate #christiandating #adventistlife",
+   "facebook": "Rate this Adventist first date, 1 to 10 😄 Sunset vespers, haystacks at their mom's house, then Sabbath school together the next morning. Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "40-why-we-built",
+   "voice": "am_michael",
+   "music": 114,
+   "scenes": [
+    {
+     "clip": 4205,
+     "start": 5,
+     "dur": 2.2,
+     "text": "Why Adventist singles quit dating apps",
+     "say": "Why do Adventist singles quit dating apps?",
+     "pos": "top"
+    },
+    {
+     "clip": 44495,
+     "start": 8,
+     "dur": 2.2,
+     "text": "Swiping forever",
+     "say": "Swiping forever."
+    },
+    {
+     "clip": 4530,
+     "start": 11,
+     "dur": 2.2,
+     "text": "Nobody shares your faith",
+     "say": "Nobody shares your faith."
+    },
+    {
+     "clip": 48410,
+     "start": 14,
+     "dur": 2.2,
+     "text": "So we built one that's different",
+     "say": "So we built one that's different. A small daily stack. Faith filters. Made for Adventists."
+    }
+   ],
+   "end": {
+    "line": "Haystack is free on the App Store.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Why did YOU quit dating apps? 👇\n\nHaystack is the dating app built for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #datingapps #christiandating #seventhdayadventist",
+   "facebook": "Why do Adventist singles quit dating apps? Swiping forever, and nobody shares your faith. So we built Haystack: a small daily stack, faith filters, and Seventh-day Adventist singles only. Why did you quit? 👇 Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  }
+ ],
+ "priority": true
+}

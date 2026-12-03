@@ -10,6 +10,9 @@ Each video in the batch:
   {"id": "01-green-flags", "music": 657,
    "scenes": [{"clip": 4530, "start": 2.0, "dur": 3.2, "text": "Big words", "small": "optional line", "pos": "center"}],
    "end": {"line": "optional line above the App Store prompt"}}
+Voiceover (optional): add "voice": "af_heart" (Kokoro voice) to the video, a "say" line to each scene and
+to "end". Scenes stretch to fit the spoken line and the music drops under the voice. Posts with a
+voiceover must be labeled AI-generated on TikTok (isAiGenerated: true).
 """
 import argparse, json, os, re, subprocess, sys, textwrap, urllib.request
 from pathlib import Path
@@ -40,6 +43,30 @@ def fetch(kind, i):
         with urllib.request.urlopen(req, timeout=180) as r, open(p, 'wb') as f:
             f.write(r.read())
     return p
+
+
+_kokoro = None
+TTS_DIR = Path(os.environ.get('TTS_DIR', '/home/claude/tts'))
+
+
+def clip_len(p):
+    r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip())
+
+
+def tts(text, voice, path):
+    """Kokoro TTS (Apache-2.0). Needs kokoro-onnx + kokoro.onnx/voices.bin in TTS_DIR. Returns seconds."""
+    global _kokoro
+    import numpy as np, soundfile as sf
+    if _kokoro is None:
+        from kokoro_onnx import Kokoro
+        _kokoro = Kokoro(str(TTS_DIR / 'kokoro.onnx'), str(TTS_DIR / 'voices.bin'))
+    a, sr = _kokoro.create(text, voice=voice, speed=1.05, lang='en-us')
+    idx = np.where(np.abs(a) > 0.01)[0]
+    a = a[max(0, idx[0] - int(0.03 * sr)): idx[-1] + int(0.08 * sr)]
+    sf.write(str(path), a, sr)
+    return len(a) / sr
 
 
 def wrap(draw, text, font, width):
@@ -136,27 +163,40 @@ GRADE = ("eq=contrast=1.04:saturation=1.08:brightness=-0.02,"
 
 def render_video(v, out_dir, work):
     work.mkdir(parents=True, exist_ok=True)
-    parts = []
+    parts, voice = [], v.get('voice')  # voiceover: each scene's "say" line is spoken; the scene stretches to fit it
+    lines = []  # (wav, scene index or 'end')
     for n, sc in enumerate(v['scenes']):
         src = fetch('clip', sc['clip'])
         png = work / f"{v['id']}-cap{n}.png"; caption_png(sc, png)
         seg = work / f"{v['id']}-s{n}.mp4"
-        dur = sc['dur'] + XF
+        body = sc['dur']
+        if voice and sc.get('say'):
+            wav = work / f"{v['id']}-vo{n}.wav"
+            body = max(body, tts(sc['say'], voice, wav) + 0.45)
+            lines.append((wav, n))
+        dur = body + XF
+        start = min(sc.get('start', 0), max(0.0, clip_len(src) - dur - 0.05))
+        sc = {**sc, 'start': start}
         # Cover-crop to 9:16 with a slow push-in, warm grade, caption fades in.
         frames = int(dur * FPS) + 2
         vf = (f"[0:v]fps={FPS},scale=-2:{H},crop={W}:{H},setsar=1,"
               f"zoompan=z='1+0.07*on/{frames}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS},{GRADE}[bg];"
-              f"[1:v]format=rgba,fade=in:st=0.15:d=0.35:alpha=1[cap];[bg][cap]overlay=0:0,format=yuv420p")
+              f"[1:v]format=rgba,fade=in:st={0 if n == 0 else 0.15}:d={0.2 if n == 0 else 0.35}:alpha=1[cap];[bg][cap]overlay=0:0,format=yuv420p")
         run(['ffmpeg', '-y', '-v', 'error', '-ss', str(sc.get('start', 0)), '-t', str(dur), '-i', str(src),
              '-loop', '1', '-t', str(dur), '-i', str(png), '-filter_complex', vf, '-an',
              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', str(seg)])
         parts.append((seg, dur))
     endpng = work / f"{v['id']}-end.png"; end_card(endpng, (v.get('end') or {}).get('line'))
     endseg = work / f"{v['id']}-end.mp4"
-    run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-t', str(END_DUR), '-i', str(endpng),
+    end_dur = END_DUR
+    if voice and (v.get('end') or {}).get('say'):
+        wav = work / f"{v['id']}-vo-end.wav"
+        end_dur = max(END_DUR, tts(v['end']['say'], voice, wav) + 0.9)
+        lines.append((wav, 'end'))
+    run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-t', str(end_dur), '-i', str(endpng),
          '-vf', f"fps={FPS},zoompan=z='1+0.0006*on':d=1:s={W}x{H}:fps={FPS},format=yuv420p",
          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', str(endseg)])
-    parts.append((endseg, END_DUR))
+    parts.append((endseg, end_dur))
 
     # Crossfade everything together, then lay music under it.
     inputs, fc, prev, offset = [], [], '0:v', 0.0
@@ -171,9 +211,22 @@ def render_video(v, out_dir, work):
     music = fetch('music', v.get('music', 657))
     mi = len(parts)
     fc.append(f"[{mi}:a]atrim=start={v.get('music_start', 8)}:duration={total:.3f},asetpts=PTS-STARTPTS,"
-              f"volume=0.55,afade=in:d=0.6,afade=out:st={total - 1.4:.3f}:d=1.4[a]")
+              f"volume={0.16 if lines else 0.55},afade=in:d=0.6,afade=out:st={total - 1.4:.3f}:d=1.4[m]")
+    # Scene start times on the final timeline (each crossfade overlaps by XF).
+    starts, t = [], 0.0
+    for p_, d_ in parts:
+        starts.append(t); t += d_ - XF
+    vo_inputs, labels = [], []
+    for j, (wav, n) in enumerate(lines):
+        at = starts[-1] + 0.25 if n == 'end' else starts[n] + (0.05 if n == 0 else 0.2)
+        vo_inputs += ['-i', str(wav)]
+        fc.append(f"[{mi + 1 + j}:a]adelay={int(at * 1000)}:all=1,volume=1.6[v{j}]"); labels.append(f'[v{j}]')
+    if lines:
+        fc.append(f"[m]{''.join(labels)}amix=inputs={len(labels) + 1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    else:
+        fc.append("[m]anull[a]")
     out = out_dir / f"{v['id']}.mp4"
-    run(['ffmpeg', '-y', '-v', 'error', *inputs, '-i', str(music), '-filter_complex', ';'.join(fc),
+    run(['ffmpeg', '-y', '-v', 'error', *inputs, '-i', str(music), *vo_inputs, '-filter_complex', ';'.join(fc),
          '-map', f'[{prev}]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
          '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-r', str(FPS), str(out)])
     return out, total

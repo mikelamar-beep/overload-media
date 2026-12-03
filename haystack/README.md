@@ -23,3 +23,12 @@ One video a day to both Haystack channels: Sun–Thu 7:30 PM, Friday 12:30 PM (b
 - TikTok caption format: (1) hook with a question or "tag a friend" to drive comments, (2) one line with search keywords ("Adventist dating app", "SDA singles", "Seventh-day Adventist"), (3) the line 👉 Free on the App Store: search "Haystack Adventist Dating", (4) 5 hashtags starting with #sdasingles #adventist. No URLs.
 - Facebook caption ends with "link in the comments 👇"; the first comment carries the App Store link.
 - New batches are 10 videos and need Mike's approval before posting (`approved` stays false until he says go).
+
+## Hook-first voiceover format (Dec 2026, batch 04 on)
+Batches 01–03 averaged ~150 views with 2–4 s watch time; feature-ad videos did worst and the life-first "first date questions" video did best. New batches use this format:
+- **Spoken hook in the first second** about Adventist life (POV, "signs you…", red flag/green flag, rate this, comment ME/AMEN). On-screen text matches the voice.
+- **80% about SDA singles life, not app features.** Haystack appears only on the end card and in the caption. At most 1–2 feature videos per batch.
+- **End with a comment prompt** (rate it, pick one, tag someone).
+- Voiceover: `"voice": "af_heart"` (or `"am_michael"`) on the video, `"say"` on every scene and on `"end"` ("Haystack. Search Haystack Adventist Dating on the App Store."). Setup once per session: `pip install --break-system-packages -q kokoro-onnx soundfile pillow` and download `kokoro-v1.0.onnx` → /home/claude/tts/kokoro.onnx and `voices-v1.0.bin` → /home/claude/tts/voices.bin from https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0.
+- **TikTok posts of voiceover videos must set `isAiGenerated: true`** (synthetic voice).
+- A batch file with `"priority": true` is posted before older approved batches.
