@@ -33,3 +33,6 @@ Batches 01–03 averaged ~150 views with 2–4 s watch time; feature-ad videos d
 - **TikTok posts of voiceover videos must set `isAiGenerated: true`** (synthetic voice).
 - A batch file with `"priority": true` is posted before older approved batches.
 - Hosting note (Dec 3, 2026): jsDelivr URLs for commits after the repo passed ~550 MB fail in Buffer ("Video could not be read from its URL"). Use the commit-pinned raw URL instead: `https://raw.githubusercontent.com/mikelamar-beep/overload-media/<SHA>/haystack/videos/batch-NN/<id>.mp4` (works in Buffer).
+
+## Hard-hook text format (Dec 3, 2026, batch 05 on)
+Mike asked for scroll-stopping hooks. Batch 05 has no voiceover: the hook is on screen in frame one (`"hook": true` on scene 0 = no caption fade, 0.3 s punch-in zoom), the brand tag shows on every scene, 4 scenes + end card (~13 s), and every caption ends in a comment prompt. No synthetic voice or AI imagery, so TikTok posts use `isAiGenerated: false`. Batch 05 took the Dec 3–10 slots; the bumped videos (08, 09, 31, 32, 33) go back in line. 47 and 48 are still unposted. Next ideas: Photo Mode slideshows and app screen-recording demos (needs app screenshots), plus real-face clips from Mike or his wife.
