@@ -1,0 +1,21 @@
+{
+ "batch": 6,
+ "approved": true,
+ "priority": true,
+ "app_store_url": "https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+ "note": "Dec 3, 2026: haystack mascot hook (STOP / SINGLE? / ADVENTIST? / DON'T SCROLL) with AI voice af_heart. Mike picked transition 1 (mascot shrinks into the corner over the stock footage) and 5 (fully animated). AI voice, so TikTok posts use isAiGenerated: true. Built by haystack/mascot/*.py (make.py base, pb.py hooks, tr.py transitions, full.py animated body).",
+ "videos": [
+  {
+   "id": "51-mascot-corner",
+   "tiktok": "Single? Adventist? Comment ME if that's you 🙋👇\n\nHaystack is the dating app for Seventh-day Adventist singles. Free right now.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiansingles #adventistlife #seventhdayadventist",
+   "facebook": "STOP. Single? Adventist? Comment ME if that's you. Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "52-mascot-animated",
+   "tiktok": "The haystack has a point 😂 What's YOUR dealbreaker? 👇\n\nHaystack: the Adventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #veggiemeat #christiandating #seventhdayadventist",
+   "facebook": "The haystack has a point. Someone who keeps Sabbath, won't laugh at your veggie meat, and is serious about marriage. What's your dealbreaker? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  }
+ ]
+}
