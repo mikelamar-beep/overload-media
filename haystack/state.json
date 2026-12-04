@@ -55,11 +55,6 @@
    "tiktok": "6b12312c714919c4a862994c",
    "facebook": "6b12312d714919c4a862998f"
   },
-  "41-dont-scroll": {
-   "date": "2026-12-11",
-   "tiktok": "6b09aa6718c8c6749bfb5838",
-   "facebook": "6b09aa69015034238d3e2bf7"
-  },
   "43-pov-drinks": {
    "date": "2026-12-12",
    "tiktok": "6b09efd4b5cd052fe28f2e4f",
@@ -99,6 +94,16 @@
    "date": "2026-12-05",
    "tiktok": "6b123d3d5d26d3b54c02339b",
    "facebook": "6b123d3e87adb08dd0c24ff6"
+  },
+  "47-wider-circle": {
+   "date": "2026-12-11",
+   "tiktok": "6b09aa6718c8c6749bfb5838",
+   "facebook": "6b09aa69015034238d3e2bf7"
+  },
+  "41-dont-scroll": {
+   "date": null,
+   "tiktok": "retired: same message as 51-mascot-corner",
+   "facebook": "retired: same message as 51-mascot-corner"
   }
  }
 }
