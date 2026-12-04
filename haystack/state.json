@@ -56,14 +56,14 @@
    "facebook": "6b12312d714919c4a862998f"
   },
   "43-pov-drinks": {
+   "date": null,
+   "tiktok": "retired: included in 53-ai-host-sabbath-date",
+   "facebook": "retired: included in 53-ai-host-sabbath-date"
+  },
+  "46-raised-adventist": {
    "date": "2026-12-12",
    "tiktok": "6b09efd4b5cd052fe28f2e4f",
    "facebook": "6b09efd52ea34800c294904f"
-  },
-  "46-raised-adventist": {
-   "date": "2026-12-06",
-   "tiktok": "6b09efd8c02ca0988ab5ccb0",
-   "facebook": "6b09efd9c02ca0988ab5ccfe"
   },
   "44-filters": {
    "date": "2026-12-07",
@@ -104,6 +104,11 @@
    "date": null,
    "tiktok": "retired: same message as 51-mascot-corner",
    "facebook": "retired: same message as 51-mascot-corner"
+  },
+  "53-ai-host-sabbath-date": {
+   "date": "2026-12-06",
+   "tiktok": "6b09efd8c02ca0988ab5ccb0",
+   "facebook": "6b09efd9c02ca0988ab5ccfe"
   }
  }
 }
