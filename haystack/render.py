@@ -179,9 +179,14 @@ def render_video(v, out_dir, work):
         sc = {**sc, 'start': start}
         # Cover-crop to 9:16 with a slow push-in, warm grade, caption fades in.
         frames = int(dur * FPS) + 2
+        # "hook": true (Dec 2026 pattern-interrupt opener) = hard punch-in zoom over the first 0.3 s and the
+        # caption already on screen in frame one, so the very first frame reads as the hook.
+        hook = n == 0 and sc.get('hook')
+        z = f"if(lt(on,9),1.24-0.026*on,1.006+0.06*(on-9)/{frames})" if hook else f"1+0.07*on/{frames}"
+        capfade = "" if hook else f"fade=in:st={0 if n == 0 else 0.15}:d={0.2 if n == 0 else 0.35}:alpha=1,"
         vf = (f"[0:v]fps={FPS},scale=-2:{H},crop={W}:{H},setsar=1,"
-              f"zoompan=z='1+0.07*on/{frames}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS},{GRADE}[bg];"
-              f"[1:v]format=rgba,fade=in:st={0 if n == 0 else 0.15}:d={0.2 if n == 0 else 0.35}:alpha=1[cap];[bg][cap]overlay=0:0,format=yuv420p")
+              f"zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS},{GRADE}[bg];"
+              f"[1:v]format=rgba,{capfade}null[cap];[bg][cap]overlay=0:0,format=yuv420p")
         run(['ffmpeg', '-y', '-v', 'error', '-ss', str(sc.get('start', 0)), '-t', str(dur), '-i', str(src),
              '-loop', '1', '-t', str(dur), '-i', str(png), '-filter_complex', vf, '-an',
              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', str(seg)])
