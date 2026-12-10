@@ -1,0 +1,867 @@
+{
+ "batch": 4,
+ "note": "Dec 18–31, 2026. Same format as batch 3 (its best TikToks: warm-up 265 views, rest-times 222, last-reps 193). Mistake-correction hooks with a number, ~8 s, text only, 4 of 14 end on an app screen. Same video on TikTok and Facebook; posted 6:30 PM ET (beat 6:15 AM in the Dec 2–9 test).",
+ "videos": [
+  {
+   "id": "protein",
+   "music": "09-chest-day",
+   "beats": [
+    {
+     "text": [
+      "Training hard on",
+      "80 g of protein?"
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 3.0
+      },
+      {
+       "id": "52096",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "You're leaving",
+      "muscle on the table."
+     ],
+     "clips": [
+      {
+       "id": "52083",
+       "t": 3.0,
+       "x": 0.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Aim for 0.7–1 g",
+      "per lb of bodyweight."
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Spread it over",
+      "3–4 meals."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 5.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "How much protein are you actually eating a day? Be honest 👇 #gymtok #protein #gymtips #hypertrophy #musclegrowth",
+   "facebook": "How much protein are you actually eating a day? Most lifters are short. Aim for 0.7–1 g per lb of bodyweight.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#protein #gymtips #musclegrowth",
+   "app": false
+  },
+  {
+   "id": "squat-depth",
+   "music": "04-shoulder-day",
+   "beats": [
+    {
+     "text": [
+      "Quarter squats",
+      "with 3 plates?"
+     ],
+     "clips": [
+      {
+       "id": "52098",
+       "t": 3.0
+      },
+      {
+       "id": "52080",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your legs",
+      "barely noticed."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 8.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Drop the weight.",
+      "Hit parallel."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 6.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Full range.",
+      "Real legs."
+     ],
+     "clips": [
+      {
+       "id": "52096",
+       "t": 6.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "How deep do you actually squat? 👇 #gymtok #legday #squat #gymtips #formcheck",
+   "facebook": "How deep do you actually squat? Lighter weight through a full range beats heavy quarter reps.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#legday #squat #gymtips",
+   "app": false
+  },
+  {
+   "id": "pr-every-week",
+   "music": "05-pr-card",
+   "beats": [
+    {
+     "text": [
+      "Want a PR",
+      "every week?"
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 6.0
+      },
+      {
+       "id": "52089",
+       "t": 2.2,
+       "x": 0.4
+      }
+     ]
+    },
+    {
+     "text": [
+      "Don't max out.",
+      "Pick one lift."
+     ],
+     "clips": [
+      {
+       "id": "52099",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Beat last week",
+      "by one rep."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 9.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload finds",
+      "your next PR."
+     ],
+     "screen": "prshot/01.png",
+     "y": 0,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "When did you last hit a PR? 👇 Overload (Gym Workout Planner on the App Store) finds the lift where your next PR is closest. #gymtok #newpr #progressiveoverload #gymtips #strength",
+   "facebook": "When did you last hit a PR? Overload finds the lift where your next PR is closest and shows exactly what beats it.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#newpr #progressiveoverload #gymtips",
+   "app": true
+  },
+  {
+   "id": "cardio-gains",
+   "music": "01-arms-day",
+   "beats": [
+    {
+     "text": [
+      "Will cardio",
+      "kill your gains?"
+     ],
+     "clips": [
+      {
+       "id": "52085",
+       "t": 2.0
+      },
+      {
+       "id": "52088",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Not if you keep",
+      "lifting heavy."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 6.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "2–3 sessions",
+      "a week is plenty."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 8.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Heart and",
+      "muscle."
+     ],
+     "clips": [
+      {
+       "id": "52079",
+       "t": 2.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Cardio: do you skip it or keep it? 👇 #gymtok #cardio #gymtips #hypertrophy #fitness",
+   "facebook": "Do you skip cardio to protect your gains? You don't have to: 2–3 sessions a week is plenty if you keep lifting heavy.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#cardio #gymtips #fitness",
+   "app": false
+  },
+  {
+   "id": "machines",
+   "music": "09-chest-day",
+   "beats": [
+    {
+     "text": [
+      "Machines don't build",
+      "real muscle?"
+     ],
+     "clips": [
+      {
+       "id": "52084",
+       "t": 10.0
+      },
+      {
+       "id": "52097",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Wrong.",
+      ""
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your muscles can't",
+      "tell bar from machine."
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 7.0,
+       "x": 0.47
+      }
+     ]
+    },
+    {
+     "text": [
+      "Effort is",
+      "what counts."
+     ],
+     "clips": [
+      {
+       "id": "52089",
+       "t": 9.5,
+       "x": 0.45
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Machines or free weights: which do you trust more? 👇 #gymtok #gymtips #hypertrophy #bodybuilding #gymmyths",
+   "facebook": "Machines or free weights? Both build muscle. What matters is how hard each set is.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#gymtips #hypertrophy #bodybuilding",
+   "app": false
+  },
+  {
+   "id": "holiday-week",
+   "music": "06-back-day-1hr",
+   "beats": [
+    {
+     "text": [
+      "Holiday week?",
+      "Don't skip it all."
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 3.0
+      },
+      {
+       "id": "52095",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "2 short sessions",
+      "keep your gains."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 10.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Full body.",
+      "45 minutes."
+     ],
+     "clips": [
+      {
+       "id": "52090",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload builds it",
+      "to fit your time."
+     ],
+     "screen": "time/01.png",
+     "y": 900,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "How many days are you training over the holidays? 👇 Overload (Gym Workout Planner on the App Store) builds a session that fits the time you have. #gymtok #holidayworkout #gymtips #quickworkout #fitness",
+   "facebook": "Training over the holidays? Two short full-body sessions keep your gains. Overload builds each one to fit the time you have.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#holidayworkout #quickworkout #gymtips",
+   "app": true
+  },
+  {
+   "id": "sleep",
+   "music": "10-recovery",
+   "beats": [
+    {
+     "text": [
+      "Gains stalled?",
+      "Check your sleep."
+     ],
+     "clips": [
+      {
+       "id": "52083",
+       "t": 5.0,
+       "x": 0.5
+      },
+      {
+       "id": "52096",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Under 6 hours",
+      "wrecks recovery."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 10.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Aim for",
+      "7–9 hours."
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 8.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Muscle grows",
+      "while you rest."
+     ],
+     "clips": [
+      {
+       "id": "52095",
+       "t": 6.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "How many hours of sleep are you really getting? 👇 #gymtok #sleep #recovery #gymtips #musclegrowth",
+   "facebook": "How many hours of sleep are you getting? Under 6 slows recovery. Aim for 7–9.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#sleep #recovery #gymtips",
+   "app": false
+  },
+  {
+   "id": "rep-range",
+   "music": "04-shoulder-day",
+   "beats": [
+    {
+     "text": [
+      "Only training",
+      "8–12 reps?"
+     ],
+     "clips": [
+      {
+       "id": "52099",
+       "t": 4.0
+      },
+      {
+       "id": "52084",
+       "t": 7.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "5 to 30 reps",
+      "all build muscle."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "If you go close",
+      "to failure."
+     ],
+     "clips": [
+      {
+       "id": "52098",
+       "t": 10.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Mix it up.",
+      "Keep growing."
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 4.8
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "What rep range do you live in? 👇 #gymtok #hypertrophy #gymtips #bodybuilding #reprange",
+   "facebook": "What rep range do you train in? Anything from 5 to 30 reps builds muscle when you take the set close to failure.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#hypertrophy #gymtips #bodybuilding",
+   "app": false
+  },
+  {
+   "id": "deload",
+   "music": "10-recovery",
+   "beats": [
+    {
+     "text": [
+      "Always sore and",
+      "getting weaker?"
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 8.0
+      },
+      {
+       "id": "52083",
+       "t": 6.0,
+       "x": 0.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Take a",
+      "deload week."
+     ],
+     "clips": [
+      {
+       "id": "52096",
+       "t": 7.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Same lifts.",
+      "Half the sets."
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 10.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Come back",
+      "stronger."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 12.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Do you ever take a deload week? 👇 #gymtok #deload #recovery #gymtips #strengthtraining",
+   "facebook": "Always sore and getting weaker? Take a deload week: same lifts, half the sets. You'll come back stronger.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#deload #recovery #strengthtraining",
+   "app": false
+  },
+  {
+   "id": "skip-legs",
+   "music": "01-arms-day",
+   "beats": [
+    {
+     "text": [
+      "Skipping",
+      "leg day?"
+     ],
+     "clips": [
+      {
+       "id": "52080",
+       "t": 8.0
+      },
+      {
+       "id": "52098",
+       "t": 14.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Half your muscle",
+      "is below the waist."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Train legs",
+      "twice a week."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 10.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "No more",
+      "chicken legs."
+     ],
+     "clips": [
+      {
+       "id": "52096",
+       "t": 1.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "How many leg days a week? Be honest 👇 #gymtok #legday #gymtips #bodybuilding #dontskiplegday",
+   "facebook": "How many leg days do you train a week? Half your muscle is below the waist. Aim for two.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#legday #gymtips #bodybuilding",
+   "app": false
+  },
+  {
+   "id": "same-workout",
+   "music": "05-pr-card",
+   "beats": [
+    {
+     "text": [
+      "Same workout",
+      "every week?"
+     ],
+     "clips": [
+      {
+       "id": "52090",
+       "t": 6.0
+      },
+      {
+       "id": "52095",
+       "t": 8.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your body",
+      "stopped adapting."
+     ],
+     "clips": [
+      {
+       "id": "52097",
+       "t": 6.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Add 1 rep",
+      "or 5 lb."
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload sets",
+      "the target for you."
+     ],
+     "screen": "streak/01.png",
+     "y": 0,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "Same numbers as last month? 👇 Overload (Gym Workout Planner on the App Store) gives every set a target to beat. #gymtok #progressiveoverload #gymtips #hypertrophy #workoutplan",
+   "facebook": "Lifting the same numbers as last month? Add a rep or 5 lb. Overload gives every set a target to beat.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#progressiveoverload #gymtips #workoutplan",
+   "app": true
+  },
+  {
+   "id": "creatine",
+   "music": "06-back-day-1hr",
+   "beats": [
+    {
+     "text": [
+      "Still skipping",
+      "creatine?"
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 10.0,
+       "x": 0.47
+      },
+      {
+       "id": "52089",
+       "t": 4.0,
+       "x": 0.42
+      }
+     ]
+    },
+    {
+     "text": [
+      "3–5 g",
+      "a day."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 12.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Every day.",
+      "No loading needed."
+     ],
+     "clips": [
+      {
+       "id": "52099",
+       "t": 13.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "The most-studied",
+      "supplement there is."
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 10.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Do you take creatine? Yes or no 👇 #gymtok #creatine #supplements #gymtips #strength",
+   "facebook": "Do you take creatine? 3–5 g a day, every day. No loading phase needed.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#creatine #supplements #gymtips",
+   "app": false
+  },
+  {
+   "id": "ego-lift",
+   "music": "09-chest-day",
+   "beats": [
+    {
+     "text": [
+      "Adding plates",
+      "every week?"
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 2.0
+      },
+      {
+       "id": "52099",
+       "t": 9.8
+      }
+     ]
+    },
+    {
+     "text": [
+      "Form breaks",
+      "first."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Add weight only",
+      "when reps are clean."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Less ego.",
+      "More gains."
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 4.5,
+       "x": 0.47
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Tag the friend who loads plates too fast 😂👇 #gymtok #egolifting #gymtips #formcheck #bodybuilding",
+   "facebook": "Adding weight every week? Add it only when every rep is clean.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#gymtips #formcheck #bodybuilding",
+   "app": false
+  },
+  {
+   "id": "new-year-plan",
+   "music": "05-pr-card",
+   "beats": [
+    {
+     "text": [
+      "New Year,",
+      "new gym plan?"
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 4.0
+      },
+      {
+       "id": "52084",
+       "t": 12.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Start with",
+      "3 days a week."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 6.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Beats 6 days",
+      "you quit by Feb."
+     ],
+     "clips": [
+      {
+       "id": "52098",
+       "t": 6.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload builds",
+      "the whole plan."
+     ],
+     "screen": "block/01.png",
+     "y": 0,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "How many days a week are you training in 2027? 👇 Overload (Gym Workout Planner on the App Store) builds the whole plan for you. #gymtok #newyearnewme #gymtips #workoutplan #2027goals",
+   "facebook": "Starting a gym plan for 2027? Three days a week you keep beats six you quit by February. Overload builds the whole plan for you.\n\nFree on the App Store: https://apps.apple.com/app/id6834923496\n\n#newyear #workoutplan #gymtips",
+   "app": true
+  }
+ ]
+}
