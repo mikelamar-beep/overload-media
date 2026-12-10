@@ -76,6 +76,13 @@ VIDEOS2 = [
                "Rest what's beat up.",
                "And keep growing.",
                "Search Overload Gym on the App Store."]},
+    # Dec 2026 readout: viewers left the ~17s voiceovers after ~2.4s. Short cut, under 10s.
+    {"id": "vo3-still-sore-short", "src": "batch1/10-recovery.mp4", "hook_lines": 2,
+     "screens": [("recovery/01.png", 0)],
+     "lines": ["Still sore?", "Train something else.",
+               "Overload shows what's recovered.",
+               "Hit what's ready.",
+               "Search Overload Gym."]},
 ]
 
 def run(a):
