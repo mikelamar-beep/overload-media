@@ -52,3 +52,7 @@ Mike wants the 3 daily TikToks in a few different styles. Rotate so no two posts
 - **Mascot** (batch 06 scripts in `mascot/`), occasionally.
 
 AI images are made by `ai/generate.py` on free Hugging Face ZeroGPU Spaces (FLUX.1 Krea for people, Qwen-Image for animated) from `ai/prompts.json`. Only use images that already exist in `ai/images/`; when fewer than 15 unused images of a style remain, append new prompts to `ai/prompts.json` (same rules: modest clothes, no jewelry, alcohol, meat or kissing, young adults in Adventist settings, no text). Use each image in at most 2 videos.
+
+
+## AI image supply (Dec 12, 2026)
+Free Hugging Face quota is about 8 images/day. `.github/workflows/haystack-ai-images.yml` runs `ai/generate.py` daily (secret `HF_TOKEN`) and commits unchecked images. The daily run must look at every new image and delete any with jewelry (necklace, earrings, rings, watch), odd hands or text before using it; FLUX ignores "no jewelry" about half the time. Build an AI-image batch once about 15 clean unused images of a style exist.

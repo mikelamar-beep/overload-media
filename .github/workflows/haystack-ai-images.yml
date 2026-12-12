@@ -1,0 +1,29 @@
+name: Haystack AI images
+# Makes up to 8 new AI images a day on the free Hugging Face ZeroGPU quota (needs repo secret HF_TOKEN).
+# The daily Haystack social run checks each image (no jewelry, no odd hands) and deletes any that fail.
+on:
+  schedule:
+    - cron: '30 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install gradio_client pillow
+      - name: Generate images
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          MAX_IMAGES: '8'
+        run: python3 haystack/ai/generate.py
+      - name: Commit new images
+        run: |
+          git config user.name "haystack-bot"
+          git config user.email "haystack-bot@users.noreply.github.com"
+          git add haystack/ai/images
+          git diff --cached --quiet || (git commit -m "Haystack: new AI images (unchecked)" && git push)
