@@ -13,6 +13,12 @@ Each video in the batch:
 Voiceover (optional): add "voice": "af_heart" (Kokoro voice) to the video, a "say" line to each scene and
 to "end". Scenes stretch to fit the spoken line and the music drops under the voice. Posts with a
 voiceover must be labeled AI-generated on TikTok (isAiGenerated: true).
+
+Scene sources (Dec 12, 2026 style mix): each scene uses ONE of
+  "clip": <Mixkit id>                 stock footage (default style)
+  "card": "cream"|"navy"|"gold"|"sage" a designed text card (text drawn on the card; optional "label", e.g. "RED FLAG")
+  "image": "<id>"                      an AI still from ai/images/<id>.jpg with slow Ken Burns motion ("move": in|out|left|right|up)
+A video may mix sources. Videos whose scenes use AI images of people set "ai": true (TikTok isAiGenerated).
 """
 import argparse, json, os, re, subprocess, sys, textwrap, urllib.request
 from pathlib import Path
@@ -157,6 +163,64 @@ def end_card(path, line=None):
     img.save(path)
 
 
+CARD_THEMES = {  # bg, card, text, accent
+    'cream': ((245, 231, 204), (255, 255, 255), NAVY, GOLD),
+    'navy': (NAVY, (40, 54, 86), CREAM, GOLD),
+    'gold': ((200, 146, 46), (255, 250, 240), NAVY, (176, 120, 30)),
+    'sage': ((196, 211, 189), (255, 255, 255), (38, 61, 47), (92, 128, 96)),
+}
+
+
+def card_png(scene, path):
+    """Full-frame designed card: colored background, rounded panel, big text, optional label chip."""
+    bg, panel, ink, acc = CARD_THEMES.get(scene.get('card') or 'cream', CARD_THEMES['cream'])
+    img = Image.new('RGB', (W, H), bg); d = ImageDraw.Draw(img)
+    # soft diagonal stripes for texture
+    for k in range(-H, W, 90):
+        d.line((k, 0, k + H, H), fill=tuple(min(255, c + 6) for c in bg), width=22)
+    text = EMOJI.sub('', scene.get('text', '')).strip()
+    small = EMOJI.sub('', scene.get('small', '')).strip()
+    size = scene.get('size') or (120 if len(text) < 24 else 100 if len(text) < 44 else 84)
+    f_big = ImageFont.truetype(FONT['ExtraBold'], size)
+    while True:
+        lines = wrap(d, text, f_big, W - 260)
+        if len(lines) <= 6 or size <= 60: break
+        size -= 8; f_big = ImageFont.truetype(FONT['ExtraBold'], size)
+    f_small = ImageFont.truetype(FONT['SemiBold'], 52)
+    sm = wrap(d, small, f_small, W - 280) if small else []
+    lh = int(size * 1.12)
+    label = EMOJI.sub('', scene.get('label', '')).strip().upper()
+    block = len(lines) * lh + (40 + len(sm) * 66 if sm else 0) + (110 if label else 0)
+    top = max(260, (H - block) // 2 - 120)
+    shadow = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle((90, top - 90 + 18, W - 90, top + block + 90 + 18), 60, fill=(0, 0, 0, 70))
+    img = Image.alpha_composite(img.convert('RGBA'), shadow.filter(ImageFilter.GaussianBlur(28)))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((90, top - 90, W - 90, top + block + 90), 60, fill=panel)
+    y = top
+    if label:
+        f_l = ImageFont.truetype(FONT['Bold'], 44); lw = d.textlength(label, font=f_l)
+        d.rounded_rectangle(((W - lw) / 2 - 34, y, (W + lw) / 2 + 34, y + 76), 38, fill=acc)
+        d.text(((W - lw) / 2, y + 12), label, font=f_l, fill=(255, 255, 255)); y += 110
+    for l in lines:
+        d.text(((W - d.textlength(l, font=f_big)) / 2, y), l, font=f_big, fill=ink); y += lh
+    if sm:
+        y += 40
+        for l in sm:
+            d.text(((W - d.textlength(l, font=f_small)) / 2, y), l, font=f_small, fill=acc); y += 66
+    if scene.get('pill', True):
+        img = Image.alpha_composite(img, search_pill())
+    img.convert('RGB').save(path)
+
+
+KB = {  # Ken Burns moves on a 1.18x canvas: (zoom expr, x expr, y expr)
+    'in': ("1+0.12*on/{n}", "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"),
+    'out': ("1.12-0.12*on/{n}", "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"),
+    'left': ("1.1", "(iw-iw/zoom)*(1-on/{n})", "ih/2-ih/zoom/2"),
+    'right': ("1.1", "(iw-iw/zoom)*on/{n}", "ih/2-ih/zoom/2"),
+    'up': ("1.1", "iw/2-iw/zoom/2", "(ih-ih/zoom)*(1-on/{n})"),
+}
+
 GRADE = ("eq=contrast=1.04:saturation=1.08:brightness=-0.02,"
          "colorbalance=rs=.04:gs=.01:bs=-.04:rm=.03:bm=-.03,vignette=PI/5")
 
@@ -166,8 +230,11 @@ def render_video(v, out_dir, work):
     parts, voice = [], v.get('voice')  # voiceover: each scene's "say" line is spoken; the scene stretches to fit it
     lines = []  # (wav, scene index or 'end')
     for n, sc in enumerate(v['scenes']):
-        src = fetch('clip', sc['clip'])
-        png = work / f"{v['id']}-cap{n}.png"; caption_png(sc, png)
+        png = work / f"{v['id']}-cap{n}.png"
+        if 'card' in sc:
+            card_png(sc, png)
+        else:
+            caption_png(sc, png)
         seg = work / f"{v['id']}-s{n}.mp4"
         body = sc['dur']
         if voice and sc.get('say'):
@@ -175,6 +242,30 @@ def render_video(v, out_dir, work):
             body = max(body, tts(sc['say'], voice, wav) + 0.45)
             lines.append((wav, n))
         dur = body + XF
+        frames = int(dur * FPS) + 2
+        if 'card' in sc or 'image' in sc:
+            if 'card' in sc:  # the card PNG is the whole frame: gentle punch-in, no grade
+                vf = (f"[0:v]scale={W}:{H},setsar=1,zoompan=z='if(lt(on,8),1.08-0.01*on,1+0.025*(on-8)/{frames})':"
+                      f"x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS},format=yuv420p")
+                ins = ['-loop', '1', '-framerate', str(FPS), '-t', str(dur), '-i', str(png)]
+            else:
+                img_p = HERE / 'ai' / 'images' / f"{sc['image']}.jpg"
+                zx = KB.get(sc.get('move', ['in', 'left', 'out', 'right', 'up'][n % 5]))
+                z, x, y = (e.format(n=frames) for e in zx)
+                vf = (f"[0:v]scale={int(W*1.18)}:{int(H*1.18)}:force_original_aspect_ratio=increase,"
+                      f"crop={int(W*1.18)}:{int(H*1.18)},setsar=1,"
+                      f"zoompan=z='{z}':x='{x}':y='{y}':d=1:s={W}x{H}:fps={FPS},{GRADE}[bg];"
+                      f"[1:v]format=rgba,fade=in:st={0 if n == 0 else 0.15}:d=0.3:alpha=1,null[cap];"
+                      f"[bg][cap]overlay=0:0,format=yuv420p")
+                ins = ['-loop', '1', '-framerate', str(FPS), '-t', str(dur), '-i', str(img_p),
+                       '-loop', '1', '-t', str(dur), '-i', str(png)]
+            seg = work / f"{v['id']}-s{n}.mp4"
+            fc_flag = '-filter_complex' if 'image' in sc else '-vf'
+            run(['ffmpeg', '-y', '-v', 'error', *ins, fc_flag, vf, '-t', str(dur), '-an',
+                 '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', str(seg)])
+            parts.append((seg, dur))
+            continue
+        src = fetch('clip', sc['clip'])
         start = min(sc.get('start', 0), max(0.0, clip_len(src) - dur - 0.05))
         sc = {**sc, 'start': start}
         # Cover-crop to 9:16 with a slow push-in, warm grade, caption fades in.
@@ -244,7 +335,7 @@ def main():
     batch = json.loads(Path(a.batch).read_text())
     out_dir = Path(a.out); out_dir.mkdir(parents=True, exist_ok=True)
     for v in batch['videos']:
-        if a.only and not v['id'].startswith(a.only):
+        if (a.only and not v['id'].startswith(a.only)) or v.get('format') == 'carousel':
             continue
         out, total = render_video(v, out_dir, out_dir / 'work')
         print(f"{out}  {total:.1f}s")

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "p-potluck-laugh",
+  "style": "people",
+  "prompt": "a young Black woman in her twenties with natural curly hair, navy modest dress, laughing while holding a paper plate at a church fellowship-hall potluck, long tables with vegetarian dishes behind her"
+ },
+ {
+  "id": "p-haystack-plate",
+  "style": "people",
+  "prompt": "close-up of a young man's hands building a haystack plate at a church potluck: tortilla chips, beans, shredded lettuce, tomatoes, olives, vegetarian chili, cheese, paper plate, folding table"
+ },
+ {
+  "id": "p-pew-glance",
+  "style": "people",
+  "prompt": "a young Latino man in a pressed button-down shirt sitting in a church pew on Sabbath morning, glancing sideways and smiling shyly, stained-glass light, other worshippers blurred"
+ },
+ {
+  "id": "p-hymnal-share",
+  "style": "people",
+  "prompt": "two young adults, a man and a woman, standing in a church pew sharing one hymnal while singing, friendly distance, soft morning light"
+ },
+ {
+  "id": "p-nature-walk",
+  "style": "people",
+  "prompt": "group of four diverse young adults on a Sabbath afternoon nature walk on a forest trail in the Tennessee mountains, fall leaves, casual modest clothes, laughing"
+ },
+ {
+  "id": "p-vespers-sunset",
+  "style": "people",
+  "prompt": "young adults sitting in a circle on a grassy hill at sunset for Friday evening vespers, one playing acoustic guitar, warm golden light"
+ },
+ {
+  "id": "p-campus-bench",
+  "style": "people",
+  "prompt": "a young Asian American woman college student sitting on a bench on a small Christian college campus with a red brick building, holding a phone and smiling at it"
+ },
+ {
+  "id": "p-phone-scroll-couch",
+  "style": "people",
+  "prompt": "a young woman in her late twenties sitting on a couch at home in a cozy sweater, scrolling her phone with a hopeful smile, warm lamp light"
+ },
+ {
+  "id": "p-mom-kitchen",
+  "style": "people",
+  "prompt": "a mom in her fifties and her adult daughter in a home kitchen, the mom raising an eyebrow with a knowing smile, vegetarian casserole on the counter"
+ },
+ {
+  "id": "p-camp-meeting",
+  "style": "people",
+  "prompt": "young adults gathered outside a large tent at a summer camp meeting, folding chairs, trees, families in the background, golden afternoon"
+ },
+ {
+  "id": "p-first-date-cafe",
+  "style": "people",
+  "prompt": "a young Black man and young woman on a first date at a bright cafe table with smoothies and veggie wraps, both laughing, respectful distance"
+ },
+ {
+  "id": "p-bible-study",
+  "style": "people",
+  "prompt": "small group of young adults around a coffee table with open Bibles and notebooks in a cozy living room, one woman talking animatedly"
+ },
+ {
+  "id": "p-choir-rehearsal",
+  "style": "people",
+  "prompt": "a young man singing in a church choir rehearsal, focused and joyful, choir robes, warm stage light"
+ },
+ {
+  "id": "p-hiking-summit",
+  "style": "people",
+  "prompt": "a young man and young woman at a mountain overlook, sitting on a rock a respectful distance apart, laughing, Smoky Mountains haze behind"
+ },
+ {
+  "id": "p-single-at-wedding",
+  "style": "people",
+  "prompt": "a young woman in a modest pastel dress at a church wedding reception table, chin on hand, watching couples dance in the background, bittersweet smile"
+ },
+ {
+  "id": "p-grandma-asks",
+  "style": "people",
+  "prompt": "a grandmother at a Sabbath lunch table leaning toward her grandson in his twenties, asking a question, he looks awkward, vegetarian roast and potatoes on the table"
+ },
+ {
+  "id": "p-vegan-grill",
+  "style": "people",
+  "prompt": "a young man grilling veggie burgers and corn on a backyard grill at a church picnic, friends behind, sunny day"
+ },
+ {
+  "id": "p-texting-smile",
+  "style": "people",
+  "prompt": "close up of a young man in his late twenties looking at his phone with a surprised happy smile in a parked car, evening light"
+ },
+ {
+  "id": "p-greeter-door",
+  "style": "people",
+  "prompt": "a young woman church greeter at the front doors handing out bulletins on Sabbath morning, warm smile, sunlight"
+ },
+ {
+  "id": "p-volunteer-pantry",
+  "style": "people",
+  "prompt": "young adults volunteering at a church food pantry, stacking canned goods, plain matching t-shirts, cheerful"
+ },
+ {
+  "id": "p-piano-special",
+  "style": "people",
+  "prompt": "a young woman playing grand piano for special music in a sanctuary, soft spotlight, congregation blurred"
+ },
+ {
+  "id": "p-lake-picnic",
+  "style": "people",
+  "prompt": "a group of diverse young adults having a Sabbath afternoon picnic by a lake on blankets, fruit and sandwiches, relaxed"
+ },
+ {
+  "id": "a-potluck-nervous",
+  "style": "animated",
+  "prompt": "a nervous young man character holding a paper plate piled with tortilla chips, beans and lettuce at a cozy church fellowship-hall potluck, other characters chatting behind"
+ },
+ {
+  "id": "a-potluck-queen",
+  "style": "animated",
+  "prompt": "a confident young woman character proudly carrying a huge casserole dish into a church fellowship hall, steam swirling, admiring onlookers"
+ },
+ {
+  "id": "a-mom-eyebrow",
+  "style": "animated",
+  "prompt": "a mom character in her fifties with reading glasses raising one eyebrow suspiciously while holding a phone, cozy kitchen"
+ },
+ {
+  "id": "a-grandma-question",
+  "style": "animated",
+  "prompt": "a sweet grandma character at a Sabbath lunch table leaning in with a twinkle in her eye toward her flustered grandson"
+ },
+ {
+  "id": "a-pew-glance",
+  "style": "animated",
+  "prompt": "a shy young man character in a church pew peeking over his hymnal at a young woman across the aisle, stained glass light beams"
+ },
+ {
+  "id": "a-young-adults-two",
+  "style": "animated",
+  "prompt": "a nearly empty church young adult classroom with just two awkward young adult characters sitting far apart on folding chairs, one waving"
+ },
+ {
+  "id": "a-sunset-sabbath",
+  "style": "animated",
+  "prompt": "a young woman character sitting on a porch swing at Friday sunset, golden sky, cozy blanket, peaceful smile"
+ },
+ {
+  "id": "a-camp-meeting",
+  "style": "animated",
+  "prompt": "cheerful young adult characters in front of a big white tent at summer camp meeting, string lights, pine trees"
+ },
+ {
+  "id": "a-phone-hope",
+  "style": "animated",
+  "prompt": "a young woman character in pajamas lying on her bed holding a glowing phone, small hearts floating softly above"
+ },
+ {
+  "id": "a-matchmaker-aunties",
+  "style": "animated",
+  "prompt": "three church aunty characters huddled together whispering and pointing at a young man across the fellowship hall"
+ },
+ {
+  "id": "a-nature-walk",
+  "style": "animated",
+  "prompt": "a group of young adult characters hiking a forest trail on a Sabbath afternoon, a squirrel watching from a branch"
+ },
+ {
+  "id": "a-vespers-guitar",
+  "style": "animated",
+  "prompt": "a young man character playing acoustic guitar at a campfire vespers, friends singing, stars above"
+ },
+ {
+  "id": "a-hymnal-share",
+  "style": "animated",
+  "prompt": "two young adult characters sharing one hymnal in a church pew, both blushing"
+ },
+ {
+  "id": "a-scroll-tired",
+  "style": "animated",
+  "prompt": "a tired young man character on a couch scrolling a phone, surrounded by floating question marks"
+ },
+ {
+  "id": "a-wedding-bouquet",
+  "style": "animated",
+  "prompt": "a young woman character at a wedding reception holding a bouquet she just caught, shocked expression, everyone cheering"
+ },
+ {
+  "id": "a-campfire",
+  "style": "animated",
+  "prompt": "young adult characters around a campfire at a camporee, roasting marshmallows, tents behind"
+ },
+ {
+  "id": "a-veggie-can",
+  "style": "animated",
+  "prompt": "a young man character staring confused at a can of vegetarian meat substitute in a kitchen, thought bubble with a question mark"
+ },
+ {
+  "id": "a-church-greeter",
+  "style": "animated",
+  "prompt": "a cheerful young woman greeter character at big wooden church doors handing a bulletin to a nervous newcomer"
+ },
+ {
+  "id": "a-first-date",
+  "style": "animated",
+  "prompt": "two young adult characters on a first date at a cafe with smoothies, both laughing, warm string lights"
+ },
+ {
+  "id": "a-choir",
+  "style": "animated",
+  "prompt": "a young adult choir of characters singing joyfully on a church stage, one young man hitting a high note with eyes closed"
+ },
+ {
+  "id": "a-texting",
+  "style": "animated",
+  "prompt": "a young woman character texting with a huge grin while her roommate peeks over her shoulder curiously"
+ },
+ {
+  "id": "a-mountain-view",
+  "style": "animated",
+  "prompt": "two young adult characters sitting on a rock at a mountain overlook at golden hour, respectful distance, smiling"
+ }
+]
