@@ -11,7 +11,9 @@ Same workflow as Overload: stock footage + captions + end card + music, rendered
 - `state.json` – what has been queued (video id → date, Buffer post ids).
 
 ## Posting schedule (America/New_York)
-One video a day to both Haystack channels: Sun–Thu 7:30 PM, Friday 12:30 PM (before sundown), Saturday 9:00 PM (after sundown).
+TikTok: 3 videos a day (Mike, Dec 12, 2026). Sun–Thu 7:45 AM, 12:30 PM, 7:30 PM; Friday 7:45 AM, 12:30 PM, 3:30 PM (all before sundown); Saturday 9:00 PM, 10:00 PM, 11:00 PM (after sundown, safe year-round).
+Facebook: still 1 a day, at the TikTok evening slot (Sun–Thu 7:30 PM, Fri 12:30 PM, Sat 9:00 PM), using the same video as that TikTok slot. Morning/midday TikTok videos are TikTok-only.
+Every slot gets a different video; a video is never posted twice to the same channel.
 
 ## Content rules
 - Audience: Seventh-day Adventist singles, marriage-minded. Warm, faith-friendly, light humor.
@@ -22,7 +24,7 @@ One video a day to both Haystack channels: Sun–Thu 7:30 PM, Friday 12:30 PM (b
 - TikTok has no clickable links (no Website field until the account is verified or hits 1,000 followers), so every video drives App Store search: render.py puts an "App Store: Haystack Adventist Dating" tag on every scene and the end card shows the phrase typed in an App Store search bar. Keep the phrase exactly "Haystack Adventist Dating" (matches the App Store title).
 - TikTok caption format: (1) hook with a question or "tag a friend" to drive comments, (2) one line with search keywords ("Adventist dating app", "SDA singles", "Seventh-day Adventist"), (3) the line 👉 Free on the App Store: search "Haystack Adventist Dating", (4) 5 hashtags starting with #sdasingles #adventist. No URLs.
 - Facebook caption ends with "link in the comments 👇"; the first comment carries the App Store link.
-- New batches are 10 videos and need Mike's approval before posting (`approved` stays false until he says go).
+- Fully automated (Mike, Dec 12, 2026): new batches are 14 videos, written with `"approved": true` once every video passes the frame-grid QA check (no human approval step). Hooks must differ from every earlier batch.
 
 ## Hook-first voiceover format (Dec 2026, batch 04 on)
 Batches 01–03 averaged ~150 views with 2–4 s watch time; feature-ad videos did worst and the life-first "first date questions" video did best. New batches use this format:
