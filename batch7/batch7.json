@@ -1,0 +1,881 @@
+{
+ "batch": 7,
+ "approved": true,
+ "note": "Late Dec 2026 / early Jan 2027: same format; holiday and New Year angles; 2 of 14 end on an app screen.",
+ "videos": [
+  {
+   "id": "bench-bounce",
+   "music": "07-warm-ups",
+   "beats": [
+    {
+     "text": [
+      "Bouncing the bar",
+      "off your chest?"
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 3.0
+      },
+      {
+       "id": "52088",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your ribcage did",
+      "the lift."
+     ],
+     "clips": [
+      {
+       "id": "52089",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Touch. Pause 1 sec.",
+      "Press."
+     ],
+     "clips": [
+      {
+       "id": "52090",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Real strength.",
+      "Every rep."
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 5.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Tag the guy who bounces his bench 😂👇 #gymtok #benchpress #chestday #formcheck #gymtips",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "heels-up",
+   "music": "08-progress",
+   "beats": [
+    {
+     "text": [
+      "Heels lifting",
+      "on squats?"
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 1.5
+      },
+      {
+       "id": "52093",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "The weight shifts",
+      "onto your toes."
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Whole foot down.",
+      "Heels flat."
+     ],
+     "clips": [
+      {
+       "id": "52095",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Deeper squats.",
+      "Stronger legs."
+     ],
+     "clips": [
+      {
+       "id": "52096",
+       "t": 3.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Do your heels stay down when you squat? 👇 #gymtok #squat #legday #formcheck #gymtips",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "failure-every-set",
+   "music": "09-chest-day",
+   "beats": [
+    {
+     "text": [
+      "Every set to",
+      "total failure?"
+     ],
+     "clips": [
+      {
+       "id": "52097",
+       "t": 4.0
+      },
+      {
+       "id": "52098",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Recovery tanks",
+      "by week 3."
+     ],
+     "clips": [
+      {
+       "id": "52099",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Leave 1–2 reps.",
+      "Fail on the last set."
+     ],
+     "clips": [
+      {
+       "id": "52079",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Grow more.",
+      "Burn out less."
+     ],
+     "clips": [
+      {
+       "id": "52080",
+       "t": 2.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Do you take every set to failure? 👇 #gymtok #trainingtofailure #hypertrophy #gymtips #bodybuilding",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "triceps-arms",
+   "music": "06-back-day-1hr",
+   "beats": [
+    {
+     "text": [
+      "Big arms from",
+      "only curls?"
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 2.5
+      },
+      {
+       "id": "52083",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Triceps are about",
+      "2/3 of your arm."
+     ],
+     "clips": [
+      {
+       "id": "52084",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Train them as hard",
+      "as your biceps."
+     ],
+     "clips": [
+      {
+       "id": "52085",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Bigger arms.",
+      "Fast."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 4.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Curls or triceps: which do you train harder? 👇 #gymtok #armday #triceps #biceps #gymtips",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "rear-delts",
+   "music": "04-shoulder-day",
+   "beats": [
+    {
+     "text": [
+      "Shoulders look flat",
+      "from the side?"
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 5.0
+      },
+      {
+       "id": "52088",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your rear delts",
+      "are missing."
+     ],
+     "clips": [
+      {
+       "id": "52089",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Face pulls or reverse",
+      "flyes, 2x a week."
+     ],
+     "clips": [
+      {
+       "id": "52090",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Rounder shoulders.",
+      "3D delts."
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 3.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "When did you last train rear delts? Be honest 👇 #gymtok #shoulderday #reardelts #gymtips #bodybuilding",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "incline-chest",
+   "music": "05-pr-card",
+   "beats": [
+    {
+     "text": [
+      "Only flat bench",
+      "for 2 years?"
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 3.5
+      },
+      {
+       "id": "52093",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your upper chest",
+      "is lagging."
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Add incline press",
+      "at about 30°."
+     ],
+     "clips": [
+      {
+       "id": "52095",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Fuller chest.",
+      "Top to bottom."
+     ],
+     "clips": [
+      {
+       "id": "52096",
+       "t": 1.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Flat or incline: which one do you start with? 👇 #gymtok #chestday #inclinebench #gymtips #upperchest",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "pre-workout-meal",
+   "music": "01-arms-day",
+   "beats": [
+    {
+     "text": [
+      "Training on",
+      "an empty stomach?"
+     ],
+     "clips": [
+      {
+       "id": "52097",
+       "t": 2.0
+      },
+      {
+       "id": "52098",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Weak sets.",
+      "Fewer reps."
+     ],
+     "clips": [
+      {
+       "id": "52099",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Eat 1–3 hrs before:",
+      "carbs + protein."
+     ],
+     "clips": [
+      {
+       "id": "52079",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "More energy.",
+      "More reps."
+     ],
+     "clips": [
+      {
+       "id": "52080",
+       "t": 4.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "What do you eat before you train? 👇 #gymtok #preworkoutmeal #gymtips #nutrition #strength",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "cardio-first",
+   "music": "10-recovery",
+   "beats": [
+    {
+     "text": [
+      "30 min of cardio",
+      "before you lift?"
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 4.5
+      },
+      {
+       "id": "52083",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your legs start",
+      "the session tired."
+     ],
+     "clips": [
+      {
+       "id": "52084",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Lift first.",
+      "Cardio after."
+     ],
+     "clips": [
+      {
+       "id": "52085",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Stronger sets.",
+      "Same burn."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 2.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Cardio before or after lifting? Settle it 👇 #gymtok #cardio #gymtips #strength #fitness",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "holiday-drinks",
+   "music": "07-warm-ups",
+   "beats": [
+    {
+     "text": [
+      "6 drinks after",
+      "leg day?"
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 3.0
+      },
+      {
+       "id": "52088",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Alcohol slows",
+      "your recovery."
+     ],
+     "clips": [
+      {
+       "id": "52089",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Keep it to 1–2.",
+      "Water + protein."
+     ],
+     "clips": [
+      {
+       "id": "52090",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Enjoy the holidays.",
+      "Keep the gains."
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 5.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Holiday party tonight or gym tonight? 👇 #gymtok #holidays #recovery #gymtips #fitness",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "full-stretch",
+   "music": "08-progress",
+   "beats": [
+    {
+     "text": [
+      "Stopping 4 inches",
+      "short every rep?"
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 1.5
+      },
+      {
+       "id": "52093",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "You skipped",
+      "the best part."
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "The stretch builds",
+      "the most muscle."
+     ],
+     "clips": [
+      {
+       "id": "52095",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Full range.",
+      "Every rep."
+     ],
+     "clips": [
+      {
+       "id": "52096",
+       "t": 3.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Tag someone who needs to see this before their next set 👇 #gymtok #hypertrophy #rangeofmotion #gymtips #formcheck",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "january-crowd",
+   "music": "09-chest-day",
+   "beats": [
+    {
+     "text": [
+      "Gym packed",
+      "on January 2nd?"
+     ],
+     "clips": [
+      {
+       "id": "52097",
+       "t": 4.0
+      },
+      {
+       "id": "52098",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Don't wait 20 min",
+      "for the bench."
+     ],
+     "clips": [
+      {
+       "id": "52099",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Grab dumbbells",
+      "or a machine."
+     ],
+     "clips": [
+      {
+       "id": "52079",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Keep the workout",
+      "moving."
+     ],
+     "clips": [
+      {
+       "id": "52080",
+       "t": 2.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "What's the first machine taken in January? 👇 #gymtok #newyear #gymlife #gymtips #gymhumor",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "vague-goal",
+   "music": "06-back-day-1hr",
+   "beats": [
+    {
+     "text": [
+      "New Year goal:",
+      "\"get in shape\"?"
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 2.5
+      },
+      {
+       "id": "52083",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Too vague",
+      "to stick."
+     ],
+     "clips": [
+      {
+       "id": "52084",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Pick a number:",
+      "12 weeks, 3 days a week."
+     ],
+     "clips": [
+      {
+       "id": "52085",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload plans",
+      "the whole block."
+     ],
+     "screen": "block/03.png",
+     "y": 0,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "What's your 2027 gym goal? Give us a number 👇 Overload (Gym Workout Planner on the App Store) plans the block. #gymtok #newyear #gymgoals #workoutplan #gymmotivation",
+   "facebook": "",
+   "app": true,
+   "approved": true
+  },
+  {
+   "id": "pause-squat",
+   "music": "04-shoulder-day",
+   "beats": [
+    {
+     "text": [
+      "Squat stuck at",
+      "the same weight?"
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 4.5
+      },
+      {
+       "id": "52087",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "You're weak",
+      "out of the hole."
+     ],
+     "clips": [
+      {
+       "id": "52088",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Add 3 sets of",
+      "2-sec pause squats."
+     ],
+     "clips": [
+      {
+       "id": "52089",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Stronger out",
+      "of the bottom."
+     ],
+     "clips": [
+      {
+       "id": "52090",
+       "t": 2.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "What's your squat stuck at right now? 👇 #gymtok #squat #legday #powerlifting #gymtips",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "rpe-log",
+   "music": "05-pr-card",
+   "beats": [
+    {
+     "text": [
+      "Logging reps",
+      "but not effort?"
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 3.0
+      },
+      {
+       "id": "52092",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "8 easy reps ≠",
+      "8 hard reps."
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Note reps left",
+      "after each set."
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload tracks",
+      "every set's effort."
+     ],
+     "screen": "bonus/02.png",
+     "y": 0,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "Do you track how hard each set felt? 👇 Overload (Gym Workout Planner on the App Store) asks after every set. #gymtok #rpe #workoutlog #gymtips #progressiveoverload",
+   "facebook": "",
+   "app": true,
+   "approved": true
+  }
+ ]
+}

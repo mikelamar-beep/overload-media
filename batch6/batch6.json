@@ -1,0 +1,877 @@
+{
+ "batch": 6,
+ "approved": true,
+ "note": "Dec 2026: 3-a-day TikTok autopilot. Same number-led fix-a-mistake format, ~8 s, music only; leaning into programming topics (weekly sets, progression) that won Dec 4-11; 3 of 14 end on an app screen.",
+ "videos": [
+  {
+   "id": "sets-per-session",
+   "music": "09-chest-day",
+   "beats": [
+    {
+     "text": [
+      "25 sets of chest",
+      "in one workout?"
+     ],
+     "clips": [
+      {
+       "id": "52079",
+       "t": 1.5
+      },
+      {
+       "id": "52080",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "After ~10 hard sets,",
+      "the extra work fades."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Split it over",
+      "2 days a week."
+     ],
+     "clips": [
+      {
+       "id": "52083",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Same sets.",
+      "More growth."
+     ],
+     "clips": [
+      {
+       "id": "52084",
+       "t": 3.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "How many sets do you do for chest in one session? 👇 #gymtok #chestday #hypertrophy #gymtips #trainingvolume",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "twice-a-week",
+   "music": "06-back-day-1hr",
+   "beats": [
+    {
+     "text": [
+      "Each muscle just",
+      "1x a week?"
+     ],
+     "clips": [
+      {
+       "id": "52085",
+       "t": 4.0
+      },
+      {
+       "id": "52086",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Most lifters grow",
+      "faster at 2x."
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Same weekly sets,",
+      "split over 2 days."
+     ],
+     "clips": [
+      {
+       "id": "52088",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "More growth.",
+      "Same gym time."
+     ],
+     "clips": [
+      {
+       "id": "52089",
+       "t": 2.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Bro split or 2x a week per muscle: what are you running? 👇 #gymtok #trainingsplit #hypertrophy #gymtips #musclegrowth",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "ten-lb-a-week",
+   "music": "04-shoulder-day",
+   "beats": [
+    {
+     "text": [
+      "Adding 10 lb a week",
+      "to every lift?"
+     ],
+     "clips": [
+      {
+       "id": "52090",
+       "t": 2.5
+      },
+      {
+       "id": "52091",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "That's +520 lb",
+      "in a year. Nope."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Jump 2.5–5 lb",
+      "or add 1 rep."
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Small jumps.",
+      "Gains that stick."
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 4.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Tag the friend who adds a plate every single week 😂👇 #gymtok #progressiveoverload #gymtips #strength #benchpress",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "first-pullup",
+   "music": "05-pr-card",
+   "beats": [
+    {
+     "text": [
+      "Can't do",
+      "1 pull-up?"
+     ],
+     "clips": [
+      {
+       "id": "52095",
+       "t": 5.0
+      },
+      {
+       "id": "52096",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Hanging and hoping",
+      "won't fix it."
+     ],
+     "clips": [
+      {
+       "id": "52097",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "5 slow negatives,",
+      "3x a week."
+     ],
+     "clips": [
+      {
+       "id": "52098",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your first rep",
+      "is coming."
+     ],
+     "clips": [
+      {
+       "id": "52099",
+       "t": 3.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "How many strict pull-ups can you do right now? 👇 #gymtok #pullups #backday #gymtips #calisthenics",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "elbow-flare",
+   "music": "01-arms-day",
+   "beats": [
+    {
+     "text": [
+      "Elbows flared 90°",
+      "on bench?"
+     ],
+     "clips": [
+      {
+       "id": "52079",
+       "t": 3.5
+      },
+      {
+       "id": "52080",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your shoulders",
+      "take the hit."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Tuck them to",
+      "about 45–60°."
+     ],
+     "clips": [
+      {
+       "id": "52083",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Stronger press.",
+      "Happy shoulders."
+     ],
+     "clips": [
+      {
+       "id": "52084",
+       "t": 1.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Be honest: do your elbows flare on bench? 👇 #gymtok #benchpress #chestday #formcheck #gymtips",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "rdl-hinge",
+   "music": "10-recovery",
+   "beats": [
+    {
+     "text": [
+      "RDLs wrecking",
+      "your lower back?"
+     ],
+     "clips": [
+      {
+       "id": "52085",
+       "t": 2.0
+      },
+      {
+       "id": "52086",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "You're rounding,",
+      "not hinging."
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Hips back. Soft knees.",
+      "Bar on your thighs."
+     ],
+     "clips": [
+      {
+       "id": "52088",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Stop at the",
+      "hamstring stretch."
+     ],
+     "clips": [
+      {
+       "id": "52089",
+       "t": 4.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Tag someone whose RDLs are really just bent-over rows 👇 #gymtok #legday #rdl #hamstrings #formcheck",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "lift-order",
+   "music": "07-warm-ups",
+   "beats": [
+    {
+     "text": [
+      "Curls before",
+      "squats?"
+     ],
+     "clips": [
+      {
+       "id": "52090",
+       "t": 4.5
+      },
+      {
+       "id": "52091",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your big lift",
+      "starts tired."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Big compounds first.",
+      "Isolation last."
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Heavier lifts.",
+      "Faster progress."
+     ],
+     "clips": [
+      {
+       "id": "52094",
+       "t": 2.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "What's the first exercise of your workout today? 👇 #gymtok #gymtips #workoutplan #strength #hypertrophy",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "honest-sets",
+   "music": "08-progress",
+   "beats": [
+    {
+     "text": [
+      "Counting warm-ups",
+      "as working sets?"
+     ],
+     "clips": [
+      {
+       "id": "52095",
+       "t": 3.0
+      },
+      {
+       "id": "52096",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your 15 sets",
+      "are really 8."
+     ],
+     "clips": [
+      {
+       "id": "52097",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Only count sets",
+      "1–3 reps from failure."
+     ],
+     "clips": [
+      {
+       "id": "52098",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload counts",
+      "sets per muscle."
+     ],
+     "screen": "streak/02.png",
+     "y": 0,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "How many hard sets did your chest get this week? Count honest 👇 Overload (Gym Workout Planner on the App Store) tracks it per muscle. #gymtok #trainingvolume #hypertrophy #gymtips #workoutapp",
+   "facebook": "",
+   "app": true,
+   "approved": true
+  },
+  {
+   "id": "steps-cut",
+   "music": "09-chest-day",
+   "beats": [
+    {
+     "text": [
+      "Cutting on",
+      "3,000 steps a day?"
+     ],
+     "clips": [
+      {
+       "id": "52099",
+       "t": 5.0
+      },
+      {
+       "id": "52079",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "You're doing it",
+      "the hard way."
+     ],
+     "clips": [
+      {
+       "id": "52080",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Walk 8–10k steps.",
+      "Keep lifting heavy."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Lose fat.",
+      "Keep the muscle."
+     ],
+     "clips": [
+      {
+       "id": "52083",
+       "t": 3.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "What's your daily step count? Drop it 👇 #gymtok #fatloss #cutting #gymtips #steps",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "holiday-break",
+   "music": "06-back-day-1hr",
+   "beats": [
+    {
+     "text": [
+      "Missed 2 weeks",
+      "over the holidays?"
+     ],
+     "clips": [
+      {
+       "id": "52084",
+       "t": 3.5
+      },
+      {
+       "id": "52085",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your muscle",
+      "didn't disappear."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Restart at about",
+      "80% of your weights."
+     ],
+     "clips": [
+      {
+       "id": "52087",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Back on track",
+      "in 2–3 weeks."
+     ],
+     "clips": [
+      {
+       "id": "52088",
+       "t": 1.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "How many days off are you taking over the holidays? 👇 #gymtok #holidays #gymtips #musclememory #gymmotivation",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "missed-workouts",
+   "music": "04-shoulder-day",
+   "beats": [
+    {
+     "text": [
+      "Missed 3 workouts",
+      "this month?"
+     ],
+     "clips": [
+      {
+       "id": "52089",
+       "t": 2.0
+      },
+      {
+       "id": "52090",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "It's not motivation.",
+      "It's planning."
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Pick fixed days.",
+      "Same time each week."
+     ],
+     "clips": [
+      {
+       "id": "52092",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload reminds you",
+      "on training days."
+     ],
+     "screen": "remind/01.png",
+     "y": 0,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "What day do you skip the most? 👇 Overload (Gym Workout Planner on the App Store) reminds you on your training days. #gymtok #consistency #gymmotivation #workoutplan #gymtips",
+   "facebook": "",
+   "app": true,
+   "approved": true
+  },
+  {
+   "id": "grip-straps",
+   "music": "05-pr-card",
+   "beats": [
+    {
+     "text": [
+      "Grip gives out",
+      "before your back?"
+     ],
+     "clips": [
+      {
+       "id": "52093",
+       "t": 4.0
+      },
+      {
+       "id": "52094",
+       "t": 4.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your forearms are",
+      "the weak link."
+     ],
+     "clips": [
+      {
+       "id": "52095",
+       "t": 5.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Use straps on",
+      "heavy pulls."
+     ],
+     "clips": [
+      {
+       "id": "52096",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Back grows.",
+      "Grip catches up."
+     ],
+     "clips": [
+      {
+       "id": "52097",
+       "t": 2.0
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "Straps on heavy pulls: yes or no? 👇 #gymtok #backday #deadlift #gymtips #grip",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "bulk-pace",
+   "music": "01-arms-day",
+   "beats": [
+    {
+     "text": [
+      "Gaining 5 lb",
+      "a month on a bulk?"
+     ],
+     "clips": [
+      {
+       "id": "52098",
+       "t": 2.5
+      },
+      {
+       "id": "52099",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Most of that",
+      "is fat."
+     ],
+     "clips": [
+      {
+       "id": "52079",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Aim for 0.25–0.5%",
+      "of bodyweight a week."
+     ],
+     "clips": [
+      {
+       "id": "52080",
+       "t": 4.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Lean bulk.",
+      "Less to cut."
+     ],
+     "clips": [
+      {
+       "id": "52082",
+       "t": 4.5
+      }
+     ],
+     "mark": true
+    }
+   ],
+   "tiktok": "How fast are you gaining on your bulk? 👇 #gymtok #bulking #leanbulk #gymtips #musclegrowth",
+   "facebook": "",
+   "app": false,
+   "approved": true
+  },
+  {
+   "id": "backoff-set",
+   "music": "10-recovery",
+   "beats": [
+    {
+     "text": [
+      "Leaving the gym",
+      "with gas in the tank?"
+     ],
+     "clips": [
+      {
+       "id": "52083",
+       "t": 5.0
+      },
+      {
+       "id": "52084",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your top set",
+      "felt too easy."
+     ],
+     "clips": [
+      {
+       "id": "52085",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Rate reps left",
+      "after every set."
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 2.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload adjusts",
+      "your next set."
+     ],
+     "screen": "bonus/01.png",
+     "y": 0,
+     "dur": 2.4
+    }
+   ],
+   "tiktok": "How many reps do you usually leave in the tank? Be honest 👇 Overload (Gym Workout Planner on the App Store) asks after every set. #gymtok #rpe #gymtips #hypertrophy #workoutapp",
+   "facebook": "",
+   "app": true,
+   "approved": true
+  }
+ ]
+}
