@@ -15,7 +15,8 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / 'images'
 MAX = int(os.environ.get('MAX_IMAGES', '30'))
 PEOPLE = ("Candid vertical smartphone photo, photorealistic, natural skin texture, warm natural light. "
-          "Modest clothing, no jewelry, no earrings, no necklaces, no rings, no makeup glam, no alcohol, no meat, no text. ")
+          "Modest high-neck crew-neck or collared tops, completely bare neck, bare earlobes, bare fingers and wrists, "
+          "no necklace, no chain, no pendant, no earrings, no rings, no bracelet, no watch, no makeup glam, no alcohol, no meat, no text. ")
 ANIMATED = ("3D animated feature film style, soft rounded stylized characters with big expressive eyes, "
             "warm cinematic lighting, rich color, original characters, modest clothing, no jewelry, no text, no logos. ")
 NEG = "text, letters, watermark, logo, jewelry, earrings, necklace, alcohol, wine, beer, meat, kissing, blurry, deformed hands"
