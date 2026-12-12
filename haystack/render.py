@@ -197,6 +197,8 @@ def card_png(scene, path):
     img = Image.alpha_composite(img.convert('RGBA'), shadow.filter(ImageFilter.GaussianBlur(28)))
     d = ImageDraw.Draw(img)
     d.rounded_rectangle((90, top - 90, W - 90, top + block + 90), 60, fill=panel)
+    if (scene.get('card') or 'cream') == 'navy':  # lift the dark panel off the dark background
+        d.rounded_rectangle((90, top - 90, W - 90, top + block + 90), 60, outline=acc, width=5)
     y = top
     if label:
         f_l = ImageFont.truetype(FONT['Bold'], 44); lw = d.textlength(label, font=f_l)

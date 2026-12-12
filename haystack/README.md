@@ -41,3 +41,14 @@ Mike asked for scroll-stopping hooks. Batch 05 has no voiceover: the hook is on 
 
 ## Haystack mascot format (Dec 3, 2026, batch 06)
 Mike liked the cartoon haystack mascot hook and picked two layouts: (1) hook, then the mascot shrinks into the bottom-right corner and stays over the stock footage; (5) fully animated, the mascot talks through the whole video, then the end card. Voice: kokoro `af_heart` at speed 1.1, natural pitch (pitched-up voices were rejected as "kiddy"). Hook: STOP / SINGLE? / ADVENTIST? / DON'T SCROLL, one huge word per beat with a thud and punch-in. Transitions must be smooth, with no hard cuts and no black edges. Mascot posts use the AI voice, so TikTok `isAiGenerated: true` (Mike agreed). Scripts: `haystack/mascot/`.
+
+## Style mix (Mike, Dec 12, 2026)
+Mike wants the 3 daily TikToks in a few different styles. Rotate so no two posts in a row share a style, and each new batch mixes them:
+- **Stock** (original): Mixkit clips + captions (`"clip"` scenes), with or without the voiceover.
+- **Cards**: designed text-card videos (`"card": "cream" | "navy" | "gold" | "sage"` scenes, optional `"label"` chip like TIER LIST / RED FLAG / STEP 1). Batch 07 = 60–66. No AI, `isAiGenerated: false`.
+- **Carousel**: TikTok photo-mode posts (`"format": "carousel"`, rendered by `carousel.py` into `videos/batch-NN/<id>/slide-NN.png`, last slide = App Store end card). Post to TikTok as images (upload each slide with Buffer upload_asset, in order). TikTok only; never to Facebook. Batch 07 = 67–73. Listicles, "save this", glossaries and prayer lists work well here.
+- **AI people**: photoreal AI stills from `ai/images/p-*.jpg` (`"image": "p-..."` scenes, slow Ken Burns motion). Set `"ai": true` on the video and `isAiGenerated: true` on TikTok (Mike agreed to the label for AI people).
+- **Animated**: 3D animated-movie-style stills of original characters from `ai/images/a-*.jpg` (`"image": "a-..."`), same AI label. Never name or imitate a studio's characters, logos or titles; original characters only.
+- **Mascot** (batch 06 scripts in `mascot/`), occasionally.
+
+AI images are made by `ai/generate.py` on free Hugging Face ZeroGPU Spaces (FLUX.1 Krea for people, Qwen-Image for animated) from `ai/prompts.json`. Only use images that already exist in `ai/images/`; when fewer than 15 unused images of a style remain, append new prompts to `ai/prompts.json` (same rules: modest clothes, no jewelry, alcohol, meat or kissing, young adults in Adventist settings, no text). Use each image in at most 2 videos.
