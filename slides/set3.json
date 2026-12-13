@@ -1,0 +1,482 @@
+{
+ "note": "Set 3 (Dec 13, 2026): 14 more 6-slide carousels for the 8:45 PM slot. Hooks from growth/hooks-overload.json queue; app only on slide 6; 3 of 14 captions mention Overload.",
+ "approved": true,
+ "sets": [
+  {
+   "id": "c15-bulky",
+   "angle": "another-person",
+   "pool": "lift",
+   "hook": "When your coworker says lifting will make you bulky overnight",
+   "tips": [
+    {
+     "text": "Real muscle takes months, not weeks",
+     "pool": "lift"
+    },
+    {
+     "text": "Beginners build about 1-2 lbs of muscle a month, at best",
+     "pool": "curl"
+    },
+    {
+     "text": "Bulky takes years of eating and training on purpose",
+     "pool": "lift"
+    },
+    {
+     "text": "Lift heavy and track it. You'll look fit, not huge.",
+     "pool": "bench"
+    }
+   ],
+   "screen": "growth/01.png",
+   "proof": "A weekly growth check for every muscle",
+   "tiktok": "What's the dumbest gym myth you've heard? 👇 #gymtok #gymmyths #buildmuscle #gymtips #strengthtraining",
+   "stills": [
+    "100550",
+    "23652",
+    "23635",
+    "100547",
+    "100543"
+   ]
+  },
+  {
+   "id": "c16-pov-log",
+   "angle": "pov",
+   "pool": "lift",
+   "hook": "POV: you log every set and your friends think it's overkill",
+   "tips": [
+    {
+     "text": "You know exactly what to beat today",
+     "pool": "bench"
+    },
+    {
+     "text": "They guess their weights every week",
+     "pool": "rest"
+    },
+    {
+     "text": "Your numbers climb month after month",
+     "pool": "curl"
+    },
+    {
+     "text": "Theirs haven't moved since summer",
+     "pool": "rest"
+    }
+   ],
+   "screen": "prshot/02.png",
+   "proof": "Last session's numbers, ready to beat",
+   "tiktok": "Do you log your sets or wing it? 👇 Overload (Gym Workout Planner on the App Store) logs them for you. #gymtok #workoutlog #progressiveoverload #gymtips #gains",
+   "stills": [
+    "100543",
+    "100545",
+    "44439",
+    "21272",
+    "52315"
+   ]
+  },
+  {
+   "id": "c17-2-hours",
+   "angle": "doubt",
+   "pool": "lift",
+   "hook": "When someone says you need 2 hours a day to build muscle",
+   "tips": [
+    {
+     "text": "3-4 sessions a week builds muscle",
+     "pool": "lift"
+    },
+    {
+     "text": "45-60 minutes per session is plenty",
+     "pool": "lift"
+    },
+    {
+     "text": "Rest 2-3 min on big lifts, 1-2 min on small ones",
+     "pool": "rest"
+    },
+    {
+     "text": "Hard sets matter. Hours don't.",
+     "pool": "lift"
+    }
+   ],
+   "screen": "time/01.png",
+   "proof": "Pick your time. The workout fits it.",
+   "tiktok": "How long is your average workout? 👇 #gymtok #shortworkout #buildmuscle #gymtips #busydad",
+   "stills": [
+    "44410",
+    "23928",
+    "23460",
+    "52083",
+    "100548"
+   ]
+  },
+  {
+   "id": "c18-stick-to",
+   "angle": "quote",
+   "pool": "lift",
+   "hook": "\"The program you stick to beats the perfect program.\"",
+   "tips": [
+    {
+     "text": "A good plan run for 12 weeks beats a perfect one you quit in 3",
+     "pool": "lift"
+    },
+    {
+     "text": "Pick 3-4 days you can always make",
+     "pool": "lift"
+    },
+    {
+     "text": "Keep the same main lifts for 8+ weeks",
+     "pool": "bench"
+    },
+    {
+     "text": "Add a rep or a little weight each week",
+     "pool": "curl"
+    }
+   ],
+   "screen": "block/01.png",
+   "proof": "Main lifts stay put for the whole block",
+   "tiktok": "How long did you stick with your last program? 👇 #gymtok #workoutplan #consistency #gymtips #strengthtraining",
+   "stills": [
+    "100541",
+    "100538",
+    "23635",
+    "100544",
+    "23460"
+   ]
+  },
+  {
+   "id": "c19-pull-day",
+   "angle": "save",
+   "pool": "back",
+   "hook": "Save this: a 45-minute pull day for busy dads",
+   "tips": [
+    {
+     "text": "Deadlift: 3 sets of 5. Rest 3 min.",
+     "pool": "deadlift"
+    },
+    {
+     "text": "Pull-ups: 3 sets of 6-8",
+     "pool": "pullup"
+    },
+    {
+     "text": "Seated cable row: 3 sets of 12, 1-sec squeeze",
+     "pool": "row"
+    },
+    {
+     "text": "Barbell curls: 2 sets of 10, slow on the way down",
+     "pool": "curl"
+    }
+   ],
+   "screen": "time/02.png",
+   "proof": "45 minutes, planned around your split",
+   "tiktok": "Save this for your next pull day 💾 What would you add? 👇 #gymtok #pullday #backday #busydad #gymtips",
+   "stills": [
+    "100549",
+    "48167",
+    "44421",
+    "100541",
+    "23652"
+   ]
+  },
+  {
+   "id": "c20-pulldown-mistakes",
+   "angle": "mistakes",
+   "pool": "pulldown",
+   "hook": "4 lat pulldown mistakes I see every single day",
+   "tips": [
+    {
+     "text": "Pulling the bar behind your neck",
+     "pool": "pulldown"
+    },
+    {
+     "text": "Shrugging your shoulders up to your ears",
+     "pool": "pulldown"
+    },
+    {
+     "text": "Letting the bar fly up with no control",
+     "pool": "pulldown"
+    },
+    {
+     "text": "Grip so wide you lose half the range",
+     "pool": "pulldown"
+    }
+   ],
+   "screen": "block/02.png",
+   "proof": "Every workout planned, every set logged",
+   "tiktok": "Which pulldown mistake were you making? Comment the number 👇 #gymtok #latpulldown #backday #formcheck #gymtips",
+   "stills": [
+    "23657",
+    "100549",
+    "100549",
+    "100549",
+    "100549"
+   ]
+  },
+  {
+   "id": "c21-chest-not-bench",
+   "angle": "myth",
+   "pool": "chest",
+   "hook": "Why your chest stopped growing (it's not your bench form)",
+   "tips": [
+    {
+     "text": "Same bench weight for 3 months",
+     "pool": "bench"
+    },
+    {
+     "text": "Rushing reps with no stretch at the bottom",
+     "pool": "chestfly"
+    },
+    {
+     "text": "Not eating enough to grow",
+     "pool": "shake"
+    },
+    {
+     "text": "Sleeping 5 hours a night",
+     "pool": "rest"
+    }
+   ],
+   "screen": "plateau/02.png",
+   "proof": "Stalled lifts get flagged early",
+   "tiktok": "Is your chest growing or stuck? 👇 #gymtok #chestday #benchpress #hypertrophy #gymtips",
+   "stills": [
+    "47889",
+    "100545",
+    "100547",
+    "23820",
+    "44439"
+   ]
+  },
+  {
+   "id": "c22-comeback",
+   "angle": "save",
+   "pool": "lift",
+   "hook": "Save this: how to come back after 3 months off",
+   "tips": [
+    {
+     "text": "Week 1: about 60% of your old weights",
+     "pool": "lift"
+    },
+    {
+     "text": "Stop every set 3+ reps short at first",
+     "pool": "lift"
+    },
+    {
+     "text": "Add weight every session. It comes back fast.",
+     "pool": "bench"
+    },
+    {
+     "text": "Most strength returns in 4-8 weeks",
+     "pool": "curl"
+    }
+   ],
+   "screen": "streak/01.png",
+   "proof": "A plan that ramps you back up",
+   "tiktok": "How long was your longest break from the gym? 👇 #gymtok #gymcomeback #musclememory #gymtips #strengthtraining",
+   "stills": [
+    "21272",
+    "47889",
+    "100543",
+    "47889",
+    "23457"
+   ]
+  },
+  {
+   "id": "c23-pov-beat",
+   "angle": "pov",
+   "pool": "heavy",
+   "hook": "POV: you finally beat a number you've been stuck on for months",
+   "tips": [
+    {
+     "text": "You stopped maxing out every week",
+     "pool": "bench"
+    },
+    {
+     "text": "You added 1 rep at a time",
+     "pool": "lift"
+    },
+    {
+     "text": "You ate and slept like it mattered",
+     "pool": "rest"
+    },
+    {
+     "text": "You wrote down every set",
+     "pool": "lift"
+    }
+   ],
+   "screen": "prshot/03.png",
+   "proof": "PR shot: hit",
+   "tiktok": "What number are you chasing right now? 👇 Overload (Gym Workout Planner on the App Store) tracks every PR. #gymtok #newpr #progressiveoverload #gymtips #strength",
+   "stills": [
+    "23944",
+    "100543",
+    "23652",
+    "23458",
+    "23460"
+   ]
+  },
+  {
+   "id": "c24-soreness",
+   "angle": "another-person",
+   "pool": "rest",
+   "hook": "When your trainer friend says to stop chasing soreness",
+   "tips": [
+    {
+     "text": "Soreness doesn't measure growth",
+     "pool": "lift"
+    },
+    {
+     "text": "New exercises make you sore. That doesn't mean they work better.",
+     "pool": "curl"
+    },
+    {
+     "text": "More reps or weight over time is the real sign",
+     "pool": "bench"
+    },
+    {
+     "text": "Sore every single day? You're under-recovering.",
+     "pool": "rest"
+    }
+   ],
+   "screen": "recovery/02.png",
+   "proof": "Recovery tracked for every muscle",
+   "tiktok": "Do you judge a workout by how sore you get? 👇 #gymtok #doms #recovery #gymtips #hypertrophy",
+   "stills": [
+    "52083",
+    "100541",
+    "23652",
+    "47889",
+    "44439"
+   ]
+  },
+  {
+   "id": "c25-write-it-down",
+   "angle": "quote",
+   "pool": "lift",
+   "hook": "\"If you're not writing it down, you're guessing.\"",
+   "tips": [
+    {
+     "text": "Weight and reps, every working set",
+     "pool": "bench"
+    },
+    {
+     "text": "Beat one number next session",
+     "pool": "curl"
+    },
+    {
+     "text": "Check the trend every 4 weeks",
+     "pool": "row"
+    },
+    {
+     "text": "No change in 3 weeks? Swap the exercise.",
+     "pool": "pulldown"
+    }
+   ],
+   "screen": "plateau/01.png",
+   "proof": "Stalled lifts flagged automatically",
+   "tiktok": "Notes app, paper, or nothing? How do you track? 👇 Overload (Gym Workout Planner on the App Store) does it for you. #gymtok #workoutlog #progressiveoverload #gymtips #gains",
+   "stills": [
+    "23657",
+    "100545",
+    "23460",
+    "100540",
+    "100549"
+   ]
+  },
+  {
+   "id": "c26-back-genetics",
+   "angle": "myth",
+   "pool": "back",
+   "hook": "Why your back isn't growing (it's not your genetics)",
+   "tips": [
+    {
+     "text": "You can't feel your lats, so you rush every rep",
+     "pool": "pulldown"
+    },
+    {
+     "text": "Only 1 back exercise a week",
+     "pool": "row"
+    },
+    {
+     "text": "Pull with your elbows, not your hands",
+     "pool": "row"
+    },
+    {
+     "text": "Under 10 hard sets a week for your back",
+     "pool": "pullup"
+    }
+   ],
+   "screen": "growth/01.png",
+   "proof": "Sets per muscle, counted every week",
+   "tiktok": "Is your back your best or worst body part? 👇 #gymtok #backday #latpulldown #gymtips #hypertrophy",
+   "stills": [
+    "23928",
+    "23657",
+    "22960",
+    "100540",
+    "100551"
+   ]
+  },
+  {
+   "id": "c27-incline-mistakes",
+   "angle": "mistakes",
+   "pool": "incline",
+   "hook": "3 incline press mistakes everyone makes",
+   "tips": [
+    {
+     "text": "Bench set at 45° or more: your shoulders take over",
+     "pool": "incline"
+    },
+    {
+     "text": "Bar drifting to your neck, not your upper chest",
+     "pool": "incline"
+    },
+    {
+     "text": "Hips lifting off the seat to grind out reps",
+     "pool": "bench"
+    },
+    {
+     "text": "Fix: 30° bench, bar to upper chest, hips down",
+     "pool": "incline"
+    }
+   ],
+   "screen": "prshot/01.png",
+   "proof": "Every press planned with a target to beat",
+   "tiktok": "Which incline mistake are you guilty of? 👇 #gymtok #inclinebench #chestday #upperchest #gymtips",
+   "stills": [
+    "100545",
+    "100545",
+    "100545",
+    "47889",
+    "100545"
+   ]
+  },
+  {
+   "id": "c28-no-coach",
+   "angle": "another-person",
+   "pool": "lift",
+   "hook": "When your friend asks how you got stronger without a coach",
+   "tips": [
+    {
+     "text": "Ran the same plan for months",
+     "pool": "lift"
+    },
+    {
+     "text": "Added 1 rep or 5 lbs whenever I could",
+     "pool": "bench"
+    },
+    {
+     "text": "Stayed 1-2 reps short of failure on most sets",
+     "pool": "lift"
+    },
+    {
+     "text": "Filmed my heavy sets to check form",
+     "pool": "deadlift"
+    }
+   ],
+   "screen": "streak/02.png",
+   "proof": "Weekly streak, PRs and next targets",
+   "tiktok": "Self-coached or coached? 👇 #gymtok #selftaught #strengthtraining #gymtips #progressiveoverload",
+   "stills": [
+    "23635",
+    "100538",
+    "100543",
+    "23657",
+    "48167"
+   ]
+  }
+ ]
+}

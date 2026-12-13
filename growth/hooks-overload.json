@@ -29,88 +29,102 @@
   "c11-gym-nerves",
   "c12-rest-days",
   "c13-bench-12wk",
-  "c14-january"
+  "c14-january",
+  "c15-bulky",
+  "c16-pov-log",
+  "c17-2-hours",
+  "c18-stick-to",
+  "c19-pull-day",
+  "c20-pulldown-mistakes",
+  "c21-chest-not-bench",
+  "c22-comeback",
+  "c23-pov-beat",
+  "c24-soreness",
+  "c25-write-it-down",
+  "c26-back-genetics",
+  "c27-incline-mistakes",
+  "c28-no-coach"
  ],
  "queue": [
   {
    "angle": "another-person",
-   "hook": "When your coworker says lifting will make you bulky overnight"
+   "hook": "When your buddy skips back day because he can't see it"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your dad says real men only bench"
   },
   {
    "angle": "pov",
-   "hook": "POV: you log every set and your friends think it's overkill"
-  },
-  {
-   "angle": "doubt",
-   "hook": "When someone says you need 2 hours a day to build muscle"
-  },
-  {
-   "angle": "quote",
-   "hook": "\"The program you stick to beats the perfect program.\""
-  },
-  {
-   "angle": "save",
-   "hook": "Save this: a 45-minute pull day for busy dads"
-  },
-  {
-   "angle": "mistakes",
-   "hook": "4 lat pulldown mistakes I see every single day"
-  },
-  {
-   "angle": "myth",
-   "hook": "Why your chest stopped growing (it's not your bench form)"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When your gym bro maxes out every single session"
-  },
-  {
-   "angle": "doubt",
-   "hook": "When someone says machines don't build real muscle"
-  },
-  {
-   "angle": "save",
-   "hook": "Save this: how to come back after 3 months off"
+   "hook": "POV: you pick the lighter dumbbells and grow anyway"
   },
   {
    "angle": "pov",
-   "hook": "POV: you finally beat a number you've been stuck on for months"
-  },
-  {
-   "angle": "mistakes",
-   "hook": "3 curl mistakes that kill your bicep growth"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When your trainer friend says to stop chasing soreness"
-  },
-  {
-   "angle": "save",
-   "hook": "Save this: the 4-day split that fits a 9-to-5"
+   "hook": "POV: you leave the gym in 45 minutes while he's still on his phone"
   },
   {
    "angle": "doubt",
-   "hook": "When someone says it's too late to start lifting at 35"
+   "hook": "When someone says pull-ups are only for light guys"
+  },
+  {
+   "angle": "doubt",
+   "hook": "When someone says curls are a waste of time"
   },
   {
    "angle": "quote",
-   "hook": "\"If you're not writing it down, you're guessing.\""
+   "hook": "\"Same weight, more reps is still progress.\""
   },
   {
-   "angle": "myth",
-   "hook": "Why your back isn't growing (it's not your genetics)"
-  },
-  {
-   "angle": "mistakes",
-   "hook": "3 incline press mistakes everyone makes"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When your friend asks how you got stronger without a coach"
+   "angle": "quote",
+   "hook": "\"Rest days are part of the program.\""
   },
   {
    "angle": "save",
-   "hook": "Save this: what to do when the bench is taken"
+   "hook": "Save this: a 3-day upper body week for beginners"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: your first 4 weeks of deadlifting"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: how to warm up for a heavy bench day"
+  },
+  {
+   "angle": "mistakes",
+   "hook": "3 seated row mistakes I see every single day"
+  },
+  {
+   "angle": "mistakes",
+   "hook": "4 deadlift setup mistakes that cost you pounds"
+  },
+  {
+   "angle": "mistakes",
+   "hook": "3 cable fly mistakes that kill the stretch"
+  },
+  {
+   "angle": "myth",
+   "hook": "Why your bench stopped going up (it's not your strength)"
+  },
+  {
+   "angle": "myth",
+   "hook": "Why your pull-ups stopped improving (it's not your bodyweight)"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your coworker asks what you eat to stay lean"
+  },
+  {
+   "angle": "doubt",
+   "hook": "When someone says you need supplements to grow"
+  },
+  {
+   "angle": "pov",
+   "hook": "POV: you finally stop ego lifting and your chest starts growing"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: what to do when you only have 30 minutes"
   }
  ]
 }
