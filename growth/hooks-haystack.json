@@ -29,68 +29,26 @@
   "84-car-auntie-setup",
   "85-car-heard-every-sabbath",
   "86-car-ways-to-meet",
-  "87-car-single-vs-taken"
+  "87-car-single-vs-taken",
+  "102-car-mom-camp-meeting",
+  "103-car-only-single-lunch",
+  "104-car-starters-not-church",
+  "105-car-academy-vs-now",
+  "106-car-marriage-minded-flags",
+  "107-car-first-date-spots",
+  "108-car-meet-in-my-town",
+  "109-car-pew-in-front",
+  "110-car-pray-before-first-date",
+  "111-car-grandma-camp-meeting",
+  "112-car-potluck-marry-me",
+  "113-car-rival-academy-match",
+  "114-car-keep-sabbath-special",
+  "115-car-married-friend-knew"
  ],
  "queue": [
   {
-   "angle": "another-person",
-   "hook": "When your mom asks if you've met anyone at camp meeting yet"
-  },
-  {
-   "angle": "pov",
-   "hook": "POV: you're the only single at the Sabbath lunch table"
-  },
-  {
-   "angle": "save",
-   "hook": "Save this: conversation starters that aren't 'what church do you go to'"
-  },
-  {
-   "angle": "then-now",
-   "hook": "Academy you vs young adult you, dating edition"
-  },
-  {
-   "angle": "red-green",
-   "hook": "Green flags that mean they're marriage-minded"
-  },
-  {
-   "angle": "ranked",
-   "hook": "Adventist first date spots, ranked"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When your friend asks how you'd ever meet an Adventist in your town"
-  },
-  {
-   "angle": "pov",
-   "hook": "POV: your crush sits in the pew in front of you at vespers"
-  },
-  {
-   "angle": "save",
-   "hook": "Save this: 5 things to pray before your first date"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When your grandma asks when you're bringing someone to camp meeting"
-  },
-  {
-   "angle": "ranked",
-   "hook": "Potluck dishes, ranked by how much they say 'marry me'"
-  },
-  {
    "angle": "red-green",
    "hook": "Things that are attractive at church (not the outfit)"
-  },
-  {
-   "angle": "pov",
-   "hook": "POV: you match with someone from your rival academy"
-  },
-  {
-   "angle": "save",
-   "hook": "Save this: ways to keep Sabbath special when you're dating"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When your married friend tries to explain how they 'just knew'"
   },
   {
    "angle": "then-now",
@@ -111,6 +69,58 @@
   {
    "angle": "another-person",
    "hook": "When your friend says long distance never works"
+  },
+  {
+   "angle": "pov",
+   "hook": "POV: the pastor asks for singles to stand up for prayer and you're in row two"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your friend says you should just date a non-Adventist 'for now'"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: 5 questions to ask before you meet their family"
+  },
+  {
+   "angle": "then-now",
+   "hook": "What your mom wanted for you vs what you want for you"
+  },
+  {
+   "angle": "ranked",
+   "hook": "Sabbath school classes ranked by how many couples they've made"
+  },
+  {
+   "angle": "red-green",
+   "hook": "Green flags in how they talk about their church"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When someone says 'you're too young to be thinking about marriage'"
+  },
+  {
+   "angle": "pov",
+   "hook": "POV: you finally get a reply and it's 'lol we should go to potluck sometime'"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: gentle ways to say you're keeping Sabbath"
+  },
+  {
+   "angle": "ranked",
+   "hook": "Adventist texts ranked from 'sweet' to 'overly formal'"
+  },
+  {
+   "angle": "then-now",
+   "hook": "How you thought dating would go at 18 vs at 28"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your pastor jokes that the church needs more weddings"
+  },
+  {
+   "angle": "red-green",
+   "hook": "Red flags that sound like green flags at church"
   }
  ]
 }
