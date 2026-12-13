@@ -48,7 +48,8 @@
     ]
    },
    "mirror_to": [
-    "overload-instagram"
+    "overload-instagram",
+    "overload-facebook"
    ],
    "handled_by": "buffer"
   },
@@ -118,14 +119,19 @@
    "platform": "facebook",
    "page_name": "Overload",
    "app": "Overload",
-   "enabled": false,
+   "enabled": true,
    "dry_run": true,
    "daily_cap": 3,
    "slots": {
     "video": [
      "18:30"
     ]
-   }
+   },
+   "kinds": [
+    "video",
+    "photos"
+   ],
+   "note": "Mirrors every @overloadlifts TikTok to the Overload Facebook Page (video as a Reel, carousel as a multi-photo post). Not in Buffer."
   },
   "overload-instagram": {
    "platform": "instagram",
