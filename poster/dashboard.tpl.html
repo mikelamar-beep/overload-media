@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Post HQ</title>
+<meta name="claude:search" content="A social media scheduling dashboard for three apps' TikTok and Facebook accounts. Shows a week calendar of queued posts, the upcoming queue with slide previews, each channel's mode and posting slots, and results: views by format, top hooks and best posting times. Similar to Buffer, Later or Metricool.">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#fff,#1d1f22);--ink:light-dark(#111,#ededed);--mut:light-dark(#5d6168,#9aa0a8);--line:light-dark(#d4d6da,#2c2f33);--acc:#ff4f00;--ov:#ff4f00;--hs:#c99a2e;--rt:#1aa39a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+h1{font:700 clamp(30px,5vw,48px)/1.05 Geist,sans-serif;margin:0}h2{font:700 24px/1.15 Geist,sans-serif;margin:0 0 14px}
+.mut{color:var(--mut)}.scroll{overflow-x:auto}
+section{padding:26px 0;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{padding:28px 0 22px}.top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px;font-weight:500}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.fig{background:var(--card);border-radius:14px;padding:14px 16px}.fig b{display:block;font-size:34px;line-height:1.1}
+.scale{height:8px;background:var(--line);border-radius:4px;margin-top:22px;position:relative;overflow:hidden}
+.scale i{position:absolute;top:0;bottom:0;background:var(--acc)}
+</style>
+<header class="wrap">
+ <div class="top"><span>Post HQ</span><span class="mut" id="built"></span></div>
+ <h1 id="headline">Loading the queue</h1>
+ <p class="mut" id="sub" style="margin:10px 0 0"></p>
+ <div class="figs" id="figs"></div>
+</header>
+
+<style>
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chips button{font:500 15px Geist,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(112px,1fr));gap:8px}
+.day{background:var(--card);border-radius:12px;padding:10px;min-height:150px}.day h3{font:600 14px Geist;margin:0 0 8px}
+.day.today{outline:2px solid var(--acc)}
+.chip{display:block;font-size:13px;line-height:1.3;padding:6px 8px;border-radius:8px;margin-bottom:6px;color:#fff}
+.chip small{display:block;opacity:.85}
+.Overload{background:var(--ov)}.Haystack{background:var(--hs)}.Reel{background:var(--rt)}
+.sab{font-size:12px;color:var(--mut);margin:4px 0 6px}
+</style>
+<section class="wrap" id="cal">
+ <h2>This week</h2>
+ <div class="chips" id="filters"></div>
+ <div class="scroll"><div class="week" id="week"></div></div>
+</section>
+
+<style>
+.list{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border-radius:12px;padding:10px}
+.row img,.row .ph{width:64px;height:114px;border-radius:8px;object-fit:cover;background:var(--line)}
+.row .ph{display:grid;place-items:center;font-size:12px;color:var(--mut)}
+.row b{display:block}.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:10px;background:var(--line);margin:4px 6px 0 0}
+.st{font-size:13px;font-weight:600;text-align:right}.st.failed,.st.missed{color:#e8251a}.st.posted{color:#1a9e55}
+</style>
+<section class="wrap">
+ <h2>Up next</h2>
+ <div class="list" id="next"></div>
+</section>
+
+<style>
+.chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.ch{background:var(--card);border-radius:14px;padding:16px}.ch b{font-size:18px}
+.mode{float:right;font-size:13px;font-weight:600;padding:3px 10px;border-radius:10px;background:var(--line)}
+.mode.live{background:#1a9e55;color:#fff}.mode.off{opacity:.6}
+.ch p{margin:6px 0 0;font-size:14px}
+</style>
+<section class="wrap">
+ <h2>Channels</h2>
+ <div class="chs" id="chs"></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:22px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 60px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.bar div{height:22px;border-radius:5px;background:var(--line)}.bar div i{display:block;height:100%;border-radius:5px;background:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut)}td.n{text-align:right;white-space:nowrap}
+.heat{display:grid;grid-template-columns:44px repeat(6,minmax(0,1fr));gap:4px;font-size:12px}
+.heat div{height:34px;border-radius:5px;display:grid;place-items:center}
+</style>
+<section class="wrap">
+ <h2 id="resh">Results</h2>
+ <p class="mut" id="resnote" style="margin-top:-6px"></p>
+ <div class="two">
+  <div><h3>Average views by app and format</h3><div id="fmt"></div>
+   <h3 style="margin-top:22px">Best times (average views)</h3><div class="heat" id="heat"></div></div>
+  <div><h3>Top hooks</h3><div class="scroll"><table class="stack" id="top"><thead><tr><th>Hook</th><th>App</th><th>Format</th><th>Views</th></tr></thead><tbody></tbody></table></div></div>
+ </div>
+</section>
+
+<style>footer{padding:24px 0 40px;font-size:14px}</style>
+<footer class="wrap mut" id="foot"></footer>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const app = ch => (D.channels[ch] || {}).app || ch;
+const cls = a => a.split(' ')[0];
+const fmtT = iso => new Date(iso).toLocaleString('en-US', {timeZone:'America/New_York', weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+const hm = iso => new Date(iso).toLocaleTimeString('en-US', {timeZone:'America/New_York', hour:'numeric', minute:'2-digit'});
+const dayKey = iso => new Date(iso).toLocaleDateString('en-CA', {timeZone:'America/New_York'});
+const now = D.nowISO;
+const upcoming = D.posts.filter(p => ['scheduled','retry'].includes(p.status) && p.due >= now);
+const bad = D.posts.filter(p => ['failed','missed'].includes(p.status));
+const live = Object.values(D.channels).filter(c => c.enabled && !c.dry_run).length;
+const enabled = Object.values(D.channels).filter(c => c.enabled).length;
+let filter = 'All';
+
+document.getElementById('built').textContent = 'Updated ' + D.built;
+const last = upcoming.length ? new Date(upcoming[upcoming.length-1].due).toLocaleDateString('en-US', {month:'short', day:'numeric', timeZone:'America/New_York'}) : '';
+document.getElementById('headline').textContent = upcoming.length ? `${upcoming.length} posts queued through ${last}` : 'The queue is empty';
+document.getElementById('sub').textContent = upcoming.length
+  ? `Next: ${app(upcoming[0].channel)} ${upcoming[0].kind === 'photos' ? 'carousel' : 'video'}, ${fmtT(upcoming[0].due)}. ` + (live ? `${live} of ${enabled} channels publishing live.` : 'All channels in dry run: posts are rehearsed, not published, until accounts are connected.')
+  : '';
+const wk = upcoming.filter(p => p.due < new Date(Date.now() + 7*864e5).toISOString()).length;
+const posted = D.posts.filter(p => p.status === 'posted' && !p.dry_run).length;
+document.getElementById('figs').innerHTML = [
+  ['Next 7 days', wk], ['Queued', upcoming.length], ['Published by Post HQ', posted], ['Need attention', bad.length], ['Channels live', `${live}/${enabled}`]
+].map(([l, v]) => `<div class="fig"><b>${esc(v)}</b><span class="mut">${l}</span></div>`).join('');
+
+const apps = ['All', ...new Set(Object.values(D.channels).map(c => c.app))];
+const filt = document.getElementById('filters');
+function drawFilters() {
+  filt.innerHTML = apps.map(a => `<button type="button" data-a="${esc(a)}" aria-pressed="${a === filter}">${esc(a)}</button>`).join('');
+}
+filt.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; filter = b.dataset.a; drawFilters(); drawWeek(); drawNext(); });
+
+function drawWeek() {
+  const days = [...Array(7)].map((_, i) => new Date(Date.now() + i*864e5).toLocaleDateString('en-CA', {timeZone:'America/New_York'}));
+  document.getElementById('week').innerHTML = days.map(d => {
+    const ps = D.posts.filter(p => dayKey(p.due) === d && (filter === 'All' || app(p.channel) === filter));
+    const dt = new Date(d + 'T12:00:00');
+    const name = dt.toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric'});
+    const sab = (dt.getDay() === 5 || dt.getDay() === 6) && (filter === 'All' || filter === 'Haystack')
+      ? `<div class="sab">${dt.getDay() === 5 ? 'Haystack pauses at sundown' : 'Haystack resumes after sundown'}</div>` : '';
+    return `<div class="day${d === D.today ? ' today' : ''}"><h3>${name}</h3>${sab}` +
+      ps.map(p => `<span class="chip ${cls(app(p.channel))}" title="${esc(p.hook || p.caption)}">${hm(p.due)} ${p.kind === 'photos' ? 'carousel' : 'video'}<small>${esc(app(p.channel))}${p.status !== 'scheduled' ? ' · ' + esc(p.status) : ''}</small></span>`).join('') + '</div>';
+  }).join('');
+}
+
+function drawNext() {
+  const list = [...bad, ...upcoming].filter(p => filter === 'All' || app(p.channel) === filter).slice(0, 14);
+  document.getElementById('next').innerHTML = list.map(p => {
+    const t = D.thumbs[p.id];
+    return `<div class="row">${t ? `<img alt="" src="${t}">` : `<div class="ph">${p.kind === 'photos' ? p.n + ' slides' : 'video'}</div>`}
+      <div><b>${esc(p.hook || p.caption.split('\n')[0])}</b><span class="mut">${esc(app(p.channel))} · ${fmtT(p.due)}</span><br>
+      ${p.angle ? `<span class="tag">${esc(p.angle)}</span>` : ''}<span class="tag">${p.kind === 'photos' ? p.n + '-slide carousel' : 'video'}</span>
+      ${p.error ? `<div class="mut" style="font-size:13px;margin-top:4px">${esc(p.error)}</div>` : ''}</div>
+      <div class="st ${esc(p.status)}">${esc(p.status)}</div></div>`;
+  }).join('') || '<p class="mut">Nothing queued for this app.</p>';
+}
+
+document.getElementById('chs').innerHTML = Object.entries(D.channels).map(([k, c]) => {
+  const mode = !c.enabled ? ['off', 'Off'] : c.dry_run ? ['', 'Dry run'] : ['live', 'Live'];
+  const slots = Object.entries(c.slots || {}).map(([t, s]) => `${t}: ${s.join(', ')}`).join(' · ');
+  const n = upcoming.filter(p => p.channel === k).length;
+  return `<div class="ch"><span class="mode ${mode[0]}">${mode[1]}</span><b>${esc(c.app)}</b> <span class="mut">${esc(c.platform === 'tiktok' ? 'TikTok @' + c.handle : 'Facebook')}</span>
+    <p>${n} queued · cap ${esc(c.daily_cap)}/day${c.blackout ? ' · Sabbath pause' : ''}</p><p class="mut">${esc(slots)} ET</p></div>`;
+}).join('');
+
+const R = D.results.filter(r => r.date <= new Date(Date.now() - 2*864e5).toISOString().slice(0, 10));
+document.getElementById('resnote').textContent = `${R.length} posts with settled numbers (2+ days old). Earlier posts went out through Buffer; Post HQ adds its own once it publishes.`;
+const groups = {};
+R.forEach(r => { const k = `${r.app} ${r.format.toLowerCase()}`; (groups[k] ||= []).push(r.views || 0); });
+const avg = Object.entries(groups).map(([k, v]) => [k, v.reduce((a, b) => a + b, 0) / v.length, v.length]).sort((a, b) => b[1] - a[1]);
+const mx = Math.max(1, ...avg.map(a => a[1]));
+document.getElementById('fmt').innerHTML = avg.map(([k, v, n]) => `<div class="bar"><span>${esc(k)} <span class="mut">(${n})</span></span><div><i style="width:${v/mx*100}%"></i></div><b>${Math.round(v)}</b></div>`).join('');
+const top = [...R].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 8);
+document.querySelector('#top tbody').innerHTML = top.map(r => `<tr><td>${esc(r.hook)}</td><td>${esc(r.app)}</td><td>${esc(r.format)}</td><td class="n">${esc(r.views)}</td></tr>`).join('');
+const buckets = ['6-9a', '9-12', '12-3p', '3-6p', '6-9p', '9p+'];
+const bIdx = t => { const m = /(\d+):(\d+) (AM|PM)/.exec(t || ''); if (!m) return -1; let h = +m[1] % 12 + (m[3] === 'PM' ? 12 : 0); return h < 9 ? 0 : h < 12 ? 1 : h < 15 ? 2 : h < 18 ? 3 : h < 21 ? 4 : 5; };
+const cells = {};
+R.forEach(r => { const d = new Date(r.date + 'T12:00:00').getDay(), b = bIdx(r.time); if (b < 0) return; const k = d + '-' + b; (cells[k] ||= []).push(r.views || 0); });
+const cv = k => cells[k] ? cells[k].reduce((a, b) => a + b, 0) / cells[k].length : null;
+const hmx = Math.max(1, ...Object.keys(cells).map(cv));
+const dn = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+document.getElementById('heat').innerHTML = '<span></span>' + buckets.map(b => `<span class="mut" style="text-align:center">${b}</span>`).join('') +
+  dn.map((d, i) => `<span class="mut" style="align-self:center">${d}</span>` + buckets.map((_, b) => { const v = cv(i + '-' + b);
+    return `<div style="background:${v == null ? 'var(--line)' : `color-mix(in srgb, var(--acc) ${Math.round(15 + 85*v/hmx)}%, transparent)`}" title="${v == null ? 'no posts' : Math.round(v) + ' avg views'}">${v == null ? '' : Math.round(v)}</div>`; }).join('')).join('');
+document.getElementById('foot').textContent = 'Post HQ publishes from GitHub Actions every 10 minutes. To change anything (pause a channel, move a post, add an account), tell Claude.';
+drawFilters(); drawWeek(); drawNext();
+}
+</script>
+</body></html>

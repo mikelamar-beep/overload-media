@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Post HQ: connect an account</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#111,#eee);--acc:#ff4f00;--card:light-dark(#fff,#1e2023)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:620px;margin:0 auto;padding:32px 18px}h1{font-size:34px;line-height:1.1;margin:0 0 8px}
+section{background:var(--card);border-radius:14px;padding:20px;margin:18px 0}
+label{display:block;font-weight:600;margin:12px 0 4px}input,select{width:100%;font:16px system-ui;padding:12px;border-radius:10px;border:1px solid #9995}
+button{font:600 16px system-ui;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:13px 18px;margin-top:14px;min-height:44px;cursor:pointer}
+code{display:block;word-break:break-all;background:#0001;padding:12px;border-radius:8px;font-size:15px}
+.muted{opacity:.7;font-size:14px}
+</style></head><body><main>
+<h1>Connect a TikTok account to Post HQ</h1>
+<p class="muted">Post HQ is Mike's own scheduler for Overload, Haystack and Reel Talk. This page only shows the one-time code TikTok sends back; nothing is stored here.</p>
+
+<section id="start">
+ <label for="ck">TikTok client key</label>
+ <input id="ck" placeholder="from developers.tiktok.com → your app → Credentials" autocomplete="off">
+ <label for="ch">Account</label>
+ <select id="ch">
+  <option value="overload-tiktok">Overload (@overloadlifts)</option>
+  <option value="haystack-tiktok">Haystack (@haystackdatingapp)</option>
+  <option value="reeltalk-tiktok">Reel Talk (@reeltalk.app)</option>
+ </select>
+ <p class="muted">Log in to TikTok as that account first (switch accounts in TikTok if needed).</p>
+ <button id="go">Authorize with TikTok</button>
+</section>
+
+<section id="done" hidden>
+ <h2 style="margin-top:0">Almost there</h2>
+ <p>Account: <b id="who"></b></p>
+ <p>Code (valid for a few minutes):</p>
+ <code id="code"></code>
+ <button id="copy">Copy code</button>
+ <p>Now open the <a id="wf" href="https://github.com/mikelamar-beep/overload-media/actions/workflows/poster.yml">Post HQ workflow</a>, tap <b>Run workflow</b>, and enter: action <b>connect</b>, channel <b id="who2"></b>, code = the code above. Or paste the code to Claude and it will tell you exactly what to enter.</p>
+</section>
+
+<script>
+{
+const q = new URLSearchParams(location.search);
+const redirect = location.origin + location.pathname;
+if (q.get('code')) {
+  document.getElementById('start').hidden = true;
+  document.getElementById('done').hidden = false;
+  const ch = q.get('state') || '';
+  document.getElementById('who').textContent = ch;
+  document.getElementById('who2').textContent = ch;
+  document.getElementById('code').textContent = q.get('code');
+  document.getElementById('copy').onclick = () => navigator.clipboard.writeText(q.get('code')).catch(() => {});
+} else if (q.get('error')) {
+  document.getElementById('start').insertAdjacentHTML('afterbegin', '<p><b>TikTok said:</b> ' + q.get('error').replace(/[<>&]/g, '') + '</p>');
+}
+try { document.getElementById('ck').value = localStorage.getItem('ck') || ''; } catch (e) {}
+document.getElementById('go').onclick = () => {
+  const ck = document.getElementById('ck').value.trim();
+  if (!ck) return;
+  try { localStorage.setItem('ck', ck); } catch (e) {}
+  const u = new URL('https://www.tiktok.com/v2/auth/authorize/');
+  u.search = new URLSearchParams({client_key: ck, response_type: 'code', redirect_uri: redirect,
+    scope: 'user.info.basic,video.publish,video.list', state: document.getElementById('ch').value});
+  location.href = u.toString();
+};
+}
+</script>
+</main></body></html>

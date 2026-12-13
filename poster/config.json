@@ -1,0 +1,26 @@
+{
+ "note": "Post HQ config. Channels are the accounts the engine posts to. dry_run=true rehearses every post (logs what it would send) without calling TikTok/Meta. Times are America/New_York.",
+ "timezone": "America/New_York",
+ "paused": false,
+ "pages_base": "https://mikelamar-beep.github.io/overload-media/",
+ "tiktok_redirect": "https://mikelamar-beep.github.io/overload-media/poster/connect.html",
+ "retry": {"max_attempts": 3, "minutes_between": 15},
+ "recycle": {"enabled": false, "min_age_days": 45, "top_percent": 10},
+ "blackouts": {
+  "sabbath": {"note": "Friday sundown in the earliest US Adventist audience (Eastern, Collegedale TN) to Saturday sundown in the latest (Pacific, Loma Linda CA).",
+              "start": {"weekday": 4, "lat": 35.05, "lon": -85.05},
+              "end": {"weekday": 5, "lat": 34.05, "lon": -117.26}}
+ },
+ "channels": {
+  "overload-tiktok": {"platform": "tiktok", "handle": "overloadlifts", "app": "Overload", "enabled": true, "dry_run": true, "daily_cap": 6, "privacy": "PUBLIC_TO_EVERYONE",
+                       "slots": {"video": ["07:15", "12:15", "18:30"], "carousel": ["20:45"]}},
+  "haystack-tiktok": {"platform": "tiktok", "handle": "haystackdatingapp", "app": "Haystack", "enabled": true, "dry_run": true, "daily_cap": 6, "privacy": "PUBLIC_TO_EVERYONE", "blackout": "sabbath",
+                       "slots": {"video": ["07:45", "12:30", "19:30"], "carousel": ["21:30"]}},
+  "reeltalk-tiktok": {"platform": "tiktok", "handle": "reeltalk.app", "app": "Reel Talk", "enabled": true, "dry_run": true, "daily_cap": 6, "privacy": "PUBLIC_TO_EVERYONE",
+                       "slots": {"video": ["12:30", "17:30", "20:30"]}},
+  "haystack-facebook": {"platform": "facebook", "page_name": "Haystack: SDA Dating App", "app": "Haystack", "enabled": true, "dry_run": true, "daily_cap": 3, "blackout": "sabbath",
+                         "slots": {"video": ["19:30"]}},
+  "overload-facebook": {"platform": "facebook", "page_name": "Overload", "app": "Overload", "enabled": false, "dry_run": true, "daily_cap": 3,
+                         "slots": {"video": ["18:30"]}}
+ }
+}

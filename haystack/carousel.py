@@ -14,6 +14,12 @@ Writes <out>/<id>/slide-01.png ... and a final App Store end-card slide. Post to
 import argparse, json
 from pathlib import Path
 from render import card_png, end_card
+from PIL import Image
+
+
+def jpg(p):
+    """TikTok's photo API (Post HQ) accepts JPEG/WebP only, so every slide also gets a .jpg twin."""
+    Image.open(p).convert('RGB').save(Path(p).with_suffix('.jpg'), quality=92)
 
 
 def render_carousel(v, out_dir):
@@ -24,10 +30,10 @@ def render_carousel(v, out_dir):
     for i, sl in enumerate(slides, 1):
         p = d / f'slide-{i:02d}.png'
         card_png({'card': v.get('card', 'cream'), 'pill': False, **sl}, p)
-        paths.append(p)
+        jpg(p); paths.append(p)
     p = d / f'slide-{len(slides) + 1:02d}.png'
     end_card(p, (v.get('end') or {}).get('line'))
-    paths.append(p)
+    jpg(p); paths.append(p)
     return paths
 
 

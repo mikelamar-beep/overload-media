@@ -1,0 +1,71 @@
+name: Post HQ
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "run, metrics, or connect"
+        default: run
+      channel:
+        description: "connect only: channel key from poster/config.json (e.g. overload-tiktok)"
+        default: ""
+      code:
+        description: "connect only: TikTok code shown on the connect page, or a Facebook user token"
+        default: ""
+concurrency:
+  group: post-hq
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: poster
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests cryptography
+      - name: Work
+        env:
+          POSTER_KEY: ${{ secrets.POSTER_KEY }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          ACTION: ${{ github.event.inputs.action || 'run' }}
+          CHANNEL: ${{ github.event.inputs.channel }}
+          CODE: ${{ github.event.inputs.code }}
+        run: |
+          echo "::add-mask::$CODE"
+          case "$ACTION" in
+            connect)
+              case "$CHANNEL" in
+                *facebook*) python3 poster/engine.py connect "$CHANNEL" --fb-token "$CODE" ;;
+                *) python3 poster/engine.py connect "$CHANNEL" --code "$CODE" ;;
+              esac ;;
+            metrics) python3 poster/engine.py metrics ;;
+            *) python3 poster/engine.py run
+               # metrics once an hour
+               if [ "$(date -u +%M)" -lt 10 ]; then python3 poster/engine.py metrics || true; fi ;;
+          esac
+      - name: Report failures
+        if: hashFiles('poster/failures.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Post HQ: post failed $(date +%F)" --body-file poster/failures.md || true
+          rm poster/failures.md
+      - name: Save queue and tokens
+        run: |
+          git config user.name "Post HQ"; git config user.email "posthq@users.noreply.github.com"
+          for f in poster/state.json poster/log.jsonl poster/tokens.enc poster/besttimes.json; do [ -e "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -qm "Post HQ: $ACTION $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done
