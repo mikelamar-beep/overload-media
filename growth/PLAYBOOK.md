@@ -1,4 +1,4 @@
-# TikTok growth playbook: Overload + Haystack (Dec 13, 2026)
+# TikTok growth playbook: Overload, Haystack + Reel Talk (Dec 13, 2026)
 
 Mike's goal: many more views. Research (Dec 13, 2026) says the indie apps that grow on TikTok post lots of slideshows across several accounts. So the plan is more volume, carousel-first, and a daily feedback loop. The daily scheduled tasks read this file.
 
@@ -6,6 +6,7 @@ Mike's goal: many more views. Research (Dec 13, 2026) says the indie apps that g
 - **4th daily slot per app, carousels only** (most accounts top out around 4 posts a day):
   - Overload (@overloadlifts): 8:45 PM ET every day. Content: `slides/setN.json`, 6-slide sets (`"tips"` key), rendered with `python3 slides/render_slides.py slides/setN.json`.
   - Haystack (@haystackdatingapp): Sun–Thu 9:30 PM, Fri 10:30 AM (before sundown), Sat 11:45 PM ET. Content: batch items with `"slot": "carousel4"`, rendered with `haystack/carousel.py`.
+  - Reel Talk (@reeltalk.app): 7:30 AM ET every day, as a 6-slide hook slideshow **video with music** (Mike's Reel Talk rule: never silent, never image carousels). Made by the Reel Talk daily task with render.js + slides-video.sh.
   - Regular video slots stay as they were (3 a day each).
 - **6-slide "hook → 4-5 points → reveal" format.** Slide 1 hook is about another person plus a conflict or doubt ("When your skinny friend asks...", "When the potluck auntie..."). The app is never named in the hook; it shows up only on the last slide and in the caption. This follows the Larry/Snugly and Cal AI pattern.
 - **Hook banks:** `growth/hooks-overload.json`, `growth/hooks-haystack.json` (formulas, rules, used ids, queue). Take hooks from the queue and add new ones when fewer than 10 remain.
@@ -22,4 +23,5 @@ Mike's goal: many more views. Research (Dec 13, 2026) says the indie apps that g
 Each app gets 2-3 extra "creator" accounts in the same niche, each with its own angle. Setup per account: create it on the phone, warm it up for about a week (30 min a day watching and engaging in the niche, a few non-app posts) before any app content, then connect it to Buffer. Buffer's plan currently allows 4 channels, and all 4 are used, so each new account needs a Buffer channel slot.
 - Overload: `@overload.over40` (lifting after 40, dad strength), `@overload.beginner` (gym nerves, first 90 days), `@overload.bench` (bench/chest/arms progress).
 - Haystack: `@sdasinglesdaily` (relatable SDA singles humor), `@haystack.faith` (verses, prayer, marriage-minded).
-Once a new channel shows up in Buffer with a name containing "overload" or "haystack"/"sda", the daily task posts carousels there: 1 a day in week 1, 2 a day in week 2, then 3 a day. It uses different hooks from the main account, follows each account's angle, and never posts the same set to two accounts.
+- Reel Talk: `@reeltalk.datenight` (date-night picks and couple movie lists), `@reeltalk.couples` (relatable movie-night couple humor). Hook slideshow videos with music only.
+Once a new channel shows up in Buffer with a name containing "overload", "haystack"/"sda" or "reeltalk"/"reel", the daily task posts carousels there: 1 a day in week 1, 2 a day in week 2, then 3 a day. It uses different hooks from the main account, follows each account's angle, and never posts the same set to two accounts.
