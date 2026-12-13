@@ -282,6 +282,8 @@ def run(args):
         if due > now or (p["status"] == "retry" and dt.datetime.fromisoformat(p["retry_at"]) > now):
             continue
         ch = CFG["channels"].get(p["channel"])
+        if ch and ch.get("handled_by"):
+            p.update(status="skipped", error=f"posted by {ch['handled_by'].title()}, not Post HQ"); continue
         if not ch or not ch.get("enabled"):
             p.update(status="skipped", error="channel disabled or unknown"); continue
         if ch.get("blackout") and in_blackout(ch["blackout"], due):
@@ -420,7 +422,8 @@ def add(args):
 
 def status(args):
     q = load_queue(); now = dt.datetime.now(TZ).isoformat()
-    nxt = [p for p in q["posts"] if p["status"] in ("scheduled", "retry") and p["due"] >= now][:10]
+    nxt = [p for p in q["posts"] if p["status"] in ("scheduled", "retry") and p["due"] >= now
+           and CFG["channels"].get(p["channel"], {}).get("enabled")][:10]
     for p in nxt:
         print("next ", p["due"][:16], p["channel"], p["kind"], p["id"])
     for p in [p for p in q["posts"] if p["status"] in ("posted", "failed", "missed")][-10:]:

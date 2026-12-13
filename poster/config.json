@@ -1,5 +1,5 @@
 {
- "note": "Post HQ config. Channels are the accounts the engine posts to. dry_run=true rehearses every post (logs what it would send) without calling TikTok/Meta. Times are America/New_York.",
+ "note": "Post HQ config. Channels are the accounts the engine posts to. dry_run=true rehearses every post (logs what it would send) without calling TikTok/Meta. Times are America/New_York. Channels with handled_by=buffer are posted by Buffer, not Post HQ (Post HQ only covers what Buffer doesn't, so nothing doubles up); their queue entries stay as the source for Instagram mirrors.",
  "timezone": "America/New_York",
  "paused": false,
  "pages_base": "https://mikelamar-beep.github.io/overload-media/",
@@ -33,7 +33,7 @@
    "platform": "tiktok",
    "handle": "overloadlifts",
    "app": "Overload",
-   "enabled": true,
+   "enabled": false,
    "dry_run": true,
    "daily_cap": 6,
    "privacy": "PUBLIC_TO_EVERYONE",
@@ -49,13 +49,14 @@
    },
    "mirror_to": [
     "overload-instagram"
-   ]
+   ],
+   "handled_by": "buffer"
   },
   "haystack-tiktok": {
    "platform": "tiktok",
    "handle": "haystackdatingapp",
    "app": "Haystack",
-   "enabled": true,
+   "enabled": false,
    "dry_run": true,
    "daily_cap": 6,
    "privacy": "PUBLIC_TO_EVERYONE",
@@ -72,13 +73,14 @@
    },
    "mirror_to": [
     "haystack-instagram"
-   ]
+   ],
+   "handled_by": "buffer"
   },
   "reeltalk-tiktok": {
    "platform": "tiktok",
    "handle": "reeltalk.app",
    "app": "Reel Talk",
-   "enabled": true,
+   "enabled": false,
    "dry_run": true,
    "daily_cap": 6,
    "privacy": "PUBLIC_TO_EVERYONE",
@@ -94,13 +96,14 @@
    },
    "mirror_to": [
     "reeltalk-instagram"
-   ]
+   ],
+   "handled_by": "buffer"
   },
   "haystack-facebook": {
    "platform": "facebook",
    "page_name": "Haystack: SDA Dating App",
    "app": "Haystack",
-   "enabled": true,
+   "enabled": false,
    "dry_run": true,
    "daily_cap": 3,
    "blackout": "sabbath",
@@ -108,7 +111,8 @@
     "video": [
      "19:30"
     ]
-   }
+   },
+   "handled_by": "buffer"
   },
   "overload-facebook": {
    "platform": "facebook",

@@ -1,6 +1,6 @@
 # Post HQ
 
-Mike's own social scheduler for **Overload, Haystack and Reel Talk**, built to replace Buffer. It runs free on GitHub Actions every 10 minutes, posts straight to TikTok, Instagram and Facebook through their official APIs, and is fed by Claude's daily content tasks. Every TikTok post is mirrored to the app's Instagram as a Reel or carousel (Reel Talk: Reels only).
+Mike's own social scheduler for **Overload, Haystack and Reel Talk**. It works alongside Buffer and covers only what Buffer doesn't, so nothing is posted twice: Buffer posts the three TikToks and the Haystack Facebook Page; Post HQ posts the Instagram accounts (Overload, Haystack, Reel Talk) and any other channel Buffer lacks. Channels Buffer handles carry `"handled_by": "buffer"` in `config.json`; the engine skips them, but their queue entries still feed the Instagram mirrors. It runs free on GitHub Actions every 10 minutes, posts straight to TikTok, Instagram and Facebook through their official APIs, and is fed by Claude's daily content tasks. Every TikTok post is mirrored to the app's Instagram as a Reel or carousel (Reel Talk: Reels only).
 
 - Dashboard: https://claude.ai/artifact/FrxnswaeKCMxazf3XG2oSx (rebuilt daily by the "Post HQ dashboard refresh" scheduled task)
 - Engine: `poster/engine.py` · workflow: `.github/workflows/poster.yml` · queue: `poster/queue.json` (Claude writes) · results: `poster/state.json` (engine writes) · settings: `poster/config.json`
