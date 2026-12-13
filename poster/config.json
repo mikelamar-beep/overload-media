@@ -120,7 +120,7 @@
    "page_name": "Overload: Gym Workout Planner",
    "app": "Overload",
    "enabled": true,
-   "dry_run": true,
+   "dry_run": false,
    "daily_cap": 3,
    "slots": {
     "video": [
@@ -131,20 +131,22 @@
     "video",
     "photos"
    ],
-   "note": "Mirrors every @overloadlifts TikTok to the Overload Facebook Page (video as a Reel, carousel as a multi-photo post). Not in Buffer."
+   "note": "Mirrors every @overloadlifts TikTok to the Overload Facebook Page (video as a Reel, carousel as a multi-photo post). Not in Buffer.",
+   "cta": "Free on the App Store: https://apps.apple.com/app/id6834923496"
   },
   "overload-instagram": {
    "platform": "instagram",
    "page_name": "Overload: Gym Workout Planner",
    "app": "Overload",
    "enabled": true,
-   "dry_run": true,
+   "dry_run": false,
    "daily_cap": 6,
    "kinds": [
     "video",
     "photos"
    ],
-   "note": "Mirrors every @overloadlifts TikTok as a Reel or carousel. Instagram account must be Business or Creator and linked to the Overload Facebook Page."
+   "note": "Mirrors every @overloadlifts TikTok as a Reel or carousel. Instagram account must be Business or Creator and linked to the Overload Facebook Page.",
+   "cta": "Free on the App Store 📲 link in bio"
   },
   "haystack-instagram": {
    "platform": "instagram",

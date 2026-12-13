@@ -16,7 +16,7 @@ this repo; TikTok photos are pulled from GitHub Pages (a URL prefix verified in 
 Secrets (GitHub Actions secrets): POSTER_KEY (any long password; encrypts poster/tokens.enc),
 TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, META_APP_ID, META_APP_SECRET.
 """
-import argparse, datetime as dt, json, math, os, sys, time
+import argparse, datetime as dt, json, math, os, re, sys, time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -34,6 +34,14 @@ FB = "https://graph.facebook.com/v21.0"
 
 
 # ---------- storage ----------
+def add_cta(caption, cta):
+    """Put a channel's call to action (e.g. the App Store link) before the trailing hashtags."""
+    if not cta or cta in caption:
+        return caption
+    m = re.search(r"(\s*(?:#\w+\s*)+)$", caption)
+    body, tags = (caption[:m.start()], m.group(1).strip()) if m else (caption, "")
+    return f"{body.rstrip()}\n\n{cta}" + (f"\n\n{tags}" if tags else "")
+
 def load_queue():
     q = json.loads(QUEUE.read_text()) if QUEUE.exists() else {"posts": []}
     st = json.loads(STATE.read_text()) if STATE.exists() else {}
@@ -42,7 +50,8 @@ def load_queue():
         for m in CFG["channels"].get(p["channel"], {}).get("mirror_to", []):
             mc = CFG["channels"].get(m, {})
             if mc.get("enabled") and p["kind"] in mc.get("kinds", ["video", "photos"]):
-                twins.append({**p, "id": f"{p['id']}@{m}", "channel": m, "mirror_of": p["id"]})
+                twins.append({**p, "id": f"{p['id']}@{m}", "channel": m, "mirror_of": p["id"],
+                              "caption": add_cta(p["caption"], mc.get("cta"))})
     q["posts"] += twins
     for p in q["posts"]:
         p.setdefault("status", "scheduled")
