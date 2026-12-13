@@ -1,0 +1,45 @@
+{
+ "note": "First carousel test (Dec 13, 2026). Hook slide -> real app screen -> App Store card.",
+ "sets": [
+  {
+   "id": "bench-185",
+   "pool": "bench",
+   "hook": "POV: your bench has been stuck at 185 for 8 months",
+   "proof": "Every set gets a number to beat. Hit it = PR.",
+   "screen": "prshot/01.png",
+   "cta": "Stop guessing your weights.",
+   "tiktok": "How long has your bench been stuck? 👇 #gymtok #benchpress #progressiveoverload #gymtips #newpr",
+   "still": "100545"
+  },
+  {
+   "id": "sore-skip",
+   "pool": "rest",
+   "hook": "when your gym bro says \"just train through the soreness\"",
+   "proof": "Biceps 38%. Abs 100%. Train what's ready.",
+   "screen": "recovery/01.png",
+   "cta": "Know what's recovered before you lift.",
+   "tiktok": "Do you train sore muscles or skip them? 👇 #gymtok #recovery #gymtips #bodybuilding #musclerecovery",
+   "still": "52083"
+  },
+  {
+   "id": "is-it-growing",
+   "pool": "curl",
+   "hook": "6 months of curls and you still can't tell if your arms grew",
+   "proof": "Weekly sets per muscle. Biceps +17% strength.",
+   "screen": "growth/01.png",
+   "cta": "Track it. See it grow.",
+   "tiktok": "Be honest: are your arms actually growing? 👇 #gymtok #armday #biceps #hypertrophy #gymtips",
+   "still": "21272"
+  },
+  {
+   "id": "pr-streak",
+   "pool": "heavy",
+   "hook": "4 weeks in a row of hitting a PR. here's the trick",
+   "proof": "One lift a week. Beat it by 1 rep.",
+   "screen": "streak/01.png",
+   "cta": "A PR every week, planned for you.",
+   "tiktok": "When was your last PR? 👇 #gymtok #newpr #progressiveoverload #gymmotivation #strength",
+   "still": "100544"
+  }
+ ]
+}

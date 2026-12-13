@@ -17,3 +17,12 @@ Mike's decision (Dec 12, 2026): @overloadlifts posts **3 different videos a day*
 - **Video URLs for Buffer:** commit-pinned raw URLs (jsDelivr fails past ~550 MB): `https://raw.githubusercontent.com/mikelamar-beep/overload-media/<SHA>/batchN/videos/<file>.mp4`.
 - **Captions:** a question or tag-a-friend prompt, at most one Overload mention ("Overload (Gym Workout Planner on the App Store)"), 5 hashtags starting with #gymtok. No URLs (TikTok has no clickable links). `isAiGenerated: false` (no synthetic voice).
 - **`overload-state.json`:** which video went to which slot (`posted[<batch>/<id>] = {date, time, tiktok: <post id>}`), so nothing is posted twice.
+
+## Footage matching (hard rule, Mike Dec 13, 2026)
+
+The footage has to show what the words say: a bench press caption or line gets bench press footage, curls get curls, and so on. Until Dec 13 the renderer cycled 20 dark-warehouse clips at random, and those clips only show ropes, kettlebells, landmine and overhead presses and a bike, so most videos mismatched.
+
+- `library/clips.json` holds every allowed clip, tagged by what it actually shows (checked frame by frame), with its source URL and usable start-time range. `sh library/fetch.sh` downloads them into `/tmp/mk/clips`.
+- Each video in `batchN.json` has `"pools"`: one pool per beat (bench, incline, chest, chestfly, machine, curl, arms, deadlift, row, pulldown, pullup, back, shoulderpress, water, shake, rest, cardio, warmup, heavy, lift). `python3 library/assign.py batchN/batchN.json` fills the clips and fails if any beat or caption names an exercise its clip doesn't show. Run it before every render; never hand-pick clip ids.
+- No footage yet for squats, leg press, lunges, leg day, calves, lateral raises, rear delts or triceps. Don't write those tips. `"dropped"` on a video means it's never rendered or queued (Dec 13: lateral-raise, calves, squat-depth, skip-legs; the matching Buffer posts were moved to drafts).
+- To add footage: find a Mixkit clip page, get its `-720.mp4` URL, look at a frame grid, then add it to `clips.json` with honest tags.

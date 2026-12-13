@@ -24,7 +24,7 @@ POOLS = {
 # Words in beat text / caption -> the tag a clip must have. LEG/TRICEPS/etc. have no clips yet, so they always fail.
 NAMED = [
     (r"\bbench|\bchest(?! up)|\bpec", "chest"), (r"\bincline|upper chest", "chest"),
-    (r"\bcurl|\bbicep", "biceps"), (r"\brows?\b", "row"), (r"pull-?ups?|chin-?ups?", "pullup"),
+    (r"\bcurl|\bbicep", "biceps"), (r"(?<!in a )\brows?\b", "row"), (r"pull-?ups?|chin-?ups?", "pullup"),
     (r"pulldown|\blats?\b", "lats"), (r"deadlift|\brdl|\bhinge|hamstring", "hinge"),
     (r"overhead press|shoulder press|\bohp\b", "shoulders"),
     (r"squat|leg day|leg press|\blegs\b|\bquads?|glute|\bcalf|\bcalves|lunge|heels", "LEG"),
