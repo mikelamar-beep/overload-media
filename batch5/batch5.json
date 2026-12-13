@@ -14,12 +14,12 @@
      ],
      "clips": [
       {
-       "id": "52079",
-       "t": 2.0
+       "id": "47889",
+       "t": 16.2
       },
       {
-       "id": "52080",
-       "t": 3.0
+       "id": "100544",
+       "t": 5.6
       }
      ]
     },
@@ -30,8 +30,8 @@
      ],
      "clips": [
       {
-       "id": "52082",
-       "t": 4.0
+       "id": "100543",
+       "t": 8.4
       }
      ]
     },
@@ -42,8 +42,8 @@
      ],
      "clips": [
       {
-       "id": "52083",
-       "t": 5.0
+       "id": "100545",
+       "t": 3.2
       }
      ]
     },
@@ -54,8 +54,8 @@
      ],
      "clips": [
       {
-       "id": "52084",
-       "t": 1.5
+       "id": "100543",
+       "t": 9.2
       }
      ],
      "mark": true
@@ -63,7 +63,8 @@
    ],
    "tiktok": "Do you set your shoulder blades before you unrack? 👇 #gymtok #benchpress #chestday #gymtips #formcheck",
    "facebook": "",
-   "app": false
+   "app": false,
+   "pools": "bench"
   },
   {
    "id": "bicep-swing",
@@ -76,12 +77,12 @@
      ],
      "clips": [
       {
-       "id": "52085",
-       "t": 3.5
+       "id": "23457",
+       "t": 1.3
       },
       {
-       "id": "52086",
-       "t": 2.0
+       "id": "23460",
+       "t": 3.5
       }
      ]
     },
@@ -92,8 +93,8 @@
      ],
      "clips": [
       {
-       "id": "52087",
-       "t": 3.0
+       "id": "23635",
+       "t": 1.8
       }
      ]
     },
@@ -104,8 +105,8 @@
      ],
      "clips": [
       {
-       "id": "52088",
-       "t": 4.0
+       "id": "23652",
+       "t": 1.5
       }
      ]
     },
@@ -116,8 +117,8 @@
      ],
      "clips": [
       {
-       "id": "52089",
-       "t": 5.0
+       "id": "21272",
+       "t": 5.7
       }
      ],
      "mark": true
@@ -125,7 +126,8 @@
    ],
    "tiktok": "Be honest: how heavy are your curls with zero swing? 👇 #gymtok #armday #biceps #gymtips #egolifting",
    "facebook": "",
-   "app": false
+   "app": false,
+   "pools": "curl"
   },
   {
    "id": "phone-rest",
@@ -138,12 +140,12 @@
      ],
      "clips": [
       {
-       "id": "52090",
-       "t": 1.5
+       "id": "23458",
+       "t": 20.5
       },
       {
-       "id": "52091",
-       "t": 3.5
+       "id": "44439",
+       "t": 0.7
       }
      ]
     },
@@ -154,8 +156,8 @@
      ],
      "clips": [
       {
-       "id": "52092",
-       "t": 2.0
+       "id": "52315",
+       "t": 1.2
       }
      ]
     },
@@ -166,8 +168,8 @@
      ],
      "clips": [
       {
-       "id": "52093",
-       "t": 3.0
+       "id": "52083",
+       "t": 2.2
       }
      ]
     },
@@ -178,8 +180,8 @@
      ],
      "clips": [
       {
-       "id": "52094",
-       "t": 4.0
+       "id": "100538",
+       "t": 4.8
       }
      ],
      "mark": true
@@ -187,7 +189,13 @@
    ],
    "tiktok": "How long do you actually rest between sets? 👇 #gymtok #gymtips #resttime #hypertrophy #workouttips",
    "facebook": "",
-   "app": false
+   "app": false,
+   "pools": [
+    "rest",
+    "rest",
+    "rest",
+    "lift"
+   ]
   },
   {
    "id": "plateau-3wk",
@@ -200,12 +208,12 @@
      ],
      "clips": [
       {
-       "id": "52095",
-       "t": 5.0
+       "id": "52092",
+       "t": 4.1
       },
       {
-       "id": "52096",
-       "t": 1.5
+       "id": "52094",
+       "t": 2.8
       }
      ]
     },
@@ -216,8 +224,8 @@
      ],
      "clips": [
       {
-       "id": "52097",
-       "t": 3.5
+       "id": "100544",
+       "t": 3.6
       }
      ]
     },
@@ -228,8 +236,8 @@
      ],
      "clips": [
       {
-       "id": "52098",
-       "t": 2.0
+       "id": "44421",
+       "t": 18.4
       }
      ]
     },
@@ -245,7 +253,13 @@
    ],
    "tiktok": "How long have you been stuck on the same weight? 👇 Overload (Gym Workout Planner on the App Store) flags it for you. #gymtok #plateau #progressiveoverload #gymtips #strength",
    "facebook": "",
-   "app": true
+   "app": true,
+   "pools": [
+    "heavy",
+    "bench",
+    "lift",
+    "lift"
+   ]
   },
   {
    "id": "rows-ego",
@@ -258,12 +272,12 @@
      ],
      "clips": [
       {
-       "id": "52099",
-       "t": 3.0
+       "id": "100550",
+       "t": 6.6
       },
       {
-       "id": "52079",
-       "t": 4.0
+       "id": "100540",
+       "t": 9.2
       }
      ]
     },
@@ -274,8 +288,8 @@
      ],
      "clips": [
       {
-       "id": "52080",
-       "t": 5.0
+       "id": "100541",
+       "t": 9.5
       }
      ]
     },
@@ -286,8 +300,8 @@
      ],
      "clips": [
       {
-       "id": "52082",
-       "t": 1.5
+       "id": "22960",
+       "t": 5.7
       }
      ]
     },
@@ -298,8 +312,8 @@
      ],
      "clips": [
       {
-       "id": "52083",
-       "t": 3.5
+       "id": "100541",
+       "t": 5.0
       }
      ],
      "mark": true
@@ -307,7 +321,8 @@
    ],
    "tiktok": "Tag the friend whose rows are 90% hip thrust 😂👇 #gymtok #backday #rows #gymtips #formcheck",
    "facebook": "",
-   "app": false
+   "app": false,
+   "pools": "row"
   },
   {
    "id": "water",
@@ -320,12 +335,12 @@
      ],
      "clips": [
       {
-       "id": "52084",
-       "t": 2.0
+       "id": "23348",
+       "t": 12.1
       },
       {
-       "id": "52085",
-       "t": 3.0
+       "id": "23820",
+       "t": 1.2
       }
      ]
     },
@@ -336,8 +351,8 @@
      ],
      "clips": [
       {
-       "id": "52086",
-       "t": 4.0
+       "id": "23820",
+       "t": 5.0
       }
      ]
     },
@@ -348,8 +363,8 @@
      ],
      "clips": [
       {
-       "id": "52087",
-       "t": 5.0
+       "id": "23820",
+       "t": 6.7
       }
      ]
     },
@@ -360,8 +375,8 @@
      ],
      "clips": [
       {
-       "id": "52088",
-       "t": 1.5
+       "id": "47891",
+       "t": 2.2
       }
      ],
      "mark": true
@@ -369,7 +384,13 @@
    ],
    "tiktok": "How much water do you drink on training days? 👇 #gymtok #hydration #gymtips #strength #fitness",
    "facebook": "",
-   "app": false
+   "app": false,
+   "pools": [
+    "water",
+    "water",
+    "water",
+    "heavy"
+   ]
   },
   {
    "id": "sore-muscle",
@@ -382,12 +403,12 @@
      ],
      "clips": [
       {
-       "id": "52089",
-       "t": 3.5
+       "id": "23458",
+       "t": 5.8
       },
       {
-       "id": "52090",
-       "t": 2.0
+       "id": "44439",
+       "t": 1.1
       }
      ]
     },
@@ -398,8 +419,8 @@
      ],
      "clips": [
       {
-       "id": "52091",
-       "t": 3.0
+       "id": "52083",
+       "t": 1.6
       }
      ]
     },
@@ -410,8 +431,8 @@
      ],
      "clips": [
       {
-       "id": "52092",
-       "t": 4.0
+       "id": "100541",
+       "t": 5.6
       }
      ]
     },
@@ -427,7 +448,13 @@
    ],
    "tiktok": "Do you train through soreness or wait it out? 👇 Overload (Gym Workout Planner on the App Store) checks recovery first. #gymtok #recovery #doms #gymtips #musclegrowth",
    "facebook": "",
-   "app": true
+   "app": true,
+   "pools": [
+    "rest",
+    "rest",
+    "lift",
+    "lift"
+   ]
   },
   {
    "id": "lateral-raise",
@@ -489,7 +516,8 @@
    ],
    "tiktok": "What weight do you use for lateral raises? Be honest 👇 #gymtok #shoulderday #lateralraises #gymtips #delts",
    "facebook": "",
-   "app": false
+   "app": false,
+   "dropped": "no stock footage of this exercise yet"
   },
   {
    "id": "one-big-lift",
@@ -502,12 +530,12 @@
      ],
      "clips": [
       {
-       "id": "52098",
-       "t": 4.0
+       "id": "100533",
+       "t": 0.8
       },
       {
-       "id": "52099",
-       "t": 5.0
+       "id": "44410",
+       "t": 16.9
       }
      ]
     },
@@ -518,8 +546,8 @@
      ],
      "clips": [
       {
-       "id": "52079",
-       "t": 1.5
+       "id": "23652",
+       "t": 3.7
       }
      ]
     },
@@ -530,8 +558,8 @@
      ],
      "clips": [
       {
-       "id": "52080",
-       "t": 3.5
+       "id": "100550",
+       "t": 6.3
       }
      ]
     },
@@ -542,8 +570,8 @@
      ],
      "clips": [
       {
-       "id": "52082",
-       "t": 2.0
+       "id": "100535",
+       "t": 8.2
       }
      ],
      "mark": true
@@ -551,7 +579,8 @@
    ],
    "tiktok": "How many exercises do you do per muscle? 👇 #gymtok #gymtips #hypertrophy #workoutplan #bodybuilding",
    "facebook": "",
-   "app": false
+   "app": false,
+   "pools": "lift"
   },
   {
    "id": "rest-timer",
@@ -564,12 +593,12 @@
      ],
      "clips": [
       {
-       "id": "52083",
-       "t": 3.0
+       "id": "23458",
+       "t": 28.9
       },
       {
-       "id": "52084",
-       "t": 4.0
+       "id": "44439",
+       "t": 2.2
       }
      ]
     },
@@ -580,8 +609,8 @@
      ],
      "clips": [
       {
-       "id": "52085",
-       "t": 5.0
+       "id": "52315",
+       "t": 1.3
       }
      ]
     },
@@ -592,8 +621,8 @@
      ],
      "clips": [
       {
-       "id": "52086",
-       "t": 1.5
+       "id": "21272",
+       "t": 4.2
       }
      ]
     },
@@ -609,7 +638,13 @@
    ],
    "tiktok": "Do you time your rest or just vibe it? 👇 Overload (Gym Workout Planner on the App Store) times it for you. #gymtok #resttimer #gymtips #workoutapp #hypertrophy",
    "facebook": "",
-   "app": true
+   "app": true,
+   "pools": [
+    "rest",
+    "rest",
+    "lift",
+    "lift"
+   ]
   },
   {
    "id": "deadlift-back",
@@ -622,12 +657,12 @@
      ],
      "clips": [
       {
-       "id": "52087",
-       "t": 3.5
+       "id": "48167",
+       "t": 2.4
       },
       {
-       "id": "52088",
-       "t": 2.0
+       "id": "47891",
+       "t": 3.1
       }
      ]
     },
@@ -638,8 +673,8 @@
      ],
      "clips": [
       {
-       "id": "52089",
-       "t": 3.0
+       "id": "48167",
+       "t": 1.1
       }
      ]
     },
@@ -650,8 +685,8 @@
      ],
      "clips": [
       {
-       "id": "52090",
-       "t": 4.0
+       "id": "48167",
+       "t": 2.8
       }
      ]
     },
@@ -662,8 +697,8 @@
      ],
      "clips": [
       {
-       "id": "52091",
-       "t": 5.0
+       "id": "47891",
+       "t": 1.9
       }
      ],
      "mark": true
@@ -671,7 +706,8 @@
    ],
    "tiktok": "Tag someone who needs to see this before deadlift day 👇 #gymtok #deadlift #backday #formcheck #gymtips",
    "facebook": "",
-   "app": false
+   "app": false,
+   "pools": "deadlift"
   },
   {
    "id": "calves",
@@ -733,7 +769,8 @@
    ],
    "tiktok": "Rate your calves 1–10. Be honest 👇 #gymtok #calves #legday #gymtips #bodybuilding",
    "facebook": "",
-   "app": false
+   "app": false,
+   "dropped": "no stock footage of this exercise yet"
   },
   {
    "id": "skip-warmup-set",
@@ -746,12 +783,12 @@
      ],
      "clips": [
       {
-       "id": "52097",
-       "t": 5.0
+       "id": "52315",
+       "t": 4.8
       },
       {
-       "id": "52098",
-       "t": 1.5
+       "id": "52100",
+       "t": 9.9
       }
      ]
     },
@@ -762,8 +799,8 @@
      ],
      "clips": [
       {
-       "id": "52099",
-       "t": 3.5
+       "id": "52090",
+       "t": 3.0
       }
      ]
     },
@@ -774,8 +811,8 @@
      ],
      "clips": [
       {
-       "id": "52079",
-       "t": 2.0
+       "id": "100545",
+       "t": 1.5
       }
      ]
     },
@@ -786,8 +823,8 @@
      ],
      "clips": [
       {
-       "id": "52080",
-       "t": 3.0
+       "id": "52094",
+       "t": 5.0
       }
      ],
      "mark": true
@@ -795,7 +832,13 @@
    ],
    "tiktok": "Do you do warm-up sets or jump straight to working weight? 👇 #gymtok #warmup #gymtips #strength #powerlifting",
    "facebook": "",
-   "app": false
+   "app": false,
+   "pools": [
+    "warmup",
+    "heavy",
+    "bench",
+    "heavy"
+   ]
   },
   {
    "id": "growth-chart",
@@ -808,12 +851,12 @@
      ],
      "clips": [
       {
-       "id": "52082",
-       "t": 4.0
+       "id": "21272",
+       "t": 5.4
       },
       {
-       "id": "52083",
-       "t": 5.0
+       "id": "100541",
+       "t": 10.5
       }
      ]
     },
@@ -824,8 +867,8 @@
      ],
      "clips": [
       {
-       "id": "52084",
-       "t": 1.5
+       "id": "23652",
+       "t": 6.7
       }
      ]
     },
@@ -836,8 +879,8 @@
      ],
      "clips": [
       {
-       "id": "52085",
-       "t": 3.5
+       "id": "100540",
+       "t": 9.2
       }
      ]
     },
@@ -853,7 +896,8 @@
    ],
    "tiktok": "Do you log your lifts or train from memory? 👇 Overload (Gym Workout Planner on the App Store) charts every lift. #gymtok #progressiveoverload #gymtips #workoutlog #gains",
    "facebook": "",
-   "app": true
+   "app": true,
+   "pools": "lift"
   }
  ]
 }
