@@ -1,0 +1,116 @@
+{
+ "note": "Overload carousel hook bank (Dec 13, 2026). Daily task: take unused hooks from 'queue' (mark used with the set id), and add new ones to 'queue' using the formulas whenever fewer than 10 remain. Promote formulas whose posts beat the channel median views (see growth tracker).",
+ "formulas": {
+  "another-person": "When [someone: gym bro / skinny friend / trainer / your dad / coworker] [says or does something wrong or doubtful]",
+  "pov": "POV: [someone] [reacts to you doing the right but unglamorous thing]",
+  "doubt": "When someone says [common fear or myth]",
+  "quote": "\"[short blunt line a coach might say]\"",
+  "save": "Save this: [specific useful plan or list]",
+  "mistakes": "[N] [lift] mistakes I see every single day",
+  "myth": "Why your [muscle] stopped growing (it's not [the excuse])"
+ },
+ "rules": [
+  "Never name the app in the hook or slides 1-5; app appears on slide 6 only",
+  "Hook names only lifts the footage library can show (no legs, calves, triceps, lateral raises)",
+  "Accurate mainstream training advice; no invented testimonials or 'my client' stories",
+  "Each hook must differ from every earlier batch and set"
+ ],
+ "used": [
+  "c01-over-40",
+  "c02-pov-ego-rows",
+  "c03-chest-week",
+  "c04-skinny-friend",
+  "c05-30-min-back",
+  "c06-not-training",
+  "c07-shoulder-press",
+  "c08-deadlift-back",
+  "c09-arms-stuck",
+  "c10-first-pullup",
+  "c11-gym-nerves",
+  "c12-rest-days",
+  "c13-bench-12wk",
+  "c14-january"
+ ],
+ "queue": [
+  {
+   "angle": "another-person",
+   "hook": "When your coworker says lifting will make you bulky overnight"
+  },
+  {
+   "angle": "pov",
+   "hook": "POV: you log every set and your friends think it's overkill"
+  },
+  {
+   "angle": "doubt",
+   "hook": "When someone says you need 2 hours a day to build muscle"
+  },
+  {
+   "angle": "quote",
+   "hook": "\"The program you stick to beats the perfect program.\""
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: a 45-minute pull day for busy dads"
+  },
+  {
+   "angle": "mistakes",
+   "hook": "4 lat pulldown mistakes I see every single day"
+  },
+  {
+   "angle": "myth",
+   "hook": "Why your chest stopped growing (it's not your bench form)"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your gym bro maxes out every single session"
+  },
+  {
+   "angle": "doubt",
+   "hook": "When someone says machines don't build real muscle"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: how to come back after 3 months off"
+  },
+  {
+   "angle": "pov",
+   "hook": "POV: you finally beat a number you've been stuck on for months"
+  },
+  {
+   "angle": "mistakes",
+   "hook": "3 curl mistakes that kill your bicep growth"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your trainer friend says to stop chasing soreness"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: the 4-day split that fits a 9-to-5"
+  },
+  {
+   "angle": "doubt",
+   "hook": "When someone says it's too late to start lifting at 35"
+  },
+  {
+   "angle": "quote",
+   "hook": "\"If you're not writing it down, you're guessing.\""
+  },
+  {
+   "angle": "myth",
+   "hook": "Why your back isn't growing (it's not your genetics)"
+  },
+  {
+   "angle": "mistakes",
+   "hook": "3 incline press mistakes everyone makes"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your friend asks how you got stronger without a coach"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: what to do when the bench is taken"
+  }
+ ]
+}

@@ -53,9 +53,46 @@ def cta_slide(line):
     d.text(((W - d.textlength(t2, font=f2)) / 2, y + 140), t2, font=f2, fill=(200, 200, 200))
     return bg
 
+def numbered(im, n):
+    d = ImageDraw.Draw(im); f = ImageFont.truetype(FONT, 150); t = str(n)
+    d.text(((W - d.textlength(t, font=f)) / 2, 470), t, font=f, fill=ORANGE, stroke_width=8, stroke_fill=(0, 0, 0))
+
+def reveal_slide(path, caption):
+    """Last slide of a 6-slide set: real Overload screen + name, so the app shows up only at the end."""
+    bg = screen_slide(path, caption); d = ImageDraw.Draw(bg)
+    d.rectangle((0, H - 250, W, H), fill=(12, 12, 14))
+    f = ImageFont.truetype(FONT, 54); t = "Overload: Gym Workout Planner"
+    d.text(((W - d.textlength(t, font=f)) / 2, H - 220), t, font=f, fill=ORANGE)
+    f2 = ImageFont.truetype(FONT, 40); t2 = "Free on the App Store"
+    d.text(((W - d.textlength(t2, font=f2)) / 2, H - 140), t2, font=f2, fill=(200, 200, 200))
+    return bg
+
+def render6(s, k, out_root):
+    """6-slide "Larry" format: hook (still matches the hook) -> 4 numbered tips, each over a still that
+    shows what the tip names -> app reveal. Each tip is {"text", "pool"}."""
+    o = os.path.join(out_root, s["id"]); os.makedirs(o, exist_ok=True)
+    used = []
+    beats = [{"text": s["hook"], "pool": s["pool"]}] + s["tips"]
+    for i, b in enumerate(beats):
+        for tries in range(6):
+            im, cid = still(b["pool"], k * 31 + i * 7 + tries)
+            if cid not in used: break
+        tags = set(assign.LIB[cid]["tags"]); named = assign.named(b["text"])
+        assert not named or named <= tags, f"{s['id']} slide {i+1}: names {named}, still {cid} shows {assign.LIB[cid]['shows']}"
+        used.append(cid)
+        if i == 0: native_text(im, s["hook"], 360, 76)
+        else: numbered(im, i); native_text(im, b["text"], 700, 72)
+        im.save(f"{o}/{i+1}.jpg", quality=92)
+    reveal_slide(s["screen"], s["proof"]).save(f"{o}/6.jpg", quality=92)
+    s["stills"] = used; print(o, used)
+
 def render(path):
     data = json.load(open(path)); out_root = os.path.splitext(path)[0]
+    cap_named = lambda s: assign.named(s["tiktok"])
     for k, s in enumerate(data["sets"]):
+        if "tips" in s:
+            assert not cap_named(s) or cap_named(s) & set().union(*[assign.LIB[c]["tags"] for c in assign.clips_for(s["pool"])]), s["id"]
+            render6(s, k, out_root); continue
         named = assign.named(s["hook"] + " " + s["tiktok"])
         im, cid = still(s["pool"], k + 11)
         tags = set(assign.LIB[cid]["tags"])

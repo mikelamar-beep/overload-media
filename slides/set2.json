@@ -1,0 +1,482 @@
+{
+ "note": "Set 2 (Dec 13, 2026): 6-slide carousels for the 4th daily slot (8:45 PM ET). Hook about another person + a conflict or doubt, 4 numbered tips over stills that show what each tip names, app reveal only on slide 6. Hooks come from growth/hooks-overload.json.",
+ "approved": true,
+ "sets": [
+  {
+   "id": "c01-over-40",
+   "angle": "doubt",
+   "pool": "lift",
+   "hook": "When someone says you're too old to build muscle after 40",
+   "tips": [
+    {
+     "text": "Muscle still grows after 40. Consistency wins.",
+     "pool": "lift"
+    },
+    {
+     "text": "Warm up longer: 2-3 lighter sets first",
+     "pool": "warmup"
+    },
+    {
+     "text": "Bench: add a rep or 5 lbs when you top your range",
+     "pool": "bench"
+    },
+    {
+     "text": "Sleep 7+ hours. Recovery is where you grow.",
+     "pool": "rest"
+    }
+   ],
+   "screen": "prshot/02.png",
+   "proof": "Warm-ups and next week's target, planned for you",
+   "tiktok": "How old were you when you started lifting? 👇 #gymtok #over40fitness #buildmuscle #gymtips #strengthtraining",
+   "stills": [
+    "100550",
+    "23652",
+    "52315",
+    "100544",
+    "23458"
+   ]
+  },
+  {
+   "id": "c02-pov-ego-rows",
+   "angle": "pov",
+   "pool": "row",
+   "hook": "POV: your gym partner laughs when you drop the weight on rows",
+   "tips": [
+    {
+     "text": "Lighter weight. Full stretch. Squeeze at the top.",
+     "pool": "row"
+    },
+    {
+     "text": "Your back pulls the row, not your hips",
+     "pool": "row"
+    },
+    {
+     "text": "Pause 1 second on every rep",
+     "pool": "row"
+    },
+    {
+     "text": "4 weeks later the weight climbs back. Clean.",
+     "pool": "heavy"
+    }
+   ],
+   "screen": "plateau/01.png",
+   "proof": "It tells you exactly when to add weight",
+   "tiktok": "Would you drop the weight to fix your form? 👇 #gymtok #backday #rows #egolifting #gymtips",
+   "stills": [
+    "100550",
+    "100541",
+    "100540",
+    "22960",
+    "100545"
+   ]
+  },
+  {
+   "id": "c03-chest-week",
+   "angle": "save",
+   "pool": "chest",
+   "hook": "Save this: a chest week that actually grows your chest",
+   "tips": [
+    {
+     "text": "Aim for 10-20 hard chest sets a week",
+     "pool": "chest"
+    },
+    {
+     "text": "Bench press: 3 sets of 6-10",
+     "pool": "bench"
+    },
+    {
+     "text": "Incline press: 3 sets of 8-12",
+     "pool": "incline"
+    },
+    {
+     "text": "Chest flyes: 2-3 sets of 12-15, slow stretch",
+     "pool": "chestfly"
+    }
+   ],
+   "screen": "growth/01.png",
+   "proof": "It counts your weekly sets for every muscle",
+   "tiktok": "How many chest sets do you do a week? 👇 #gymtok #chestday #benchpress #hypertrophy #chestworkout",
+   "stills": [
+    "100538",
+    "100547",
+    "47889",
+    "100545",
+    "100548"
+   ]
+  },
+  {
+   "id": "c04-skinny-friend",
+   "angle": "another-person",
+   "pool": "lift",
+   "hook": "When your skinny friend asks why he's not growing",
+   "tips": [
+    {
+     "text": "He changes his program every single week",
+     "pool": "lift"
+    },
+    {
+     "text": "He never adds weight or reps",
+     "pool": "heavy"
+    },
+    {
+     "text": "He barely eats protein",
+     "pool": "shake"
+    },
+    {
+     "text": "He rests 45 seconds between heavy sets",
+     "pool": "rest"
+    }
+   ],
+   "screen": "rest/01.png",
+   "proof": "Same plan, a number to beat, and a rest timer",
+   "tiktok": "Tag the friend who needs to see this 😂👇 #gymtok #skinnytomuscular #bulking #gymtips #hardgainer",
+   "stills": [
+    "100541",
+    "100538",
+    "100545",
+    "23820",
+    "23458"
+   ]
+  },
+  {
+   "id": "c05-30-min-back",
+   "angle": "save",
+   "pool": "back",
+   "hook": "No time to lift? Here's a full 30-minute back day",
+   "tips": [
+    {
+     "text": "Lat pulldown: 3 sets of 10",
+     "pool": "pulldown"
+    },
+    {
+     "text": "Rows: 3 sets of 10, squeeze every rep",
+     "pool": "row"
+    },
+    {
+     "text": "Pull-ups: 2 sets, stop 1-2 reps short of failure",
+     "pool": "pullup"
+    },
+    {
+     "text": "Finish with curls: 2 sets of 12",
+     "pool": "curl"
+    }
+   ],
+   "screen": "time/01.png",
+   "proof": "Pick 30 minutes. Get a full workout.",
+   "tiktok": "How long are your workouts, really? 👇 Overload (Gym Workout Planner on the App Store) builds them to fit. #gymtok #backday #quickworkout #gymtips #latpulldown",
+   "stills": [
+    "100549",
+    "23657",
+    "22960",
+    "23928",
+    "23652"
+   ]
+  },
+  {
+   "id": "c06-not-training",
+   "angle": "quote",
+   "pool": "lift",
+   "hook": "\"You're not training. You're just exercising.\"",
+   "tips": [
+    {
+     "text": "Exercising = random workouts that feel hard",
+     "pool": "cardio"
+    },
+    {
+     "text": "Training = a plan that adds weight over time",
+     "pool": "heavy"
+    },
+    {
+     "text": "Write down every set you do",
+     "pool": "rest"
+    },
+    {
+     "text": "Beat last week by 1 rep. Every week.",
+     "pool": "lift"
+    }
+   ],
+   "screen": "prshot/01.png",
+   "proof": "Every set comes with a number to beat",
+   "tiktok": "Be honest: training or exercising? 👇 #gymtok #progressiveoverload #gymtips #workoutplan #gains",
+   "stills": [
+    "44410",
+    "52084",
+    "47891",
+    "23458",
+    "100545"
+   ]
+  },
+  {
+   "id": "c07-shoulder-press",
+   "angle": "mistakes",
+   "pool": "shoulderpress",
+   "hook": "3 shoulder press mistakes I see every single day",
+   "tips": [
+    {
+     "text": "Elbows flared straight out to the sides",
+     "pool": "shoulderpress"
+    },
+    {
+     "text": "Leaning way back and arching your lower back",
+     "pool": "shoulderpress"
+    },
+    {
+     "text": "Half reps that stop at your ears",
+     "pool": "shoulderpress"
+    },
+    {
+     "text": "Fix: elbows slightly forward, ribs down, full range",
+     "pool": "shoulderpress"
+    }
+   ],
+   "screen": "block/01.png",
+   "proof": "Weight and reps set for every set",
+   "tiktok": "Which one are you guilty of? 1, 2 or 3? 👇 #gymtok #shoulderpress #shoulderday #formcheck #gymtips",
+   "stills": [
+    "52091",
+    "52098",
+    "100533",
+    "52099",
+    "100535"
+   ]
+  },
+  {
+   "id": "c08-deadlift-back",
+   "angle": "doubt",
+   "pool": "deadlift",
+   "hook": "When someone tells you deadlifts will wreck your back",
+   "tips": [
+    {
+     "text": "Sloppy deadlifts are the problem, not deadlifts",
+     "pool": "deadlift"
+    },
+    {
+     "text": "Keep the bar close to your shins",
+     "pool": "deadlift"
+    },
+    {
+     "text": "Flat back. Push the floor away.",
+     "pool": "deadlift"
+    },
+    {
+     "text": "Start light and add weight week by week",
+     "pool": "deadlift"
+    }
+   ],
+   "screen": "prshot/03.png",
+   "proof": "It ramps your lifts up week by week",
+   "tiktok": "Deadlifts: love them or skip them? 👇 #gymtok #deadlift #backday #formcheck #strengthtraining",
+   "stills": [
+    "48167",
+    "47891",
+    "48167",
+    "48167",
+    "48167"
+   ]
+  },
+  {
+   "id": "c09-arms-stuck",
+   "angle": "myth",
+   "pool": "curl",
+   "hook": "Why your arms stopped growing (it's not your genetics)",
+   "tips": [
+    {
+     "text": "You've curled the same weight for months",
+     "pool": "curl"
+    },
+    {
+     "text": "You swing the weight up",
+     "pool": "curl"
+    },
+    {
+     "text": "Your arms get under 10 sets a week",
+     "pool": "arms"
+    },
+    {
+     "text": "Fix: add a rep each week and slow the lowering",
+     "pool": "curl"
+    }
+   ],
+   "screen": "growth/01.png",
+   "proof": "See which muscles are actually growing",
+   "tiktok": "How many arm sets do you do a week? 👇 Overload (Gym Workout Planner on the App Store) counts them. #gymtok #armday #biceps #curls #hypertrophy",
+   "stills": [
+    "23652",
+    "23635",
+    "21272",
+    "23457",
+    "23635"
+   ]
+  },
+  {
+   "id": "c10-first-pullup",
+   "angle": "save",
+   "pool": "pullup",
+   "hook": "Can't do a single pull-up? Do this for 6 weeks",
+   "tips": [
+    {
+     "text": "Lat pulldowns: 3 sets of 8-12, add weight weekly",
+     "pool": "pulldown"
+    },
+    {
+     "text": "Slow negatives: jump up, lower for 5 seconds",
+     "pool": "pullup"
+    },
+    {
+     "text": "Rows to build your upper back",
+     "pool": "row"
+    },
+    {
+     "text": "Test a pull-up every 2 weeks",
+     "pool": "pullup"
+    }
+   ],
+   "screen": "streak/01.png",
+   "proof": "It keeps you on the plan, week after week",
+   "tiktok": "How many pull-ups can you do right now? 👇 #gymtok #pullups #backworkout #gymtips #calisthenics",
+   "stills": [
+    "23928",
+    "23657",
+    "44421",
+    "100540",
+    "100551"
+   ]
+  },
+  {
+   "id": "c11-gym-nerves",
+   "angle": "another-person",
+   "pool": "machine",
+   "hook": "If you're nervous to walk into the gym, read this",
+   "tips": [
+    {
+     "text": "Nobody is watching you. They're watching themselves.",
+     "pool": "lift"
+    },
+    {
+     "text": "Walk in with a plan, not a guess",
+     "pool": "machine"
+    },
+    {
+     "text": "Start with machines. They're easy to learn.",
+     "pool": "machine"
+    },
+    {
+     "text": "Same days every week builds the habit",
+     "pool": "cardio"
+    }
+   ],
+   "screen": "time/02.png",
+   "proof": "Your plan is ready before you walk in",
+   "tiktok": "Send this to someone who's nervous to start 💪👇 Overload (Gym Workout Planner on the App Store) plans it for you. #gymtok #gymanxiety #beginnergym #gymtips #fitnessjourney",
+   "stills": [
+    "23657",
+    "100540",
+    "100533",
+    "100550",
+    "52084"
+   ]
+  },
+  {
+   "id": "c12-rest-days",
+   "angle": "another-person",
+   "pool": "rest",
+   "hook": "When your friend says rest days are for the weak",
+   "tips": [
+    {
+     "text": "Muscle grows while you recover, not while you lift",
+     "pool": "rest"
+    },
+    {
+     "text": "Sore and tired = weaker workouts",
+     "pool": "rest"
+    },
+    {
+     "text": "1-2 rest days a week is normal",
+     "pool": "rest"
+    },
+    {
+     "text": "Drink water and sleep. It counts.",
+     "pool": "water"
+    }
+   ],
+   "screen": "recovery/02.png",
+   "proof": "See which muscles are ready to train",
+   "tiktok": "How many rest days do you take a week? 👇 #gymtok #restday #recovery #gymtips #musclegrowth",
+   "stills": [
+    "44439",
+    "52083",
+    "52315",
+    "23458",
+    "23820"
+   ]
+  },
+  {
+   "id": "c13-bench-12wk",
+   "angle": "save",
+   "pool": "bench",
+   "hook": "How newer lifters add 20 lbs to their bench in 12 weeks",
+   "tips": [
+    {
+     "text": "Bench twice a week",
+     "pool": "bench"
+    },
+    {
+     "text": "Work in 6-10 reps. Add a rep each session.",
+     "pool": "bench"
+    },
+    {
+     "text": "Hit 10 reps on every set? Add 5 lbs.",
+     "pool": "bench"
+    },
+    {
+     "text": "Incline press to build the top end",
+     "pool": "incline"
+    }
+   ],
+   "screen": "prshot/01.png",
+   "proof": "Every bench set gets a target to beat",
+   "tiktok": "What's your bench right now? 👇 Overload (Gym Workout Planner on the App Store) sets your next target. #gymtok #benchpress #chestday #progressiveoverload #newpr",
+   "stills": [
+    "100543",
+    "100544",
+    "47889",
+    "100545",
+    "100545"
+   ]
+  },
+  {
+   "id": "c14-january",
+   "angle": "mistakes",
+   "pool": "lift",
+   "hook": "Starting the gym in January? Don't make these 4 mistakes",
+   "tips": [
+    {
+     "text": "Going 7 days a week in week one",
+     "pool": "cardio"
+    },
+    {
+     "text": "Copying a pro's program",
+     "pool": "lift"
+    },
+    {
+     "text": "Maxing out on day one",
+     "pool": "heavy"
+    },
+    {
+     "text": "Having no plan for week 2",
+     "pool": "machine"
+    }
+   ],
+   "screen": "streak/02.png",
+   "proof": "It plans week 2, week 3 and week 52",
+   "tiktok": "Starting fresh in January? Drop a 💪 👇 Overload (Gym Workout Planner on the App Store) plans every week. #gymtok #newyearnewme #gymbeginner #gymtips #fitnessgoals",
+   "stills": [
+    "23635",
+    "52084",
+    "44421",
+    "52090",
+    "22960"
+   ]
+  }
+ ]
+}
