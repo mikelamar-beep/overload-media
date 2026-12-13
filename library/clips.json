@@ -1,0 +1,679 @@
+{
+ "note": "Every stock clip the Overload TikTok renderer may use, tagged by what it actually shows (checked frame by frame Dec 13, 2026). A beat's pool must match the exercise its text or the caption names. No clip exists yet for: squat, leg press, lunge, calves, lateral raise, rear delt, triceps.",
+ "clips": {
+  "100543": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100543/1725384976/100543-video-720.mp4",
+   "tags": [
+    "bench",
+    "chest"
+   ],
+   "t": [
+    1,
+    10
+   ],
+   "shows": "flat barbell bench press, side"
+  },
+  "100544": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100544/1725385028/100544-video-720.mp4",
+   "tags": [
+    "bench",
+    "chest"
+   ],
+   "t": [
+    1,
+    8
+   ],
+   "shows": "flat barbell bench press, low angle"
+  },
+  "47889": {
+   "url": "https://assets.mixkit.co/videos/47889/47889-720.mp4",
+   "tags": [
+    "bench",
+    "chest"
+   ],
+   "t": [
+    2,
+    17
+   ],
+   "shows": "barbell bench press, rack view"
+  },
+  "100545": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100545/1725385175/100545-video-720.mp4",
+   "tags": [
+    "incline",
+    "bench",
+    "chest"
+   ],
+   "t": [
+    1,
+    7
+   ],
+   "shows": "incline bench press close-up"
+  },
+  "100538": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100538/1725384701/100538-video-720.mp4",
+   "tags": [
+    "chestmachine",
+    "chest",
+    "machine"
+   ],
+   "t": [
+    1,
+    8
+   ],
+   "shows": "seated chest press machine"
+  },
+  "100547": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100547/1725385703/100547-video-720.mp4",
+   "tags": [
+    "chestfly",
+    "chest",
+    "machine"
+   ],
+   "t": [
+    1,
+    9
+   ],
+   "shows": "cable fly / crossover"
+  },
+  "100548": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100548/1725385743/100548-video-720.mp4",
+   "tags": [
+    "chestfly",
+    "chest",
+    "machine"
+   ],
+   "t": [
+    1,
+    10
+   ],
+   "shows": "cable fly, front wide"
+  },
+  "23635": {
+   "url": "https://assets.mixkit.co/videos/23635/23635-720.mp4",
+   "tags": [
+    "curl",
+    "biceps",
+    "arms"
+   ],
+   "t": [
+    1,
+    10
+   ],
+   "shows": "EZ-bar curl, dark gym"
+  },
+  "23457": {
+   "url": "https://assets.mixkit.co/videos/23457/23457-720.mp4",
+   "tags": [
+    "curl",
+    "biceps",
+    "arms"
+   ],
+   "t": [
+    1,
+    8
+   ],
+   "shows": "barbell curl, dark gym"
+  },
+  "21272": {
+   "url": "https://assets.mixkit.co/videos/21272/21272-720.mp4",
+   "tags": [
+    "curl",
+    "biceps",
+    "arms"
+   ],
+   "t": [
+    1,
+    6
+   ],
+   "shows": "dumbbell curl, standing"
+  },
+  "23652": {
+   "url": "https://assets.mixkit.co/videos/23652/23652-720.mp4",
+   "tags": [
+    "curl",
+    "biceps",
+    "arms"
+   ],
+   "t": [
+    1,
+    9
+   ],
+   "shows": "barbell curl with spotter"
+  },
+  "23460": {
+   "url": "https://assets.mixkit.co/videos/23460/23460-720.mp4",
+   "tags": [
+    "curl",
+    "biceps",
+    "arms"
+   ],
+   "t": [
+    1,
+    7
+   ],
+   "shows": "dumbbell curl close-up"
+  },
+  "33616": {
+   "url": "https://assets.mixkit.co/videos/33616/33616-720.mp4",
+   "tags": [
+    "flex",
+    "arms"
+   ],
+   "t": [
+    2,
+    20
+   ],
+   "shows": "biceps flex pose"
+  },
+  "47891": {
+   "url": "https://assets.mixkit.co/videos/47891/47891-720.mp4",
+   "tags": [
+    "deadlift",
+    "hinge"
+   ],
+   "t": [
+    0.3,
+    3.5
+   ],
+   "shows": "deadlift close-up, bar off floor"
+  },
+  "48167": {
+   "url": "https://assets.mixkit.co/videos/48167/48167-720.mp4",
+   "tags": [
+    "deadlift",
+    "hinge"
+   ],
+   "t": [
+    1,
+    6
+   ],
+   "shows": "barbell deadlift/pull from floor, wide"
+  },
+  "100550": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100550/1725385839/100550-video-720.mp4",
+   "tags": [
+    "row",
+    "back",
+    "machine"
+   ],
+   "t": [
+    1,
+    10
+   ],
+   "shows": "seated cable row"
+  },
+  "22960": {
+   "url": "https://assets.mixkit.co/videos/22960/22960-720.mp4",
+   "tags": [
+    "row",
+    "back",
+    "machine"
+   ],
+   "t": [
+    1,
+    9
+   ],
+   "shows": "seated row silhouette"
+  },
+  "100540": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100540/1725384803/100540-video-720.mp4",
+   "tags": [
+    "row",
+    "back",
+    "machine"
+   ],
+   "t": [
+    1,
+    13
+   ],
+   "shows": "machine row from behind"
+  },
+  "100541": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100541/1725384884/100541-video-720.mp4",
+   "tags": [
+    "row",
+    "back",
+    "machine"
+   ],
+   "t": [
+    1,
+    12
+   ],
+   "shows": "seated machine row from behind"
+  },
+  "100549": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100549/1725385782/100549-video-720.mp4",
+   "tags": [
+    "pulldown",
+    "lats",
+    "back",
+    "machine"
+   ],
+   "t": [
+    1,
+    13
+   ],
+   "shows": "lat pulldown from behind"
+  },
+  "23657": {
+   "url": "https://assets.mixkit.co/videos/23657/23657-720.mp4",
+   "tags": [
+    "pulldown",
+    "lats",
+    "back",
+    "machine"
+   ],
+   "t": [
+    2,
+    20
+   ],
+   "shows": "lat pulldown silhouette"
+  },
+  "44410": {
+   "url": "https://assets.mixkit.co/videos/44410/44410-720.mp4",
+   "tags": [
+    "pullup",
+    "lats",
+    "back"
+   ],
+   "t": [
+    2,
+    28
+   ],
+   "shows": "pull-ups from behind"
+  },
+  "44421": {
+   "url": "https://assets.mixkit.co/videos/44421/44421-720.mp4",
+   "tags": [
+    "pullup",
+    "lats",
+    "back"
+   ],
+   "t": [
+    2,
+    25
+   ],
+   "shows": "pull-ups"
+  },
+  "100551": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100551/1725385878/100551-video-720.mp4",
+   "tags": [
+    "pullup",
+    "lats",
+    "back"
+   ],
+   "t": [
+    1,
+    11
+   ],
+   "shows": "pull-ups, front"
+  },
+  "23928": {
+   "url": "https://assets.mixkit.co/videos/23928/23928-720.mp4",
+   "tags": [
+    "pullup",
+    "lats",
+    "back"
+   ],
+   "t": [
+    2,
+    12
+   ],
+   "shows": "pull-up back flex"
+  },
+  "100533": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100533/1725384049/100533-video-720.mp4",
+   "tags": [
+    "shoulderpress",
+    "shoulders",
+    "machine"
+   ],
+   "t": [
+    0.5,
+    4
+   ],
+   "shows": "shoulder press machine"
+  },
+  "100535": {
+   "url": "https://assets.mixkit.co/active_storage/video_items/100535/1725384290/100535-video-720.mp4",
+   "tags": [
+    "shoulderpress",
+    "shoulders",
+    "machine"
+   ],
+   "t": [
+    1,
+    10
+   ],
+   "shows": "shoulder press machine, side"
+  },
+  "52091": {
+   "url": "https://assets.mixkit.co/videos/52091/52091-720.mp4",
+   "tags": [
+    "shoulderpress",
+    "shoulders"
+   ],
+   "t": [
+    1,
+    7
+   ],
+   "shows": "barbell overhead press"
+  },
+  "52099": {
+   "url": "https://assets.mixkit.co/videos/52099/52099-720.mp4",
+   "tags": [
+    "shoulderpress",
+    "shoulders"
+   ],
+   "t": [
+    1,
+    16
+   ],
+   "shows": "dumbbell overhead press"
+  },
+  "52098": {
+   "url": "https://assets.mixkit.co/videos/52098/52098-720.mp4",
+   "tags": [
+    "shoulderpress",
+    "shoulders"
+   ],
+   "t": [
+    1,
+    14
+   ],
+   "shows": "dumbbell overhead press, wide"
+  },
+  "23348": {
+   "url": "https://assets.mixkit.co/videos/23348/23348-720.mp4",
+   "tags": [
+    "water",
+    "drink"
+   ],
+   "t": [
+    1,
+    15
+   ],
+   "shows": "drinking water, dark"
+  },
+  "23820": {
+   "url": "https://assets.mixkit.co/videos/23820/23820-720.mp4",
+   "tags": [
+    "shake",
+    "drink",
+    "water"
+   ],
+   "t": [
+    0.5,
+    9
+   ],
+   "shows": "drinking from shaker"
+  },
+  "23458": {
+   "url": "https://assets.mixkit.co/videos/23458/23458-720.mp4",
+   "tags": [
+    "rest",
+    "tired"
+   ],
+   "t": [
+    2,
+    34
+   ],
+   "shows": "exhausted between sets over barbell"
+  },
+  "52315": {
+   "url": "https://assets.mixkit.co/videos/52315/52315-720.mp4",
+   "tags": [
+    "rest",
+    "warmup"
+   ],
+   "t": [
+    1,
+    6
+   ],
+   "shows": "catching breath / stretching"
+  },
+  "44439": {
+   "url": "https://assets.mixkit.co/videos/44439/44439-720.mp4",
+   "tags": [
+    "rest",
+    "tired"
+   ],
+   "t": [
+    0.5,
+    4
+   ],
+   "shows": "sweaty face, resting"
+  },
+  "52083": {
+   "url": "https://assets.mixkit.co/videos/52083/52083-720.mp4",
+   "tags": [
+    "rest",
+    "tired"
+   ],
+   "t": [
+    1,
+    5
+   ],
+   "shows": "face close-up, breathing"
+  },
+  "52084": {
+   "url": "https://assets.mixkit.co/videos/52084/52084-720.mp4",
+   "tags": [
+    "cardio",
+    "tired"
+   ],
+   "t": [
+    1,
+    16
+   ],
+   "shows": "face on rowing machine"
+  },
+  "52085": {
+   "url": "https://assets.mixkit.co/videos/52085/52085-720.mp4",
+   "tags": [
+    "cardio"
+   ],
+   "t": [
+    1,
+    6
+   ],
+   "shows": "air bike"
+  },
+  "52086": {
+   "url": "https://assets.mixkit.co/videos/52086/52086-720.mp4",
+   "tags": [
+    "cardio"
+   ],
+   "t": [
+    1,
+    12
+   ],
+   "shows": "air bike, wide"
+  },
+  "52100": {
+   "url": "https://assets.mixkit.co/videos/52100/52100-720.mp4",
+   "tags": [
+    "warmup"
+   ],
+   "t": [
+    1,
+    13
+   ],
+   "shows": "arm stretches before lifting"
+  },
+  "52080": {
+   "url": "https://assets.mixkit.co/videos/52080/52080-720.mp4",
+   "tags": [
+    "heavy",
+    "barbell"
+   ],
+   "t": [
+    1,
+    13
+   ],
+   "shows": "loading/lifting barbell"
+  },
+  "52089": {
+   "url": "https://assets.mixkit.co/videos/52089/52089-720.mp4",
+   "tags": [
+    "heavy",
+    "barbell"
+   ],
+   "t": [
+    1,
+    9
+   ],
+   "shows": "landmine press"
+  },
+  "52090": {
+   "url": "https://assets.mixkit.co/videos/52090/52090-720.mp4",
+   "tags": [
+    "heavy",
+    "barbell"
+   ],
+   "t": [
+    1,
+    6
+   ],
+   "shows": "landmine press, wide"
+  },
+  "52092": {
+   "url": "https://assets.mixkit.co/videos/52092/52092-720.mp4",
+   "tags": [
+    "heavy",
+    "barbell"
+   ],
+   "t": [
+    1,
+    11
+   ],
+   "shows": "barbell clean & press"
+  },
+  "52093": {
+   "url": "https://assets.mixkit.co/videos/52093/52093-720.mp4",
+   "tags": [
+    "heavy",
+    "barbell"
+   ],
+   "t": [
+    1,
+    10
+   ],
+   "shows": "barbell lift, low angle"
+  },
+  "52094": {
+   "url": "https://assets.mixkit.co/videos/52094/52094-720.mp4",
+   "tags": [
+    "heavy",
+    "barbell"
+   ],
+   "t": [
+    1,
+    11
+   ],
+   "shows": "barbell clean, wide"
+  },
+  "44442": {
+   "url": "https://assets.mixkit.co/videos/44442/44442-720.mp4",
+   "tags": [
+    "heavy",
+    "barbell"
+   ],
+   "t": [
+    2,
+    24
+   ],
+   "shows": "barbell overhead lift"
+  },
+  "23944": {
+   "url": "https://assets.mixkit.co/videos/23944/23944-720.mp4",
+   "tags": [
+    "heavy",
+    "barbell"
+   ],
+   "t": [
+    1,
+    7
+   ],
+   "shows": "heavy barbell with coach"
+  },
+  "52079": {
+   "url": "https://assets.mixkit.co/videos/52079/52079-720.mp4",
+   "tags": [
+    "conditioning"
+   ],
+   "t": [
+    1,
+    4
+   ],
+   "shows": "battle ropes"
+  },
+  "52087": {
+   "url": "https://assets.mixkit.co/videos/52087/52087-720.mp4",
+   "tags": [
+    "conditioning"
+   ],
+   "t": [
+    1,
+    11
+   ],
+   "shows": "battle ropes"
+  },
+  "52088": {
+   "url": "https://assets.mixkit.co/videos/52088/52088-720.mp4",
+   "tags": [
+    "conditioning"
+   ],
+   "t": [
+    1,
+    9
+   ],
+   "shows": "battle ropes, wide"
+  },
+  "52317": {
+   "url": "https://assets.mixkit.co/videos/52317/52317-720.mp4",
+   "tags": [
+    "conditioning"
+   ],
+   "t": [
+    1,
+    6
+   ],
+   "shows": "battle ropes"
+  },
+  "52095": {
+   "url": "https://assets.mixkit.co/videos/52095/52095-720.mp4",
+   "tags": [
+    "kettlebell"
+   ],
+   "t": [
+    1,
+    7
+   ],
+   "shows": "kettlebell press"
+  },
+  "52096": {
+   "url": "https://assets.mixkit.co/videos/52096/52096-720.mp4",
+   "tags": [
+    "kettlebell"
+   ],
+   "t": [
+    1,
+    6
+   ],
+   "shows": "kettlebell press"
+  },
+  "52097": {
+   "url": "https://assets.mixkit.co/videos/52097/52097-720.mp4",
+   "tags": [
+    "kettlebell"
+   ],
+   "t": [
+    1,
+    7
+   ],
+   "shows": "kettlebell press"
+  }
+ }
+}
