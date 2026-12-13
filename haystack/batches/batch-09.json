@@ -1,0 +1,530 @@
+{
+ "note": "Batch 09 (Dec 13, 2026): mixed styles shifted toward carousels (best watch time): 5 cards (88-92), 6 carousels (93-98), 2 stock voiceover videos (100-101; 99 dropped at QA, jewelry in footage). No AI-image videos (only 1 unused image).",
+ "priority": true,
+ "approved": true,
+ "app_store_url": "https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+ "videos": [
+  {
+   "id": "88-card-starter-pack",
+   "music": 659,
+   "scenes": [
+    {
+     "card": "navy",
+     "text": "Adventist single starter pack",
+     "dur": 2.4,
+     "label": "STARTER PACK",
+     "hook": true
+    },
+    {
+     "card": "cream",
+     "text": "A signature potluck dish",
+     "dur": 2.3,
+     "label": "ITEM 1"
+    },
+    {
+     "card": "sage",
+     "text": "A mom with a list of nice girls from church",
+     "dur": 2.4,
+     "label": "ITEM 2"
+    },
+    {
+     "card": "gold",
+     "text": "Six friends who all know your crush",
+     "dur": 2.3,
+     "label": "ITEM 3",
+     "small": "and told no one. Allegedly."
+    }
+   ],
+   "end": {
+    "line": "Find someone worth bringing the dish for."
+   },
+   "tiktok": "Which item is YOU? Comment the number 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #starterpack #sdahumor",
+   "facebook": "Which item is you? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "89-card-vespers-text",
+   "music": 657,
+   "scenes": [
+    {
+     "card": "cream",
+     "text": "Texting your crush after vespers",
+     "dur": 2.4,
+     "label": "DRAFTS",
+     "hook": true
+    },
+    {
+     "card": "navy",
+     "text": "\"Great speaker tonight, right?\"",
+     "dur": 2.3,
+     "label": "DRAFT 1",
+     "small": "deleted"
+    },
+    {
+     "card": "sage",
+     "text": "\"Are you going to the young adult potluck?\"",
+     "dur": 2.4,
+     "label": "DRAFT 2",
+     "small": "better"
+    },
+    {
+     "card": "gold",
+     "text": "\"Want to sit together Sabbath?\"",
+     "dur": 2.3,
+     "label": "SENT",
+     "small": "brave. proud of you."
+    }
+   ],
+   "end": {
+    "line": "Meet someone to actually text."
+   },
+   "tiktok": "Which draft are you sending? 👇\n\nMeet Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #vespers #christiandating #adventistsingles",
+   "facebook": "Which draft would you send? 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "90-card-small-church-timeline",
+   "music": 444,
+   "scenes": [
+    {
+     "card": "gold",
+     "text": "Dating in a small Adventist church",
+     "dur": 2.4,
+     "label": "TIMELINE",
+     "hook": true
+    },
+    {
+     "card": "cream",
+     "text": "You talk after church",
+     "dur": 2.2,
+     "label": "MINUTE 1"
+    },
+    {
+     "card": "sage",
+     "text": "Three aunties already know",
+     "dur": 2.3,
+     "label": "HOUR 1"
+    },
+    {
+     "card": "navy",
+     "text": "His mom has your number",
+     "dur": 2.3,
+     "label": "DAY 1",
+     "small": "somehow"
+    }
+   ],
+   "end": {
+    "line": "Or meet someone from outside your church."
+   },
+   "tiktok": "How fast does news travel at YOUR church? 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #smallchurch #adventistlife #christiandating",
+   "facebook": "How fast does news travel at your church? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "91-card-would-you-rather",
+   "music": 659,
+   "scenes": [
+    {
+     "card": "navy",
+     "text": "Would you rather",
+     "dur": 1.8,
+     "label": "ADVENTIST EDITION",
+     "hook": true
+    },
+    {
+     "card": "cream",
+     "text": "Marry someone always early to church",
+     "dur": 2.4,
+     "label": "OPTION A"
+    },
+    {
+     "card": "sage",
+     "text": "Or someone who is always late to potluck?",
+     "dur": 2.4,
+     "label": "OPTION B"
+    },
+    {
+     "card": "gold",
+     "text": "Be honest",
+     "dur": 1.8,
+     "label": "PICK ONE",
+     "small": "A or B in the comments"
+    }
+   ],
+   "end": {
+    "line": "Find someone on your schedule."
+   },
+   "tiktok": "A or B? Comment below 👇\n\nMarriage-minded SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #wouldyourather #adventistlife #christiandating",
+   "facebook": "A or B? Tell us below 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "92-card-swoon",
+   "music": 655,
+   "scenes": [
+    {
+     "card": "sage",
+     "text": "Quietly attractive at church",
+     "dur": 2.2,
+     "label": "SWOON LIST",
+     "hook": true
+    },
+    {
+     "card": "cream",
+     "text": "Finds the verse before the pastor says it",
+     "dur": 2.5,
+     "label": "1"
+    },
+    {
+     "card": "navy",
+     "text": "Stays to help stack the chairs",
+     "dur": 2.3,
+     "label": "2"
+    },
+    {
+     "card": "gold",
+     "text": "Remembers the name of your grandma",
+     "dur": 2.4,
+     "label": "3"
+    }
+   ],
+   "end": {
+    "line": "Meet people like this."
+   },
+   "tiktok": "What would you add as number 4? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #greenflags #adventistmen #adventistwomen",
+   "facebook": "What would you add as number 4? 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "93-car-potluck-people",
+   "format": "carousel",
+   "card": "gold",
+   "slides": [
+    {
+     "text": "People you meet at every Adventist potluck",
+     "label": "WHICH ONE ARE YOU"
+    },
+    {
+     "label": "1",
+     "text": "The one first in line before the prayer ends",
+     "card": "cream"
+    },
+    {
+     "label": "2",
+     "text": "The one who says \"oh this old thing\" about the best dish",
+     "card": "navy"
+    },
+    {
+     "label": "3",
+     "text": "The one who knows everyone's mom",
+     "card": "sage"
+    },
+    {
+     "label": "4",
+     "text": "The one guarding the last haystack",
+     "card": "gold"
+    },
+    {
+     "label": "5",
+     "text": "The single one pretending not to look around",
+     "card": "cream"
+    }
+   ],
+   "end": {
+    "line": "Meet more Adventist singles beyond the potluck."
+   },
+   "tiktok": "Which one are you? Comment the number 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventistlife #sdahumor"
+  },
+  {
+   "id": "94-car-after-first-date",
+   "format": "carousel",
+   "card": "cream",
+   "slides": [
+    {
+     "text": "Things to text after a great first date",
+     "label": "SAVE THIS"
+    },
+    {
+     "label": "1",
+     "text": "\"I had a really good time tonight\"",
+     "card": "navy"
+    },
+    {
+     "label": "2",
+     "text": "\"That story about your grandparents stuck with me\"",
+     "card": "sage"
+    },
+    {
+     "label": "3",
+     "text": "\"I'd love to do Sabbath lunch sometime\"",
+     "card": "gold"
+    },
+    {
+     "label": "4",
+     "text": "\"Praying you get home safe\"",
+     "card": "navy"
+    },
+    {
+     "label": "5",
+     "text": "No games. Just say you'd like to see them again.",
+     "card": "sage"
+    }
+   ],
+   "end": {
+    "line": "Find someone worth texting."
+   },
+   "tiktok": "Save this for after your next date 👇\n\nSeventh-day Adventist dating tips.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #firstdate #christiandating #datingtips"
+  },
+  {
+   "id": "95-car-singles-bingo",
+   "format": "carousel",
+   "card": "sage",
+   "slides": [
+    {
+     "text": "Adventist singles bingo",
+     "label": "HOW MANY HAVE YOU HIT"
+    },
+    {
+     "label": "1",
+     "text": "Someone set you up without asking",
+     "card": "cream"
+    },
+    {
+     "label": "2",
+     "text": "You've dated someone's cousin",
+     "card": "gold"
+    },
+    {
+     "label": "3",
+     "text": "Your ex is now friends with your mom",
+     "card": "navy"
+    },
+    {
+     "label": "4",
+     "text": "You've been to three camp meetings \"just to see who's there\"",
+     "card": "cream"
+    },
+    {
+     "label": "5",
+     "text": "You've said \"God's timing\" through gritted teeth",
+     "card": "gold"
+    }
+   ],
+   "end": {
+    "line": "Widen the circle."
+   },
+   "tiktok": "How many did you hit? Comment your number 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #bingo #adventisthumor #christiansingles"
+  },
+  {
+   "id": "96-car-hymns-dating",
+   "format": "carousel",
+   "card": "navy",
+   "slides": [
+    {
+     "text": "Hymns that describe your dating life",
+     "label": "SINGLES EDITION"
+    },
+    {
+     "label": "1",
+     "text": "\"Be Still, My Soul\"",
+     "small": "when you're waiting on a reply",
+     "card": "cream"
+    },
+    {
+     "label": "2",
+     "text": "\"Count Your Blessings\"",
+     "small": "when you're comparing yourself to married friends",
+     "card": "sage"
+    },
+    {
+     "label": "3",
+     "text": "\"Leaning on the Everlasting Arms\"",
+     "small": "when the date goes quiet",
+     "card": "gold"
+    },
+    {
+     "label": "4",
+     "text": "\"Blest Be the Tie That Binds\"",
+     "small": "when you find your church people",
+     "card": "cream"
+    },
+    {
+     "label": "5",
+     "text": "\"Great Is Thy Faithfulness\"",
+     "small": "when it all works out",
+     "card": "sage"
+    }
+   ],
+   "end": {
+    "line": "Faith first. Then find your person."
+   },
+   "tiktok": "Which hymn is YOUR season? Comment below 👇\n\nSeventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #hymns #christianwomen #adventistmusic"
+  },
+  {
+   "id": "97-car-matchmaking-class",
+   "format": "carousel",
+   "card": "sage",
+   "slides": [
+    {
+     "text": "Signs your young adult Sabbath school is secretly a matchmaking event",
+     "label": "SIGNS"
+    },
+    {
+     "label": "1",
+     "text": "The seating chart is suspiciously mixed",
+     "card": "cream"
+    },
+    {
+     "label": "2",
+     "text": "The teacher \"just happens\" to pair you for discussion",
+     "card": "gold"
+    },
+    {
+     "label": "3",
+     "text": "Someone always asks \"do you two know each other?\"",
+     "card": "navy"
+    },
+    {
+     "label": "4",
+     "text": "The potluck table has your name and his",
+     "card": "cream"
+    },
+    {
+     "label": "5",
+     "text": "Everyone is weirdly invested in how you slept",
+     "card": "gold"
+    }
+   ],
+   "end": {
+    "line": "Skip the guessing. Meet Adventist singles."
+   },
+   "tiktok": "Tag the friend whose class does this 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #youngadults #adventistlife"
+  },
+  {
+   "id": "98-car-while-you-wait",
+   "format": "carousel",
+   "card": "cream",
+   "slides": [
+    {
+     "text": "While you wait on God's timing, do this",
+     "label": "SAVE THIS"
+    },
+    {
+     "label": "1",
+     "text": "Say yes to the invite you'd normally skip",
+     "card": "navy"
+    },
+    {
+     "label": "2",
+     "text": "Serve somewhere: community services, youth, kitchen",
+     "card": "sage"
+    },
+    {
+     "label": "3",
+     "text": "Pray for your future spouse by name, even if you don't know it yet",
+     "card": "gold"
+    },
+    {
+     "label": "4",
+     "text": "Meet Adventist friends outside your home church",
+     "card": "navy"
+    },
+    {
+     "label": "5",
+     "text": "Keep your standards. Drop the checklist that's only about looks.",
+     "card": "sage"
+    }
+   ],
+   "end": {
+    "line": "Meet more Adventist singles."
+   },
+   "tiktok": "Which one will you try this week? 👇\n\nMarriage-minded Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #godstiming #christiandating #adventistsingles"
+  },
+  {
+   "id": "100-vo-potluck-first-date",
+   "voice": "af_heart",
+   "music": 292,
+   "scenes": [
+    {
+     "clip": 4205,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Hot take: Sabbath lunch is the best first date",
+     "say": "Hot take. Sabbath lunch is the best first date.",
+     "pos": "top"
+    },
+    {
+     "clip": 21632,
+     "start": 1,
+     "dur": 2.3,
+     "text": "No pressure, good food, people nearby",
+     "say": "No pressure. Good food. People nearby."
+    },
+    {
+     "clip": 5901,
+     "start": 3,
+     "dur": 2.3,
+     "text": "You meet his friends before date two",
+     "say": "You meet their friends before date two."
+    },
+    {
+     "clip": 4624,
+     "start": 2,
+     "dur": 2.3,
+     "text": "Agree or disagree?",
+     "say": "Agree or disagree?"
+    }
+   ],
+   "end": {
+    "line": "Find someone who gets it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Hot take: Sabbath lunch is the best first date. Agree or disagree? 👇\n\nSeventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathlunch #firstdate #christiandating",
+   "facebook": "Agree or disagree? Sabbath lunch as a first date 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "101-vo-nature-walk",
+   "voice": "af_heart",
+   "music": 114,
+   "scenes": [
+    {
+     "clip": 44495,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Sabbath nature walk as a first date: cute or too intense?",
+     "say": "Sabbath nature walk as a first date. Cute, or too intense?",
+     "pos": "top"
+    },
+    {
+     "clip": 48410,
+     "start": 1,
+     "dur": 2.3,
+     "text": "Fresh air. Good talk. Zero phones.",
+     "say": "Fresh air. Good talk. Zero phones."
+    },
+    {
+     "clip": 4664,
+     "start": 1,
+     "dur": 2.3,
+     "text": "But what if you run out of things to say?",
+     "say": "But what if you run out of things to say?"
+    },
+    {
+     "clip": 40657,
+     "start": 1,
+     "dur": 2.3,
+     "text": "Cute or too intense? Vote below",
+     "say": "Cute, or too intense? Vote below."
+    }
+   ],
+   "end": {
+    "line": "Find someone who gets it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Sabbath nature walk first date: cute or too intense? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathwalk #datingideas #adventistlife",
+   "facebook": "Sabbath nature walk first date: cute or too intense? 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  }
+ ]
+}
