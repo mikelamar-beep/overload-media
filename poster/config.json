@@ -117,7 +117,7 @@
   },
   "overload-facebook": {
    "platform": "facebook",
-   "page_name": "Overload",
+   "page_name": "Overload: Gym Workout Planner",
    "app": "Overload",
    "enabled": true,
    "dry_run": true,
@@ -135,7 +135,7 @@
   },
   "overload-instagram": {
    "platform": "instagram",
-   "page_name": "Overload",
+   "page_name": "Overload: Gym Workout Planner",
    "app": "Overload",
    "enabled": true,
    "dry_run": true,
