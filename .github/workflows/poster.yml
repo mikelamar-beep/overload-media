@@ -47,7 +47,7 @@ jobs:
           case "$ACTION" in
             connect)
               case "$CHANNEL" in
-                *facebook*) python3 poster/engine.py connect "$CHANNEL" --fb-token "$CODE" ;;
+                *facebook*|*instagram*) python3 poster/engine.py connect "$CHANNEL" --fb-token "$CODE" ;;
                 *) python3 poster/engine.py connect "$CHANNEL" --code "$CODE" ;;
               esac ;;
             metrics) python3 poster/engine.py metrics ;;

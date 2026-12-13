@@ -46,7 +46,10 @@
     "carousel": [
      "20:45"
     ]
-   }
+   },
+   "mirror_to": [
+    "overload-instagram"
+   ]
   },
   "haystack-tiktok": {
    "platform": "tiktok",
@@ -66,7 +69,10 @@
     "carousel": [
      "21:30"
     ]
-   }
+   },
+   "mirror_to": [
+    "haystack-instagram"
+   ]
   },
   "reeltalk-tiktok": {
    "platform": "tiktok",
@@ -85,7 +91,10 @@
     "hook_slideshow": [
      "07:30"
     ]
-   }
+   },
+   "mirror_to": [
+    "reeltalk-instagram"
+   ]
   },
   "haystack-facebook": {
    "platform": "facebook",
@@ -113,6 +122,45 @@
      "18:30"
     ]
    }
+  },
+  "overload-instagram": {
+   "platform": "instagram",
+   "page_name": "Overload",
+   "app": "Overload",
+   "enabled": true,
+   "dry_run": true,
+   "daily_cap": 6,
+   "kinds": [
+    "video",
+    "photos"
+   ],
+   "note": "Mirrors every @overloadlifts TikTok as a Reel or carousel. Instagram account must be Business or Creator and linked to the Overload Facebook Page."
+  },
+  "haystack-instagram": {
+   "platform": "instagram",
+   "page_name": "Haystack: SDA Dating App",
+   "app": "Haystack",
+   "enabled": true,
+   "dry_run": true,
+   "daily_cap": 6,
+   "blackout": "sabbath",
+   "kinds": [
+    "video",
+    "photos"
+   ],
+   "note": "Mirrors every @haystackdatingapp TikTok. Linked to the Haystack Facebook Page."
+  },
+  "reeltalk-instagram": {
+   "platform": "instagram",
+   "page_name": "Reel Talk",
+   "app": "Reel Talk",
+   "enabled": true,
+   "dry_run": true,
+   "daily_cap": 6,
+   "kinds": [
+    "video"
+   ],
+   "note": "Mirrors every @reeltalk.app TikTok as a Reel (Reel Talk rule: video with sound only). Needs a Reel Talk Facebook Page linked to the Instagram account."
   }
  }
 }

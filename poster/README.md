@@ -1,6 +1,6 @@
 # Post HQ
 
-Mike's own social scheduler for **Overload, Haystack and Reel Talk**, built to replace Buffer. It runs free on GitHub Actions every 10 minutes, posts straight to TikTok and Facebook through their official APIs, and is fed by Claude's daily content tasks.
+Mike's own social scheduler for **Overload, Haystack and Reel Talk**, built to replace Buffer. It runs free on GitHub Actions every 10 minutes, posts straight to TikTok, Instagram and Facebook through their official APIs, and is fed by Claude's daily content tasks. Every TikTok post is mirrored to the app's Instagram as a Reel or carousel (Reel Talk: Reels only).
 
 - Dashboard: https://claude.ai/artifact/FrxnswaeKCMxazf3XG2oSx (rebuilt daily by the "Post HQ dashboard refresh" scheduled task)
 - Engine: `poster/engine.py` · workflow: `.github/workflows/poster.yml` · queue: `poster/queue.json` (Claude writes) · results: `poster/state.json` (engine writes) · settings: `poster/config.json`
@@ -9,6 +9,7 @@ Mike's own social scheduler for **Overload, Haystack and Reel Talk**, built to r
 
 | Feature | Borrowed from | How Post HQ does it |
 |---|---|---|
+| One post to many networks (TikTok → Instagram) | Buffer, Later, Publer | `mirror_to` in config: each TikTok post is also published to the app's Instagram |
 | Posting slots per channel, auto-fill the next open slot | Buffer | `slots` per channel in config; Claude's tasks fill open slots 8 days ahead |
 | Visual week calendar, preview of each post | Later | Dashboard calendar plus slide thumbnails |
 | Analytics, best time to post | Metricool, Hootsuite | Hourly metrics pull (TikTok video.list, Facebook insights) and a weekday-by-hour heatmap (`besttimes.json`) |
@@ -22,6 +23,7 @@ Mike's own social scheduler for **Overload, Haystack and Reel Talk**, built to r
 
 ## Setup (Mike, about 30 minutes; everything else is automated)
 
+0. **Turn on GitHub Actions** (the repo has never run a workflow, so Actions looks switched off): https://github.com/mikelamar-beep/overload-media/settings/actions → "Allow all actions and reusable workflows", and under "Workflow permissions" pick "Read and write permissions" → Save. Then open https://github.com/mikelamar-beep/overload-media/actions and click "I understand my workflows, go ahead and enable them" if GitHub shows that button. (Public repos get unlimited free Actions minutes.)
 1. **Turn on GitHub Pages** so TikTok and Facebook can pull media: https://github.com/mikelamar-beep/overload-media/settings/pages → Source "Deploy from a branch" → Branch `main`, folder `/ (root)` → Save.
 2. **Add secrets** at https://github.com/mikelamar-beep/overload-media/settings/secrets/actions → "New repository secret":
    - `POSTER_KEY`: any long password (16+ characters) you make up. It encrypts the account tokens.
@@ -33,11 +35,13 @@ Mike's own social scheduler for **Overload, Haystack and Reel Talk**, built to r
    - URL properties: verify the URL prefix `https://mikelamar-beep.github.io/overload-media/`. TikTok gives you a small file; send it to Claude to add to the repo.
    - Submit the app for review, then the **Content Posting API audit**. Until the audit passes, TikTok makes every API post private ("only me"). Claude will write the audit answers; the audit also wants a short screen recording of the posting flow.
 4. **Meta app** at https://developers.facebook.com/apps → Create app → "Other" → Business. Add **Facebook Login for Business**. Privacy policy URL: `https://haystacksda.com/privacy` (or the Overload site). Switch the app to **Live**. You don't need App Review to post to Pages you manage.
-   - Get a token: https://developers.facebook.com/tools/explorer → your app → permissions `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `publish_video` → Generate Access Token → choose the Haystack (and Overload) Page.
+   - Add the **Instagram** product too (Instagram API with Facebook Login).
+   - Instagram accounts: each app's Instagram must be a **Professional (Business or Creator)** account linked to that app's Facebook Page (Instagram app → Settings → Account type and tools; then on the Facebook Page: Settings → Linked accounts → Instagram). Reel Talk needs its own Facebook Page named "Reel Talk" for this.
+   - Get a token: https://developers.facebook.com/tools/explorer → your app → permissions `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `publish_video`, `instagram_basic`, `instagram_content_publish`, `instagram_manage_insights`, `business_management` → Generate Access Token → choose all the Pages.
 5. **Connect accounts**:
    - TikTok: open https://mikelamar-beep.github.io/overload-media/poster/connect.html, enter the client key, pick the account, authorize while logged into that TikTok account, then run the workflow with the code it shows (or paste the code to Claude).
-   - Facebook: run https://github.com/mikelamar-beep/overload-media/actions/workflows/poster.yml → Run workflow → action `connect`, channel `haystack-facebook`, code = the Explorer token.
-6. **Go live**: tell Claude "go live on Post HQ". Claude switches each connected channel from dry run to live, clears the dry-run results, points the daily content tasks at Post HQ instead of Buffer, and you can cancel Buffer. Facebook can go live right away; TikTok goes live once the audit passes (private posts before that would waste content).
+   - Facebook and Instagram: run https://github.com/mikelamar-beep/overload-media/actions/workflows/poster.yml → Run workflow → action `connect`, channel `haystack-facebook`, code = the Explorer token. Repeat with channel `overload-instagram`, `haystack-instagram` and `reeltalk-instagram` (same token works for all; or just paste the token to Claude).
+6. **Go live**: tell Claude "go live on Post HQ". Claude switches each connected channel from dry run to live, clears the dry-run results, points the daily content tasks at Post HQ instead of Buffer, and you can cancel Buffer. Facebook and Instagram can go live right away (Meta needs no review to post to your own accounts); TikTok goes live once the audit passes (private posts before that would waste content).
 
 ## Running by hand
 ```

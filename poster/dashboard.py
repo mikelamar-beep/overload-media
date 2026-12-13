@@ -43,7 +43,7 @@ for p in posts:
                         "hook": (p.get("hook") or p["caption"])[:120], "watch": 0, **p["metrics"], "src": "posthq"})
 
 data = {"built": now.strftime("%b %-d, %-I:%M %p ET"), "today": now.date().isoformat(), "nowISO": now.isoformat(),
-        "channels": {k: {kk: v.get(kk) for kk in ("platform", "handle", "page_name", "app", "enabled", "dry_run", "daily_cap", "blackout", "slots")}
+        "channels": {k: {kk: v.get(kk) for kk in ("platform", "handle", "page_name", "app", "enabled", "dry_run", "daily_cap", "blackout", "slots", "mirror_to", "kinds")}
                      for k, v in cfg["channels"].items()},
         "paused": cfg.get("paused"), "posts": posts, "thumbs": thumbs, "results": results}
 

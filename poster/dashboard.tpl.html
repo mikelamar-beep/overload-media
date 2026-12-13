@@ -139,7 +139,7 @@ function drawWeek() {
     const sab = (dt.getDay() === 5 || dt.getDay() === 6) && (filter === 'All' || filter === 'Haystack')
       ? `<div class="sab">${dt.getDay() === 5 ? 'Haystack pauses at sundown' : 'Haystack resumes after sundown'}</div>` : '';
     return `<div class="day${d === D.today ? ' today' : ''}"><h3>${name}</h3>${sab}` +
-      ps.map(p => `<span class="chip ${cls(app(p.channel))}" title="${esc(p.hook || p.caption)}">${hm(p.due)} ${p.kind === 'photos' ? 'carousel' : 'video'}<small>${esc(app(p.channel))}${p.status !== 'scheduled' ? ' · ' + esc(p.status) : ''}</small></span>`).join('') + '</div>';
+      ps.map(p => `<span class="chip ${cls(app(p.channel))}" title="${esc(p.hook || p.caption)}">${hm(p.due)} ${p.kind === 'photos' ? 'carousel' : 'video'}<small>${esc(app(p.channel))}${(D.channels[p.channel].mirror_to || []).some(m => D.channels[m] && D.channels[m].enabled && (D.channels[m].kinds || ['video','photos']).includes(p.kind)) ? ' + IG' : ''}${p.status !== 'scheduled' ? ' · ' + esc(p.status) : ''}</small></span>`).join('') + '</div>';
   }).join('');
 }
 
@@ -157,10 +157,12 @@ function drawNext() {
 
 document.getElementById('chs').innerHTML = Object.entries(D.channels).map(([k, c]) => {
   const mode = !c.enabled ? ['off', 'Off'] : c.dry_run ? ['', 'Dry run'] : ['live', 'Live'];
-  const slots = Object.entries(c.slots || {}).map(([t, s]) => `${t}: ${s.join(', ')}`).join(' · ');
-  const n = upcoming.filter(p => p.channel === k).length;
-  return `<div class="ch"><span class="mode ${mode[0]}">${mode[1]}</span><b>${esc(c.app)}</b> <span class="mut">${esc(c.platform === 'tiktok' ? 'TikTok @' + c.handle : 'Facebook')}</span>
-    <p>${n} queued · cap ${esc(c.daily_cap)}/day${c.blackout ? ' · Sabbath pause' : ''}</p><p class="mut">${esc(slots)} ET</p></div>`;
+  const src = Object.entries(D.channels).find(([, o]) => (o.mirror_to || []).includes(k));
+  const slots = src ? `Mirrors every @${src[1].handle} TikTok${(c.kinds || []).length === 1 ? ' (Reels only)' : ' as a Reel or carousel'}`
+    : Object.entries(c.slots || {}).map(([t, s]) => `${t.replace('_', ' ')}: ${s.join(', ')}`).join(' · ') + ' ET';
+  const n = src ? upcoming.filter(p => p.channel === src[0] && (c.kinds || ['video', 'photos']).includes(p.kind)).length : upcoming.filter(p => p.channel === k).length;
+  return `<div class="ch"><span class="mode ${mode[0]}">${mode[1]}</span><b>${esc(c.app)}</b> <span class="mut">${esc(c.platform === 'tiktok' ? 'TikTok @' + c.handle : c.platform === 'instagram' ? 'Instagram' : 'Facebook')}</span>
+    <p>${n} queued · cap ${esc(c.daily_cap)}/day${c.blackout ? ' · Sabbath pause' : ''}</p><p class="mut">${esc(slots)}</p></div>`;
 }).join('');
 
 const R = D.results.filter(r => r.date <= new Date(Date.now() - 2*864e5).toISOString().slice(0, 10));

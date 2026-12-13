@@ -37,6 +37,13 @@ FB = "https://graph.facebook.com/v21.0"
 def load_queue():
     q = json.loads(QUEUE.read_text()) if QUEUE.exists() else {"posts": []}
     st = json.loads(STATE.read_text()) if STATE.exists() else {}
+    twins = []
+    for p in q["posts"]:  # "mirror_to": every post on a channel is also published on its mirror channels (TikTok -> Instagram)
+        for m in CFG["channels"].get(p["channel"], {}).get("mirror_to", []):
+            mc = CFG["channels"].get(m, {})
+            if mc.get("enabled") and p["kind"] in mc.get("kinds", ["video", "photos"]):
+                twins.append({**p, "id": f"{p['id']}@{m}", "channel": m, "mirror_of": p["id"]})
+    q["posts"] += twins
     for p in q["posts"]:
         p.setdefault("status", "scheduled")
         p.update(st.get(p["id"], {}))
@@ -52,7 +59,7 @@ def save_state(q):
     STATE.write_text(json.dumps(st, indent=1, ensure_ascii=False) + "\n")
 
 def save_queue(q):  # only `add` changes the queue itself
-    keep = [{k: v for k, v in p.items() if k not in STATE_KEYS} for p in q["posts"]]
+    keep = [{k: v for k, v in p.items() if k not in STATE_KEYS} for p in q["posts"] if not p.get("mirror_of")]
     QUEUE.write_text(json.dumps({"posts": keep}, indent=1, ensure_ascii=False) + "\n")
 
 def log(event, **kw):
@@ -218,6 +225,45 @@ def fb_post(ch, p, tokens):
     return {"post_id": post_id}
 
 
+# ---------- Instagram (Graph API via the linked Facebook Page) ----------
+def ig_wait(cid, token, minutes=8):
+    for _ in range(minutes * 6):
+        r = requests.get(f"{FB}/{cid}", timeout=30, params={"fields": "status_code,status", "access_token": token}).json()
+        if r.get("status_code") == "FINISHED":
+            return
+        if r.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram processing failed: {r}")
+        time.sleep(10)
+    raise RuntimeError("Instagram is still processing the media after 8 minutes")
+
+def ig_post(ch, p, tokens):
+    t = tokens.get(ch)
+    if not t:
+        raise RuntimeError(f"{ch} is not connected (run the Connect workflow with a Facebook token)")
+    ig, token = t["ig_id"], t["page_token"]
+    cap = p["caption"][:2200]
+    def create(**kw):
+        r = requests.post(f"{FB}/{ig}/media", timeout=60, params={"access_token": token, **kw}).json()
+        if "id" not in r:
+            raise RuntimeError(f"Instagram media: {r}")
+        return r["id"]
+    if p["kind"] == "video":
+        cid = create(media_type="REELS", video_url=CFG["pages_base"] + p["media"][0], caption=cap, share_to_feed="true")
+        ig_wait(cid, token)
+    elif len(p["media"]) == 1:
+        cid = create(image_url=CFG["pages_base"] + p["media"][0], caption=cap)
+    else:
+        kids = [create(image_url=CFG["pages_base"] + m, is_carousel_item="true") for m in p["media"][:10]]
+        for k in kids:
+            ig_wait(k, token, 3)
+        cid = create(media_type="CAROUSEL", children=",".join(kids), caption=cap)
+        ig_wait(cid, token)
+    r = requests.post(f"{FB}/{ig}/media_publish", timeout=60, params={"creation_id": cid, "access_token": token}).json()
+    if "id" not in r:
+        raise RuntimeError(f"Instagram publish: {r}")
+    return {"post_id": r["id"]}
+
+
 # ---------- run ----------
 def already_posted(q, p):
     key = (p["channel"], tuple(p["media"]))
@@ -254,7 +300,7 @@ def run(args):
             continue
         tokens = tokens if tokens is not None else load_tokens()
         try:
-            res = (tt_post if ch["platform"] == "tiktok" else fb_post)(p["channel"], p, tokens)
+            res = {"tiktok": tt_post, "facebook": fb_post, "instagram": ig_post}[ch["platform"]](p["channel"], p, tokens)
             p.update(status="posted", posted_at=dt.datetime.now(TZ).isoformat(timespec="seconds"), result=res, error=None)
             log("posted", id=p["id"], channel=p["channel"], **res)
         except Exception as e:  # noqa: BLE001
@@ -295,6 +341,14 @@ def metrics(args):
                 for p in posts:
                     if p["result"]["post_id"] in stats:
                         p["metrics"] = {**stats[p["result"]["post_id"]], "at": int(now)}
+            elif c["platform"] == "instagram":
+                token = tokens[ch]["page_token"]
+                for p in posts:
+                    r = requests.get(f"{FB}/{p['result']['post_id']}/insights", timeout=30, params={
+                        "access_token": token, "metric": "views,likes,comments,shares,saved"}).json()
+                    vals = {x["name"]: x["values"][0]["value"] for x in r.get("data", [])}
+                    if vals:
+                        p["metrics"] = {**vals, "at": int(now)}
             else:
                 token = tokens[ch]["page_token"]
                 for p in posts:
@@ -342,6 +396,13 @@ def connect(args):
         if not page:
             raise SystemExit(f"Page '{c['page_name']}' not found among: {[x['name'] for x in pages.get('data', [])]}")
         tokens[args.channel] = {"page_id": page["id"], "page_token": page["access_token"]}
+        if c["platform"] == "instagram":
+            r = requests.get(f"{FB}/{page['id']}", timeout=30, params={
+                "fields": "instagram_business_account{id,username}", "access_token": page["access_token"]}).json()
+            acct = r.get("instagram_business_account")
+            if not acct:
+                raise SystemExit(f"No Instagram Business/Creator account is linked to the '{c['page_name']}' Facebook Page")
+            tokens[args.channel].update(ig_id=acct["id"], ig_username=acct.get("username"))
     save_tokens(tokens); log("connected", channel=args.channel)
 
 
