@@ -1,0 +1,83 @@
+{
+ "note": "Strength-rank carousel series (Dec 14, 2026), modeled on Liftoff's 1.6-1.7M view rank carousels. Thresholds = Overload's men's strength standards. Follow-ups: answer bodyweight questions in comments with a new set at that bodyweight.",
+ "sets": [
+  {
+   "id": "bench-180",
+   "lift": "bench",
+   "bw": 180,
+   "pool": "bench",
+   "prompt": "Comment your bench + bodyweight",
+   "tiktok": "What's your bench max and bodyweight? I'll tell you your rank 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #benchpress #strengthstandards #gymbros #powerlifting",
+   "still": "47889",
+   "thresholds": [
+    135,
+    180,
+    270,
+    360
+   ]
+  },
+  {
+   "id": "deadlift-180",
+   "lift": "deadlift",
+   "bw": 180,
+   "pool": "deadlift",
+   "prompt": "Comment your deadlift + bodyweight",
+   "tiktok": "Drop your deadlift max and bodyweight, I'll tell you your rank 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #deadlift #strengthstandards #gymbros #powerlifting",
+   "still": "48167",
+   "thresholds": [
+    225,
+    315,
+    450,
+    540
+   ]
+  },
+  {
+   "id": "pullup-rank",
+   "lift": "pullup",
+   "pool": "pullup",
+   "prompt": "How many can you do? Comment",
+   "tiktok": "How many strict pull-ups can you do in a row? Be honest 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #pullups #calisthenics #backday #gymbros",
+   "still": "100551",
+   "thresholds": [
+    3,
+    8,
+    15,
+    22
+   ],
+   "clip": "100551"
+  },
+  {
+   "id": "ohp-180",
+   "lift": "ohp",
+   "bw": 180,
+   "pool": "shoulderpress",
+   "prompt": "Comment your overhead press",
+   "tiktok": "Overhead press is the humbling lift. What's yours? 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #overheadpress #shoulderday #strengthstandards #gymbros",
+   "still": "52091",
+   "thresholds": [
+    90,
+    125,
+    170,
+    225
+   ],
+   "clip": "52091",
+   "hook_y": 1050
+  },
+  {
+   "id": "bench-200",
+   "lift": "bench",
+   "bw": 200,
+   "pool": "bench",
+   "prompt": "Comment your bench + bodyweight",
+   "tiktok": "You asked for 200 lb bodyweight. Where does your bench land? 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #benchpress #strengthstandards #gymbros #powerlifting",
+   "still": "100543",
+   "thresholds": [
+    150,
+    200,
+    300,
+    400
+   ],
+   "clip": "100543"
+  }
+ ]
+}

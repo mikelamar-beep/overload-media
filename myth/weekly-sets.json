@@ -1,0 +1,13 @@
+{
+ "note": "Myth-bust reel 1 (Dec 14, 2026). Study: Schoenfeld, Ogborn & Krieger 2017, J Sports Sci, dose-response of weekly sets per muscle: <5 sets +5.4%, 5-9 +6.6%, 10+ +9.8% muscle growth. Voice: ElevenLabs 'Montana - Deep Social Media & Ads' (Jyn1nkIE3PRt6dLoOGyf), eleven_v4, flow fVfpUIeDahRPkM2aCCbK take FBitMjaXpveAPt8mVrdC. Post as AI-generated (synthetic voice).",
+ "music": "/tmp/mk/audio/06-back-day-1hr.m4a",
+ "scenes": [
+  {"kind": "hook", "start": 0, "end": 3.3, "split": 1.7, "clip": "52080", "clip_t": 2, "lines": ["You don't need heavier weights.", "YOU NEED MORE SETS"]},
+  {"kind": "study", "start": 3.3, "end": 9.3, "cite": "Schoenfeld, Ogborn & Krieger · J Sports Sci 2017"},
+  {"kind": "bars", "start": 9.3, "end": 18.05, "beats": [9.36, 12.8, 15.28], "cite": "Schoenfeld, Ogborn & Krieger · J Sports Sci 2017"},
+  {"kind": "double", "start": 18.05, "end": 22.35},
+  {"kind": "question", "start": 22.35, "end": 27.65},
+  {"kind": "screen", "start": 27.65, "end": 30.05, "screen": "growth/01.png", "crop": [0, 1770, 1170, 2380], "caption": "Overload counts every set, muscle by muscle"},
+  {"kind": "cta", "start": 30.05, "end": 34.6}
+ ]
+}
