@@ -246,7 +246,7 @@ def fb_post(ch, p, tokens):
         start = requests.post(f"{FB}/{page}/video_reels", params={"upload_phase": "start", "access_token": token}, timeout=60).json()
         vid = start["video_id"]
         up = requests.post(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", timeout=300,
-                           headers={"Authorization": f"OAuth {token}", "file_url": CFG["pages_base"] + p["media"][0]}).json()
+                           headers={"Authorization": f"OAuth {token}", "file_url": p.get("media_url") or CFG["pages_base"] + p["media"][0]}).json()
         if not up.get("success"):
             raise RuntimeError(f"Facebook upload: {up}")
         fin = requests.post(f"{FB}/{page}/video_reels", timeout=60, params={
@@ -296,7 +296,7 @@ def ig_post(ch, p, tokens):
             raise RuntimeError(f"Instagram media: {r}")
         return r["id"]
     if p["kind"] == "video":
-        cid = create(media_type="REELS", video_url=CFG["pages_base"] + p["media"][0], caption=cap, share_to_feed="true")
+        cid = create(media_type="REELS", video_url=p.get("media_url") or CFG["pages_base"] + p["media"][0], caption=cap, share_to_feed="true")  # media_url: video hosted off-repo (e.g. a vidIQ compose)
         ig_wait(cid, token)
     elif len(p["media"]) == 1:
         cid = create(image_url=CFG["pages_base"] + p["media"][0], caption=cap)
