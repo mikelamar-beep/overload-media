@@ -44,5 +44,13 @@
  "hay-69-car-sabbath-dates": {
   "status": "skipped",
   "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-69-car-sabbath-dates@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-14T10:40:17-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
