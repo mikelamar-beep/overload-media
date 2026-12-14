@@ -68,3 +68,10 @@ Mike connected ElevenLabs and vidIQ on Dec 14 and approved switching voiced vide
 - Formats that broke out for Christian-dating creators (vidIQ outliers, Oct–Dec 2026), all voice-led: encouragement for singles who are waiting (116, 121), marriage-minded advice lists (117), comment-section matchmaking (118), hot takes (119), hyper-specific church humor (120). Aim for 17–22 s with the hook spoken in the first second.
 - `isAiGenerated`: unchanged (false for regular voiceover videos, per Mike's Dec 3 decision; true for AI images and mascot).
 - Batch 11 (116–121) is `"priority": true`; 3 of them replaced the Dec 15 regular TikTok slots (the bumped videos went back to the unposted pool).
+
+
+## Animated-style images (Dec 14, 2026)
+Why there were none until now: the nightly "Haystack AI images" workflow had an empty `HF_TOKEN` secret, so every request failed ("Illegal header value b'Bearer '") while the run still showed green. `generate.py` now fails the run when the token is missing or no image is made.
+- 15 animated stills (`a-*`) were made on Dec 14 with ElevenLabs (gpt-image-2.5-sunburst, 9:16, ~95 credits each) and checked by eye; one stud earring was painted out. They are ready for "image" scenes.
+- **Church look (Mike, Dec 14): churches must look Seventh-day Adventist, never Catholic.** Simple sanctuary: plain wooden pulpit, baptistry window with a river mural, one plain wooden cross, hymn number board, clear windows, a "SABBATH SCHOOL 9:30" sign is a good marker. No altar, candles, statues, crucifix, stained glass or altar cloth. Sabbath lunches: no candlesticks (reads as Jewish Shabbat). Never use the official SDA logo or other church trademarks (implies endorsement).
+- If the free Hugging Face supply stays down, more images can be made with the ElevenLabs connector the same way (set aspect_ratio 9:16 on the node: creative_update_node, then creative_run_flow_nodes with generations_count 1).

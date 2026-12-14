@@ -16,9 +16,11 @@ OUT = HERE / 'images'
 MAX = int(os.environ.get('MAX_IMAGES', '30'))
 PEOPLE = ("Candid vertical smartphone photo, photorealistic, natural skin texture, warm natural light. "
           "Modest high-neck crew-neck or collared tops, completely bare neck, bare earlobes, bare fingers and wrists, "
-          "no necklace, no chain, no pendant, no earrings, no rings, no bracelet, no watch, no makeup glam, no alcohol, no meat, no text. ")
+          "no necklace, no chain, no pendant, no earrings, no rings, no bracelet, no watch, no makeup glam, no alcohol, no meat, no text. "
+          + "Any church interior must look like a simple Seventh-day Adventist church, never Catholic or liturgical: plain wooden pulpit, baptistry window with a painted river mural, one plain wooden cross, hymn number board, clear windows; no altar, candles, statues, crucifix, stained glass, vestments or altar cloth. ")
 ANIMATED = ("3D animated feature film style, soft rounded stylized characters with big expressive eyes, "
-            "warm cinematic lighting, rich color, original characters, modest clothing, no jewelry, no text, no logos. ")
+            "warm cinematic lighting, rich color, original characters, modest clothing, no jewelry, no text, no logos. "
+            + "Any church interior must look like a simple Seventh-day Adventist church, never Catholic or liturgical: plain wooden pulpit, baptistry window with a painted river mural, one plain wooden cross, hymn number board, clear windows; no altar, candles, statues, crucifix, stained glass, vestments or altar cloth. ")
 NEG = "text, letters, watermark, logo, jewelry, earrings, necklace, alcohol, wine, beer, meat, kissing, blurry, deformed hands"
 
 def main():
@@ -26,6 +28,10 @@ def main():
     todo = [p for p in prompts if not (OUT / f"{p['id']}.jpg").exists()]
     print(f"{len(todo)} prompts without images; making up to {MAX}")
     tok = os.environ.get('HF_TOKEN')
+    if not tok:
+        # Dec 14, 2026: the HF_TOKEN repo secret was empty, so every request failed with
+        # "Illegal header value b'Bearer '" while the workflow still showed success. Fail loudly instead.
+        sys.exit("HF_TOKEN is empty: add a Hugging Face read token as the repo secret HF_TOKEN")
     clients, made = {}, 0
     for p in todo[:MAX]:
         try:
@@ -51,6 +57,8 @@ def main():
         print(f"made {p['id']}")
         time.sleep(2)
     print(f"done: {made} new images, {len(todo) - made} still waiting")
+    if todo and not made:
+        sys.exit("no images were made this run (see the errors above)")
 
 if __name__ == '__main__':
     sys.exit(main())
