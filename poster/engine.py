@@ -3,7 +3,7 @@
 
 Runs in GitHub Actions every 10 minutes (.github/workflows/poster.yml). The queue lives in
 poster/queue.json, written by Claude's daily content tasks (or `engine.py add`). Media are files in
-this repo; TikTok photos are pulled from GitHub Pages (a URL prefix verified in the TikTok app).
+this repo (or full https URLs, see media_url); TikTok photos are pulled from GitHub Pages (a URL prefix verified in the TikTok app).
 
   python3 poster/engine.py run            publish everything due (respects dry_run, caps, blackouts)
   python3 poster/engine.py metrics        pull views/likes/comments/shares for posted items
@@ -70,6 +70,12 @@ def save_state(q):
 def save_queue(q):  # only `add` changes the queue itself
     keep = [{k: v for k, v in p.items() if k not in STATE_KEYS} for p in q["posts"] if not p.get("mirror_of")]
     QUEUE.write_text(json.dumps({"posts": keep}, indent=1, ensure_ascii=False) + "\n")
+
+def media_url(m):
+    """A queue media entry is a repo path (served from GitHub Pages) or a full https URL (e.g. Reel Talk's
+    videos on reeltalk-delta.vercel.app). TikTok videos are downloaded and uploaded as a file; Instagram and
+    Facebook fetch the URL themselves, so any public https URL works there."""
+    return m if m.startswith("https://") else CFG["pages_base"] + m
 
 def log(event, **kw):
     kw.update(event=event, at=dt.datetime.now(TZ).isoformat(timespec="seconds"))
@@ -155,9 +161,9 @@ def tt_post(ch, p, tokens):
             "brand_organic_toggle": bool(p.get("brand_organic", False))}
     if p["kind"] == "video":
         f = ROOT / p["media"][0]
-        if not f.exists():  # the workflow checks out only poster/; fetch the file from Pages
-            f = Path("/tmp") / Path(p["media"][0]).name
-            with requests.get(CFG["pages_base"] + p["media"][0], stream=True, timeout=300) as r:
+        if p["media"][0].startswith("https://") or not f.exists():  # the workflow checks out only poster/; fetch it
+            f = Path("/tmp") / Path(p["media"][0].split("?")[0]).name
+            with requests.get(media_url(p["media"][0]), stream=True, timeout=300) as r:
                 r.raise_for_status(); f.write_bytes(r.content)
         size = f.stat().st_size
         chunk = size if size <= 64 * 2**20 else 10 * 2**20
@@ -176,7 +182,7 @@ def tt_post(ch, p, tokens):
                 if r.status_code not in (200, 201, 206):
                     raise RuntimeError(f"TikTok upload chunk {i}: {r.status_code} {r.text[:200]}")
     else:
-        urls = [CFG["pages_base"] + m for m in p["media"]]
+        urls = [media_url(m) for m in p["media"]]
         for u in urls:
             if requests.head(u, timeout=20).status_code != 200:
                 raise RuntimeError(f"photo not live on Pages yet: {u}")
@@ -207,7 +213,7 @@ def fb_post(ch, p, tokens):
         start = requests.post(f"{FB}/{page}/video_reels", params={"upload_phase": "start", "access_token": token}, timeout=60).json()
         vid = start["video_id"]
         up = requests.post(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", timeout=300,
-                           headers={"Authorization": f"OAuth {token}", "file_url": CFG["pages_base"] + p["media"][0]}).json()
+                           headers={"Authorization": f"OAuth {token}", "file_url": media_url(p["media"][0])}).json()
         if not up.get("success"):
             raise RuntimeError(f"Facebook upload: {up}")
         fin = requests.post(f"{FB}/{page}/video_reels", timeout=60, params={
@@ -220,7 +226,7 @@ def fb_post(ch, p, tokens):
         ids = []
         for m in p["media"]:
             r = requests.post(f"{FB}/{page}/photos", timeout=60, params={
-                "access_token": token, "url": CFG["pages_base"] + m, "published": "false"}).json()
+                "access_token": token, "url": media_url(m), "published": "false"}).json()
             ids.append(r["id"])
         r = requests.post(f"{FB}/{page}/feed", timeout=60, data={
             "access_token": token, "message": p["caption"],
@@ -257,12 +263,12 @@ def ig_post(ch, p, tokens):
             raise RuntimeError(f"Instagram media: {r}")
         return r["id"]
     if p["kind"] == "video":
-        cid = create(media_type="REELS", video_url=CFG["pages_base"] + p["media"][0], caption=cap, share_to_feed="true")
+        cid = create(media_type="REELS", video_url=media_url(p["media"][0]), caption=cap, share_to_feed="true")
         ig_wait(cid, token)
     elif len(p["media"]) == 1:
-        cid = create(image_url=CFG["pages_base"] + p["media"][0], caption=cap)
+        cid = create(image_url=media_url(p["media"][0]), caption=cap)
     else:
-        kids = [create(image_url=CFG["pages_base"] + m, is_carousel_item="true") for m in p["media"][:10]]
+        kids = [create(image_url=media_url(m), is_carousel_item="true") for m in p["media"][:10]]
         for k in kids:
             ig_wait(k, token, 3)
         cid = create(media_type="CAROUSEL", children=",".join(kids), caption=cap)
