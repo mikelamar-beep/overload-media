@@ -1,210 +1,520 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Post HQ</title>
-<meta name="claude:search" content="A social media scheduling dashboard for three apps' TikTok and Facebook accounts. Shows a week calendar of queued posts, the upcoming queue with slide previews, each channel's mode and posting slots, and results: views by format, top hooks and best posting times. Similar to Buffer, Later or Metricool.">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="claude:search" content="A social media scheduling dashboard for three apps' TikTok, Instagram and Facebook accounts. Tabs for a week calendar, a day-by-day queue with search and filters, a feed grid preview, channel settings with posting-slot timelines, and results with best times, top hooks and engagement. Clicking a post opens a phone-style preview with its caption. Similar to Buffer, Later, Planable or Metricool.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#fff,#1d1f22);--ink:light-dark(#111,#ededed);--mut:light-dark(#5d6168,#9aa0a8);--line:light-dark(#d4d6da,#2c2f33);--acc:#ff4f00;--ov:#ff4f00;--hs:#c99a2e;--rt:#1aa39a}
+:root{color-scheme:light dark;--f:Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --bg:light-dark(#ffffff,#0e0e10);--sf:light-dark(#f4f4f5,#17171a);--sf2:light-dark(#ebebee,#202024);--card:light-dark(#ffffff,#141417);
+ --ink:light-dark(#111114,#f1f1f3);--mut:light-dark(#62626b,#9d9da6);--line:light-dark(#e4e4e8,#2a2a30);
+ --red:#e4002b;--ok:light-dark(#0f8a4a,#3ccf7e);--warn:light-dark(#b25e00,#f0a44a);
+ --ov:#ff4f00;--hs:#c99a2e;--rt:#1aa39a;--sh:0 1px 2px #0000000d,0 4px 16px #00000010}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
-h1{font:700 clamp(30px,5vw,48px)/1.05 Geist,sans-serif;margin:0}h2{font:700 24px/1.15 Geist,sans-serif;margin:0 0 14px}
-.mut{color:var(--mut)}.scroll{overflow-x:auto}
-section{padding:26px 0;border-top:1px solid var(--line)}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.mut{color:var(--mut)}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:max(16px,3vw)}
+.scroll{overflow-x:auto}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;font:800 20px/1 var(--f);font-stretch:112%;letter-spacing:-.01em;margin-right:auto}
+.logo{width:28px;height:28px;border-radius:8px;background:var(--ink);display:grid;place-items:center}
+.logo i{width:12px;height:12px;border-radius:3px;background:var(--red)}
+.upd{font:500 13px var(--f);color:var(--mut)}
+.search{position:relative;flex:0 1 300px}
+.search input{width:100%;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--sf);padding:0 40px 0 36px;font-size:16px}
+.search svg{position:absolute;left:11px;top:12px;color:var(--mut)}
+.search kbd{position:absolute;right:9px;top:9px;font:600 12px var(--f);color:var(--mut);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+
+/* hero */
+.hero{padding-block:28px 18px}
+.hero h1{font:800 clamp(30px,4.6vw,48px)/1.04 var(--f);font-stretch:108%;letter-spacing:-.02em;margin:0;max-width:24ch;text-wrap:balance}
+.hero p{margin:10px 0 0;font-size:17px;color:var(--mut);max-width:70ch}
+.alert{display:flex;gap:12px;align-items:center;margin-top:18px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--red) 9%,var(--bg));border:1px solid color-mix(in srgb,var(--red) 30%,transparent);font-weight:500}
+.alert b{color:var(--red)}
+.alert button{margin-left:auto;border:0;background:var(--red);color:#fff;border-radius:8px;min-height:36px;padding:0 14px;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:20px}
+.stat{background:var(--bg);padding:14px 16px}
+.stat b{display:block;font:800 30px/1.1 var(--f);font-stretch:112%;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--mut)}
+.stat .mini{display:flex;gap:3px;margin-top:8px;height:6px}
+.stat .mini i{flex:1;border-radius:3px;background:var(--sf2)}
+
+/* controls row */
+.ctl{position:sticky;top:60px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
+.ctl .wrap{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;padding-block:10px}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;border:0;background:none;min-height:44px;padding:0 12px;font-weight:600;color:var(--mut);border-radius:9px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+.tabs button[aria-selected=true]{color:var(--ink);background:var(--sf)}
+.tabs .ct{font:600 12px var(--f);background:var(--sf2);border-radius:20px;padding:1px 7px;color:var(--mut)}
+.tabs .ct.hot{background:var(--red);color:#fff}
+.seg{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.seg button{flex:none;display:flex;align-items:center;gap:7px;min-height:36px;padding:0 12px;border-radius:20px;border:1px solid var(--line);background:var(--bg);font-weight:500;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--mut)}
+.Overload{--a:var(--ov)}.Haystack{--a:var(--hs)}.Reel{--a:var(--rt)}
+.dot.Overload,.dot.Haystack,.dot.Reel{background:var(--a)}
+
+main{padding-block:22px 40px}
+.view[hidden]{display:none}
+.vh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.vh h2{font:800 24px/1.15 var(--f);font-stretch:108%;margin:0;margin-right:auto}
+.btn{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{background:var(--sf)}
+.btn.icon{width:40px;padding:0;justify-content:center}
+.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pills button{min-height:34px;padding:0 12px;border-radius:20px;border:1px solid var(--line);background:none;font-size:14px;font-weight:500;color:var(--mut);display:inline-flex;align-items:center;gap:6px}
+.pills button[aria-pressed=true]{color:var(--ink);border-color:var(--ink);background:var(--sf)}
+
+/* platform badges */
+.pfs{display:inline-flex;gap:3px;flex-wrap:wrap;vertical-align:middle}
+.pf{display:inline-flex;align-items:center;gap:2px;height:20px;padding:0 6px;border-radius:6px;font:700 11px/1 var(--f);color:#fff;white-space:nowrap}
+.pf.tiktok{background:#111;box-shadow:inset 0 0 0 1px #ffffff33}.pf.instagram{background:linear-gradient(45deg,#f58529,#dd2a7b 55%,#8134af)}.pf.facebook{background:#1877f2}
+.pf.dry{opacity:.7;outline:1.5px dashed currentColor;outline-offset:-2px}.pf em{font-style:normal;font-weight:500;opacity:.8}
+.legend{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13px;color:var(--mut);align-items:center}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+
+/* calendar */
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--line);gap:1px}
+.day{background:var(--bg);min-height:220px;padding:10px 8px;display:flex;flex-direction:column;gap:6px}
+.day.sab{background:repeating-linear-gradient(135deg,var(--bg) 0 10px,color-mix(in srgb,var(--hs) 6%,var(--bg)) 10px 20px)}
+.dh{display:flex;align-items:baseline;gap:6px;padding:0 4px 6px}
+.dh b{font:800 22px/1 var(--f);font-stretch:112%}
+.dh span{font-size:13px;color:var(--mut);font-weight:500}
+.dh em{margin-left:auto;font-style:normal;font:600 12px var(--f);color:var(--mut)}
+.day.today .dh b{background:var(--red);color:#fff;border-radius:8px;padding:3px 6px}
+.note{font-size:12px;color:var(--hs);font-weight:600;padding:0 4px}
+.pc{all:unset;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;padding:8px;border-radius:10px;background:var(--sf);border-left:3px solid var(--a,var(--mut));transition:transform .12s,background .12s}
+.pc:hover{background:var(--sf2);transform:translateY(-1px)}
+.pc:focus-visible{outline:2px solid var(--red)}
+.pc img,.pc .ph{width:34px;height:60px;border-radius:6px;object-fit:cover;background:var(--sf2)}
+.pc .t{font:700 13px/1.2 var(--f);display:flex;gap:6px;align-items:baseline;white-space:nowrap}.pc .t span{font-size:12px}.pc .ph{font-size:0}
+.pc .h{font-size:13px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:3px 0 5px}
+.pc.failed,.pc.missed{background:color-mix(in srgb,var(--red) 10%,var(--bg));border-left-color:var(--red)}
+.empty{font-size:13px;color:var(--mut);padding:8px 4px}
+@media(max-width:900px){.week{grid-template-columns:minmax(0,1fr)}.day{min-height:0}.day.none{display:none}}
+
+/* queue */
+.qday{margin-bottom:22px}
+.qday h3{font:700 14px var(--f);margin:0 0 8px;color:var(--mut);display:flex;gap:8px;align-items:center}
+.qday h3 b{color:var(--ink);font-size:16px}
+.qlist{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.row{display:grid;grid-template-columns:72px 56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 14px;border-top:1px solid var(--line);background:var(--bg);cursor:pointer}
+.row:first-child{border-top:0}
+.row:hover{background:var(--sf)}
+.row .tm{font:800 16px/1.1 var(--f);font-stretch:108%;font-variant-numeric:tabular-nums}
+.row .tm small{display:block;font:500 12px var(--f);color:var(--mut);margin-top:3px}
+.row img,.row .ph{width:56px;height:100px;border-radius:8px;object-fit:cover;background:var(--sf2);display:grid;place-items:center;font-size:11px;color:var(--mut);text-align:center}
+.row .hk{font-weight:700;font-size:16px;line-height:1.3}
+.row .cap{font-size:14px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin:2px 0 6px}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mut)}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:20px;background:var(--sf2);color:var(--mut)}
+.st{font:600 12px var(--f);padding:4px 10px;border-radius:20px;background:var(--sf2);color:var(--mut);white-space:nowrap}
+.st.posted{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.st.failed,.st.missed{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.st.retry{background:color-mix(in srgb,var(--warn) 15%,transparent);color:var(--warn)}
+.err{font-size:13px;color:var(--red);margin-top:4px}
+.ra{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+@media(max-width:640px){.row{grid-template-columns:56px minmax(0,1fr);gap:10px 12px}.row .tm{grid-column:1/-1;display:flex;gap:8px;align-items:baseline}.row .tm small{margin:0}.ra{grid-column:2;flex-direction:row;align-items:center;justify-content:flex-start}}
+
+/* grid preview */
+.gp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.feed{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--bg)}
+.feed header{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.av{width:40px;height:40px;border-radius:50%;background:var(--a);display:grid;place-items:center;color:#fff;font:800 16px var(--f)}
+.feed header b{display:block}.feed header span{font-size:13px;color:var(--mut)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;border-radius:8px;overflow:hidden}
+.tile{all:unset;cursor:pointer;aspect-ratio:9/16;background:var(--sf2);position:relative;display:grid;place-items:center;font-size:11px;color:var(--mut);text-align:center;padding:4px}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile i{position:absolute;left:5px;bottom:5px;font:700 11px var(--f);font-style:normal;color:#fff;text-shadow:0 1px 3px #000a;z-index:1}
+.tile:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
+
+/* channels */
+.chg{margin-bottom:26px}
+.chg h3{display:flex;gap:8px;align-items:center;font:800 18px var(--f);margin:0 0 10px}
+.chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.ch{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg)}
+.ch .top{display:flex;align-items:center;gap:8px}
+.ch .top b{font-size:16px}
+.mode{margin-left:auto;font:600 12px var(--f);padding:4px 10px;border-radius:20px;background:var(--sf2);color:var(--mut);display:inline-flex;align-items:center;gap:6px}
+.mode i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.mode.live{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.mode.dry{background:color-mix(in srgb,var(--warn) 15%,transparent);color:var(--warn)}
+.ch p{margin:8px 0 0;font-size:14px}
+.ruler{position:relative;height:30px;margin-top:14px;border-radius:8px;background:var(--sf)}
+.ruler .now{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--red);border-radius:2px}
+.ruler .sl{position:absolute;top:7px;width:16px;height:16px;margin-left:-8px;border-radius:5px;background:var(--a,var(--ink));border:2px solid var(--bg)}
+.ruler .sl.alt{border-radius:50%}
+.ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:4px}
+.cm{height:6px;border-radius:3px;background:var(--sf2);margin-top:10px;overflow:hidden}.cm i{display:block;height:100%;background:var(--a,var(--ink))}
+
+/* results */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:24px}
+.kpi{border-radius:14px;padding:16px;background:var(--sf)}
+.kpi b{display:block;font:800 34px/1.05 var(--f);font-stretch:112%;font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:var(--mut)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px}
+.panel h3{font:700 16px var(--f);margin:0 0 4px}.panel>p{margin:0 0 14px;font-size:13px;color:var(--mut)}
+.bars .b{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 56px;gap:10px;align-items:center;margin:9px 0;font-size:14px}
+.bars .tr{height:24px;border-radius:6px;background:var(--sf)}.bars .tr i{display:block;height:100%;border-radius:6px;background:var(--a,var(--ink))}
+.bars .b b{text-align:right;font-variant-numeric:tabular-nums}
+.heat{display:grid;grid-template-columns:36px repeat(6,minmax(0,1fr));gap:4px;font-size:12px}
+.heat div{height:36px;border-radius:6px;display:grid;place-items:center;font-weight:600;font-variant-numeric:tabular-nums}
+.heat .hd{text-align:center;color:var(--mut)}.heat .dn{color:var(--mut);align-self:center}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:13px}td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.n{text-align:right}
+td .rk{font:800 13px var(--f);color:var(--mut);margin-right:6px}
+
+/* drawer */
+.scrim{position:fixed;inset:0;background:#0007;z-index:40;opacity:0;pointer-events:none;transition:opacity .18s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--bg);z-index:41;transform:translateX(100%);transition:transform .22s ease;overflow-y:auto;box-shadow:-10px 0 40px #0003;padding:18px max(18px,env(safe-area-inset-right,0px)) 32px 22px}
+.drawer.on{transform:none}
+.dtop{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.dtop h2{font:800 20px/1.2 var(--f);margin:0 auto 0 0}
+.dbody{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px}
+@media(max-width:520px){.dbody{grid-template-columns:minmax(0,1fr)}.phone{margin:0 auto}}
+.phone{width:200px;aspect-ratio:9/19;border-radius:28px;background:#0b0b0c;padding:8px;box-shadow:0 0 0 2px #2b2b30,var(--sh);position:relative}
+.screen{position:relative;width:100%;height:100%;border-radius:21px;overflow:hidden;background:linear-gradient(160deg,var(--a,#333),#111)}
+.screen img{width:100%;height:100%;object-fit:cover;display:block}
+.screen .ov{position:absolute;inset:auto 0 0 0;padding:40px 10px 12px;background:linear-gradient(transparent,#000c);color:#fff;font-size:11px;line-height:1.35}
+.screen .ov b{display:block;font-size:12px;margin-bottom:3px}
+.screen .hookbig{position:absolute;inset:0;display:grid;place-items:center;padding:16px;color:#fff;font:800 17px/1.2 var(--f);text-align:center}
+.screen .dots{position:absolute;top:10px;left:0;right:0;display:flex;gap:3px;justify-content:center}
+.screen .dots i{width:14px;height:3px;border-radius:2px;background:#fff6}.screen .dots i:first-child{background:#fff}
+.notch{position:absolute;top:12px;left:50%;width:60px;height:16px;margin-left:-30px;background:#0b0b0c;border-radius:10px;z-index:2}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0;font-size:14px}
+dt{color:var(--mut)}dd{margin:0}
+.captxt{white-space:pre-wrap;font-size:14px;background:var(--sf);border-radius:12px;padding:12px 14px;margin:16px 0 10px;line-height:1.5}
+.captxt .ht{color:var(--mut)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;opacity:0;transition:.2s;z-index:60;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+footer{border-top:1px solid var(--line);padding-block:20px 36px;font-size:13px;color:var(--mut)}
+@media(max-width:600px){.seg{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}.ctl .wrap{gap:6px}.search kbd{display:none}.search{flex:1 1 100%}.tabs{width:100%}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut)}.stack td:empty{display:none}.seg{margin-left:0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
 
-<style>
-header{padding:28px 0 22px}.top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px;font-weight:500}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
-.fig{background:var(--card);border-radius:14px;padding:14px 16px}.fig b{display:block;font-size:34px;line-height:1.1}
-.scale{height:8px;background:var(--line);border-radius:4px;margin-top:22px;position:relative;overflow:hidden}
-.scale i{position:absolute;top:0;bottom:0;background:var(--acc)}
-</style>
-<header class="wrap">
- <div class="top"><span>Post HQ</span><span class="mut" id="built"></span></div>
+<div class="bar"><div class="wrap">
+ <div class="brand"><span class="logo"><i></i></span>Post HQ <span class="upd" id="built"></span></div>
+ <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+  <input id="q" type="search" placeholder="Search hooks, captions, hashtags" aria-label="Search posts" autocomplete="off"><kbd>/</kbd></label>
+</div></div>
+
+<section class="wrap hero">
  <h1 id="headline">Loading the queue</h1>
- <p class="mut" id="sub" style="margin:10px 0 0"></p>
- <div class="figs" id="figs"></div>
-</header>
-
-<style>
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.chips button{font:500 15px Geist,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.week{display:grid;grid-template-columns:repeat(7,minmax(112px,1fr));gap:8px}
-.day{background:var(--card);border-radius:12px;padding:10px;min-height:150px}.day h3{font:600 14px Geist;margin:0 0 8px}
-.day.today{outline:2px solid var(--acc)}
-.chip{display:block;font-size:13px;line-height:1.3;padding:6px 8px;border-radius:8px;margin-bottom:6px;color:#fff}
-.chip small{display:block;opacity:.85}
-.Overload{background:var(--ov)}.Haystack{background:var(--hs)}.Reel{background:var(--rt)}
-.sab{font-size:12px;color:var(--mut);margin:4px 0 6px}
-.pfs{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
-.pf{display:inline-flex;align-items:center;gap:3px;font:700 11px/1 Geist,sans-serif;padding:3px 6px;border-radius:6px;color:#fff;letter-spacing:.02em;white-space:nowrap}
-.pf.tiktok{background:#111;box-shadow:inset 0 0 0 1px #ffffff40}.pf.instagram{background:linear-gradient(45deg,#f58529,#dd2a7b 55%,#8134af)}.pf.facebook{background:#1877f2}
-.pf.dry{opacity:.75;outline:1.5px dashed #ffffffb0;outline-offset:-1.5px}.pf em{font-style:normal;font-weight:500;opacity:.85}
-.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mut);margin:-4px 0 14px}
-</style>
-<section class="wrap" id="cal">
- <h2>This week</h2>
- <div class="chips" id="filters"></div>
- <div class="legend" id="legend"></div>
- <div class="scroll"><div class="week" id="week"></div></div>
+ <p id="sub"></p>
+ <div id="alert"></div>
+ <div class="stats" id="stats"></div>
 </section>
 
-<style>
-.list{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border-radius:12px;padding:10px}
-.row img,.row .ph{width:64px;height:114px;border-radius:8px;object-fit:cover;background:var(--line)}
-.row .ph{display:grid;place-items:center;font-size:12px;color:var(--mut)}
-.row b{display:block}.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:10px;background:var(--line);margin:4px 6px 0 0}
-.st{font-size:13px;font-weight:600;text-align:right}.st.failed,.st.missed{color:#e8251a}.st.posted{color:#1a9e55}
-</style>
-<section class="wrap">
- <h2>Up next</h2>
- <div class="list" id="next"></div>
-</section>
+<div class="ctl"><div class="wrap">
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div class="seg" id="apps" aria-label="Filter by app"></div>
+</div></div>
 
-<style>
-.chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.ch{background:var(--card);border-radius:14px;padding:16px}.ch b{font-size:18px}
-.mode{float:right;font-size:13px;font-weight:600;padding:3px 10px;border-radius:10px;background:var(--line)}
-.mode.live{background:#1a9e55;color:#fff}.mode.off{opacity:.6}
-.ch p{margin:6px 0 0;font-size:14px}
-</style>
-<section class="wrap">
- <h2>Channels</h2>
- <div class="chs" id="chs"></div>
-</section>
+<main class="wrap">
+ <section class="view" id="v-cal">
+  <div class="vh"><h2 id="wkLabel">This week</h2>
+   <button class="btn icon" id="wkPrev" aria-label="Previous week">‹</button><button class="btn" id="wkToday">Today</button><button class="btn icon" id="wkNext" aria-label="Next week">›</button></div>
+  <div class="legend" id="legend" style="margin-bottom:14px"></div>
+  <div class="week" id="week"></div>
+ </section>
 
-<style>
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:22px}
-.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 60px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
-.bar div{height:22px;border-radius:5px;background:var(--line)}.bar div i{display:block;height:100%;border-radius:5px;background:var(--acc)}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:600;color:var(--mut)}td.n{text-align:right;white-space:nowrap}
-.heat{display:grid;grid-template-columns:44px repeat(6,minmax(0,1fr));gap:4px;font-size:12px}
-.heat div{height:34px;border-radius:5px;display:grid;place-items:center}
-</style>
-<section class="wrap">
- <h2 id="resh">Results</h2>
- <p class="mut" id="resnote" style="margin-top:-6px"></p>
- <div class="two">
-  <div><h3>Average views by app and format</h3><div id="fmt"></div>
-   <h3 style="margin-top:22px">Best times (average views)</h3><div class="heat" id="heat"></div></div>
-  <div><h3>Top hooks</h3><div class="scroll"><table class="stack" id="top"><thead><tr><th>Hook</th><th>App</th><th>Format</th><th>Views</th></tr></thead><tbody></tbody></table></div></div>
- </div>
-</section>
+ <section class="view" id="v-queue" hidden>
+  <div class="vh"><h2>Queue</h2><div class="pills" id="stf"></div></div>
+  <div class="pills" id="pff" style="margin:-4px 0 18px"></div>
+  <div id="queue"></div>
+ </section>
 
-<style>footer{padding:24px 0 40px;font-size:14px}</style>
-<footer class="wrap mut" id="foot"></footer>
+ <section class="view" id="v-grid" hidden>
+  <div class="vh"><h2>Feed preview</h2><span class="mut" style="font-size:14px">Next 9 posts per account, newest first, as they'll land on the profile.</span></div>
+  <div class="gp" id="grid"></div>
+ </section>
+
+ <section class="view" id="v-ch" hidden>
+  <div class="vh"><h2>Channels</h2><div class="legend"><span><i class="dot" style="background:var(--ink);border-radius:3px"></i>video slot</span><span><i class="dot" style="background:var(--ink)"></i>carousel or slideshow</span><span><i class="dot" style="background:var(--red);width:3px;border-radius:2px"></i>now</span></div></div>
+  <div id="chs"></div>
+ </section>
+
+ <section class="view" id="v-res" hidden>
+  <div class="vh"><h2 id="resh">Results</h2><span class="mut" id="resnote" style="font-size:14px"></span></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="two">
+   <div class="panel"><h3>Average views by app and format</h3><p>Posts with settled numbers (2+ days old).</p><div class="bars" id="fmt"></div>
+    <h3 style="margin-top:28px">Best times to post</h3><p>Average views by weekday and time slot, Eastern.</p><div class="heat" id="heat"></div></div>
+   <div class="panel"><h3>Top hooks</h3><p>Ranked by views. Engagement is likes, comments and shares per view.</p>
+    <div class="scroll"><table class="stack" id="top"><thead><tr><th>Hook</th><th>App</th><th class="n">Views</th><th class="n">Eng.</th></tr></thead><tbody></tbody></table></div>
+    <h3 style="margin-top:28px">Angles that work</h3><p>Average views by hook angle.</p><div class="bars" id="ang"></div></div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap" id="foot"></div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Post details" aria-hidden="true"></aside>
+<div class="toast" id="toast" role="status"></div>
 
 <script id="data" type="application/json">__DATA__</script>
 <script>
 {
 const D = JSON.parse(document.getElementById('data').textContent);
+const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TZ = 'America/New_York';
 const app = ch => (D.channels[ch] || {}).app || ch;
-const cls = a => a.split(' ')[0];
-const fmtT = iso => new Date(iso).toLocaleString('en-US', {timeZone:'America/New_York', weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
-const hm = iso => new Date(iso).toLocaleTimeString('en-US', {timeZone:'America/New_York', hour:'numeric', minute:'2-digit'});
-const dayKey = iso => new Date(iso).toLocaleDateString('en-CA', {timeZone:'America/New_York'});
+const cls = a => String(a).split(' ')[0];
+const hm = iso => new Date(iso).toLocaleTimeString('en-US', {timeZone:TZ, hour:'numeric', minute:'2-digit'});
+const fmtT = iso => new Date(iso).toLocaleString('en-US', {timeZone:TZ, weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+const dayKey = iso => new Date(iso).toLocaleDateString('en-CA', {timeZone:TZ});
+const addDays = (k, n) => { const d = new Date(k + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const dow = k => new Date(k + 'T12:00:00Z').getUTCDay();
+const fmtD = (k, o) => new Date(k + 'T12:00:00Z').toLocaleDateString('en-US', {timeZone:'UTC', ...o});
+const kfmt = n => n >= 1e4 ? (n/1e3).toFixed(0) + 'k' : n >= 1e3 ? (n/1e3).toFixed(1) + 'k' : String(Math.round(n));
+const kindName = p => p.kind === 'photos' ? 'Carousel' : 'Video';
 const now = D.nowISO;
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('posthq.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('posthq.' + k, JSON.stringify(v)); } catch {} } };
+
 const upcoming = D.posts.filter(p => ['scheduled','retry'].includes(p.status) && p.due >= now);
 const bad = D.posts.filter(p => ['failed','missed'].includes(p.status));
-const live = Object.values(D.channels).filter(c => c.enabled && !c.dry_run).length;
-const enabled = Object.values(D.channels).filter(c => c.enabled).length;
-let filter = 'All';
-const PF = {tiktok: ['TT', 'TikTok'], instagram: ['IG', 'Instagram'], facebook: ['FB', 'Facebook']};
-const kindOk = (c, k) => (c.kinds || ['video', 'photos']).includes(k);
+const chs = Object.values(D.channels);
+const live = chs.filter(c => c.enabled && !c.dry_run && !c.handled_by).length;
+const enabled = chs.filter(c => c.enabled && !c.handled_by).length;
+const apps = [...new Set(chs.map(c => c.app))];
+
+let S = {tab: store.get('tab', 'cal'), app: store.get('app', 'All'), q: '', wk: 0, st: 'up', pf: 'all'};
+if (!['All', ...apps].includes(S.app)) S.app = 'All';
+
+/* destinations + badges */
+const PF = {tiktok:['TT','TikTok'], instagram:['IG','Instagram'], facebook:['FB','Facebook']};
+const kindOk = (c, k) => (c.kinds || ['video','photos']).includes(k);
 function dests(p) {
-  const c = D.channels[p.channel] || {};
-  const out = [{ch: p.channel, c}];
-  (c.mirror_to || []).forEach(m => { const mc = D.channels[m]; if (mc && mc.enabled && kindOk(mc, p.kind)) out.push({ch: m, c: mc}); });
-  return out.map(({ch, c}) => ({pf: c.platform, by: c.handled_by ? 'Buffer' : '', dry: !c.handled_by && c.dry_run, name: c.handle ? '@' + c.handle : (c.page_name || '')}));
+  const c = D.channels[p.channel] || {}; const out = [{c}];
+  (c.mirror_to || []).forEach(m => { const mc = D.channels[m]; if (mc && mc.enabled && kindOk(mc, p.kind)) out.push({c: mc}); });
+  return out.map(({c}) => ({pf: c.platform, by: c.handled_by ? 'Buffer' : '', dry: !c.handled_by && c.dry_run, name: c.handle ? '@' + c.handle : (c.page_name || '')}));
 }
-const badges = p => '<span class="pfs">' + dests(p).map(d => { const [ab, nm] = PF[d.pf] || [d.pf, d.pf];
-  const how = d.by ? `posted by ${d.by}` : d.dry ? 'Post HQ, dry run (not published)' : 'Post HQ, live';
-  return `<span class="pf ${esc(d.pf)}${d.dry ? ' dry' : ''}" title="${esc(nm)} ${esc(d.name)} · ${how}">${ab}${d.by ? '<em>·B</em>' : ''}</span>`; }).join('') + '</span>';
-document.getElementById('legend').innerHTML = `<span class="pf tiktok">TT</span>TikTok <span class="pf instagram">IG</span>Instagram <span class="pf facebook">FB</span>Facebook
-  <span><span class="pf tiktok">TT<em>·B</em></span> posted by Buffer</span><span><span class="pf instagram dry">IG</span> dry run, not published yet</span>`;
+const badge = d => { const [ab, nm] = PF[d.pf] || [d.pf, d.pf]; const how = d.by ? 'posted by ' + d.by : d.dry ? 'Post HQ, dry run (not published)' : 'Post HQ, live';
+  return `<span class="pf ${esc(d.pf)}${d.dry ? ' dry' : ''}" title="${esc(nm + ' ' + d.name + ' · ' + how)}">${ab}${d.by ? '<em>·B</em>' : ''}</span>`; };
+const badges = p => '<span class="pfs">' + dests(p).map(badge).join('') + '</span>';
 
-document.getElementById('built').textContent = 'Updated ' + D.built;
-const last = upcoming.length ? new Date(upcoming[upcoming.length-1].due).toLocaleDateString('en-US', {month:'short', day:'numeric', timeZone:'America/New_York'}) : '';
-document.getElementById('headline').textContent = upcoming.length ? `${upcoming.length} posts queued through ${last}` : 'The queue is empty';
-document.getElementById('sub').textContent = upcoming.length
-  ? `Next: ${app(upcoming[0].channel)} ${upcoming[0].kind === 'photos' ? 'carousel' : 'video'}, ${fmtT(upcoming[0].due)}. ` + (live ? `${live} of ${enabled} channels publishing live.` : 'All channels in dry run: posts are rehearsed, not published, until accounts are connected.')
-  : '';
-const wk = upcoming.filter(p => p.due < new Date(Date.now() + 7*864e5).toISOString()).length;
+/* filtering */
+const hay = p => (p.hook + ' ' + p.caption + ' ' + p.angle + ' ' + app(p.channel)).toLowerCase();
+const match = p => (S.app === 'All' || app(p.channel) === S.app) && (!S.q || hay(p).includes(S.q)) && (S.pf === 'all' || dests(p).some(d => d.pf === S.pf));
+const thumb = (p, c) => D.thumbs[p.id] ? `<img alt="" loading="lazy" src="${D.thumbs[p.id]}">` : `<span class="ph">${p.kind === 'photos' ? p.n + ' slides' : 'Video'}</span>`;
+
+/* header */
+$('built').textContent = '· updated ' + D.built;
+const last = upcoming.length ? fmtD(dayKey(upcoming[upcoming.length-1].due), {month:'short', day:'numeric'}) : '';
+$('headline').textContent = upcoming.length ? `${upcoming.length} posts queued through ${last}` : 'The queue is empty';
+$('sub').textContent = upcoming.length
+  ? `Next up: ${app(upcoming[0].channel)} ${kindName(upcoming[0]).toLowerCase()}, ${fmtT(upcoming[0].due)}. ` + (live ? `${live} of ${enabled} Post HQ channels publish live; the rest rehearse in dry run.` : 'Every Post HQ channel is in dry run: posts are rehearsed, not published.')
+  : 'Add posts to poster/queue.json, or ask Claude to queue the next batch.';
+if (D.paused) $('alert').innerHTML = `<div class="alert"><b>Paused.</b> Post HQ is not publishing anything until it's resumed.</div>`;
+else if (bad.length) $('alert').innerHTML = `<div class="alert"><span><b>${bad.length} post${bad.length > 1 ? 's' : ''} need attention.</b> ${esc(bad[0].error || 'Failed or missed its slot.')}</span><button type="button" id="fixBtn">Review</button></div>`;
+const in7 = upcoming.filter(p => p.due < new Date(Date.now() + 7*864e5).toISOString());
 const posted = D.posts.filter(p => p.status === 'posted' && !p.dry_run).length;
-document.getElementById('figs').innerHTML = [
-  ['Next 7 days', wk], ['Queued', upcoming.length], ['Published by Post HQ', posted], ['Need attention', bad.length], ['Channels live', `${live}/${enabled}`]
-].map(([l, v]) => `<div class="fig"><b>${esc(v)}</b><span class="mut">${l}</span></div>`).join('');
+const per = apps.map(a => [a, in7.filter(p => app(p.channel) === a).length]);
+$('stats').innerHTML = [
+  ['Next 7 days', in7.length, `<div class="mini">${per.map(([a, n]) => `<i class="${cls(a)}" style="flex:${Math.max(n, .3)};background:var(--a)" title="${esc(a)}: ${n}"></i>`).join('')}</div>`],
+  ['In the queue', upcoming.length, ''],
+  ['Published by Post HQ', posted, ''],
+  ['Need attention', bad.length, ''],
+  ['Channels live', `${live}/${enabled}`, '']
+].map(([l, v, x]) => `<div class="stat"><b${l === 'Need attention' && v ? ' style="color:var(--red)"' : ''}>${esc(v)}</b><span>${l}</span>${x}</div>`).join('');
 
-const apps = ['All', ...new Set(Object.values(D.channels).map(c => c.app))];
-const filt = document.getElementById('filters');
-function drawFilters() {
-  filt.innerHTML = apps.map(a => `<button type="button" data-a="${esc(a)}" aria-pressed="${a === filter}">${esc(a)}</button>`).join('');
+/* tabs + app filter */
+const TABS = [['cal','Calendar'],['queue','Queue'],['grid','Feed preview'],['ch','Channels'],['res','Results']];
+function drawTabs() {
+  $('tabs').innerHTML = TABS.map(([k, n], i) => `<button type="button" role="tab" data-t="${k}" aria-selected="${S.tab === k}" title="Shortcut: ${i+1}">${n}${k === 'queue' ? ` <span class="ct${bad.length ? ' hot' : ''}">${bad.length || upcoming.filter(match).length}</span>` : ''}</button>`).join('');
+  TABS.forEach(([k]) => { $('v-' + k).hidden = S.tab !== k; });
 }
-filt.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; filter = b.dataset.a; drawFilters(); drawWeek(); drawNext(); });
+function drawApps() {
+  $('apps').innerHTML = ['All', ...apps].map(a => `<button type="button" data-a="${esc(a)}" aria-pressed="${S.app === a}">${a === 'All' ? '' : `<i class="dot ${cls(a)}"></i>`}${esc(a)}</button>`).join('');
+}
+$('tabs').onclick = e => { const b = e.target.closest('button'); if (b) go(b.dataset.t); };
+$('apps').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.app = b.dataset.a; store.set('app', S.app); all(); };
+function go(t) { S.tab = t; store.set('tab', t); drawTabs(); window.scrollTo({top: Math.min(scrollY, $('v-' + t).getBoundingClientRect().top + scrollY - 130)}); }
+$('alert').onclick = e => { if (e.target.id === 'fixBtn') { S.st = 'bad'; go('queue'); drawQueue(); } };
 
+/* calendar */
+$('legend').innerHTML = `<span><span class="pf tiktok">TT</span>TikTok</span><span><span class="pf instagram">IG</span>Instagram</span><span><span class="pf facebook">FB</span>Facebook</span><span><span class="pf tiktok">TT<em>·B</em></span>sent by Buffer</span><span><span class="pf instagram dry">IG</span>dry run</span>`;
+function card(p) {
+  return `<button type="button" class="pc ${cls(app(p.channel))} ${esc(p.status)}" data-id="${esc(p.id)}" title="${esc(p.hook || p.caption)}">${thumb(p)}
+    <span><span class="t">${hm(p.due)}</span><span class="h">${esc(p.hook || p.caption.split('\n')[0])}</span>${badges(p)}</span></button>`;
+}
 function drawWeek() {
-  const days = [...Array(7)].map((_, i) => new Date(Date.now() + i*864e5).toLocaleDateString('en-CA', {timeZone:'America/New_York'}));
-  document.getElementById('week').innerHTML = days.map(d => {
-    const ps = D.posts.filter(p => dayKey(p.due) === d && (filter === 'All' || app(p.channel) === filter));
-    const dt = new Date(d + 'T12:00:00');
-    const name = dt.toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric'});
-    const sab = (dt.getDay() === 5 || dt.getDay() === 6) && (filter === 'All' || filter === 'Haystack')
-      ? `<div class="sab">${dt.getDay() === 5 ? 'Haystack pauses at sundown' : 'Haystack resumes after sundown'}</div>` : '';
-    return `<div class="day${d === D.today ? ' today' : ''}"><h3>${name}</h3>${sab}` +
-      ps.map(p => `<span class="chip ${cls(app(p.channel))}" title="${esc(p.hook || p.caption)}">${hm(p.due)} ${p.kind === 'photos' ? 'carousel' : 'video'}<small>${esc(app(p.channel))}${p.status !== 'scheduled' ? ' · ' + esc(p.status) : ''}</small>${badges(p)}</span>`).join('') + '</div>';
+  const start = addDays(D.today, S.wk * 7);
+  const days = [...Array(7)].map((_, i) => addDays(start, i));
+  $('wkLabel').textContent = S.wk === 0 ? 'Next 7 days' : `${fmtD(days[0], {month:'short', day:'numeric'})} – ${fmtD(days[6], {month:'short', day:'numeric'})}`;
+  const showSab = S.app === 'All' || S.app === 'Haystack';
+  $('week').innerHTML = days.map(d => {
+    const ps = D.posts.filter(p => dayKey(p.due) === d && match(p)).sort((a, b) => a.due < b.due ? -1 : 1);
+    const w = dow(d), sab = showSab && (w === 5 || w === 6);
+    return `<div class="day${d === D.today ? ' today' : ''}${w === 6 && showSab ? ' sab' : ''}${ps.length ? '' : ' none'}">
+      <div class="dh"><b>${fmtD(d, {day:'numeric'})}</b><span>${fmtD(d, {weekday:'short'})}${d === D.today ? ' · today' : ''}</span><em>${ps.length || ''}</em></div>
+      ${sab ? `<div class="note">${w === 5 ? 'Haystack pauses at sundown' : 'Sabbath: Haystack resumes after sundown'}</div>` : ''}
+      ${ps.map(card).join('') || '<div class="empty">Nothing scheduled</div>'}</div>`;
+  }).join('');
+}
+$('wkPrev').onclick = () => { S.wk--; drawWeek(); };
+$('wkNext').onclick = () => { S.wk++; drawWeek(); };
+$('wkToday').onclick = () => { S.wk = 0; drawWeek(); };
+
+/* queue */
+const STF = [['up','Upcoming'],['bad','Needs attention'],['done','Posted'],['all','Everything']];
+const PFF = [['all','All platforms'],['tiktok','TikTok'],['instagram','Instagram'],['facebook','Facebook']];
+function drawQueue() {
+  $('stf').innerHTML = STF.map(([k, n]) => `<button type="button" data-s="${k}" aria-pressed="${S.st === k}">${n}</button>`).join('');
+  $('pff').innerHTML = PFF.map(([k, n]) => `<button type="button" data-p="${k}" aria-pressed="${S.pf === k}">${k === 'all' ? '' : `<span class="pf ${k}">${PF[k][0]}</span>`}${n}</button>`).join('');
+  const base = S.st === 'up' ? upcoming : S.st === 'bad' ? bad : S.st === 'done' ? D.posts.filter(p => p.status === 'posted').reverse() : D.posts;
+  const list = base.filter(match);
+  const groups = [];
+  list.forEach(p => { const k = dayKey(p.due); let g = groups[groups.length - 1]; if (!g || g.k !== k) groups.push(g = {k, ps: []}); g.ps.push(p); });
+  $('queue').innerHTML = groups.map(g => {
+    const lbl = g.k === D.today ? 'Today' : g.k === addDays(D.today, 1) ? 'Tomorrow' : fmtD(g.k, {weekday:'long'});
+    return `<div class="qday"><h3><b>${lbl}</b>${fmtD(g.k, {month:'long', day:'numeric'})} · ${g.ps.length} post${g.ps.length > 1 ? 's' : ''}</h3><div class="qlist">${g.ps.map(p => {
+      const capl = p.caption.split('\n').slice(1).find(l => l.trim() && !l.trim().startsWith('#')) || '';
+      return `<div class="row" data-id="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc((p.hook || '') + ', ' + fmtT(p.due))}">
+        <div class="tm">${hm(p.due)}<small><i class="dot ${cls(app(p.channel))}" style="display:inline-block;margin-right:5px"></i>${esc(app(p.channel))}</small></div>
+        ${thumb(p)}
+        <div><div class="hk">${esc(p.hook || p.caption.split('\n')[0])}</div><div class="cap">${esc(capl)}</div>
+          <div class="meta">${badges(p)}<span class="tag">${p.kind === 'photos' ? p.n + '-slide carousel' : 'Video'}</span>${p.angle ? `<span class="tag">${esc(p.angle)}</span>` : ''}</div>
+          ${p.error ? `<div class="err">${esc(p.error)}</div>` : ''}</div>
+        <div class="ra"><span class="st ${esc(p.status)}">${esc(p.status)}</span><button type="button" class="btn" data-copy="${esc(p.id)}" style="min-height:34px;font-size:13px">Copy caption</button></div></div>`;
+    }).join('')}</div></div>`;
+  }).join('') || `<p class="mut" style="padding:30px 0;text-align:center">${S.q ? 'No posts match “' + esc(S.q) + '”.' : S.st === 'bad' ? 'Nothing needs attention. Every post went out or is on schedule.' : 'Nothing here for this filter.'}</p>`;
+}
+$('stf').onclick = e => { const b = e.target.closest('button'); if (b) { S.st = b.dataset.s; drawQueue(); } };
+$('pff').onclick = e => { const b = e.target.closest('button'); if (b) { S.pf = b.dataset.p; drawQueue(); drawWeek(); drawGrid(); } };
+
+/* feed grid */
+function drawGrid() {
+  const accts = Object.entries(D.channels).filter(([, c]) => (S.app === 'All' || c.app === S.app) && c.platform !== 'facebook' && (S.pf === 'all' || S.pf === c.platform));
+  $('grid').innerHTML = accts.map(([k, c]) => {
+    const src = Object.entries(D.channels).find(([, o]) => (o.mirror_to || []).includes(k));
+    const from = src ? src[0] : k;
+    const ps = upcoming.filter(p => p.channel === from && kindOk(c, p.kind) && (!S.q || hay(p).includes(S.q))).slice(0, 9).reverse();
+    const mode = c.handled_by ? 'via Buffer' : c.dry_run ? 'dry run' : c.enabled ? 'live' : 'off';
+    return `<div class="feed ${cls(c.app)}"><header><span class="av">${esc(c.app[0])}</span><span><b>${esc(c.handle ? '@' + c.handle : c.page_name || c.app)}</b><span>${PF[c.platform][1]} · ${mode}</span></span></header>
+      <div class="tiles">${ps.map(p => `<button type="button" class="tile" data-id="${esc(p.id)}" title="${esc(p.hook)}">${D.thumbs[p.id] ? `<img alt="" loading="lazy" src="${D.thumbs[p.id]}">` : esc((p.hook || '').slice(0, 60))}<i>${fmtD(dayKey(p.due), {month:'short', day:'numeric'})}</i></button>`).join('')}
+      ${[...Array(Math.max(0, 9 - ps.length))].map(() => '<span class="tile" style="cursor:default;opacity:.5"></span>').join('')}</div></div>`;
+  }).join('') || '<p class="mut">No Instagram or TikTok accounts for this filter.</p>';
+}
+
+/* channels */
+function drawCh() {
+  const nowM = (() => { const t = new Date(now).toLocaleTimeString('en-GB', {timeZone:TZ, hour:'2-digit', minute:'2-digit'}).split(':'); return +t[0]*60 + +t[1]; })();
+  const pct = s => { const [h, m] = s.split(':'); return (+h*60 + +m) / 1440 * 100; };
+  $('chs').innerHTML = apps.filter(a => S.app === 'All' || a === S.app).map(a => {
+    const list = Object.entries(D.channels).filter(([, c]) => c.app === a && (S.pf === 'all' || c.platform === S.pf));
+    return `<div class="chg"><h3><i class="dot ${cls(a)}"></i>${esc(a)}</h3><div class="chs">${list.map(([k, c]) => {
+      const mode = c.handled_by ? ['', 'In Buffer'] : !c.enabled ? ['', 'Off'] : c.dry_run ? ['dry', 'Dry run'] : ['live', 'Live'];
+      const src = Object.entries(D.channels).find(([, o]) => (o.mirror_to || []).includes(k));
+      const n = src ? upcoming.filter(p => p.channel === src[0] && kindOk(c, p.kind)).length : upcoming.filter(p => p.channel === k).length;
+      const slots = Object.entries(c.slots || (src ? src[1].slots : {}) || {});
+      const dayN = Math.max(...[...Array(7)].map((_, i) => upcoming.filter(p => (src ? p.channel === src[0] && kindOk(c, p.kind) : p.channel === k) && dayKey(p.due) === addDays(D.today, i)).length), 0);
+      return `<div class="ch ${cls(a)}"><div class="top">${badge({pf: c.platform, by: '', dry: false, name: ''})}<b>${esc(c.handle ? '@' + c.handle : c.page_name || PF[c.platform][1])}</b><span class="mode ${mode[0]}"><i></i>${mode[1]}</span></div>
+        <p>${n} queued${c.blackout ? ' · pauses for Sabbath' : ''}${src ? ` · mirrors @${esc(src[1].handle)}${(c.kinds || []).length === 1 ? ' (videos only)' : ''}` : ''}</p>
+        ${slots.length ? `<div class="ruler" aria-label="Posting slots">${slots.map(([t, ss], j) => ss.map(s => `<span class="sl${j ? ' alt' : ''}" style="left:${pct(s)}%" title="${esc(t.replace('_', ' '))} at ${esc(s)} ET"></span>`).join('')).join('')}<span class="now" style="left:${nowM/14.4}%"></span></div>
+          <div class="ticks"><span>12a</span><span>6a</span><span>12p</span><span>6p</span><span>12a</span></div>
+          <p class="mut" style="font-size:13px">${slots.map(([t, ss]) => `${esc(t.replace('_', ' '))} ${ss.map(s => { const [h, m] = s.split(':'); return ((+h % 12) || 12) + ':' + m + (+h < 12 ? 'a' : 'p'); }).join(', ')}`).join(' · ')} ET</p>` : '<p class="mut" style="font-size:13px">Posts whenever its source posts.</p>'}
+        <div class="cm" title="Busiest day this week vs daily cap"><i style="width:${Math.min(100, dayN / (c.daily_cap || 1) * 100)}%"></i></div>
+        <p class="mut" style="font-size:12px;margin-top:5px">Busiest day ${dayN} of ${esc(c.daily_cap)} allowed</p></div>`;
+    }).join('') || '<p class="mut">No channels for this filter.</p>'}</div></div>`;
   }).join('');
 }
 
-function drawNext() {
-  const list = [...bad, ...upcoming].filter(p => filter === 'All' || app(p.channel) === filter).slice(0, 14);
-  document.getElementById('next').innerHTML = list.map(p => {
-    const t = D.thumbs[p.id];
-    return `<div class="row">${t ? `<img alt="" src="${t}">` : `<div class="ph">${p.kind === 'photos' ? p.n + ' slides' : 'video'}</div>`}
-      <div><b>${esc(p.hook || p.caption.split('\n')[0])}</b><span class="mut">${esc(app(p.channel))} · ${fmtT(p.due)}</span>${badges(p)}
-      ${p.angle ? `<span class="tag">${esc(p.angle)}</span>` : ''}<span class="tag">${p.kind === 'photos' ? p.n + '-slide carousel' : 'video'}</span>
-      ${p.error ? `<div class="mut" style="font-size:13px;margin-top:4px">${esc(p.error)}</div>` : ''}</div>
-      <div class="st ${esc(p.status)}">${esc(p.status)}</div></div>`;
-  }).join('') || '<p class="mut">Nothing queued for this app.</p>';
+/* results */
+function drawRes() {
+  const cut = addDays(D.today, -2);
+  const R = D.results.filter(r => r.date <= cut && (S.app === 'All' || r.app === S.app) && (!S.q || (r.hook + ' ' + r.angle).toLowerCase().includes(S.q)));
+  $('resnote').textContent = `${R.length} posts · earlier ones went out through Buffer`;
+  const sum = (a, f) => a.reduce((s, r) => s + (+f(r) || 0), 0);
+  const tv = sum(R, r => r.views), te = sum(R, r => (r.likes || 0) + (r.comments || 0) + (r.shares || 0));
+  const fmts = {}; R.forEach(r => { const k = r.format; (fmts[k] ||= []).push(r.views || 0); });
+  const bestF = Object.entries(fmts).map(([k, v]) => [k, sum(v, x => x) / v.length]).sort((a, b) => b[1] - a[1])[0];
+  $('kpis').innerHTML = [[kfmt(tv), 'Total views'], [R.length ? kfmt(tv / R.length) : '–', 'Average views per post'], [tv ? (te / tv * 100).toFixed(1) + '%' : '–', 'Engagement rate'], [bestF ? bestF[0] : '–', bestF ? `Best format · ${kfmt(bestF[1])} avg` : 'Best format']]
+    .map(([v, l]) => `<div class="kpi"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+  const bars = (el, rows) => { const mx = Math.max(1, ...rows.map(r => r[1])); $(el).innerHTML = rows.map(([k, v, n, c]) => `<div class="b ${c || ''}"><span>${esc(k)} <span class="mut">(${n})</span></span><div class="tr"><i style="width:${v/mx*100}%"></i></div><b>${kfmt(v)}</b></div>`).join('') || '<p class="mut">No settled posts yet.</p>'; };
+  const g = {}; R.forEach(r => { const k = `${r.app} ${r.format.toLowerCase()}`; (g[k] ||= {v: [], a: r.app}).v.push(r.views || 0); });
+  bars('fmt', Object.entries(g).map(([k, o]) => [k, sum(o.v, x => x) / o.v.length, o.v.length, cls(o.a)]).sort((a, b) => b[1] - a[1]));
+  const an = {}; R.filter(r => r.angle).forEach(r => (an[r.angle] ||= []).push(r.views || 0));
+  bars('ang', Object.entries(an).map(([k, v]) => [k, sum(v, x => x) / v.length, v.length]).sort((a, b) => b[1] - a[1]).slice(0, 8));
+  if (!Object.keys(an).length) $('ang').innerHTML = '<p class="mut">Angles are tagged on Post HQ posts; they show up here once those posts have numbers.</p>';
+  const top = [...R].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 10);
+  document.querySelector('#top tbody').innerHTML = top.map((r, i) => { const e = r.views ? ((r.likes || 0) + (r.comments || 0) + (r.shares || 0)) / r.views * 100 : 0;
+    return `<tr><td><span class="rk">${i+1}</span>${esc(r.hook)}</td><td><i class="dot ${cls(r.app)}" style="display:inline-block;margin-right:6px"></i>${esc(r.app)} <span class="mut">${esc(r.format.toLowerCase())}</span></td><td class="n"><b>${kfmt(r.views || 0)}</b></td><td class="n">${e.toFixed(0)}%</td></tr>`; }).join('');
+  const buckets = ['6–9a','9–12','12–3p','3–6p','6–9p','9p+'];
+  const bIdx = t => { const m = /(\d+):(\d+) (AM|PM)/.exec(t || ''); if (!m) return -1; const h = +m[1] % 12 + (m[3] === 'PM' ? 12 : 0); return h < 9 ? 0 : h < 12 ? 1 : h < 15 ? 2 : h < 18 ? 3 : h < 21 ? 4 : 5; };
+  const cells = {}; R.forEach(r => { const b = bIdx(r.time); if (b >= 0) (cells[dow(r.date) + '-' + b] ||= []).push(r.views || 0); });
+  const cv = k => cells[k] ? sum(cells[k], x => x) / cells[k].length : null;
+  const hmx = Math.max(1, ...Object.keys(cells).map(cv));
+  $('heat').innerHTML = '<span></span>' + buckets.map(b => `<span class="hd">${b}</span>`).join('') +
+    ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map((d, i) => `<span class="dn">${d}</span>` + buckets.map((_, b) => { const v = cv(i + '-' + b), f = v == null ? 0 : v / hmx;
+      return `<div style="background:${v == null ? 'var(--sf)' : `color-mix(in srgb,var(--red) ${Math.round(12 + 88*f)}%,var(--sf))`};color:${f > .55 ? '#fff' : 'var(--ink)'}" title="${v == null ? 'No posts' : kfmt(v) + ' avg views · ' + cells[i + '-' + b].length + ' posts'}">${v == null ? '' : kfmt(v)}</div>`; }).join('')).join('');
 }
 
-document.getElementById('chs').innerHTML = Object.entries(D.channels).map(([k, c]) => {
-  const mode = c.handled_by ? ['off', 'In Buffer'] : !c.enabled ? ['off', 'Off'] : c.dry_run ? ['', 'Dry run'] : ['live', 'Live'];
-  const src = Object.entries(D.channels).find(([, o]) => (o.mirror_to || []).includes(k));
-  const slots = src ? `Mirrors every @${src[1].handle} TikTok${(c.kinds || []).length === 1 ? ' (Reels only)' : ' as a Reel or carousel'}`
-    : Object.entries(c.slots || {}).map(([t, s]) => `${t.replace('_', ' ')}: ${s.join(', ')}`).join(' · ') + ' ET';
-  const n = src ? upcoming.filter(p => p.channel === src[0] && (c.kinds || ['video', 'photos']).includes(p.kind)).length : upcoming.filter(p => p.channel === k).length;
-  return `<div class="ch"><span class="mode ${mode[0]}">${mode[1]}</span><b>${esc(c.app)}</b> <span class="pf ${esc(c.platform)}">${(PF[c.platform] || [''])[0]}</span> <span class="mut">${esc(c.platform === 'tiktok' ? 'TikTok @' + c.handle : c.platform === 'instagram' ? 'Instagram' : 'Facebook')}</span>
-    <p>${n} queued · cap ${esc(c.daily_cap)}/day${c.blackout ? ' · Sabbath pause' : ''}</p><p class="mut">${esc(slots)}</p></div>`;
-}).join('');
+/* drawer */
+const byId = id => D.posts.find(p => p.id === id);
+let lastFocus = null;
+function openPost(id) {
+  const p = byId(id); if (!p) return; lastFocus = document.activeElement;
+  const a = app(p.channel), t = D.thumbs[p.id];
+  const capHtml = esc(p.caption).replace(/(#[\w]+)/g, '<span class="ht">$1</span>');
+  $('drawer').className = 'drawer on ' + cls(a);
+  $('drawer').innerHTML = `<div class="dtop"><i class="dot ${cls(a)}"></i><h2>${esc(a)} ${kindName(p).toLowerCase()}</h2><button type="button" class="btn icon" id="dClose" aria-label="Close">✕</button></div>
+    <div class="dbody"><div class="phone"><span class="notch"></span><div class="screen">${p.kind === 'photos' ? `<span class="dots">${[...Array(Math.min(p.n || 1, 10))].map(() => '<i></i>').join('')}</span>` : ''}
+      ${t ? `<img alt="First slide" src="${t}">` : `<div class="hookbig">${esc(p.hook || '')}</div>`}
+      <div class="ov"><b>${esc((D.channels[p.channel] || {}).handle ? '@' + D.channels[p.channel].handle : a)}</b>${esc(p.caption.split('\n')[0])}</div></div></div>
+    <div><div class="hk" style="font:800 19px/1.25 var(--f);margin-bottom:14px">${esc(p.hook || '')}</div>
+      <dl><dt>When</dt><dd>${fmtT(p.due)} ET</dd><dt>Status</dt><dd><span class="st ${esc(p.status)}">${esc(p.status)}</span></dd>
+      <dt>Goes to</dt><dd>${dests(p).map(d => `<div style="margin-bottom:4px">${badge(d)} ${esc(d.name)} <span class="mut">${d.by ? 'via Buffer' : d.dry ? 'dry run' : 'live'}</span></div>`).join('')}</dd>
+      <dt>Format</dt><dd>${p.kind === 'photos' ? p.n + '-slide carousel' : 'Video'}${p.angle ? ' · ' + esc(p.angle) + ' angle' : ''}</dd>
+      ${p.source ? `<dt>Media</dt><dd><code style="font-size:13px;overflow-wrap:anywhere">${esc(p.source)}</code></dd>` : ''}
+      ${p.metrics ? `<dt>Results</dt><dd>${Object.entries(p.metrics).map(([k, v]) => `${esc(v)} ${esc(k)}`).join(' · ')}</dd>` : ''}
+      ${p.error ? `<dt>Error</dt><dd style="color:var(--red)">${esc(p.error)}</dd>` : ''}</dl></div></div>
+    <div class="captxt">${capHtml}</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn" data-copy="${esc(p.id)}">Copy caption</button><button type="button" class="btn" data-copyhook="${esc(p.id)}">Copy hook</button></div>
+    <p class="mut" style="font-size:13px;margin-top:18px">To move, edit or pull this post, tell Claude: “Post HQ: ${esc(p.id)}”.</p>`;
+  $('drawer').setAttribute('aria-hidden', 'false'); $('scrim').classList.add('on'); $('dClose').focus();
+}
+function closePost() { $('drawer').classList.remove('on'); $('drawer').setAttribute('aria-hidden', 'true'); $('scrim').classList.remove('on'); lastFocus && lastFocus.focus && lastFocus.focus(); }
+$('scrim').onclick = closePost;
+function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 1600); }
+async function copy(txt, m) { try { await navigator.clipboard.writeText(txt); toast(m); } catch { const a = document.createElement('textarea'); a.value = txt; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); toast(m); } catch { toast('Copy failed'); } a.remove(); } }
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-copy]'); if (c) { e.stopPropagation(); const p = byId(c.dataset.copy); if (p) copy(p.caption, 'Caption copied'); return; }
+  const h = e.target.closest('[data-copyhook]'); if (h) { const p = byId(h.dataset.copyhook); if (p) copy(p.hook || '', 'Hook copied'); return; }
+  if (e.target.id === 'dClose') return closePost();
+  const o = e.target.closest('[data-id]'); if (o && !e.target.closest('#drawer')) openPost(o.dataset.id);
+});
+document.addEventListener('keydown', e => {
+  const typing = /INPUT|TEXTAREA/.test(document.activeElement.tagName);
+  if (e.key === 'Escape') { if ($('drawer').classList.contains('on')) closePost(); else if (typing) { $('q').value = ''; S.q = ''; all(); $('q').blur(); } return; }
+  if (typing) return;
+  if (e.key === '/') { e.preventDefault(); $('q').focus(); }
+  else if (/^[1-5]$/.test(e.key)) go(TABS[+e.key - 1][0]);
+  else if (S.tab === 'cal' && e.key === 'ArrowLeft') { S.wk--; drawWeek(); }
+  else if (S.tab === 'cal' && e.key === 'ArrowRight') { S.wk++; drawWeek(); }
+  else if (e.key === 'Enter' && document.activeElement.classList.contains('row')) openPost(document.activeElement.dataset.id);
+});
+$('q').addEventListener('input', e => { S.q = e.target.value.trim().toLowerCase(); all(); });
 
-const R = D.results.filter(r => r.date <= new Date(Date.now() - 2*864e5).toISOString().slice(0, 10));
-document.getElementById('resnote').textContent = `${R.length} posts with settled numbers (2+ days old). Earlier posts went out through Buffer; Post HQ adds its own once it publishes.`;
-const groups = {};
-R.forEach(r => { const k = `${r.app} ${r.format.toLowerCase()}`; (groups[k] ||= []).push(r.views || 0); });
-const avg = Object.entries(groups).map(([k, v]) => [k, v.reduce((a, b) => a + b, 0) / v.length, v.length]).sort((a, b) => b[1] - a[1]);
-const mx = Math.max(1, ...avg.map(a => a[1]));
-document.getElementById('fmt').innerHTML = avg.map(([k, v, n]) => `<div class="bar"><span>${esc(k)} <span class="mut">(${n})</span></span><div><i style="width:${v/mx*100}%"></i></div><b>${Math.round(v)}</b></div>`).join('');
-const top = [...R].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 8);
-document.querySelector('#top tbody').innerHTML = top.map(r => `<tr><td>${esc(r.hook)}</td><td>${esc(r.app)}</td><td>${esc(r.format)}</td><td class="n">${esc(r.views)}</td></tr>`).join('');
-const buckets = ['6-9a', '9-12', '12-3p', '3-6p', '6-9p', '9p+'];
-const bIdx = t => { const m = /(\d+):(\d+) (AM|PM)/.exec(t || ''); if (!m) return -1; let h = +m[1] % 12 + (m[3] === 'PM' ? 12 : 0); return h < 9 ? 0 : h < 12 ? 1 : h < 15 ? 2 : h < 18 ? 3 : h < 21 ? 4 : 5; };
-const cells = {};
-R.forEach(r => { const d = new Date(r.date + 'T12:00:00').getDay(), b = bIdx(r.time); if (b < 0) return; const k = d + '-' + b; (cells[k] ||= []).push(r.views || 0); });
-const cv = k => cells[k] ? cells[k].reduce((a, b) => a + b, 0) / cells[k].length : null;
-const hmx = Math.max(1, ...Object.keys(cells).map(cv));
-const dn = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-document.getElementById('heat').innerHTML = '<span></span>' + buckets.map(b => `<span class="mut" style="text-align:center">${b}</span>`).join('') +
-  dn.map((d, i) => `<span class="mut" style="align-self:center">${d}</span>` + buckets.map((_, b) => { const v = cv(i + '-' + b);
-    return `<div style="background:${v == null ? 'var(--line)' : `color-mix(in srgb, var(--acc) ${Math.round(15 + 85*v/hmx)}%, transparent)`}" title="${v == null ? 'no posts' : Math.round(v) + ' avg views'}">${v == null ? '' : Math.round(v)}</div>`; }).join('')).join('');
-document.getElementById('foot').textContent = 'Post HQ publishes from GitHub Actions every 10 minutes. To change anything (pause a channel, move a post, add an account), tell Claude.';
-drawFilters(); drawWeek(); drawNext();
+$('foot').innerHTML = 'Post HQ publishes from GitHub Actions every 10 minutes and this page rebuilds daily. Shortcuts: <b>/</b> search · <b>1–5</b> switch tabs · <b>← →</b> change week · <b>Esc</b> close. To change anything, such as pausing a channel or moving a post, tell Claude.';
+const pin = () => { document.querySelector('.ctl').style.top = document.querySelector('.bar').offsetHeight + 'px'; };
+const roBar = new ResizeObserver(pin); roBar.observe(document.querySelector('.bar'));
+function all() { drawTabs(); drawApps(); drawWeek(); drawQueue(); drawGrid(); drawCh(); drawRes(); }
+all();
 }
 </script>
 </body></html>
