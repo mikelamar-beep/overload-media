@@ -161,7 +161,7 @@
    "platform": "instagram",
    "page_name": "Haystack: SDA Dating App",
    "app": "Haystack",
-   "enabled": true,
+   "enabled": false,
    "dry_run": true,
    "daily_cap": 6,
    "blackout": "sabbath",
@@ -169,7 +169,7 @@
     "video",
     "photos"
    ],
-   "note": "Mirrors every @haystackdatingapp TikTok as a Reel or carousel. Linked to the Haystack Facebook Page. Goes live by itself after the Connect workflow's test post works.",
+   "note": "PARKED Dec 14, 2026: Haystack has no Instagram account yet. Turn enabled back on once an Instagram Professional account is linked to the Haystack Facebook Page, then run connect with channel haystack-instagram. Mirrors every @haystackdatingapp TikTok as a Reel or carousel; goes live by itself after the Connect workflow's test post works.",
    "go_live_after_test": true
   },
   "reeltalk-instagram": {
