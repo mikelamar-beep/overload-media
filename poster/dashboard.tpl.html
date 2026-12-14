@@ -40,10 +40,16 @@ header{padding:28px 0 22px}.top{display:flex;justify-content:space-between;gap:1
 .chip small{display:block;opacity:.85}
 .Overload{background:var(--ov)}.Haystack{background:var(--hs)}.Reel{background:var(--rt)}
 .sab{font-size:12px;color:var(--mut);margin:4px 0 6px}
+.pfs{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.pf{display:inline-flex;align-items:center;gap:3px;font:700 11px/1 Geist,sans-serif;padding:3px 6px;border-radius:6px;color:#fff;letter-spacing:.02em;white-space:nowrap}
+.pf.tiktok{background:#111;box-shadow:inset 0 0 0 1px #ffffff40}.pf.instagram{background:linear-gradient(45deg,#f58529,#dd2a7b 55%,#8134af)}.pf.facebook{background:#1877f2}
+.pf.dry{opacity:.75;outline:1.5px dashed #ffffffb0;outline-offset:-1.5px}.pf em{font-style:normal;font-weight:500;opacity:.85}
+.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mut);margin:-4px 0 14px}
 </style>
 <section class="wrap" id="cal">
  <h2>This week</h2>
  <div class="chips" id="filters"></div>
+ <div class="legend" id="legend"></div>
  <div class="scroll"><div class="week" id="week"></div></div>
 </section>
 
@@ -110,6 +116,19 @@ const bad = D.posts.filter(p => ['failed','missed'].includes(p.status));
 const live = Object.values(D.channels).filter(c => c.enabled && !c.dry_run).length;
 const enabled = Object.values(D.channels).filter(c => c.enabled).length;
 let filter = 'All';
+const PF = {tiktok: ['TT', 'TikTok'], instagram: ['IG', 'Instagram'], facebook: ['FB', 'Facebook']};
+const kindOk = (c, k) => (c.kinds || ['video', 'photos']).includes(k);
+function dests(p) {
+  const c = D.channels[p.channel] || {};
+  const out = [{ch: p.channel, c}];
+  (c.mirror_to || []).forEach(m => { const mc = D.channels[m]; if (mc && mc.enabled && kindOk(mc, p.kind)) out.push({ch: m, c: mc}); });
+  return out.map(({ch, c}) => ({pf: c.platform, by: c.handled_by ? 'Buffer' : '', dry: !c.handled_by && c.dry_run, name: c.handle ? '@' + c.handle : (c.page_name || '')}));
+}
+const badges = p => '<span class="pfs">' + dests(p).map(d => { const [ab, nm] = PF[d.pf] || [d.pf, d.pf];
+  const how = d.by ? `posted by ${d.by}` : d.dry ? 'Post HQ, dry run (not published)' : 'Post HQ, live';
+  return `<span class="pf ${esc(d.pf)}${d.dry ? ' dry' : ''}" title="${esc(nm)} ${esc(d.name)} · ${how}">${ab}${d.by ? '<em>·B</em>' : ''}</span>`; }).join('') + '</span>';
+document.getElementById('legend').innerHTML = `<span class="pf tiktok">TT</span>TikTok <span class="pf instagram">IG</span>Instagram <span class="pf facebook">FB</span>Facebook
+  <span><span class="pf tiktok">TT<em>·B</em></span> posted by Buffer</span><span><span class="pf instagram dry">IG</span> dry run, not published yet</span>`;
 
 document.getElementById('built').textContent = 'Updated ' + D.built;
 const last = upcoming.length ? new Date(upcoming[upcoming.length-1].due).toLocaleDateString('en-US', {month:'short', day:'numeric', timeZone:'America/New_York'}) : '';
@@ -139,7 +158,7 @@ function drawWeek() {
     const sab = (dt.getDay() === 5 || dt.getDay() === 6) && (filter === 'All' || filter === 'Haystack')
       ? `<div class="sab">${dt.getDay() === 5 ? 'Haystack pauses at sundown' : 'Haystack resumes after sundown'}</div>` : '';
     return `<div class="day${d === D.today ? ' today' : ''}"><h3>${name}</h3>${sab}` +
-      ps.map(p => `<span class="chip ${cls(app(p.channel))}" title="${esc(p.hook || p.caption)}">${hm(p.due)} ${p.kind === 'photos' ? 'carousel' : 'video'}<small>${esc(app(p.channel))}${(D.channels[p.channel].mirror_to || []).some(m => D.channels[m] && D.channels[m].enabled && (D.channels[m].kinds || ['video','photos']).includes(p.kind)) ? ' + IG' : ''}${p.status !== 'scheduled' ? ' · ' + esc(p.status) : ''}</small></span>`).join('') + '</div>';
+      ps.map(p => `<span class="chip ${cls(app(p.channel))}" title="${esc(p.hook || p.caption)}">${hm(p.due)} ${p.kind === 'photos' ? 'carousel' : 'video'}<small>${esc(app(p.channel))}${p.status !== 'scheduled' ? ' · ' + esc(p.status) : ''}</small>${badges(p)}</span>`).join('') + '</div>';
   }).join('');
 }
 
@@ -148,7 +167,7 @@ function drawNext() {
   document.getElementById('next').innerHTML = list.map(p => {
     const t = D.thumbs[p.id];
     return `<div class="row">${t ? `<img alt="" src="${t}">` : `<div class="ph">${p.kind === 'photos' ? p.n + ' slides' : 'video'}</div>`}
-      <div><b>${esc(p.hook || p.caption.split('\n')[0])}</b><span class="mut">${esc(app(p.channel))} · ${fmtT(p.due)}</span><br>
+      <div><b>${esc(p.hook || p.caption.split('\n')[0])}</b><span class="mut">${esc(app(p.channel))} · ${fmtT(p.due)}</span>${badges(p)}
       ${p.angle ? `<span class="tag">${esc(p.angle)}</span>` : ''}<span class="tag">${p.kind === 'photos' ? p.n + '-slide carousel' : 'video'}</span>
       ${p.error ? `<div class="mut" style="font-size:13px;margin-top:4px">${esc(p.error)}</div>` : ''}</div>
       <div class="st ${esc(p.status)}">${esc(p.status)}</div></div>`;
@@ -161,7 +180,7 @@ document.getElementById('chs').innerHTML = Object.entries(D.channels).map(([k, c
   const slots = src ? `Mirrors every @${src[1].handle} TikTok${(c.kinds || []).length === 1 ? ' (Reels only)' : ' as a Reel or carousel'}`
     : Object.entries(c.slots || {}).map(([t, s]) => `${t.replace('_', ' ')}: ${s.join(', ')}`).join(' · ') + ' ET';
   const n = src ? upcoming.filter(p => p.channel === src[0] && (c.kinds || ['video', 'photos']).includes(p.kind)).length : upcoming.filter(p => p.channel === k).length;
-  return `<div class="ch"><span class="mode ${mode[0]}">${mode[1]}</span><b>${esc(c.app)}</b> <span class="mut">${esc(c.platform === 'tiktok' ? 'TikTok @' + c.handle : c.platform === 'instagram' ? 'Instagram' : 'Facebook')}</span>
+  return `<div class="ch"><span class="mode ${mode[0]}">${mode[1]}</span><b>${esc(c.app)}</b> <span class="pf ${esc(c.platform)}">${(PF[c.platform] || [''])[0]}</span> <span class="mut">${esc(c.platform === 'tiktok' ? 'TikTok @' + c.handle : c.platform === 'instagram' ? 'Instagram' : 'Facebook')}</span>
     <p>${n} queued · cap ${esc(c.daily_cap)}/day${c.blackout ? ' · Sabbath pause' : ''}</p><p class="mut">${esc(slots)}</p></div>`;
 }).join('');
 
