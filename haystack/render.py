@@ -62,7 +62,20 @@ def clip_len(p):
 
 
 def tts(text, voice, path):
-    """Kokoro TTS (Apache-2.0). Needs kokoro-onnx + kokoro.onnx/voices.bin in TTS_DIR. Returns seconds."""
+    """Kokoro TTS (Apache-2.0), or an ElevenLabs line from the repo's vo-cache when voice is "eleven:<name>".
+    Needs kokoro-onnx + kokoro.onnx/voices.bin in TTS_DIR for Kokoro voices. Returns seconds."""
+    if voice.startswith('eleven:'):
+        sys.path.insert(0, str(HERE.parent / 'tools'))
+        import eleven_lines
+        src = eleven_lines.cached(voice, text)
+        if not src:
+            sys.exit(f"missing ElevenLabs line ({voice}): {text!r}\n"
+                     f"run: python3 tools/eleven_lines.py need <batch.json>  (see tools/eleven_lines.py)")
+        # Trim leading/trailing silence, mono 44.1k wav.
+        run(['ffmpeg', '-y', '-v', 'error', '-i', str(src), '-af',
+             'silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
+             'silenceremove=start_periods=1:start_threshold=-45dB,areverse', '-ac', '1', '-ar', '44100', str(path)])
+        return clip_len(path)
     global _kokoro
     import numpy as np, soundfile as sf
     if _kokoro is None:

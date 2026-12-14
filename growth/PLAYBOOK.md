@@ -28,3 +28,11 @@ Each app gets 2-3 extra "creator" accounts in the same niche, each with its own 
 - Haystack: `@sdasinglesdaily` (relatable SDA singles humor), `@haystack.faith` (verses, prayer, marriage-minded).
 - Reel Talk: `@reeltalk.datenight` (date-night picks and couple movie lists), `@reeltalk.couples` (relatable movie-night couple humor). Hook slideshow videos with music only.
 Once a new channel shows up in Buffer with a name containing "overload", "haystack"/"sda" or "reeltalk"/"reel", the daily task posts slideshow videos with music there: 1 a day in week 1, 2 a day in week 2, then 3 a day. It uses different hooks from the main account, follows each account's angle, and never posts the same set to two accounts.
+
+
+## Dec 14 research (vidIQ outliers + ElevenLabs), approved by Mike
+Full write-up: Claude doc "Social media playbook: Haystack and Overload" (https://claude.ai/artifact/BsoaVxqg5sa1zZQJyWaHS1).
+- **Haystack was stuck at ~100–190 views per post** (Dec 10–14): same 13 s text-card template every time, near-zero shares. The Christian-dating posts that broke out (10–477x their creator's median) were nearly all voice-led: encouragement ("God sees your desire for marriage", 167K), marriage-minded advice lists (126K), hot takes ("How to date in church", 365K), hyper-specific church humor (227K), and comment-section matchmaking (56K). Competitor apps (SALT, Upward, Ark, Holy, Eden) are general Christian; Haystack's edge is SDA specifics.
+- **Overload**: concrete one-principle posts win (double progression 863 views); generic questions lose. Breakouts in the niche: study summaries with animated numbers (380K, 427K), myth flips (228K, 692K), number-first hooks.
+- **Algorithm 2026**: watch time/completion first; own voiceover reportedly ~10% more reach than trending audio alone; repetitive batch-identical posts and AI faces get down-ranked.
+- **Changes**: every Haystack batch now includes at least 4 ElevenLabs-voiced videos (`eleven:nicole`) in the formats above, 17–22 s; no two posts in a row in the same style still applies. Overload voiced formats (myth-bust reels) use ElevenLabs Montana; the voice can now be mixed locally (elevenlabsusercontent.com downloads work from the workspace as of Dec 14), so `vidiq_compose` isn't needed (vidIQ credits are scarce: 150/month).

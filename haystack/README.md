@@ -59,3 +59,12 @@ AI images are made by `ai/generate.py` on free Hugging Face ZeroGPU Spaces (FLUX
 
 ## AI image supply (Dec 12, 2026)
 Free Hugging Face quota is about 8 images/day. `.github/workflows/haystack-ai-images.yml` runs `ai/generate.py` daily (secret `HF_TOKEN`) and commits unchecked images. The daily run must look at every new image and delete any with jewelry (necklace, earrings, rings, watch), odd hands or text before using it; FLUX ignores "no jewelry" about half the time. Build an AI-image batch once about 15 clean unused images of a style exist.
+
+
+## ElevenLabs voice (Dec 14, 2026, batch 11 on)
+Mike connected ElevenLabs and vidIQ on Dec 14 and approved switching voiced videos to ElevenLabs (research: `growth/PLAYBOOK.md` "Dec 14 research"). Kokoro is the fallback only when the ElevenLabs connector isn't available in the session.
+- Voice: `"voice": "eleven:nicole"` (Nicole, warm conversational American female, `54FMJGnzgRE67pxXGHg4`, model eleven_v4). Leading direction tags like `[softly]`, `[upbeat]`, `[laughs softly]` are allowed in `"say"` lines.
+- Lines are generated through the ElevenLabs connector and cached in `vo-cache/` (repo root); `render.py` reads the cache and stops with the missing line if one isn't there. How: `tools/eleven_lines.py` (one call per video with `script` + `split`).
+- Formats that broke out for Christian-dating creators (vidIQ outliers, Oct–Dec 2026), all voice-led: encouragement for singles who are waiting (116, 121), marriage-minded advice lists (117), comment-section matchmaking (118), hot takes (119), hyper-specific church humor (120). Aim for 17–22 s with the hook spoken in the first second.
+- `isAiGenerated`: unchanged (false for regular voiceover videos, per Mike's Dec 3 decision; true for AI images and mascot).
+- Batch 11 (116–121) is `"priority": true`; 3 of them replaced the Dec 15 regular TikTok slots (the bumped videos went back to the unposted pool).
