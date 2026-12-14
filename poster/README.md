@@ -65,4 +65,4 @@ python3 poster/engine.py add --channel haystack-tiktok --due "2026-12-20 21:30" 
    --media haystack/videos/batch-08/81-car-verses-waiting/slide-01.jpg ... --caption "..." --angle save
 python3 poster/dashboard.py                           # rebuild the dashboard page
 ```
-Media paths are repo paths. TikTok photo posts need JPEG/WebP (carousel.py writes .jpg twins); videos upload directly.
+Media are repo paths (served from GitHub Pages) or full `https://` URLs. Reel Talk videos use their public URL on its site, e.g. `https://reeltalk-delta.vercel.app/social/<folder>/<file>.mp4`, so they aren't copied here; TikTok downloads the file and uploads it, Instagram fetches the URL. TikTok photo posts need JPEG/WebP (carousel.py writes .jpg twins); videos upload directly.
