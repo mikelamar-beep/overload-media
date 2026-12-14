@@ -30,5 +30,15 @@
    "post_id": "1374489009090623_122111496459568786",
    "test": true
   }
+ },
+ "hay-08-adventist-couples": {
+  "status": "posted",
+  "posted_at": "2026-12-14T10:22:06-05:00",
+  "result": {
+   "publish_id": "v_pub_file~v2-1.7719180119352330271",
+   "post_id": null,
+   "privacy": "SELF_ONLY",
+   "via": "compose"
+  }
  }
 }
