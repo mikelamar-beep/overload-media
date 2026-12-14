@@ -59,7 +59,7 @@ document.getElementById('go').onclick = () => {
   try { localStorage.setItem('ck', ck); } catch (e) {}
   const u = new URL('https://www.tiktok.com/v2/auth/authorize/');
   u.search = new URLSearchParams({client_key: ck, response_type: 'code', redirect_uri: redirect,
-    scope: 'user.info.basic,video.publish,video.list', state: document.getElementById('ch').value});
+    scope: 'user.info.basic,video.publish', state: document.getElementById('ch').value});
   location.href = u.toString();
 };
 }
