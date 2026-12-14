@@ -75,7 +75,9 @@
    "mirror_to": [
     "haystack-instagram"
    ],
-   "handled_by": "buffer"
+   "handled_by": "buffer",
+   "require_approval": true,
+   "note": "Posted by Buffer until TikTok approves the Post HQ app. Post HQ posts to TikTok only with the creator's own settings from the posting screen (poster/compose.html), as TikTok's Direct Post rules require."
   },
   "reeltalk-tiktok": {
    "platform": "tiktok",
@@ -113,7 +115,14 @@
      "19:30"
     ]
    },
-   "handled_by": "buffer"
+   "handled_by": "buffer",
+   "kinds": [
+    "video",
+    "photos"
+   ],
+   "cta": "Free on the App Store: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "go_live_after_test": true,
+   "note": "Haystack Facebook Page. Buffer posts it until the Connect workflow's test post works; then Post HQ switches it live, removes handled_by and the Haystack daily task writes its Facebook posts to queue.json."
   },
   "overload-facebook": {
    "platform": "facebook",
@@ -160,7 +169,8 @@
     "video",
     "photos"
    ],
-   "note": "Mirrors every @haystackdatingapp TikTok. Linked to the Haystack Facebook Page."
+   "note": "Mirrors every @haystackdatingapp TikTok as a Reel or carousel. Linked to the Haystack Facebook Page. Goes live by itself after the Connect workflow's test post works.",
+   "go_live_after_test": true
   },
   "reeltalk-instagram": {
    "platform": "instagram",

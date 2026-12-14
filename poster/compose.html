@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Post HQ: post to TikTok</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#111,#eee);--acc:#ff4f00;--card:light-dark(#fff,#1e2023);--line:light-dark(#d5d6da,#33363b);--muted:light-dark(#5b5e66,#a3a6ad)}
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:28px 16px 60px}h1{font-size:30px;line-height:1.1;margin:0 0 6px}h2{font-size:19px;margin:0 0 10px}
+section{background:var(--card);border-radius:14px;padding:18px;margin:16px 0}
+label{display:block;font-weight:600;margin:14px 0 5px}
+input[type=text],input[type=password],select,textarea{width:100%;font:16px system-ui;padding:11px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit}
+textarea{min-height:130px;resize:vertical}
+button{font:600 16px system-ui;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 18px;min-height:44px;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.muted{color:var(--muted);font-size:14px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.who{display:flex;gap:12px;align-items:center}.who img{width:52px;height:52px;border-radius:50%;object-fit:cover;background:var(--line)}
+.who b{font-size:18px}
+.toggle{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.toggle:first-of-type{border-top:0}.toggle.off{opacity:.45}
+.toggle input{width:22px;height:22px;accent-color:var(--acc)}
+.strip{display:flex;gap:8px;overflow-x:auto;padding:4px 0}.strip img{height:220px;border-radius:8px}
+video{max-height:420px;max-width:100%;border-radius:10px;background:#000}
+.note{background:light-dark(#fff4ec,#2b211b);border-radius:10px;padding:10px 12px;font-size:14px;margin-top:10px}
+.err{background:light-dark(#fde8e8,#3a1d1d)}.ok{background:light-dark(#e7f6ea,#18301e)}
+.consent{font-size:14px;margin:14px 0 8px}
+a{color:var(--acc)}
+dialog{border:0;border-radius:14px;padding:20px;max-width:440px;width:92%;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#0008}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:10px 0}dt{color:var(--muted)}dd{margin:0;font-weight:600}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px;margin-right:6px}
+@keyframes s{to{transform:rotate(360deg)}}
+</style></head><body><main>
+<h1>Post to TikTok</h1>
+<p class="muted">Post HQ is Mike's own posting tool for his apps (Haystack, Overload, Reel Talk). Pick a post, check how it looks, choose who can see it and what people can do with it, then confirm. Nothing is sent to TikTok until you confirm.</p>
+
+<section id="setup">
+ <h2>1. Sign in to Post HQ</h2>
+ <p class="muted">Post HQ runs on GitHub. Paste a GitHub access key for the <b>overload-media</b> repository (permissions: Actions read and write, Contents read). It stays in this browser only.</p>
+ <label for="gh">GitHub access key</label>
+ <input id="gh" type="password" autocomplete="off" placeholder="github_pat_…">
+ <div class="row" style="margin-top:12px"><button id="saveKey">Save</button><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a key</a></div>
+</section>
+
+<section id="pick" hidden>
+ <h2>2. Account and post</h2>
+ <label for="ch">TikTok account</label>
+ <select id="ch"></select>
+ <div id="creator" class="note"><span class="spin"></span>Checking the TikTok account…</div>
+ <label for="post">Post</label>
+ <select id="post"><option value="">Loading the queue…</option></select>
+</section>
+
+<section id="edit" hidden>
+ <h2>3. Preview and details</h2>
+ <div id="preview"></div>
+ <label for="title" id="titleLabel">Title</label>
+ <input id="title" type="text" maxlength="90">
+ <label for="caption">Caption and hashtags</label>
+ <textarea id="caption" maxlength="2200"></textarea>
+
+ <label for="privacy">Who can view this post</label>
+ <select id="privacy"><option value="" selected disabled>Select who can view</option></select>
+ <div id="privacyNote" class="note" hidden></div>
+
+ <label>Allow users to</label>
+ <div id="interactions">
+  <div class="toggle" id="t-comment"><span>Comment</span><input type="checkbox" id="allow_comment"></div>
+  <div class="toggle" id="t-duet"><span>Duet</span><input type="checkbox" id="allow_duet"></div>
+  <div class="toggle" id="t-stitch"><span>Stitch</span><input type="checkbox" id="allow_stitch"></div>
+ </div>
+
+ <label>Disclose post content</label>
+ <div class="toggle"><span>This content promotes a brand, product or service</span><input type="checkbox" id="disclose"></div>
+ <div id="discloseBox" hidden>
+  <div class="toggle"><span>Your brand<br><span class="muted">You are promoting yourself or your own business.</span></span><input type="checkbox" id="brand_organic"></div>
+  <div class="toggle" id="t-branded"><span>Branded content<br><span class="muted">You are promoting another brand or a third party.</span></span><input type="checkbox" id="brand_content"></div>
+  <div id="labelNote" class="note" hidden></div>
+ </div>
+ <div id="durNote" class="note err" hidden></div>
+</section>
+
+<section id="go" hidden>
+ <p class="consent" id="consent"></p>
+ <div class="row">
+  <span id="postWrap"><button id="postNow">Post to TikTok</button></span>
+  <span id="apWrap"><button id="approve" class="ghost">Approve for its scheduled time</button></span>
+ </div>
+ <p class="muted" id="sched"></p>
+ <div id="status" class="note" hidden></div>
+</section>
+
+<dialog id="confirm">
+ <h2 style="margin-top:0" id="cTitle">Post to TikTok?</h2>
+ <dl id="cList"></dl>
+ <p class="muted">After you confirm, TikTok may take a few minutes to process the post before it appears on the profile.</p>
+ <div class="row"><button id="cYes">Confirm and post</button><button class="ghost" id="cNo">Cancel</button></div>
+</dialog>
+
+<script>
+{
+const REPO = 'mikelamar-beep/overload-media', API = 'https://api.github.com/repos/' + REPO;
+const PAGES = 'https://mikelamar-beep.github.io/overload-media/';
+const $ = id => document.getElementById(id);
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let key = store.get('phq-gh') || '', cfg = null, queue = [], state = {}, approvals = {}, creator = null, post = null, videoSec = 0, busy = false;
+const PRIV = {PUBLIC_TO_EVERYONE: 'Everyone', MUTUAL_FOLLOW_FRIENDS: 'Friends', FOLLOWER_OF_CREATOR: 'Followers', SELF_ONLY: 'Only me'};
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function gh(path, opt = {}) {
+  const r = await fetch(API + path, {...opt, cache: 'no-store', headers: {Authorization: 'Bearer ' + key, Accept: opt.raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', ...(opt.body ? {'Content-Type': 'application/json'} : {})}});
+  if (r.status === 404 && opt.raw) return null;
+  if (!r.ok) throw new Error('GitHub ' + r.status + ': ' + (await r.text()).slice(0, 160));
+  return r.status === 204 ? null : (opt.raw ? r.text() : r.json());
+}
+const file = async p => { const t = await gh('/contents/' + p + '?ref=main&t=' + Date.now(), {raw: true}); return t ? JSON.parse(t) : null; };
+
+// Run one Post HQ workflow action and wait for it to finish (the workflow writes its answer into the repo).
+async function action(act, channel, options, onWait) {
+  const request = act + '-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  await gh('/actions/workflows/poster.yml/dispatches', {method: 'POST', body: JSON.stringify({ref: 'main', inputs: {action: act, channel, options: JSON.stringify(options || {}), request}})});
+  const t0 = Date.now(); let run = null;
+  while (Date.now() - t0 < 15 * 60e3) {
+    await new Promise(r => setTimeout(r, run ? 5000 : 3000));
+    if (!run) {
+      const d = await gh('/actions/workflows/poster.yml/runs?event=workflow_dispatch&per_page=20');
+      run = d.workflow_runs.find(x => (x.display_title || '').includes(request)) || null;
+    } else run = await gh('/actions/runs/' + run.id);
+    if (onWait) onWait(run);
+    if (run && run.status === 'completed') return {request, run};
+  }
+  throw new Error('Post HQ did not answer in 15 minutes');
+}
+
+function setStatus(html, cls) { const s = $('status'); s.hidden = false; s.className = 'note ' + (cls || ''); s.innerHTML = html; }
+
+async function start() {
+  $('setup').hidden = !!key; $('pick').hidden = !key;
+  if (!key) return;
+  try {
+    [cfg, queue, state, approvals] = await Promise.all([file('poster/config.json'), file('poster/queue.json').then(q => q.posts), file('poster/state.json'), file('poster/approvals.json')]);
+    state = state || {}; approvals = approvals || {};
+  } catch (e) { $('setup').hidden = false; $('creator').className = 'note err'; $('creator').textContent = e.message; return; }
+  const tts = Object.entries(cfg.channels).filter(([, c]) => c.platform === 'tiktok');
+  $('ch').innerHTML = tts.map(([k, c]) => `<option value="${k}">${esc(c.app)} (@${esc(c.handle)})</option>`).join('');
+  const want = new URLSearchParams(location.search).get('channel') || store.get('phq-ch');
+  if (want && tts.some(([k]) => k === want)) $('ch').value = want;
+  pickChannel();
+}
+
+async function pickChannel() {
+  const ch = $('ch').value; store.set('phq-ch', ch);
+  creator = null; renderCreator();
+  const now = new Date().toISOString();
+  const items = queue.filter(p => p.channel === ch && !(state[p.id] && state[p.id].status === 'posted') && p.due >= now.slice(0, 10)).sort((a, b) => a.due < b.due ? -1 : 1);
+  $('post').innerHTML = '<option value="">Choose a post</option>' + items.map(p => `<option value="${esc(p.id)}">${new Date(p.due).toLocaleString([], {weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})} · ${p.kind === 'photos' ? 'Photos' : 'Video'} · ${esc((p.hook || p.title || p.caption).slice(0, 60))}${approvals[p.id] ? ' ✓' : ''}</option>`).join('');
+  pickPost();
+  // TikTok asks for fresh creator info each time the posting page is shown
+  try {
+    const cached = await file('poster/creator/' + ch + '.json');
+    if (cached) { creator = {...cached, stale: true}; renderCreator(); }
+    const {request} = await action('creator', ch, {}, () => {});
+    const fresh = await file('poster/creator/' + ch + '.json');
+    creator = fresh && fresh.request === request ? {...fresh, stale: false} : null;
+    if ($('ch').value !== ch) return;  // switched accounts while waiting
+    if (!creator) throw new Error('No answer from TikTok. Is this account connected?');
+  } catch (e) { creator = {error: e.message}; }
+  renderCreator(); renderForm();
+}
+
+function renderCreator() {
+  const box = $('creator');
+  if (!creator) { box.className = 'note'; box.innerHTML = '<span class="spin"></span>Checking the TikTok account…'; return; }
+  if (creator.error) { box.className = 'note err'; box.innerHTML = 'Can\'t reach this TikTok account right now: ' + esc(creator.error) + '<br>Try again in a few minutes. If it keeps happening, connect it again on the <a href="connect.html">connect page</a>.'; return; }
+  box.className = 'note';
+  box.innerHTML = `<div class="who">${creator.creator_avatar_url ? `<img alt="" src="${esc(creator.creator_avatar_url)}">` : ''}<div>Posting to<br><b>${esc(creator.creator_nickname)}</b> <span class="muted">@${esc(creator.creator_username)}</span>${creator.stale ? '<br><span class="muted"><span class="spin"></span>Refreshing account info…</span>' : ''}</div></div>`;
+}
+
+function pickPost() {
+  post = queue.find(p => p.id === $('post').value) || null;
+  $('edit').hidden = $('go').hidden = !post; $('status').hidden = true;
+  if (!post) return;
+  const a = approvals[post.id] || {};
+  videoSec = 0;
+  $('preview').innerHTML = post.kind === 'video'
+    ? `<video id="vid" controls playsinline preload="metadata" src="${PAGES + post.media[0]}"></video>`
+    : `<div class="strip">${post.media.map((m, i) => `<img loading="lazy" alt="Slide ${i + 1}" src="${PAGES + m}">`).join('')}</div>`;
+  if (post.kind === 'video') $('vid').onloadedmetadata = e => { videoSec = Math.round(e.target.duration); renderForm(); };
+  $('title').value = a.title || post.title || post.hook || '';
+  $('caption').value = a.caption || post.caption || '';
+  $('titleLabel').hidden = $('title').hidden = post.kind === 'video';  // video posts use the caption as the title
+  ['allow_comment', 'allow_duet', 'allow_stitch', 'disclose', 'brand_organic', 'brand_content'].forEach(k => $(k).checked = false);
+  $('privacy').dataset.pick = '';
+  const due = new Date(post.due);
+  $('sched').textContent = `Scheduled time: ${due.toLocaleString([], {weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit'})}` + (a.privacy ? ' · already approved' : '');
+  renderForm();
+}
+
+function renderForm() {
+  if (!post) return;
+  const c = creator && !creator.error ? creator : null;
+  const branded = $('disclose').checked && $('brand_content').checked;
+  // privacy: only what TikTok allows for this creator, no default
+  const cur = $('privacy').value;
+  const opts = (c && c.privacy_level_options) || [];
+  $('privacy').innerHTML = '<option value="" disabled>Select who can view</option>' + opts.map(o =>
+    `<option value="${o}" ${branded && o === 'SELF_ONLY' ? 'disabled title="Branded content visibility cannot be set to private."' : ''}>${PRIV[o] || o}${branded && o === 'SELF_ONLY' ? ' (not available for branded content)' : ''}</option>`).join('');
+  $('privacy').value = opts.includes(cur) && !(branded && cur === 'SELF_ONLY') ? cur : '';
+  const pn = $('privacyNote');
+  pn.hidden = !(opts.length === 1 && opts[0] === 'SELF_ONLY');
+  pn.textContent = 'TikTok only allows "Only me" for this account right now (the Post HQ app is still waiting for TikTok\'s approval).';
+  // interactions: off by default, greyed out when the creator turned them off in TikTok
+  const photo = post.kind === 'photos';
+  [['comment', 'comment_disabled'], ['duet', 'duet_disabled'], ['stitch', 'stitch_disabled']].forEach(([k, flag]) => {
+    const row = $('t-' + k), box = $('allow_' + k), dis = !c || !!c[flag];
+    row.hidden = photo && k !== 'comment';
+    row.classList.toggle('off', dis); box.disabled = dis; if (dis) box.checked = false;
+    row.title = c && c[flag] ? 'Turned off in this account\'s TikTok settings' : '';
+  });
+  // commercial content disclosure
+  $('discloseBox').hidden = !$('disclose').checked;
+  const own = $('brand_organic').checked, paid = $('brand_content').checked, on = $('disclose').checked;
+  const priv = $('privacy').value === 'SELF_ONLY';
+  $('brand_content').disabled = priv; $('t-branded').classList.toggle('off', priv);
+  $('t-branded').title = priv ? 'Branded content visibility cannot be set to private.' : '';
+  if (priv && paid) $('brand_content').checked = false;
+  const ln = $('labelNote');
+  ln.hidden = !on || (!own && !paid);
+  ln.textContent = paid ? "Your photo/video will be labeled as 'Paid partnership'." : "Your photo/video will be labeled as 'Promotional content'.";
+  // consent text right before the button
+  const music = '<a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en" target="_blank" rel="noopener">Music Usage Confirmation</a>';
+  const bc = '<a href="https://www.tiktok.com/legal/page/global/bc-policy/en" target="_blank" rel="noopener">Branded Content Policy</a>';
+  $('consent').innerHTML = on && paid ? `By posting, you agree to TikTok's ${bc} and ${music}.` : `By posting, you agree to TikTok's ${music}.`;
+  // video length
+  const max = c && c.max_video_post_duration_sec, tooLong = post.kind === 'video' && max && videoSec > max;
+  $('durNote').hidden = !tooLong; $('durNote').textContent = `This video is ${videoSec} s; this account can post videos up to ${max} s.`;
+  // can we post?
+  let why = '';
+  if (!c) why = creator && creator.error ? 'This TikTok account can\'t post right now. Try again later.' : 'Waiting for the TikTok account info…';
+  else if (c.stale) why = 'Waiting for fresh TikTok account info…';
+  else if (!$('privacy').value) why = 'Choose who can view this post.';
+  else if (on && !own && !paid) why = 'You need to indicate if your content promotes yourself, a third party, or both.';
+  else if (tooLong) why = 'This video is longer than this account allows.';
+  else if (busy) why = 'Working…';
+  $('postNow').disabled = $('approve').disabled = !!why;
+  $('postWrap').title = $('apWrap').title = why;
+}
+
+function choices() {
+  const on = $('disclose').checked;
+  return {id: post.id, privacy: $('privacy').value, allow_comment: $('allow_comment').checked,
+    ...(post.kind === 'video' ? {allow_duet: $('allow_duet').checked, allow_stitch: $('allow_stitch').checked, duration: videoSec} : {title: $('title').value.trim()}),
+    caption: $('caption').value, brand_organic: on && $('brand_organic').checked, brand_content: on && $('brand_content').checked};
+}
+
+let pending = null;
+function ask(kind) {
+  const o = choices(); pending = {kind, o};
+  $('cTitle').textContent = kind === 'publish' ? 'Post to TikTok now?' : 'Approve for its scheduled time?';
+  $('cYes').textContent = kind === 'publish' ? 'Confirm and post' : 'Confirm approval';
+  const yn = b => b ? 'Allowed' : 'Off';
+  $('cList').innerHTML = `<dt>Account</dt><dd>${esc(creator.creator_nickname)} (@${esc(creator.creator_username)})</dd>
+   <dt>Who can view</dt><dd>${PRIV[o.privacy] || o.privacy}</dd><dt>Comments</dt><dd>${yn(o.allow_comment)}</dd>
+   ${post.kind === 'video' ? `<dt>Duet</dt><dd>${yn(o.allow_duet)}</dd><dt>Stitch</dt><dd>${yn(o.allow_stitch)}</dd>` : ''}
+   <dt>Disclosure</dt><dd>${o.brand_content ? 'Paid partnership' : o.brand_organic ? 'Promotional content' : 'None'}</dd>
+   <dt>When</dt><dd>${kind === 'publish' ? 'Now' : new Date(post.due).toLocaleString([], {weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})}</dd>`;
+  $('confirm').showModal();
+}
+
+async function send() {
+  $('confirm').close();
+  const {kind, o} = pending, ch = $('ch').value;
+  busy = true; renderForm();
+  setStatus('<span class="spin"></span>' + (kind === 'publish' ? 'Sending to TikTok…' : 'Saving your approval…'));
+  try {
+    const {request, run} = await action(kind, ch, o, r => {
+      if (r && r.status !== 'completed') setStatus('<span class="spin"></span>' + (kind === 'publish' ? 'Uploading to TikTok. This can take a minute or two…' : 'Saving…'));
+    });
+    const res = await file('poster/publish/' + request + '.json');
+    if (!res) throw new Error(`Post HQ run ended (${run.conclusion}) without a result. Details: ${run.html_url}`);
+    if (res.status === 'failed') throw new Error(res.error);
+    if (kind === 'approve') { approvals[post.id] = o; setStatus('Approved. Post HQ will post it at its scheduled time with these settings.', 'ok'); }
+    else {
+      state[post.id] = {status: 'posted'};
+      const priv = res.result && res.result.privacy === 'SELF_ONLY';
+      setStatus(res.status === 'posted'
+        ? `Sent to TikTok${priv ? ' as "Only me"' : ''}. TikTok may take a few minutes to process it before it shows on the profile.`
+        : 'TikTok is still processing the post. It may take a few minutes to appear on the profile.', 'ok');
+    }
+  } catch (e) { setStatus('Not posted: ' + esc(e.message), 'err'); }
+  busy = false; renderForm();
+}
+
+$('saveKey').onclick = () => { key = $('gh').value.trim(); if (key) { store.set('phq-gh', key); start(); } };
+$('ch').onchange = pickChannel; $('post').onchange = pickPost;
+['privacy', 'allow_comment', 'allow_duet', 'allow_stitch', 'disclose', 'brand_organic', 'brand_content'].forEach(k => $(k).onchange = renderForm);
+$('postNow').onclick = () => ask('publish'); $('approve').onclick = () => ask('approve');
+$('cYes').onclick = send; $('cNo').onclick = () => $('confirm').close();
+start();
+}
+</script>
+</main></body></html>

@@ -1,6 +1,89 @@
 {
  "posts": [
   {
+   "id": "hay-32-young-adult-math",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-13T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-04/32-young-adult-math.mp4"
+   ],
+   "caption": "How many people are in YOUR young adult class? 👇 Be honest 😂\n\nMeet SDA singles beyond your home church on Haystack, the Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #youngadults #christiansingles",
+   "ai": false,
+   "source": "haystack/batch-04",
+   "buffer_post": "6b15b50f1c3199c0f2c552a4"
+  },
+  {
+   "id": "hay-74-car-aunt-comebacks",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-13T21:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-08/74-car-aunt-comebacks/slide-01.jpg",
+    "haystack/videos/batch-08/74-car-aunt-comebacks/slide-02.jpg",
+    "haystack/videos/batch-08/74-car-aunt-comebacks/slide-03.jpg",
+    "haystack/videos/batch-08/74-car-aunt-comebacks/slide-04.jpg",
+    "haystack/videos/batch-08/74-car-aunt-comebacks/slide-05.jpg",
+    "haystack/videos/batch-08/74-car-aunt-comebacks/slide-06.jpg",
+    "haystack/videos/batch-08/74-car-aunt-comebacks/slide-07.jpg"
+   ],
+   "caption": "Which comeback are you using this Sabbath? 😂👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventistlife #sdahumor",
+   "ai": false,
+   "source": "haystack/batch-08",
+   "buffer_post": "6b1e95cfbee0e9daaedf3964",
+   "title": "When the potluck auntie asks why you're still single",
+   "angle": "ranked",
+   "slot": "carousel4"
+  },
+  {
+   "id": "hay-69-car-sabbath-dates",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-14T07:45:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-01.jpg",
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-02.jpg",
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-03.jpg",
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-04.jpg",
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-05.jpg",
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-06.jpg",
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-07.jpg",
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-08.jpg",
+    "haystack/videos/batch-07/69-car-sabbath-dates/slide-09.jpg"
+   ],
+   "caption": "Save this for your next Sabbath 📌 Which one would you pick? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #christiandates #sabbathrest",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9ec9bc9ba00e328395d6",
+   "title": "7 Sabbath afternoon date ideas"
+  },
+  {
+   "id": "hay-61-card-texts-from-mom",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-14T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/61-card-texts-from-mom.mp4"
+   ],
+   "caption": "Tag someone whose mom does this 😂👇\n\nSDA singles, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #sdalife #christiandating",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9e446424bceeb23447d3"
+  },
+  {
+   "id": "hay-33-haystack-debate",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-14T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-04/33-haystack-debate.mp4"
+   ],
+   "caption": "Fritos or tortilla chips? Wrong answers end the date 😤👇\n\nThe dating app named after the best potluck food: Haystack, for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #haystacks #potluck #adventistlife",
+   "ai": false,
+   "source": "haystack/batch-04",
+   "buffer_post": "6b17066ee7d5a4fe707fcb4d"
+  },
+  {
    "id": "ovl-c02-pov-ego-rows",
    "channel": "overload-tiktok",
    "due": "2026-12-14T20:45:00-05:00",
@@ -40,6 +123,52 @@
    "source": "haystack/batch-08",
    "angle": "another-person",
    "hook": "When your non-Adventist friend asks what a Sabbath date even is"
+  },
+  {
+   "id": "hay-70-car-signs-ya",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-15T07:45:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-07/70-car-signs-ya/slide-01.jpg",
+    "haystack/videos/batch-07/70-car-signs-ya/slide-02.jpg",
+    "haystack/videos/batch-07/70-car-signs-ya/slide-03.jpg",
+    "haystack/videos/batch-07/70-car-signs-ya/slide-04.jpg",
+    "haystack/videos/batch-07/70-car-signs-ya/slide-05.jpg",
+    "haystack/videos/batch-07/70-car-signs-ya/slide-06.jpg",
+    "haystack/videos/batch-07/70-car-signs-ya/slide-07.jpg"
+   ],
+   "caption": "Which one hit too close? 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sdayoungadults #adventistchurch #youngadults",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9eca466ad54a078775bb",
+   "title": "Signs you're in the young adult class now"
+  },
+  {
+   "id": "hay-62-card-sabbath-school-question",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-15T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/62-card-sabbath-school-question.mp4"
+   ],
+   "caption": "Which step do YOU always skip? 👇😅\n\nAdventist singles, SDA dating tips.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #sdayoungadults #christiansingles",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9e45e4127730e17b9ad4"
+  },
+  {
+   "id": "hay-36-sabbath-afternoon",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-15T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-04/36-sabbath-afternoon.mp4"
+   ],
+   "caption": "Nap, nature walk, or second potluck plate? Which one are you? 👇\n\nHaystack matches SDA singles on faith, Sabbath and diet.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathrest #adventistlife",
+   "ai": false,
+   "source": "haystack/batch-04",
+   "buffer_post": "6b1858227c0d254cb1278358"
   },
   {
    "id": "ovl-c03-chest-week",
@@ -83,6 +212,52 @@
    "hook": "When your pastor says 'pray about it' and you've prayed for 3 years"
   },
   {
+   "id": "hay-71-car-first-date-questions",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-16T07:45:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-01.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-02.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-03.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-04.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-05.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-06.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-07.jpg"
+   ],
+   "caption": "Which question would you ask first? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #firstdate #christiandating #sdasingles",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9eeb466ad54a07877836",
+   "title": "Questions to ask on an Adventist first date"
+  },
+  {
+   "id": "hay-63-card-dealbreaker-or-not",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-16T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/63-card-dealbreaker-or-not.mp4"
+   ],
+   "caption": "How many are dealbreakers for you? 0, 1, 2 or 3? 👇\n\nSeventh-day Adventist singles, SDA dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #pathfinders #campmeeting #sdasingles",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9e46f30f22d706e3a571"
+  },
+  {
+   "id": "hay-37-stop-scrolling",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-16T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-04/37-stop-scrolling.mp4"
+   ],
+   "caption": "Comment ME if you're dating to marry 💍👇\n\nHaystack is the marriage-minded dating app for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #datingtomarry #christiansingles #futurespouse",
+   "ai": false,
+   "source": "haystack/batch-04",
+   "buffer_post": "6b19a97b7c2ec52673084bb4"
+  },
+  {
    "id": "ovl-c04-skinny-friend",
    "channel": "overload-tiktok",
    "due": "2026-12-16T20:45:00-05:00",
@@ -122,6 +297,52 @@
    "source": "haystack/batch-08",
    "angle": "red-green",
    "hook": "Red flags in an Adventist match (gently)"
+  },
+  {
+   "id": "hay-72-car-adventist-vocab",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-17T07:45:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-07/72-car-adventist-vocab/slide-01.jpg",
+    "haystack/videos/batch-07/72-car-adventist-vocab/slide-02.jpg",
+    "haystack/videos/batch-07/72-car-adventist-vocab/slide-03.jpg",
+    "haystack/videos/batch-07/72-car-adventist-vocab/slide-04.jpg",
+    "haystack/videos/batch-07/72-car-adventist-vocab/slide-05.jpg",
+    "haystack/videos/batch-07/72-car-adventist-vocab/slide-06.jpg",
+    "haystack/videos/batch-07/72-car-adventist-vocab/slide-07.jpg"
+   ],
+   "caption": "Which word confused your non-Adventist friends most? 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #grewupadventist #sdahumor",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9eecf30f22d706e3d723",
+   "title": "Adventist words outsiders don't get"
+  },
+  {
+   "id": "hay-64-card-sundown-friday",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-17T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/64-card-sundown-friday.mp4"
+   ],
+   "caption": "What's your Friday night sundown routine? 👇🕯️\n\nAdventist dating for SDA singles who keep the Sabbath.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #vespers #seventhdayadventist",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9e56bc9ba00e32836e8e"
+  },
+  {
+   "id": "hay-38-delight-thyself",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-17T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-04/38-delight-thyself.mp4"
+   ],
+   "caption": "Praying for your future spouse? Type AMEN 🙏👇\n\nHaystack: dating for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #futurespouse #prayer #christiansingles",
+   "ai": false,
+   "source": "haystack/batch-04",
+   "buffer_post": "6b1afb11187bfa618e79390f"
   },
   {
    "id": "ovl-c05-30-min-back",
@@ -165,6 +386,26 @@
    "hook": "When someone says Adventist dating apps don't work"
   },
   {
+   "id": "hay-73-car-pray-for-spouse",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-18T07:45:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-07/73-car-pray-for-spouse/slide-01.jpg",
+    "haystack/videos/batch-07/73-car-pray-for-spouse/slide-02.jpg",
+    "haystack/videos/batch-07/73-car-pray-for-spouse/slide-03.jpg",
+    "haystack/videos/batch-07/73-car-pray-for-spouse/slide-04.jpg",
+    "haystack/videos/batch-07/73-car-pray-for-spouse/slide-05.jpg",
+    "haystack/videos/batch-07/73-car-pray-for-spouse/slide-06.jpg",
+    "haystack/videos/batch-07/73-car-pray-for-spouse/slide-07.jpg"
+   ],
+   "caption": "Type AMEN if you're praying for your future spouse 🙏\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #futurespouse #prayer #christiansingles",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9eec6424bceeb23477fa",
+   "title": "Things to pray for your future spouse today"
+  },
+  {
    "id": "hay-79-car-camp-meeting-day-7",
    "channel": "haystack-tiktok",
    "due": "2026-12-18T10:30:00-05:00",
@@ -184,6 +425,32 @@
    "source": "haystack/batch-08",
    "angle": "pov",
    "hook": "POV: you meet someone at camp meeting and it's already day 7"
+  },
+  {
+   "id": "hay-40-why-we-built",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-18T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-04/40-why-we-built.mp4"
+   ],
+   "caption": "Why did YOU quit dating apps? 👇\n\nHaystack is the dating app built for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #datingapps #christiandating #seventhdayadventist",
+   "ai": false,
+   "source": "haystack/batch-04",
+   "buffer_post": "6b1c4c7fa005c256b60af34b"
+  },
+  {
+   "id": "hay-65-card-adventist-flirting",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-18T15:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/65-card-adventist-flirting.mp4"
+   ],
+   "caption": "Add your best Adventist pickup line 👇😂\n\nAdventist dating app, SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #christianhumor #sdasingles",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9e57f30f22d706e3b3b6"
   },
   {
    "id": "ovl-c06-not-training",
@@ -226,6 +493,45 @@
    "hook": "3 shoulder press mistakes I see every single day"
   },
   {
+   "id": "hay-08-adventist-couples",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-19T21:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-01/08-adventist-couples.mp4"
+   ],
+   "caption": "Things only Adventist couples understand 😂 What would you add? 👇\n\nFind your person on Haystack, the SDA dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #christiancouple #datingapp",
+   "ai": false,
+   "source": "haystack/batch-01",
+   "buffer_post": "6b1d9e57466ad54a078747ec"
+  },
+  {
+   "id": "hay-66-card-one-conference-over",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-19T22:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/66-card-one-conference-over.mp4"
+   ],
+   "caption": "How many singles at YOUR church? Be honest 👇\n\nMeet Seventh-day Adventist singles near you and beyond.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sdayoungadults #adventistchurch #christiansingles",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b1d9e58466ad54a078747ed"
+  },
+  {
+   "id": "hay-09-two-are-better",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-19T23:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-01/09-two-are-better.mp4"
+   ],
+   "caption": "\"Two are better than one.\" Ecclesiastes 4:9 🙏 Praying for your future spouse? Comment \"Amen\" 👇\n\nHaystack: dating for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #futurespouse #christiandating #christiansingles",
+   "ai": false,
+   "source": "haystack/batch-01",
+   "buffer_post": "6b1d9e59f30f22d706e3b414"
+  },
+  {
    "id": "hay-80-car-then-vs-now",
    "channel": "haystack-tiktok",
    "due": "2026-12-19T23:45:00-05:00",
@@ -245,6 +551,52 @@
    "source": "haystack/batch-08",
    "angle": "then-now",
    "hook": "How your grandparents met vs how you'll meet"
+  },
+  {
+   "id": "hay-88-card-starter-pack",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-20T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-09/88-card-starter-pack.mp4"
+   ],
+   "caption": "Which item is YOU? Comment the number 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #starterpack #sdahumor",
+   "ai": false,
+   "source": "haystack/batch-09",
+   "buffer_post": "6b1ef1875f81751efe2648eb"
+  },
+  {
+   "id": "hay-93-car-potluck-people",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-20T12:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-09/93-car-potluck-people/slide-01.jpg",
+    "haystack/videos/batch-09/93-car-potluck-people/slide-02.jpg",
+    "haystack/videos/batch-09/93-car-potluck-people/slide-03.jpg",
+    "haystack/videos/batch-09/93-car-potluck-people/slide-04.jpg",
+    "haystack/videos/batch-09/93-car-potluck-people/slide-05.jpg",
+    "haystack/videos/batch-09/93-car-potluck-people/slide-06.jpg",
+    "haystack/videos/batch-09/93-car-potluck-people/slide-07.jpg"
+   ],
+   "caption": "Which one are you? Comment the number 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventistlife #sdahumor",
+   "ai": false,
+   "source": "haystack/batch-09",
+   "buffer_post": "6b1ef1a15f81751efe265154",
+   "title": "People you meet at every Adventist potluck"
+  },
+  {
+   "id": "hay-89-card-vespers-text",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-20T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-09/89-card-vespers-text.mp4"
+   ],
+   "caption": "Which draft are you sending? 👇\n\nMeet Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #vespers #christiandating #adventistsingles",
+   "ai": false,
+   "source": "haystack/batch-09",
+   "buffer_post": "6b1ef188409ff957988bca59"
   },
   {
    "id": "ovl-c08-deadlift-back",

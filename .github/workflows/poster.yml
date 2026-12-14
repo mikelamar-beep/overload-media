@@ -1,17 +1,24 @@
 name: Post HQ
+run-name: ${{ github.event.inputs.request && format('Post HQ {0} {1}', github.event.inputs.action, github.event.inputs.request) || 'Post HQ' }}
 on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
     inputs:
       action:
-        description: "run, metrics, or connect"
+        description: "run, metrics, connect, test (Facebook/Instagram go-live post), creator, publish, approve"
         default: run
       channel:
-        description: "connect only: channel key from poster/config.json (e.g. overload-tiktok)"
+        description: "channel key(s) from poster/config.json, comma-separated for connect/test (e.g. haystack-facebook,haystack-instagram)"
         default: ""
       code:
         description: "connect only: TikTok code shown on the connect page, or a Facebook user token"
+        default: ""
+      options:
+        description: "posting screen only: the creator's TikTok settings as JSON"
+        default: "{}"
+      request:
+        description: "posting screen only: request id"
         default: ""
 concurrency:
   group: post-hq
@@ -42,19 +49,27 @@ jobs:
           ACTION: ${{ github.event.inputs.action || 'run' }}
           CHANNEL: ${{ github.event.inputs.channel }}
           CODE: ${{ github.event.inputs.code }}
+          OPTIONS: ${{ github.event.inputs.options }}
+          REQUEST: ${{ github.event.inputs.request }}
         run: |
-          echo "::add-mask::$CODE"
+          if [ -n "$CODE" ]; then echo "::add-mask::$CODE"; fi
+          rc=0
           case "$ACTION" in
             connect)
-              case "$CHANNEL" in
-                *facebook*|*instagram*) python3 poster/engine.py connect "$CHANNEL" --fb-token "$CODE" ;;
-                *) python3 poster/engine.py connect "$CHANNEL" --code "$CODE" ;;
-              esac ;;
+              for ch in ${CHANNEL//,/ }; do
+                case "$ch" in
+                  *facebook*|*instagram*) python3 poster/engine.py connect "$ch" --fb-token "$CODE" || rc=1 ;;
+                  *) python3 poster/engine.py connect "$ch" --code "$CODE" || rc=1 ;;
+                esac
+              done ;;
+            test) for ch in ${CHANNEL//,/ }; do python3 poster/engine.py test "$ch" || rc=1; done ;;
+            creator|publish|approve) python3 poster/engine.py "$ACTION" "$CHANNEL" --options "$OPTIONS" --request "$REQUEST" || rc=1 ;;
             metrics) python3 poster/engine.py metrics ;;
             *) python3 poster/engine.py run
                # metrics once an hour
                if [ "$(date -u +%M)" -lt 10 ]; then python3 poster/engine.py metrics || true; fi ;;
           esac
+          echo "rc=$rc" >> "$GITHUB_ENV"
       - name: Report failures
         if: hashFiles('poster/failures.md') != ''
         env:
@@ -65,7 +80,9 @@ jobs:
       - name: Save queue and tokens
         run: |
           git config user.name "Post HQ"; git config user.email "posthq@users.noreply.github.com"
-          for f in poster/state.json poster/log.jsonl poster/tokens.enc poster/besttimes.json; do [ -e "$f" ] && git add "$f"; done
-          git diff --cached --quiet && exit 0
-          git commit -qm "Post HQ: $ACTION $(date -u +%FT%H:%MZ)"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done
+          for f in poster/state.json poster/log.jsonl poster/tokens.enc poster/besttimes.json poster/config.json poster/approvals.json poster/creator poster/publish; do [ -e "$f" ] && git add "$f"; done
+          if ! git diff --cached --quiet; then
+            git commit -qm "Post HQ: $ACTION $(date -u +%FT%H:%MZ)"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done
+          fi
+          exit "${rc:-0}"
