@@ -74,3 +74,9 @@ python3 poster/engine.py add --channel haystack-tiktok --due "2026-12-20 21:30" 
 python3 poster/dashboard.py                           # rebuild the dashboard page
 ```
 Media are repo paths (served from GitHub Pages) or full `https://` URLs. Reel Talk videos use their public URL on its site, e.g. `https://reeltalk-delta.vercel.app/social/<folder>/<file>.mp4`, so they aren't copied here; TikTok downloads the file and uploads it, Instagram fetches the URL. TikTok photo posts need JPEG/WebP (carousel.py writes .jpg twins); videos upload directly.
+
+## Reel Talk (Dec 14, 2026)
+- Facebook Page "Reel Talk" created (https://www.facebook.com/profile.php?id=61597782291321). Channel `reeltalk-facebook` is set up in dry run with `go_live_after_test`; it mirrors every `reeltalk-tiktok` queue entry as a Reel.
+- Instagram: not created yet. Meta suspended the first account made from Business Suite (repeated failed "create new Instagram profile" attempts). Create it later on Mike's phone, switch it to Business, link it to the Reel Talk Page, then connect `reeltalk-instagram`.
+- To connect: run the workflow with action `connect`, channel `reeltalk-facebook` (add `,reeltalk-instagram` once Instagram exists), code = a Graph API Explorer token for the Post HQ app that includes the Reel Talk Page. The test post is the next upcoming Reel Talk TikTok video (video-only channels fall back to videos).
+- The Reel Talk daily task adds each Reel Talk TikTok to queue.json as `reeltalk-tiktok` (handled_by buffer, so Post HQ only uses it as the source for the Facebook/Instagram mirrors). Videos live in reeltalk/videos/.

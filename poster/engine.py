@@ -564,9 +564,12 @@ def golive(ch, tokens=None):
                 and CFG["channels"].get(p["channel"], {}).get("app") == c["app"]]
     pick = next((p for p in upcoming if p["channel"] == ch and p["kind"] == "photos"), None)  # its own mirror, if any
     if not pick:  # otherwise the app's next TikTok carousel, posted to this channel too
-        src = next((p for p in upcoming if CFG["channels"][p["channel"]]["platform"] == "tiktok" and p["kind"] == "photos"), None)
+        tts = [p for p in upcoming if CFG["channels"][p["channel"]]["platform"] == "tiktok"
+               and p["kind"] in c.get("kinds", ["video", "photos"])]
+        # a carousel if the channel takes them, otherwise the next video (Reel Talk is video only)
+        src = next((p for p in tts if p["kind"] == "photos"), None) or next(iter(tts), None)
         if not src:
-            raise SystemExit(f"no upcoming {c['app']} carousel to use as the test post")
+            raise SystemExit(f"no upcoming {c['app']} TikTok post to use as the test post")
         pick = {**src, "id": f"{src['id']}@{ch}", "channel": ch, "mirror_of": src["id"], "caption": add_cta(src["caption"], c.get("cta"))}
         q["posts"].append(pick)
     if already_posted(q, pick):
