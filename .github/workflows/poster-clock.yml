@@ -1,0 +1,36 @@
+name: Post HQ clock
+# GitHub's own */10 schedule fires only now and then (2 runs in 15 hours on Dec 13-14, 2026), which is
+# not good enough to replace Buffer. This clock starts a Post HQ "run" every 10 minutes from inside a long
+# job, then hands over to a fresh copy of itself before GitHub's 6-hour limit. The hourly cron below only
+# restarts the clock if the chain ever breaks; the concurrency group keeps a single clock alive.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+concurrency:
+  group: post-hq-clock
+  cancel-in-progress: false
+permissions:
+  actions: write
+  contents: read
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Start Post HQ every 10 minutes for about 5.5 hours
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          end=$(( $(date +%s) + 330*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            # wait for the next :x0 minute mark
+            now=$(date +%s); sleep $(( 600 - now % 600 + 5 ))
+            gh workflow run poster.yml --repo "$GITHUB_REPOSITORY" --ref main -f action=run \
+              && echo "tick $(date -u +%H:%M)" || echo "dispatch failed $(date -u +%H:%M)"
+          done
+      - name: Hand over to the next clock
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run poster-clock.yml --repo "$GITHUB_REPOSITORY" --ref main
