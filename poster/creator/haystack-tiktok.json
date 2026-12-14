@@ -1,7 +1,7 @@
 {
  "creator_nickname": "Haystack: SDA Dating App",
  "creator_username": "haystackdatingapp",
- "creator_avatar_url": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/cb20d2cd0d30da9400f8e6d257aa3116~tplv-tiktokx-cropcenter:168:168.webp?dr=9638&refresh_token=ef04235e&x-expires=1797433200&x-signature=diObZu7t6zQN%2BTwm%2F1lLttG31%2BM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=bbadf38d&idc=useast8",
+ "creator_avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/cb20d2cd0d30da9400f8e6d257aa3116~tplv-tiktokx-cropcenter:168:168.webp?dr=9638&refresh_token=40b93261&x-expires=1797433200&x-signature=0fIaLKbn7ZHCiAP2LMA8EDLnrWU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=bbadf38d&idc=useast8",
  "privacy_level_options": [
   "FOLLOWER_OF_CREATOR",
   "MUTUAL_FOLLOW_FRIENDS",
@@ -12,6 +12,6 @@
  "stitch_disabled": true,
  "max_video_post_duration_sec": 3600,
  "channel": "haystack-tiktok",
- "request": "creator-mxnf4dfyttbz",
- "fetched_at": "2026-12-14T10:19:26-05:00"
+ "request": "creator-mxnf6ee1xttd",
+ "fetched_at": "2026-12-14T10:20:54-05:00"
 }
