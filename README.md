@@ -22,6 +22,13 @@ Mike's decision (Dec 12, 2026): @overloadlifts posts **3 different videos a day*
 - **Captions:** a question or tag-a-friend prompt, at most one Overload mention ("Overload (Gym Workout Planner on the App Store)"), 5 hashtags starting with #gymtok. No URLs (TikTok has no clickable links). `isAiGenerated: false` (no synthetic voice).
 - **`overload-state.json`:** which video went to which slot (`posted[<batch>/<id>] = {date, time, tiktok: <post id>}`), so nothing is posted twice.
 
+## Formats from the Dec 14 competitor analysis (Project doc `claude/competitor-video-analysis.md`)
+
+- **Strength-rank carousels** (`slides/render_rank.py`, `slides/rank1.json`): 8 slides, hook over a matched still → Beginner…Elite, one tier per slide → full ladder + comment prompt → app card. Numbers are Overload's own STANDARDS (overload-app `src/engine/extras.ts`, men). TikTok gets the `.mp4` from `tools/carousel_to_video.py`. Reply to bodyweight comments with a new set at that bodyweight.
+- **Myth-bust reels** (`myth/render_myth.py`): ~35 s, one cited study, animated numbers, a real app screen only near the end, "send this to your gym bro" CTA. Voice: ElevenLabs (Montana, `Jyn1nkIE3PRt6dLoOGyf`, eleven_v4). This workspace can't download from elevenlabsusercontent.com, so the render carries a low music bed and the voice is laid on with `vidiq_compose` (one scene, `keepNativeAudio: true`, voiceover = the ElevenLabs content URL, captions none). Check the voice with `vidiq_edit_media transcribe_media` before queueing. Post with `isAiGenerated: true`.
+- **Debate one-liners** (`batch9/`): ~7 s, provocative line → short answer → wordmark.
+- **Every caption asks for a one-number or yes/no reply** ("Just the number 👇", "Comment 1 or 2 👇").
+
 ## Footage matching (hard rule, Mike Dec 13, 2026)
 
 The footage has to show what the words say: a bench press caption or line gets bench press footage, curls get curls, and so on. Until Dec 13 the renderer cycled 20 dark-warehouse clips at random, and those clips only show ropes, kettlebells, landmine and overhead presses and a bike, so most videos mismatched.

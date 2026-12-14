@@ -119,6 +119,66 @@
    "date": "2026-12-20",
    "time": "12:15 PM",
    "tiktok": "6b1f05d55f81751efe2c30ad"
+  },
+  "myth/weekly-sets": {
+   "date": "2026-12-15",
+   "time": "3:00 PM",
+   "tiktok": "6b1fdeedafa6c6f503865b48"
+  },
+  "slides/rank1/bench-180": {
+   "date": "2026-12-16",
+   "time": "3:00 PM",
+   "tiktok": "6b1fdee3afa6c6f5038654e7"
+  },
+  "batch9/cant-bench-225": {
+   "date": "2026-12-21",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee3bb71b35862b3cc6a"
+  },
+  "slides/rank1/deadlift-180": {
+   "date": "2026-12-21",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee4bb71b35862b3cc6b"
+  },
+  "batch9/two-sets-failure": {
+   "date": "2026-12-22",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee4afa6c6f5038654e9"
+  },
+  "slides/rank1/pullup-rank": {
+   "date": "2026-12-22",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee4067d12b51caf7d68"
+  },
+  "batch9/deadlift-2x": {
+   "date": "2026-12-23",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee59ed4ec8b39761857"
+  },
+  "slides/rank1/ohp-180": {
+   "date": "2026-12-23",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee5067d12b51caf7d69"
+  },
+  "batch9/flys-vs-bench": {
+   "date": "2026-12-24",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee6c7b251fe0d776d66"
+  },
+  "slides/rank1/bench-200": {
+   "date": "2026-12-24",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee6c7b251fe0d776d75"
+  },
+  "batch9/ten-pullups": {
+   "date": "2026-12-25",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee7c7b251fe0d776d76"
+  },
+  "batch9/ohp-bodyweight": {
+   "date": "2026-12-25",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee7067d12b51caf7df7"
   }
  }
 }

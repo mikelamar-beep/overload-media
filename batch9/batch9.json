@@ -163,7 +163,8 @@
    "facebook": "",
    "app": false,
    "pools": "lift",
-   "approved": true
+   "approved": true,
+   "dropped": "Dec 20 already has a bro split vs 2x/week post"
   },
   {
    "id": "deadlift-2x",
@@ -325,7 +326,8 @@
    "facebook": "",
    "app": false,
    "pools": "lift",
-   "approved": true
+   "approved": true,
+   "dropped": "Dec 28 already has a same-numbers-as-last-month post"
   },
   {
    "id": "flys-vs-bench",
