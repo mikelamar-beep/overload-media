@@ -53,6 +53,14 @@ Mike's own social scheduler for **Overload, Haystack and Reel Talk**. It works a
 - **Instagram mirror:** the daily task adds every Haystack TikTok it schedules in Buffer to queue.json (`hay-<id>`, `buffer_post`), so each one is mirrored to Instagram. Carousels use the `.jpg` slides (Instagram needs JPEG).
 - **TikTok stays on Buffer** until TikTok approves the Post HQ app. `haystack-tiktok` has `require_approval`: Post HQ only posts a TikTok with the creator's own settings from the posting screen.
 
+## Status (Dec 14, 2026)
+- haystack-facebook: LIVE on Post HQ (test post 1374489009090623_122111496459568786).
+- haystack-instagram: parked (enabled false) until Haystack has an Instagram Professional account linked to the Haystack Page.
+- haystack-tiktok: connected through the SANDBOX app (secrets TIKTOK_CLIENT_KEY/SECRET = sandbox key sbaw3v708gb9v015g6). Sandbox only posts "Only me" to a private account, so TikTok stays on Buffer.
+- Production app submitted for TikTok review Dec 14 with scopes user.info.basic + video.publish (video.list dropped; connect.html requests only those two). Demo video = the posting flow on compose.html.
+- WHEN TIKTOK APPROVES: replace the TIKTOK_CLIENT_KEY / TIKTOK_CLIENT_SECRET secrets with the PRODUCTION key (aw0rk1kk55r7q6vv) and secret, reconnect @haystackdatingapp on connect.html with the production key, then the Content Posting API audit (so posts can be public) before moving TikTok off Buffer.
+- Posting screen GitHub key "Post HQ posting screen" expires Feb 12, 2027.
+
 ## TikTok posting screen (for TikTok's audit)
 https://mikelamar-beep.github.io/overload-media/poster/compose.html follows TikTok's Direct Post rules: it fetches fresh creator info (nickname and avatar shown), offers only the privacy levels TikTok allows with no default, has Comment/Duet/Stitch off by default (greyed out if the creator disabled them; photo posts show Comment only), the commercial-content disclosure toggle (Your brand / Branded content, with the matching labels, and branded content can't be "Only me"), the Music Usage Confirmation (plus Branded Content Policy) consent right above the button, an editable title and caption, a preview, a confirm dialog, and the post status afterwards. "Approve for its scheduled time" saves the same choices in `poster/approvals.json` for the scheduler.
 - How it talks to Post HQ: it starts the Post HQ workflow (actions `creator`, `publish`, `approve`) with a request id and reads the answer from `poster/creator/<channel>.json` or `poster/publish/<request>.json`. It needs a fine-grained GitHub key for this repository only (Actions: read and write; Contents: read), kept in that browser's storage.
