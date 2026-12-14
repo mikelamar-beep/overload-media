@@ -36,6 +36,14 @@ def still(pool, seed):
     im = ImageEnhance.Color(im).enhance(0.6); im = ImageEnhance.Brightness(im).enhance(0.8)
     return im, cid
 
+def still_clip(cid, seed):
+    """Same as still() but for one pinned clip id."""
+    rng = random.Random(seed); lo, hi = assign.LIB[cid]["t"]; t = round(rng.uniform(lo, hi), 1); out = f"/tmp/slide_{cid}_{t}.png"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", f"{CLIPS}/{cid}.mp4", "-frames:v", "1",
+                    "-vf", f"crop=ih*9/16:ih,scale={W}:{H}:flags=lanczos", out], check=True)
+    im = Image.open(out).convert("RGB"); im = ImageEnhance.Color(im).enhance(0.6); im = ImageEnhance.Brightness(im).enhance(0.8)
+    return im, cid
+
 def screen_slide(path, caption):
     bg = Image.new("RGB", (W, H), (12, 12, 14)); sc = Image.open(os.path.join(ROOT, "batch2", "screens", path)).convert("RGB")
     sw = 860; sc = sc.resize((sw, int(sc.height * sw / sc.width)), Image.LANCZOS)

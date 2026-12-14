@@ -2,6 +2,9 @@
 
 Same workflow as Overload: stock footage + captions + end card + music, rendered here, hosted here, and queued in Buffer.
 
+## HARD RULE: never post a TikTok without sound (Mike, Dec 13, 2026)
+Every TikTok, on every account (Overload, Haystack, Reel Talk and any new one), must be a video with an audible audio track. TikTok photo-mode carousels sent through Buffer go out SILENT, so never post images to a TikTok channel. Render every carousel to a video with music first: `python3 tools/carousel_to_video.py <slide_dir> <music> <slide_dir>.mp4` (Haystack: Mixkit tracks from `haystack/library.json`, `--start 8 --sec 3.0`; Overload: audio of `batch1/*.mp4`, `--sec 2.6`). The script refuses to keep a silent file. Before queueing, confirm Buffer's upload_asset result shows an `audioCodec`. Instagram/Facebook carousels can stay as images.
+
 ## Files
 - `render.py` – renders a batch file into 1080x1920 MP4s (`python3 render.py batches/batch-02.json --out /tmp/hs-out`). Needs ffmpeg + Pillow. Downloads Mixkit clips/music on demand.
 - `library.json` – vetted Mixkit clip IDs by mood, and music track IDs.
@@ -46,7 +49,7 @@ Mike liked the cartoon haystack mascot hook and picked two layouts: (1) hook, th
 Mike wants the 3 daily TikToks in a few different styles. Rotate so no two posts in a row share a style, and each new batch mixes them:
 - **Stock** (original): Mixkit clips + captions (`"clip"` scenes), with or without the voiceover.
 - **Cards**: designed text-card videos (`"card": "cream" | "navy" | "gold" | "sage"` scenes, optional `"label"` chip like TIER LIST / RED FLAG / STEP 1). Batch 07 = 60–66. No AI, `isAiGenerated: false`.
-- **Carousel**: TikTok photo-mode posts (`"format": "carousel"`, rendered by `carousel.py` into `videos/batch-NN/<id>/slide-NN.png`, last slide = App Store end card). Post to TikTok as images (upload each slide with Buffer upload_asset, in order). TikTok only; never to Facebook. Batch 07 = 67–73. Listicles, "save this", glossaries and prayer lists work well here.
+- **Carousel**: TikTok photo-mode posts (`"format": "carousel"`, rendered by `carousel.py` into `videos/batch-NN/<id>/slide-NN.png`, last slide = App Store end card). Then render `videos/batch-NN/<id>.mp4` with `tools/carousel_to_video.py` and post THAT video to TikTok (never the images: photo posts go out silent). Never to Facebook. Batch 07 = 67–73. Listicles, "save this", glossaries and prayer lists work well here.
 - **AI people**: photoreal AI stills from `ai/images/p-*.jpg` (`"image": "p-..."` scenes, slow Ken Burns motion). Set `"ai": true` on the video and `isAiGenerated: true` on TikTok (Mike agreed to the label for AI people).
 - **Animated**: 3D animated-movie-style stills of original characters from `ai/images/a-*.jpg` (`"image": "a-..."`), same AI label. Never name or imitate a studio's characters, logos or titles; original characters only.
 - **Mascot** (batch 06 scripts in `mascot/`), occasionally.
@@ -56,3 +59,19 @@ AI images are made by `ai/generate.py` on free Hugging Face ZeroGPU Spaces (FLUX
 
 ## AI image supply (Dec 12, 2026)
 Free Hugging Face quota is about 8 images/day. `.github/workflows/haystack-ai-images.yml` runs `ai/generate.py` daily (secret `HF_TOKEN`) and commits unchecked images. The daily run must look at every new image and delete any with jewelry (necklace, earrings, rings, watch), odd hands or text before using it; FLUX ignores "no jewelry" about half the time. Build an AI-image batch once about 15 clean unused images of a style exist.
+
+
+## ElevenLabs voice (Dec 14, 2026, batch 11 on)
+Mike connected ElevenLabs and vidIQ on Dec 14 and approved switching voiced videos to ElevenLabs (research: `growth/PLAYBOOK.md` "Dec 14 research"). Kokoro is the fallback only when the ElevenLabs connector isn't available in the session.
+- Voice: `"voice": "eleven:nicole"` (Nicole, warm conversational American female, `54FMJGnzgRE67pxXGHg4`, model eleven_v4). Leading direction tags like `[softly]`, `[upbeat]`, `[laughs softly]` are allowed in `"say"` lines.
+- Lines are generated through the ElevenLabs connector and cached in `vo-cache/` (repo root); `render.py` reads the cache and stops with the missing line if one isn't there. How: `tools/eleven_lines.py` (one call per video with `script` + `split`).
+- Formats that broke out for Christian-dating creators (vidIQ outliers, Oct–Dec 2026), all voice-led: encouragement for singles who are waiting (116, 121), marriage-minded advice lists (117), comment-section matchmaking (118), hot takes (119), hyper-specific church humor (120). Aim for 17–22 s with the hook spoken in the first second.
+- `isAiGenerated`: unchanged (false for regular voiceover videos, per Mike's Dec 3 decision; true for AI images and mascot).
+- Batch 11 (116–121) is `"priority": true`; 3 of them replaced the Dec 15 regular TikTok slots (the bumped videos went back to the unposted pool).
+
+
+## Animated-style images (Dec 14, 2026)
+Why there were none until now: the nightly "Haystack AI images" workflow had an empty `HF_TOKEN` secret, so every request failed ("Illegal header value b'Bearer '") while the run still showed green. `generate.py` now fails the run when the token is missing or no image is made.
+- 15 animated stills (`a-*`) were made on Dec 14 with ElevenLabs (gpt-image-2.5-sunburst, 9:16, ~95 credits each) and checked by eye; one stud earring was painted out. They are ready for "image" scenes.
+- **Church look (Mike, Dec 14): churches must look Seventh-day Adventist, never Catholic.** Simple sanctuary: plain wooden pulpit, baptistry window with a river mural, one plain wooden cross, hymn number board, clear windows, a "SABBATH SCHOOL 9:30" sign is a good marker. No altar, candles, statues, crucifix, stained glass or altar cloth. Sabbath lunches: no candlesticks (reads as Jewish Shabbat). Never use the official SDA logo or other church trademarks (implies endorsement).
+- If the free Hugging Face supply stays down, more images can be made with the ElevenLabs connector the same way (set aspect_ratio 9:16 on the node: creative_update_node, then creative_run_flow_nodes with generations_count 1).

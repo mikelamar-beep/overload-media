@@ -1,0 +1,441 @@
+{
+ "batch": 9,
+ "approved": true,
+ "note": "Made Dec 14, 2026: debate / number-reply format from the competitor analysis (claude/competitor-video-analysis.md). One provocative line, a short answer, wordmark ending; every caption asks for a one-number or yes/no reply. Rank claims use Overload's strength standards (men).",
+ "videos": [
+  {
+   "id": "two-sets-failure",
+   "music": "01-arms-day",
+   "beats": [
+    {
+     "text": [
+      "2 sets to failure",
+      "and wonder why you're stuck?"
+     ],
+     "clips": [
+      {
+       "id": "23652",
+       "t": 8.6
+      },
+      {
+       "id": "22960",
+       "t": 6.2
+      }
+     ]
+    },
+    {
+     "text": [
+      "Count your",
+      "weekly sets."
+     ],
+     "dur": 2.2,
+     "clips": [
+      {
+       "id": "47889",
+       "t": 14.3
+      }
+     ]
+    },
+    {
+     "text": [
+      "10+ per muscle",
+      "grew the most."
+     ],
+     "dur": 2.6,
+     "mark": true,
+     "clips": [
+      {
+       "id": "100538",
+       "t": 3.6
+      }
+     ]
+    }
+   ],
+   "tiktok": "How many sets per muscle do you do a week? Just the number 👇 #gymtok #hypertrophy #trainingvolume #gymtips #musclegrowth",
+   "facebook": "",
+   "app": false,
+   "pools": "lift",
+   "approved": true
+  },
+  {
+   "id": "cant-bench-225",
+   "music": "09-chest-day",
+   "beats": [
+    {
+     "text": [
+      "Can't bench 225?",
+      "Comment your max."
+     ],
+     "clips": [
+      {
+       "id": "100543",
+       "t": 9.2
+      },
+      {
+       "id": "100544",
+       "t": 1.3
+      }
+     ]
+    },
+    {
+     "text": [
+      "No shame.",
+      "Just a number."
+     ],
+     "dur": 2.2,
+     "clips": [
+      {
+       "id": "100545",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Beat it by 5 lb",
+      "this month."
+     ],
+     "dur": 2.6,
+     "mark": true,
+     "clips": [
+      {
+       "id": "47889",
+       "t": 3.4
+      }
+     ]
+    }
+   ],
+   "tiktok": "What's your bench max right now? Just the number 👇 #gymtok #benchpress #gymbros #strength #powerlifting",
+   "facebook": "",
+   "app": false,
+   "pools": "bench",
+   "approved": true
+  },
+  {
+   "id": "bro-split-ppl",
+   "music": "06-back-day-1hr",
+   "beats": [
+    {
+     "text": [
+      "Bro split or PPL?",
+      "Pick one."
+     ],
+     "clips": [
+      {
+       "id": "23657",
+       "t": 3.1
+      },
+      {
+       "id": "100535",
+       "t": 2.1
+      }
+     ]
+    },
+    {
+     "text": [
+      "Frequency matters less",
+      "than weekly sets."
+     ],
+     "dur": 2.2,
+     "clips": [
+      {
+       "id": "23460",
+       "t": 4.8
+      }
+     ]
+    },
+    {
+     "text": [
+      "Hit 10+ sets",
+      "per muscle."
+     ],
+     "dur": 2.6,
+     "mark": true,
+     "clips": [
+      {
+       "id": "52099",
+       "t": 15.2
+      }
+     ]
+    }
+   ],
+   "tiktok": "Bro split or PPL? Comment 1 or 2 👇 #gymtok #brosplit #pushpulllegs #trainingsplit #gymtips",
+   "facebook": "",
+   "app": false,
+   "pools": "lift",
+   "approved": true,
+   "dropped": "Dec 20 already has a bro split vs 2x/week post"
+  },
+  {
+   "id": "deadlift-2x",
+   "music": "04-shoulder-day",
+   "beats": [
+    {
+     "text": [
+      "Deadlift 2x",
+      "your bodyweight?"
+     ],
+     "clips": [
+      {
+       "id": "48167",
+       "t": 1.2
+      },
+      {
+       "id": "47891",
+       "t": 0.4
+      }
+     ]
+    },
+    {
+     "text": [
+      "Rarer than",
+      "you think."
+     ],
+     "dur": 2.2,
+     "clips": [
+      {
+       "id": "47891",
+       "t": 1.2
+      }
+     ]
+    },
+    {
+     "text": [
+      "Overload ranks it:",
+      "Intermediate."
+     ],
+     "dur": 2.6,
+     "mark": true,
+     "clips": [
+      {
+       "id": "47891",
+       "t": 2.0
+      }
+     ]
+    }
+   ],
+   "tiktok": "Can you deadlift 2x your bodyweight? Yes or no 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #deadlift #strengthstandards #gymbros #powerlifting",
+   "facebook": "",
+   "app": false,
+   "pools": "deadlift",
+   "approved": true
+  },
+  {
+   "id": "ten-pullups",
+   "music": "02-swap",
+   "beats": [
+    {
+     "text": [
+      "10 pull-ups",
+      "in a row?"
+     ],
+     "clips": [
+      {
+       "id": "100551",
+       "t": 6.6
+      },
+      {
+       "id": "23928",
+       "t": 3.8
+      }
+     ]
+    },
+    {
+     "text": [
+      "Most guys",
+      "can't."
+     ],
+     "dur": 2.2,
+     "clips": [
+      {
+       "id": "44410",
+       "t": 11.7
+      }
+     ]
+    },
+    {
+     "text": [
+      "8+ strict reps =",
+      "Intermediate."
+     ],
+     "dur": 2.6,
+     "mark": true,
+     "clips": [
+      {
+       "id": "44421",
+       "t": 15.0
+      }
+     ]
+    }
+   ],
+   "tiktok": "How many strict pull-ups can you do? Just the number 👇 #gymtok #pullups #backday #calisthenics #gymbros",
+   "facebook": "",
+   "app": false,
+   "pools": "pullup",
+   "approved": true
+  },
+  {
+   "id": "same-weight",
+   "music": "08-progress",
+   "beats": [
+    {
+     "text": [
+      "Same weight as",
+      "last month?"
+     ],
+     "clips": [
+      {
+       "id": "100535",
+       "t": 2.9
+      },
+      {
+       "id": "52098",
+       "t": 7.9
+      }
+     ]
+    },
+    {
+     "text": [
+      "That's not training.",
+      "That's attendance."
+     ],
+     "dur": 2.2,
+     "clips": [
+      {
+       "id": "23652",
+       "t": 4.7
+      }
+     ]
+    },
+    {
+     "text": [
+      "Add 1 rep",
+      "or 5 lb."
+     ],
+     "dur": 2.6,
+     "mark": true,
+     "clips": [
+      {
+       "id": "100541",
+       "t": 5.0
+      }
+     ]
+    }
+   ],
+   "tiktok": "Did you beat last week's numbers? Yes or no 👇 #gymtok #progressiveoverload #gymtips #gains #newpr",
+   "facebook": "",
+   "app": false,
+   "pools": "lift",
+   "approved": true,
+   "dropped": "Dec 28 already has a same-numbers-as-last-month post"
+  },
+  {
+   "id": "flys-vs-bench",
+   "music": "07-warm-ups",
+   "beats": [
+    {
+     "text": [
+      "Cable flys or bench",
+      "for chest?"
+     ],
+     "clips": [
+      {
+       "id": "100547",
+       "t": 7.4
+      },
+      {
+       "id": "100548",
+       "t": 1.7
+      }
+     ]
+    },
+    {
+     "text": [
+      "Both work.",
+      "Sets matter more."
+     ],
+     "dur": 2.2,
+     "clips": [
+      {
+       "id": "100548",
+       "t": 5.7
+      }
+     ]
+    },
+    {
+     "text": [
+      "10+ chest sets",
+      "a week."
+     ],
+     "dur": 2.6,
+     "mark": true,
+     "clips": [
+      {
+       "id": "100548",
+       "t": 7.6
+      }
+     ]
+    }
+   ],
+   "tiktok": "Flys or bench for chest growth? Comment 1 or 2 👇 #gymtok #chestday #cablefly #hypertrophy #gymtips",
+   "facebook": "",
+   "app": false,
+   "pools": "chestfly",
+   "approved": true
+  },
+  {
+   "id": "ohp-bodyweight",
+   "music": "05-pr-card",
+   "beats": [
+    {
+     "text": [
+      "Overhead press",
+      "your bodyweight?"
+     ],
+     "clips": [
+      {
+       "id": "52091",
+       "t": 4.7
+      },
+      {
+       "id": "100533",
+       "t": 0.9
+      }
+     ]
+    },
+    {
+     "text": [
+      "That's",
+      "Advanced."
+     ],
+     "dur": 2.2,
+     "clips": [
+      {
+       "id": "52099",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Most lifters",
+      "never get there."
+     ],
+     "dur": 2.6,
+     "mark": true,
+     "clips": [
+      {
+       "id": "52098",
+       "t": 3.0
+      }
+     ]
+    }
+   ],
+   "tiktok": "What's your overhead press max? Just the number 👇 #gymtok #overheadpress #shoulderday #strength #gymbros",
+   "facebook": "",
+   "app": false,
+   "pools": "shoulderpress",
+   "approved": true
+  }
+ ]
+}

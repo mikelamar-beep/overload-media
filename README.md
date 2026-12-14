@@ -1,5 +1,9 @@
 # Overload media
 
+## HARD RULE: never post a TikTok without sound (Mike, Dec 13, 2026)
+Every TikTok, on every account (Overload, Haystack, Reel Talk and any new one), must be a video with an audible audio track. TikTok photo-mode carousels sent through Buffer go out SILENT, so never post images to a TikTok channel. Render every carousel to a video with music first: `python3 tools/carousel_to_video.py <slide_dir> <music> <slide_dir>.mp4` (Haystack: Mixkit tracks from `haystack/library.json`, `--start 8 --sec 3.0`; Overload: audio of `batch1/*.mp4`, `--sec 2.6`). The script refuses to keep a silent file. Before queueing, confirm Buffer's upload_asset result shows an `audioCodec`. Instagram/Facebook carousels can stay as images.
+
+
 Finished marketing videos for the Overload app (@overloadlifts), hosted here so Buffer can pull them for scheduled TikTok posts.
 
 ## Haystack
@@ -17,6 +21,13 @@ Mike's decision (Dec 12, 2026): @overloadlifts posts **3 different videos a day*
 - **Video URLs for Buffer:** commit-pinned raw URLs (jsDelivr fails past ~550 MB): `https://raw.githubusercontent.com/mikelamar-beep/overload-media/<SHA>/batchN/videos/<file>.mp4`.
 - **Captions:** a question or tag-a-friend prompt, at most one Overload mention ("Overload (Gym Workout Planner on the App Store)"), 5 hashtags starting with #gymtok. No URLs (TikTok has no clickable links). `isAiGenerated: false` (no synthetic voice).
 - **`overload-state.json`:** which video went to which slot (`posted[<batch>/<id>] = {date, time, tiktok: <post id>}`), so nothing is posted twice.
+
+## Formats from the Dec 14 competitor analysis (Project doc `claude/competitor-video-analysis.md`)
+
+- **Strength-rank carousels** (`slides/render_rank.py`, `slides/rank1.json`): 8 slides, hook over a matched still → Beginner…Elite, one tier per slide → full ladder + comment prompt → app card. Numbers are Overload's own STANDARDS (overload-app `src/engine/extras.ts`, men). TikTok gets the `.mp4` from `tools/carousel_to_video.py`. Reply to bodyweight comments with a new set at that bodyweight.
+- **Myth-bust reels** (`myth/render_myth.py`): ~35 s, one cited study, animated numbers, a real app screen only near the end, "send this to your gym bro" CTA. Voice: ElevenLabs (Montana, `Jyn1nkIE3PRt6dLoOGyf`, eleven_v4). Update Dec 14, 2026: elevenlabsusercontent.com downloads now work from the workspace (curl the generation's preview_url), so mix the voice locally with ffmpeg under the music bed and check it with faster-whisper (`tools/eleven_lines.py` shows how). Avoid `vidiq_compose`/`vidiq_edit_media` for this: vidIQ credits are only 150 a month. Post with `isAiGenerated: true`.
+- **Debate one-liners** (`batch9/`): ~7 s, provocative line → short answer → wordmark.
+- **Every caption asks for a one-number or yes/no reply** ("Just the number 👇", "Comment 1 or 2 👇").
 
 ## Footage matching (hard rule, Mike Dec 13, 2026)
 

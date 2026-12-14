@@ -12,10 +12,15 @@ this repo (or full https URLs, see media_url); TikTok photos are pulled from Git
   python3 poster/engine.py besttimes      write poster/besttimes.json (views by weekday x hour)
   python3 poster/engine.py add --channel C --due "2026-12-14 20:45" --kind photos --media a.jpg b.jpg --caption "..."
   python3 poster/engine.py status         print the next posts and recent results
+  python3 poster/engine.py creator CH     TikTok creator info for the posting screen (poster/creator/CH.json)
+  python3 poster/engine.py publish CH --options JSON --request R   post one queued item now with the creator's settings
+  python3 poster/engine.py approve CH --options JSON --request R   save the creator's settings for a scheduled post
+  python3 poster/engine.py test CH        Facebook/Instagram: one real post now; on success the channel goes live
 
 Secrets (GitHub Actions secrets): POSTER_KEY (any long password; encrypts poster/tokens.enc),
 TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, META_APP_ID, META_APP_SECRET.
 """
+import shutil, subprocess
 import argparse, datetime as dt, json, math, os, re, sys, time
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -28,6 +33,7 @@ CFG = json.loads((HERE / "config.json").read_text())
 TZ = ZoneInfo(CFG["timezone"])
 QUEUE, STATE = HERE / "queue.json", HERE / "state.json"   # queue: written by Claude tasks; state: written only by this engine
 LOG, TOKENS = HERE / "log.jsonl", HERE / "tokens.enc"
+APPROVALS = HERE / "approvals.json"   # TikTok choices saved from the posting screen (compose.html), keyed by post id
 STATE_KEYS = ("status", "posted_at", "dry_run", "result", "error", "attempts", "retry_at", "metrics")
 TT = "https://open.tiktokapis.com/v2"
 FB = "https://graph.facebook.com/v21.0"
@@ -53,7 +59,12 @@ def load_queue():
                 twins.append({**p, "id": f"{p['id']}@{m}", "channel": m, "mirror_of": p["id"],
                               "caption": add_cta(p["caption"], mc.get("cta"))})
     q["posts"] += twins
+    ap = json.loads(APPROVALS.read_text()) if APPROVALS.exists() else {}
     for p in q["posts"]:
+        if p["id"] in ap:  # the creator's own settings (and any edited title/caption) from the posting screen
+            a = ap[p["id"]]
+            p["tiktok"] = a
+            p.update({k: a[k] for k in ("caption", "title") if a.get(k)})
         p.setdefault("status", "scheduled")
         p.update(st.get(p["id"], {}))
     q["posts"].sort(key=lambda p: p["due"])
@@ -150,15 +161,37 @@ def tt_call(token, path, body, params=None):
         raise RuntimeError(f"TikTok {path}: {j['error']}")
     return j.get("data", {})
 
-def tt_post(ch, p, tokens):
+def tt_creator(ch, tokens):
+    """TikTok creator_info: nickname, avatar, allowed privacy levels and the creator's interaction settings.
+    TikTok's Direct Post guidelines require fetching this fresh before every post."""
+    return tt_call(tt_tokens(ch, tokens), "/post/publish/creator_info/query/", {})
+
+def tt_post(ch, p, tokens, opts=None):
+    """opts are the creator's choices from the posting screen (compose.html) or a saved approval:
+    privacy, allow_comment, allow_duet, allow_stitch, brand_organic (your brand), brand_content (paid partnership)."""
     c = CFG["channels"][ch]
+    opts = opts or p.get("tiktok") or {}
     token = tt_tokens(ch, tokens)
     info = tt_call(token, "/post/publish/creator_info/query/", {})
-    privacy = c.get("privacy", "PUBLIC_TO_EVERYONE")
-    if privacy not in info.get("privacy_level_options", []):
-        privacy = "SELF_ONLY"  # unaudited app or private account: TikTok only allows this
-    base = {"privacy_level": privacy, "disable_comment": False, "is_aigc": bool(p.get("ai")),
-            "brand_organic_toggle": bool(p.get("brand_organic", False))}
+    allowed = info.get("privacy_level_options", [])
+    privacy = opts.get("privacy") or c.get("privacy", "PUBLIC_TO_EVERYONE")
+    if privacy not in allowed:
+        if allowed == ["SELF_ONLY"] and not opts.get("privacy"):
+            privacy = "SELF_ONLY"  # unaudited app: TikTok only allows this
+        else:
+            raise RuntimeError(f"privacy {privacy} is not allowed for this creator right now (allowed: {allowed})")
+    if opts.get("brand_content") and privacy == "SELF_ONLY":
+        raise RuntimeError("Branded content visibility cannot be set to private")
+    if p["kind"] != "video":  # Mike's rule: never post a TikTok without sound. Photo posts go out silent.
+        raise RuntimeError("refusing TikTok photo post: TikToks must be videos with sound (render with tools/carousel_to_video.py)")
+    if p["kind"] == "video" and p.get("duration") and info.get("max_video_post_duration_sec") \
+            and p["duration"] > info["max_video_post_duration_sec"]:
+        raise RuntimeError(f"video is {p['duration']} s; this creator can post up to {info['max_video_post_duration_sec']} s")
+    def off(key, flag):  # interactions are off unless the creator turned them on, and always off if TikTok says disabled
+        return bool(info.get(flag)) or not opts.get(key, not opts)
+    base = {"privacy_level": privacy, "disable_comment": off("allow_comment", "comment_disabled"), "is_aigc": bool(p.get("ai")),
+            "brand_organic_toggle": bool(opts.get("brand_organic", p.get("brand_organic", False))),
+            "brand_content_toggle": bool(opts.get("brand_content", False))}
     if p["kind"] == "video":
         f = ROOT / p["media"][0]
         if p["media"][0].startswith("https://") or not f.exists():  # the workflow checks out only poster/; fetch it
@@ -166,10 +199,16 @@ def tt_post(ch, p, tokens):
             with requests.get(media_url(p["media"][0]), stream=True, timeout=300) as r:
                 r.raise_for_status(); f.write_bytes(r.content)
         size = f.stat().st_size
+        if shutil.which("ffprobe"):  # never post a TikTok without sound
+            a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=codec_type",
+                                "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout
+            if "audio" not in a:
+                raise RuntimeError("refusing TikTok video with no audio track")
         chunk = size if size <= 64 * 2**20 else 10 * 2**20
         n = max(1, size // chunk)
         d = tt_call(token, "/post/publish/video/init/", {
-            "post_info": {**base, "title": p["caption"][:2200], "disable_duet": False, "disable_stitch": False,
+            "post_info": {**base, "title": p["caption"][:2200], "disable_duet": off("allow_duet", "duet_disabled"),
+                          "disable_stitch": off("allow_stitch", "stitch_disabled"),
                           "video_cover_timestamp_ms": p.get("cover_ms", 1000)},
             "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": chunk, "total_chunk_count": n}})
         with f.open("rb") as fh:
@@ -213,7 +252,7 @@ def fb_post(ch, p, tokens):
         start = requests.post(f"{FB}/{page}/video_reels", params={"upload_phase": "start", "access_token": token}, timeout=60).json()
         vid = start["video_id"]
         up = requests.post(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", timeout=300,
-                           headers={"Authorization": f"OAuth {token}", "file_url": media_url(p["media"][0])}).json()
+                           headers={"Authorization": f"OAuth {token}", "file_url": p.get("media_url") or media_url(p["media"][0])}).json()
         if not up.get("success"):
             raise RuntimeError(f"Facebook upload: {up}")
         fin = requests.post(f"{FB}/{page}/video_reels", timeout=60, params={
@@ -263,7 +302,7 @@ def ig_post(ch, p, tokens):
             raise RuntimeError(f"Instagram media: {r}")
         return r["id"]
     if p["kind"] == "video":
-        cid = create(media_type="REELS", video_url=media_url(p["media"][0]), caption=cap, share_to_feed="true")
+        cid = create(media_type="REELS", video_url=p.get("media_url") or media_url(p["media"][0]), caption=cap, share_to_feed="true")
         ig_wait(cid, token)
     elif len(p["media"]) == 1:
         cid = create(image_url=media_url(p["media"][0]), caption=cap)
@@ -301,6 +340,8 @@ def run(args):
             p.update(status="skipped", error=f"posted by {ch['handled_by'].title()}, not Post HQ"); continue
         if not ch or not ch.get("enabled"):
             p.update(status="skipped", error="channel disabled or unknown"); continue
+        if ch["platform"] == "tiktok" and ch.get("require_approval") and not p.get("tiktok"):
+            p.update(status="skipped", error="not approved on the posting screen (compose.html)"); continue
         if ch.get("blackout") and in_blackout(ch["blackout"], due):
             p.update(status="skipped", error=f"inside {ch['blackout']} blackout"); log("skipped", id=p["id"], why="blackout"); continue
         if already_posted(q, p):
@@ -421,6 +462,128 @@ def connect(args):
                 raise SystemExit(f"No Instagram Business/Creator account is linked to the '{c['page_name']}' Facebook Page")
             tokens[args.channel].update(ig_id=acct["id"], ig_username=acct.get("username"))
     save_tokens(tokens); log("connected", channel=args.channel)
+    if c.get("go_live_after_test"):
+        golive(args.channel, tokens)
+
+
+# ---------- TikTok posting screen (poster/compose.html) ----------
+# The page dispatches this workflow with action creator / publish / approve and a request id, waits for the run,
+# then reads poster/creator/<channel>.json or poster/publish/<request>.json from the repo.
+def _out(path, data):
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+
+def creator(args):
+    tokens = load_tokens()
+    info = tt_creator(args.channel, tokens)
+    keep = ("creator_nickname", "creator_username", "creator_avatar_url", "privacy_level_options", "comment_disabled",
+            "duet_disabled", "stitch_disabled", "max_video_post_duration_sec")
+    _out(HERE / "creator" / f"{args.channel}.json", {**{k: info.get(k) for k in keep}, "channel": args.channel,
+         "request": args.request, "fetched_at": dt.datetime.now(TZ).isoformat(timespec="seconds")})
+    log("creator_info", channel=args.channel, nickname=info.get("creator_nickname"))
+
+def _options(args):
+    o = json.loads(args.options or "{}")
+    allowed = {"id", "privacy", "allow_comment", "allow_duet", "allow_stitch", "brand_organic", "brand_content", "title", "caption", "duration", "revoke"}
+    return {k: v for k, v in o.items() if k in allowed}
+
+def publish(args):
+    """Post one queued item to TikTok now, with the settings the creator picked on the posting screen."""
+    out = HERE / "publish" / f"{args.request or 'manual'}.json"
+    o = _options(args)
+    rec = {"request": args.request, "channel": args.channel, "id": o.get("id"), "status": "started",
+           "at": dt.datetime.now(TZ).isoformat(timespec="seconds")}
+    try:
+        ch = CFG["channels"][args.channel]
+        if ch["platform"] != "tiktok":
+            raise RuntimeError("the posting screen is for TikTok channels")
+        if ch.get("blackout") and in_blackout(ch["blackout"], dt.datetime.now(TZ)):
+            raise RuntimeError("Sabbath pause is on (Friday sundown to Saturday sundown); try again after sundown Saturday")
+        q = load_queue()
+        p = next((x for x in q["posts"] if x["id"] == o.get("id") and x["channel"] == args.channel), None)
+        if not p:
+            raise RuntimeError(f"{o.get('id')} is not in the {args.channel} queue")
+        p = {**p, **{k: o[k] for k in ("caption", "title", "duration") if o.get(k)}}
+        res = tt_post(args.channel, p, load_tokens(), o)
+        rec.update(status="posted" if res.get("post_id") or res.get("privacy") == "SELF_ONLY" else "processing", result=res)
+        # remember it so the scheduler never posts the same media to this channel again
+        st = json.loads(STATE.read_text()) if STATE.exists() else {}
+        st[p["id"]] = {"status": "posted", "posted_at": dt.datetime.now(TZ).isoformat(timespec="seconds"),
+                       "result": {**res, "via": "compose"}}
+        STATE.write_text(json.dumps(st, indent=1, ensure_ascii=False) + "\n")
+        log("posted", id=p["id"], channel=args.channel, via="compose", **res)
+    except Exception as e:  # noqa: BLE001
+        rec.update(status="failed", error=str(e)[:500])
+        log("error", id=o.get("id"), channel=args.channel, via="compose", error=rec["error"])
+    rec["done_at"] = dt.datetime.now(TZ).isoformat(timespec="seconds")
+    _out(out, rec)
+    if rec["status"] == "failed":
+        raise SystemExit(rec["error"])
+
+def approve(args):
+    """Save the creator's TikTok settings for a queued post; the scheduler posts it at its time with exactly these."""
+    o = _options(args)
+    ap = json.loads(APPROVALS.read_text()) if APPROVALS.exists() else {}
+    if o.get("revoke"):
+        ap.pop(o["id"], None)
+    else:
+        if not o.get("privacy"):
+            raise SystemExit("pick who can view the post first")
+        ap[o["id"]] = {**{k: v for k, v in o.items() if k != "id"}, "channel": args.channel,
+                       "approved_at": dt.datetime.now(TZ).isoformat(timespec="seconds")}
+    APPROVALS.write_text(json.dumps(ap, indent=1, ensure_ascii=False) + "\n")
+    _out(HERE / "publish" / f"{args.request or 'manual'}.json",
+         {"request": args.request, "channel": args.channel, "id": o.get("id"), "status": "approved"})
+    log("approved", id=o.get("id"), channel=args.channel)
+
+
+# ---------- go live after a test post (Facebook / Instagram) ----------
+def set_config(ch, **changes):
+    """Edit one channel in config.json (the workflow commits it). A value of None removes the key."""
+    raw = json.loads((HERE / "config.json").read_text())
+    c = raw["channels"][ch]
+    for k, v in changes.items():
+        if v is None:
+            c.pop(k, None)
+        else:
+            c[k] = v
+    (HERE / "config.json").write_text(json.dumps(raw, indent=1, ensure_ascii=False) + "\n")
+    CFG["channels"][ch] = c
+
+def golive(ch, tokens=None):
+    """Publish one real post now (the next upcoming approved carousel for this app); if it works, switch the channel
+    from dry run to live and hand it over from Buffer to Post HQ."""
+    c = CFG["channels"][ch]
+    now = dt.datetime.now(TZ)
+    if c.get("blackout") and in_blackout(c["blackout"], now):
+        log("golive_waiting", channel=ch, why="Sabbath pause; run the workflow with action test after sundown Saturday")
+        return
+    tokens = tokens or load_tokens()
+    q = load_queue()
+    upcoming = [p for p in q["posts"] if p["status"] == "scheduled" and p["due"] > now.isoformat()
+                and CFG["channels"].get(p["channel"], {}).get("app") == c["app"]]
+    pick = next((p for p in upcoming if p["channel"] == ch and p["kind"] == "photos"), None)  # its own mirror, if any
+    if not pick:  # otherwise the app's next TikTok carousel, posted to this channel too
+        src = next((p for p in upcoming if CFG["channels"][p["channel"]]["platform"] == "tiktok" and p["kind"] == "photos"), None)
+        if not src:
+            raise SystemExit(f"no upcoming {c['app']} carousel to use as the test post")
+        pick = {**src, "id": f"{src['id']}@{ch}", "channel": ch, "mirror_of": src["id"], "caption": add_cta(src["caption"], c.get("cta"))}
+        q["posts"].append(pick)
+    if already_posted(q, pick):
+        raise SystemExit(f"{pick['id']} is already posted on {ch}")
+    try:
+        res = {"facebook": fb_post, "instagram": ig_post}[c["platform"]](ch, pick, tokens)
+    except Exception as e:  # noqa: BLE001
+        log("golive_failed", channel=ch, id=pick["id"], error=str(e)[:400])
+        raise SystemExit(f"Test post on {ch} failed, channel stays in dry run: {e}")
+    pick.update(status="posted", posted_at=dt.datetime.now(TZ).isoformat(timespec="seconds"), result={**res, "test": True})
+    save_state(q)
+    set_config(ch, dry_run=False, enabled=True, handled_by=None, go_live_after_test=None,
+               live_since=dt.datetime.now(TZ).isoformat(timespec="seconds"))
+    log("live", channel=ch, test_id=pick["id"], **res)
+
+def test(args):
+    golive(args.channel)
 
 
 # ---------- add / status ----------
@@ -457,8 +620,12 @@ def main():
     for k in ("id", "title", "first_comment", "source", "angle"):
         a.add_argument(f"--{k.replace('_', '-')}", dest=k)
     a.add_argument("--ai", action="store_true")
+    for name in ("creator", "publish", "approve", "test"):
+        x = sub.add_parser(name); x.add_argument("channel")
+        x.add_argument("--options", default="{}"); x.add_argument("--request", default="")
     args = ap.parse_args()
-    {"run": run, "metrics": metrics, "besttimes": besttimes, "connect": connect, "add": add, "status": status}[args.cmd](args)
+    {"run": run, "metrics": metrics, "besttimes": besttimes, "connect": connect, "add": add, "status": status,
+     "creator": creator, "publish": publish, "approve": approve, "test": test}[args.cmd](args)
 
 
 if __name__ == "__main__":

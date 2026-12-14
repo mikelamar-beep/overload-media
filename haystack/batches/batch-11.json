@@ -1,0 +1,279 @@
+{
+ "note": "Batch 11 (Dec 14, 2026): first ElevenLabs-voiced batch (voice eleven:nicole). Formats from the Dec 14 vidIQ outlier research: voiced encouragement, marriage-minded advice, comment matchmaking, hot take, church humor. Priority so it goes out first.",
+ "priority": true,
+ "approved": true,
+ "videos": [
+  {
+   "id": "116-el-waiting-not-wasted",
+   "voice": "eleven:nicole",
+   "music": 1081,
+   "scenes": [
+    {
+     "clip": 4664,
+     "start": 1,
+     "dur": 2.4,
+     "text": "If you've been praying for a spouse for years",
+     "say": "[softly] If you've been praying for a spouse for years, this one's for you.",
+     "pos": "top",
+     "hook": true
+    },
+    {
+     "clip": 48607,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Waiting isn't wasted",
+     "say": "Waiting isn't wasted. God isn't late."
+    },
+    {
+     "clip": 22192,
+     "start": 1,
+     "dur": 2.4,
+     "text": "\"The LORD is good unto them that wait for him\"",
+     "small": "Lamentations 3:25",
+     "say": "The Lord is good unto them that wait for him."
+    },
+    {
+     "clip": 44495,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Comment AMEN if you're still believing",
+     "say": "If you're still believing, comment amen."
+    }
+   ],
+   "end": {
+    "line": "Keep praying. Keep your heart open.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Still praying for your future spouse? Comment AMEN 🙏👇\n\nFor Seventh-day Adventist singles who are waiting well.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiansingles #waitingonGod #prayingforyourspouse",
+   "facebook": "Still praying for your future spouse? Comment AMEN 🙏 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "117-el-three-marriage-questions",
+   "voice": "eleven:nicole",
+   "music": 616,
+   "scenes": [
+    {
+     "clip": 4530,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Dating with marriage in mind? Ask these 3 early",
+     "say": "Dating with marriage in mind? Ask these three questions early.",
+     "pos": "top",
+     "hook": true
+    },
+    {
+     "clip": 48163,
+     "start": 1,
+     "dur": 2.4,
+     "text": "1. What does Sabbath look like for you?",
+     "say": "First. What does Sabbath look like for you?"
+    },
+    {
+     "clip": 12587,
+     "start": 1,
+     "dur": 2.4,
+     "text": "2. What will church look like in our home?",
+     "say": "Next. What will church look like in our home?"
+    },
+    {
+     "clip": 4661,
+     "start": 1,
+     "dur": 2.4,
+     "text": "3. How do you want to serve in 5 years?",
+     "say": "And how do you want to serve, five years from now?"
+    },
+    {
+     "clip": 44495,
+     "start": 2,
+     "dur": 2.4,
+     "text": "What would you add?",
+     "say": "What would you add?"
+    }
+   ],
+   "end": {
+    "line": "Date with intention.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "What question would YOU add? 👇\n\nMarriage-minded dating for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #datingwithpurpose #marriageminded",
+   "facebook": "Dating with marriage in mind? 3 questions to ask early. What would you add? 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "118-el-comment-your-conference",
+   "voice": "eleven:nicole",
+   "music": 659,
+   "scenes": [
+    {
+     "clip": 40657,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Adventist singles: let's do this in the comments",
+     "say": "[upbeat] Adventist singles. Let's try something in the comments.",
+     "pos": "top",
+     "hook": true
+    },
+    {
+     "clip": 5901,
+     "start": 2,
+     "dur": 2.4,
+     "text": "Comment your conference + your city",
+     "say": "Comment your conference and your city."
+    },
+    {
+     "clip": 45857,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Then say hi to someone near you",
+     "say": "Then scroll the comments, and say hi to someone near you."
+    },
+    {
+     "clip": 4205,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Your person might be one conference over",
+     "say": "Your person might be one conference over."
+    }
+   ],
+   "end": {
+    "line": "Meet SDA singles beyond your home church.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Comment your conference + city and say hi to someone near you 👇\n\nAdventist singles meetup, comment section edition.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistsingles #christiansingles #seventhdayadventist",
+   "facebook": "Adventist singles: comment your conference and city, then say hi to someone near you 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "119-el-church-too-small",
+   "voice": "eleven:nicole",
+   "music": 292,
+   "scenes": [
+    {
+     "clip": 12587,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Unpopular opinion: your church is too small to find your spouse in",
+     "say": "Unpopular opinion. Your home church is too small to find your spouse in.",
+     "pos": "top",
+     "hook": true
+    },
+    {
+     "clip": 21632,
+     "start": 1,
+     "dur": 2.4,
+     "text": "12 young adults. 4 are your cousins.",
+     "say": "[laughs softly] Twelve young adults. Four of them are your cousins."
+    },
+    {
+     "clip": 48410,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Pray big. Look wider.",
+     "say": "So pray big, and look wider."
+    },
+    {
+     "clip": 4205,
+     "start": 2,
+     "dur": 2.4,
+     "text": "Agree or disagree?",
+     "say": "Agree, or disagree?"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles beyond your church.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Agree or disagree? 👇😂 How many young adults are at YOUR church?\n\nMeet Seventh-day Adventist singles beyond your home church.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #churchlife #christiandating",
+   "facebook": "Unpopular opinion: your home church is too small to find your spouse in. Agree or disagree? 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "120-el-spiritual-gift-cleanup",
+   "voice": "eleven:nicole",
+   "music": 655,
+   "scenes": [
+    {
+     "clip": 21632,
+     "start": 1,
+     "dur": 2.4,
+     "text": "My spiritual gift? Knowing who's single at potluck",
+     "say": "My spiritual gift? Knowing exactly who's single at potluck.",
+     "pos": "top",
+     "hook": true
+    },
+    {
+     "clip": 5901,
+     "start": 2,
+     "dur": 2.4,
+     "text": "They're the ones still stacking chairs at 3 PM",
+     "say": "They're the ones still stacking chairs at three p.m."
+    },
+    {
+     "clip": 4764,
+     "start": 1,
+     "dur": 2.4,
+     "text": "And the aunties are watching",
+     "say": "[laughs] And trust me, the aunties are watching."
+    },
+    {
+     "clip": 44495,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Tag the chair stacker",
+     "say": "Tag the chair stacker."
+    }
+   ],
+   "end": {
+    "line": "Or skip the chairs and meet singles here.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Tag the friend who's always stacking chairs after potluck 😂👇\n\nAdventist humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventisthumor #churchhumor",
+   "facebook": "Tag the friend who's always stacking chairs after potluck 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "121-el-last-at-the-table",
+   "voice": "eleven:nicole",
+   "music": 1081,
+   "scenes": [
+    {
+     "clip": 48410,
+     "start": 1,
+     "dur": 2.4,
+     "text": "To the Adventist single at the wedding singles table again",
+     "say": "[gently] To the Adventist single sitting at the singles table, again.",
+     "pos": "top",
+     "hook": true
+    },
+    {
+     "clip": 40596,
+     "start": 1,
+     "dur": 2.4,
+     "text": "You're not behind",
+     "say": "You're not behind."
+    },
+    {
+     "clip": 48607,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Your story isn't late. It's just not finished.",
+     "say": "Your story isn't late. It's just not finished."
+    },
+    {
+     "clip": 4664,
+     "start": 1,
+     "dur": 2.4,
+     "text": "Send this to someone who needs it",
+     "say": "Send this to someone who needs it today."
+    }
+   ],
+   "end": {
+    "line": "Where faith finds love.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Send this to a single friend who needs it today 💛👇\n\nFor Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiansingles #singleandwaiting #encouragement",
+   "facebook": "To the Adventist single at the singles table again: you're not behind 💛 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  }
+ ]
+}
