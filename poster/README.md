@@ -1,5 +1,9 @@
 # Post HQ
 
+## HARD RULE: never post a TikTok without sound (Mike, Dec 13, 2026)
+Every TikTok, on every account (Overload, Haystack, Reel Talk and any new one), must be a video with an audible audio track. TikTok photo-mode carousels sent through Buffer go out SILENT, so never post images to a TikTok channel. Render every carousel to a video with music first: `python3 tools/carousel_to_video.py <slide_dir> <music> <slide_dir>.mp4` (Haystack: Mixkit tracks from `haystack/library.json`, `--start 8 --sec 3.0`; Overload: audio of `batch1/*.mp4`, `--sec 2.6`). The script refuses to keep a silent file. Before queueing, confirm Buffer's upload_asset result shows an `audioCodec`. Instagram/Facebook carousels can stay as images.
+
+
 Mike's own social scheduler for **Overload, Haystack and Reel Talk**. It works alongside Buffer and covers only what Buffer doesn't, so nothing is posted twice: Buffer posts the three TikToks (and the Haystack Facebook Page until Post HQ's test post on it works); Post HQ posts the Instagram accounts (Overload, Haystack, Reel Talk), the Overload Facebook Page and any other channel Buffer lacks. Channels Buffer handles carry `"handled_by": "buffer"` in `config.json`; the engine skips them, but their queue entries still feed the Instagram mirrors. It runs free on GitHub Actions every 10 minutes, posts straight to TikTok, Instagram and Facebook through their official APIs, and is fed by Claude's daily content tasks. Every TikTok post is mirrored to the app's Instagram as a Reel or carousel (Reel Talk: Reels only).
 
 - Dashboard: https://claude.ai/artifact/FrxnswaeKCMxazf3XG2oSx (rebuilt daily by the "Post HQ dashboard refresh" scheduled task)

@@ -20,6 +20,7 @@ this repo; TikTok photos are pulled from GitHub Pages (a URL prefix verified in 
 Secrets (GitHub Actions secrets): POSTER_KEY (any long password; encrypts poster/tokens.enc),
 TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, META_APP_ID, META_APP_SECRET.
 """
+import shutil, subprocess
 import argparse, datetime as dt, json, math, os, re, sys, time
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -175,6 +176,8 @@ def tt_post(ch, p, tokens, opts=None):
             raise RuntimeError(f"privacy {privacy} is not allowed for this creator right now (allowed: {allowed})")
     if opts.get("brand_content") and privacy == "SELF_ONLY":
         raise RuntimeError("Branded content visibility cannot be set to private")
+    if p["kind"] != "video":  # Mike's rule: never post a TikTok without sound. Photo posts go out silent.
+        raise RuntimeError("refusing TikTok photo post: TikToks must be videos with sound (render with tools/carousel_to_video.py)")
     if p["kind"] == "video" and p.get("duration") and info.get("max_video_post_duration_sec") \
             and p["duration"] > info["max_video_post_duration_sec"]:
         raise RuntimeError(f"video is {p['duration']} s; this creator can post up to {info['max_video_post_duration_sec']} s")
@@ -190,6 +193,11 @@ def tt_post(ch, p, tokens, opts=None):
             with requests.get(CFG["pages_base"] + p["media"][0], stream=True, timeout=300) as r:
                 r.raise_for_status(); f.write_bytes(r.content)
         size = f.stat().st_size
+        if shutil.which("ffprobe"):  # never post a TikTok without sound
+            a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=codec_type",
+                                "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout
+            if "audio" not in a:
+                raise RuntimeError("refusing TikTok video with no audio track")
         chunk = size if size <= 64 * 2**20 else 10 * 2**20
         n = max(1, size // chunk)
         d = tt_call(token, "/post/publish/video/init/", {

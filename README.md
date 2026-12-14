@@ -1,5 +1,9 @@
 # Overload media
 
+## HARD RULE: never post a TikTok without sound (Mike, Dec 13, 2026)
+Every TikTok, on every account (Overload, Haystack, Reel Talk and any new one), must be a video with an audible audio track. TikTok photo-mode carousels sent through Buffer go out SILENT, so never post images to a TikTok channel. Render every carousel to a video with music first: `python3 tools/carousel_to_video.py <slide_dir> <music> <slide_dir>.mp4` (Haystack: Mixkit tracks from `haystack/library.json`, `--start 8 --sec 3.0`; Overload: audio of `batch1/*.mp4`, `--sec 2.6`). The script refuses to keep a silent file. Before queueing, confirm Buffer's upload_asset result shows an `audioCodec`. Instagram/Facebook carousels can stay as images.
+
+
 Finished marketing videos for the Overload app (@overloadlifts), hosted here so Buffer can pull them for scheduled TikTok posts.
 
 ## Haystack

@@ -2,6 +2,9 @@
 
 Same workflow as Overload: stock footage + captions + end card + music, rendered here, hosted here, and queued in Buffer.
 
+## HARD RULE: never post a TikTok without sound (Mike, Dec 13, 2026)
+Every TikTok, on every account (Overload, Haystack, Reel Talk and any new one), must be a video with an audible audio track. TikTok photo-mode carousels sent through Buffer go out SILENT, so never post images to a TikTok channel. Render every carousel to a video with music first: `python3 tools/carousel_to_video.py <slide_dir> <music> <slide_dir>.mp4` (Haystack: Mixkit tracks from `haystack/library.json`, `--start 8 --sec 3.0`; Overload: audio of `batch1/*.mp4`, `--sec 2.6`). The script refuses to keep a silent file. Before queueing, confirm Buffer's upload_asset result shows an `audioCodec`. Instagram/Facebook carousels can stay as images.
+
 ## Files
 - `render.py` – renders a batch file into 1080x1920 MP4s (`python3 render.py batches/batch-02.json --out /tmp/hs-out`). Needs ffmpeg + Pillow. Downloads Mixkit clips/music on demand.
 - `library.json` – vetted Mixkit clip IDs by mood, and music track IDs.
@@ -46,7 +49,7 @@ Mike liked the cartoon haystack mascot hook and picked two layouts: (1) hook, th
 Mike wants the 3 daily TikToks in a few different styles. Rotate so no two posts in a row share a style, and each new batch mixes them:
 - **Stock** (original): Mixkit clips + captions (`"clip"` scenes), with or without the voiceover.
 - **Cards**: designed text-card videos (`"card": "cream" | "navy" | "gold" | "sage"` scenes, optional `"label"` chip like TIER LIST / RED FLAG / STEP 1). Batch 07 = 60–66. No AI, `isAiGenerated: false`.
-- **Carousel**: TikTok photo-mode posts (`"format": "carousel"`, rendered by `carousel.py` into `videos/batch-NN/<id>/slide-NN.png`, last slide = App Store end card). Post to TikTok as images (upload each slide with Buffer upload_asset, in order). TikTok only; never to Facebook. Batch 07 = 67–73. Listicles, "save this", glossaries and prayer lists work well here.
+- **Carousel**: TikTok photo-mode posts (`"format": "carousel"`, rendered by `carousel.py` into `videos/batch-NN/<id>/slide-NN.png`, last slide = App Store end card). Then render `videos/batch-NN/<id>.mp4` with `tools/carousel_to_video.py` and post THAT video to TikTok (never the images: photo posts go out silent). Never to Facebook. Batch 07 = 67–73. Listicles, "save this", glossaries and prayer lists work well here.
 - **AI people**: photoreal AI stills from `ai/images/p-*.jpg` (`"image": "p-..."` scenes, slow Ken Burns motion). Set `"ai": true` on the video and `isAiGenerated: true` on TikTok (Mike agreed to the label for AI people).
 - **Animated**: 3D animated-movie-style stills of original characters from `ai/images/a-*.jpg` (`"image": "a-..."`), same AI label. Never name or imitate a studio's characters, logos or titles; original characters only.
 - **Mascot** (batch 06 scripts in `mascot/`), occasionally.
