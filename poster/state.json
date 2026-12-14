@@ -52,5 +52,17 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-119-el-church-too-small": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-119-el-church-too-small@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-14T12:30:17-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
