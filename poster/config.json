@@ -106,8 +106,8 @@
    "platform": "facebook",
    "page_name": "Haystack: SDA Dating App",
    "app": "Haystack",
-   "enabled": false,
-   "dry_run": true,
+   "enabled": true,
+   "dry_run": false,
    "daily_cap": 3,
    "blackout": "sabbath",
    "slots": {
@@ -115,14 +115,13 @@
      "19:30"
     ]
    },
-   "handled_by": "buffer",
    "kinds": [
     "video",
     "photos"
    ],
    "cta": "Free on the App Store: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "go_live_after_test": true,
-   "note": "Haystack Facebook Page. Buffer posts it until the Connect workflow's test post works; then Post HQ switches it live, removes handled_by and the Haystack daily task writes its Facebook posts to queue.json."
+   "note": "Haystack Facebook Page. Buffer posts it until the Connect workflow's test post works; then Post HQ switches it live, removes handled_by and the Haystack daily task writes its Facebook posts to queue.json.",
+   "live_since": "2026-12-14T10:00:45-05:00"
   },
   "overload-facebook": {
    "platform": "facebook",

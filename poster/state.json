@@ -22,5 +22,13 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-75-car-sabbath-date-101@haystack-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-14T10:00:45-05:00",
+  "result": {
+   "post_id": "1374489009090623_122111496459568786",
+   "test": true
+  }
  }
 }
