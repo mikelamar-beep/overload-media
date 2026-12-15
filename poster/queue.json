@@ -799,6 +799,19 @@
    "angle": "debate"
   },
   {
+   "id": "hay-64-card-sundown-friday",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-22T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/64-card-sundown-friday.mp4"
+   ],
+   "caption": "What's your Friday night sundown routine? 👇🕯️\n\nAdventist dating for SDA singles who keep the Sabbath.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #vespers #seventhdayadventist",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b2193098d03dfd0b223e514"
+  },
+  {
    "id": "ovl-pullup-rank",
    "channel": "overload-tiktok",
    "due": "2026-12-22T12:15:00-05:00",
@@ -819,6 +832,51 @@
    ],
    "angle": "rank",
    "hook": "What's your rank?"
+  },
+  {
+   "id": "hay-71-car-first-date-questions",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-22T12:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-01.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-02.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-03.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-04.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-05.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-06.jpg",
+    "haystack/videos/batch-07/71-car-first-date-questions/slide-07.jpg"
+   ],
+   "caption": "Which question would you ask first? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #firstdate #christiandating #sdasingles",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b21930990530f3f3016cf59",
+   "title": "Questions to ask on an Adventist first date"
+  },
+  {
+   "id": "hay-66-card-one-conference-over",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-22T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/66-card-one-conference-over.mp4"
+   ],
+   "caption": "How many singles at YOUR church? Be honest 👇\n\nMeet Seventh-day Adventist singles near you and beyond.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sdayoungadults #adventistchurch #christiansingles",
+   "ai": false,
+   "source": "haystack/batch-07",
+   "buffer_post": "6b21930a93c5b5ab8e49e3df"
+  },
+  {
+   "id": "hayfb-66-card-one-conference-over",
+   "channel": "haystack-facebook",
+   "due": "2026-12-22T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-07/66-card-one-conference-over.mp4"
+   ],
+   "caption": "How many singles at your church? Be honest 😂 Haystack helps Seventh-day Adventist singles meet beyond their home church. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-07"
   },
   {
    "id": "ovl-c10-first-pullup",
@@ -859,7 +917,8 @@
    "ai": false,
    "source": "haystack/batch-08",
    "angle": "save",
-   "hook": "5 questions to ask before an Adventist relationship gets serious"
+   "hook": "5 questions to ask before an Adventist relationship gets serious",
+   "buffer_post": "6b21930b775bf43bef0615bb"
   },
   {
    "id": "ovl-deadlift-2x",
