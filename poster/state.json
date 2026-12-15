@@ -76,5 +76,22 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "ovl-c02-pov-ego-rows": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-c02-pov-ego-rows@overload-instagram": {
+  "status": "retry",
+  "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
+  "attempts": 1,
+  "retry_at": "2026-12-14T21:05:16-05:00"
+ },
+ "ovl-c02-pov-ego-rows@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-14T20:50:31-05:00",
+  "result": {
+   "post_id": "1501205776406261_122110126257570733"
+  }
  }
 }
