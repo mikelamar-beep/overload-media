@@ -97,7 +97,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "at": 1797361219
+   "at": 1797364830
   }
  },
  "hay-75-car-sabbath-date-101": {
@@ -146,6 +146,29 @@
   "dry_run": true,
   "result": {
    "note": "dry run"
+  }
+ },
+ "ovl-weekly-sets": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-weekly-sets@overload-instagram": {
+  "status": "retry",
+  "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
+  "attempts": 1,
+  "retry_at": "2026-12-15T15:15:20-05:00"
+ },
+ "ovl-weekly-sets@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-15T15:00:30-05:00",
+  "result": {
+   "post_id": "1490175975816492"
+  },
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "at": 1797364830
   }
  }
 }
