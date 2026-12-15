@@ -153,9 +153,9 @@
   "error": "posted by Buffer, not Post HQ"
  },
  "ovl-weekly-sets@overload-instagram": {
-  "status": "retry",
+  "status": "failed",
   "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
-  "attempts": 2,
+  "attempts": 3,
   "retry_at": "2026-12-15T15:35:16-05:00"
  },
  "ovl-weekly-sets@overload-facebook": {
