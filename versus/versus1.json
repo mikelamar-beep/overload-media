@@ -5,18 +5,73 @@
   {
    "id": "pullup-vs-pulldown",
    "music": "06-back-day-1hr",
-   "question": ["WHICH BUILDS", "BIGGER LATS?"],
-   "a": {"name": "PULL-UPS", "clip": {"id": "44421", "t": 4.0}},
-   "b": {"name": "LAT PULLDOWN", "clip": {"id": "100549", "t": 2.0}},
+   "question": [
+    "WHICH BUILDS",
+    "BIGGER LATS?"
+   ],
+   "a": {
+    "name": "PULL-UPS",
+    "clip": {
+     "id": "44410",
+     "t": 4.0
+    }
+   },
+   "b": {
+    "name": "LAT PULLDOWN",
+    "clip": {
+     "id": "100549",
+     "t": 2.0
+    }
+   },
    "tiktok": "Pull-ups or pulldowns for a wider back? Comment 1 or 2 👇 #gymtok #backday #pullups #latpulldown #gymtips"
   },
   {
    "id": "barbell-vs-dumbbell-curl",
    "music": "01-arms-day",
-   "question": ["BIGGER BICEPS:", "WHICH CURL WINS?"],
-   "a": {"name": "BARBELL CURL", "clip": {"id": "23457", "t": 1.5}},
-   "b": {"name": "DUMBBELL CURL", "clip": {"id": "21272", "t": 1.0}},
-   "tiktok": "Barbell or dumbbells for arm day? Comment 1 or 2 👇 #gymtok #armday #bicepcurls #biceps #gymtips"
+   "question": [
+    "BIGGER BICEPS:",
+    "WHICH CURL WINS?"
+   ],
+   "a": {
+    "name": "BARBELL CURL",
+    "clip": {
+     "id": "23457",
+     "t": 1.5
+    }
+   },
+   "b": {
+    "name": "DUMBBELL CURL",
+    "clip": {
+     "id": "21272",
+     "t": 1.0
+    }
+   },
+   "tiktok": "Barbell or dumbbells for arm day? Comment 1 or 2 👇 #gymtok #armday #bicepcurls #biceps #gymtips",
+   "dropped": true,
+   "dropped_reason": "Dec 15: 21272 is a barbell curl, not dumbbells; no full dumbbell-curl clip in the library"
+  },
+  {
+   "id": "bench-vs-chest-press",
+   "music": "09-chest-day",
+   "question": [
+    "BIGGER CHEST:",
+    "WHICH ONE WINS?"
+   ],
+   "a": {
+    "name": "BENCH PRESS",
+    "clip": {
+     "id": "47889",
+     "t": 3.0
+    }
+   },
+   "b": {
+    "name": "CHEST PRESS",
+    "clip": {
+     "id": "100538",
+     "t": 1.5
+    }
+   },
+   "tiktok": "Bench or the chest press machine for a bigger chest? Comment 1 or 2 👇 #gymtok #chestday #benchpress #chestworkout #gymtips"
   }
  ]
 }

@@ -23,6 +23,13 @@ def stock_cut(c, dur, o):
     src = os.path.join(b2.CLIPS, f"{c['id']}.mp4")
     sw, sh = map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip().split(","))
     crop = ""
+    if c.get("fit"):  # show the whole landscape frame (bar + arms) over a blurred fill
+        n = int(dur * FPS)
+        vf = (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,eq=brightness=-0.25[bg];"
+              f"[b]scale=1500:-2:flags=lanczos,crop={W}:ih:{int(c.get('x', 0.47)*1500 - W/2)}:0,eq=brightness=0.02:contrast=1.1:saturation=0.7[fg];[bg][fg]overlay=0:{int(c.get('y', 820))},"
+              f"setsar=1,fps={FPS},vignette=PI/4,noise=alls=10:allf=t,format=yuv420p")
+        b2.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["t"]), "-t", str(dur), "-i", src, "-filter_complex", vf, "-an", "-frames:v", str(n),
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", o]); return
     if sw > sh:
         cw = int(sh * 9 / 16); x = max(0, min(sw - cw, int(sw * c.get("x", 0.5) - cw / 2))); crop = f"crop={cw}:{sh}:{x}:0,"
     n = int(dur * FPS)
