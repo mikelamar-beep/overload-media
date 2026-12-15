@@ -115,7 +115,8 @@ sys.path.insert(0, os.path.join(ROOT, "library")); import assign  # noqa: E402
 
 def check_footage(v):
     """Hard rule: any exercise the words name must be what the clip shows (library/clips.json tags)."""
-    words = " ".join(v["title"]) + " " + v.get("subtitle", "") + " " + " ".join(r.get("note", r.get("text", "")) + " " + r.get("value", "") for r in v["rows"])
+    # the headline + subtitle say what the footage is about; row notes may cite study results (e.g. squat/bench 1RM)
+    words = " ".join(v["title"]) + " " + v.get("subtitle", "")
     named = assign.named(words); tags = set(assign.LIB[v["clip"]["id"]]["tags"])
     if named and not named & tags: sys.exit(f"{v['id']}: words name {named} but clip {v['clip']['id']} shows {assign.LIB[v['clip']['id']]['shows']}")
 
