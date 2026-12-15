@@ -82,9 +82,9 @@
   "error": "posted by Buffer, not Post HQ"
  },
  "ovl-c02-pov-ego-rows@overload-instagram": {
-  "status": "retry",
+  "status": "failed",
   "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
-  "attempts": 2,
+  "attempts": 3,
   "retry_at": "2026-12-14T21:25:16-05:00"
  },
  "ovl-c02-pov-ego-rows@overload-facebook": {
@@ -98,6 +98,30 @@
    "likes": 0,
    "comments": 0,
    "at": 1797300017
+  }
+ },
+ "hay-75-car-sabbath-date-101": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-123-an-where-it-starts": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-75-car-sabbath-date-101@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-14T21:30:17-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
+ },
+ "hay-123-an-where-it-starts@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-14T21:30:17-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
   }
  }
 }
