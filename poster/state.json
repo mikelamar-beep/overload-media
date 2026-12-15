@@ -64,5 +64,17 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-120-el-spiritual-gift-cleanup": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-120-el-spiritual-gift-cleanup@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-14T19:30:15-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
