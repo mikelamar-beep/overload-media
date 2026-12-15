@@ -83,6 +83,11 @@ jobs:
           for f in poster/state.json poster/log.jsonl poster/tokens.enc poster/besttimes.json poster/config.json poster/approvals.json poster/creator poster/publish; do [ -e "$f" ] && git add "$f"; done
           if ! git diff --cached --quiet; then
             git commit -qm "Post HQ: $ACTION $(date -u +%FT%H:%MZ)"
-            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done
+            for i in 1 2 3; do
+            if git pull -q --rebase origin main && git push -q origin main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true; sleep 5
+          done
+          echo "::error::Could not save results/tokens to main (push or rebase failed 3 times). A connect from this run may need to be redone."
+          exit 1
           fi
           exit "${rc:-0}"
