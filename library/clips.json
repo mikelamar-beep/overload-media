@@ -53,15 +53,16 @@
   "100538": {
    "url": "https://assets.mixkit.co/active_storage/video_items/100538/1725384701/100538-video-720.mp4",
    "tags": [
-    "chestmachine",
-    "chest",
-    "machine"
+    "row",
+    "back",
+    "machine",
+    "chestsupportedrow"
    ],
    "t": [
     1,
     8
    ],
-   "shows": "seated chest press machine"
+   "shows": "chest-supported machine row, facing camera, pad on chest (NOT a chest press; fixed Dec 15 after Mike caught it)"
   },
   "100547": {
    "url": "https://assets.mixkit.co/active_storage/video_items/100547/1725385703/100547-video-720.mp4",
@@ -218,20 +219,17 @@
   "100540": {
    "url": "https://assets.mixkit.co/active_storage/video_items/100540/1725384803/100540-video-720.mp4",
    "tags": [
-    "row",
-    "back",
-    "machine"
+    "back"
    ],
    "t": [
     1,
     13
    ],
-   "shows": "machine row from behind"
+   "shows": "back view, arms at shoulder height; machine not identifiable (Dec 15)"
   },
   "100541": {
    "url": "https://assets.mixkit.co/active_storage/video_items/100541/1725384884/100541-video-720.mp4",
    "tags": [
-    "row",
     "back",
     "machine"
    ],
@@ -239,7 +237,7 @@
     1,
     12
    ],
-   "shows": "seated machine row from behind"
+   "shows": "back view on a machine, handles at sides; exact machine unclear (Dec 15)"
   },
   "100549": {
    "url": "https://assets.mixkit.co/active_storage/video_items/100549/1725385782/100549-video-720.mp4",
@@ -258,16 +256,14 @@
   "23657": {
    "url": "https://assets.mixkit.co/videos/23657/23657-720.mp4",
    "tags": [
-    "pulldown",
-    "lats",
-    "back",
-    "machine"
+    "shoulderpress",
+    "shoulders"
    ],
    "t": [
     2,
     20
    ],
-   "shows": "lat pulldown silhouette"
+   "shows": "behind-the-neck EZ-bar press, silhouette (NOT a lat pulldown; full-size audit Dec 15)"
   },
   "44410": {
    "url": "https://assets.mixkit.co/videos/44410/44410-720.mp4",
@@ -364,7 +360,7 @@
    ],
    "t": [
     1,
-    16
+    11
    ],
    "shows": "dumbbell overhead press"
   },
@@ -672,5 +668,5 @@
    "shows": "kettlebell press"
   }
  },
- "audit": "Dec 15, 2026: every clip checked on 6 frames across its usable range. Tags describe what is visible in EVERY frame of the range, not one frame."
+ "audit": "Dec 15, 2026: every clip checked on 6 thumbnails, then machine/ambiguous clips re-checked at 360px+ (small thumbnails missed 100538 and 23657). Tags must hold in EVERY frame of the usable range."
 }
