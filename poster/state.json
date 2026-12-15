@@ -123,5 +123,17 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-61-card-texts-from-mom": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-61-card-texts-from-mom@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-15T07:50:16-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }

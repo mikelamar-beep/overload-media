@@ -17,3 +17,4 @@
 {"id": "ovl-c02-pov-ego-rows@overload-instagram", "channel": "overload-instagram", "attempt": 3, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-14T21:30:17-05:00"}
 {"id": "hay-75-car-sabbath-date-101@haystack-instagram", "channel": "haystack-instagram", "kind": "photos", "media": 7, "event": "dry_run_post", "at": "2026-12-14T21:30:17-05:00"}
 {"id": "hay-123-an-where-it-starts@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-14T21:30:17-05:00"}
+{"id": "hay-61-card-texts-from-mom@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-15T07:50:16-05:00"}
