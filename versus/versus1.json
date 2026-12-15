@@ -51,7 +51,7 @@
    "dropped_reason": "Dec 15: 21272 is a barbell curl, not dumbbells; no full dumbbell-curl clip in the library"
   },
   {
-   "id": "bench-vs-chest-press",
+   "id": "bench-vs-cable-fly",
    "music": "09-chest-day",
    "question": [
     "BIGGER CHEST:",
@@ -65,13 +65,13 @@
     }
    },
    "b": {
-    "name": "CHEST PRESS",
+    "name": "CABLE FLY",
     "clip": {
-     "id": "100538",
-     "t": 1.5
+     "id": "100548",
+     "t": 2.0
     }
    },
-   "tiktok": "Bench or the chest press machine for a bigger chest? Comment 1 or 2 👇 #gymtok #chestday #benchpress #chestworkout #gymtips"
+   "tiktok": "Bench press or cable flys for a bigger chest? Comment 1 or 2 👇 #gymtok #chestday #benchpress #cablefly #gymtips"
   }
  ]
 }

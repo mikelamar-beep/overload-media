@@ -55,7 +55,7 @@ def overlay(v, k):
     return p, p2
 
 sys.path.insert(0, os.path.join(ROOT, "library")); import assign  # noqa: E402
-NAME_TAG = {"PULL-UPS": "pullup", "LAT PULLDOWN": "pulldown", "BENCH PRESS": "bench", "CHEST PRESS": "chestmachine",
+NAME_TAG = {"PULL-UPS": "pullup", "LAT PULLDOWN": "pulldown", "BENCH PRESS": "bench", "CABLE FLY": "chestfly",
             "BARBELL CURL": "curl", "DUMBBELL CURL": "dumbbellcurl", "SEATED ROW": "row", "SHOULDER PRESS": "shoulderpress"}
 
 def render(v, n):
