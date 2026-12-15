@@ -54,7 +54,14 @@ def overlay(v, k):
     p2 = f"{TMP}/{k}_cta.png"; c2.save(p2)
     return p, p2
 
+sys.path.insert(0, os.path.join(ROOT, "library")); import assign  # noqa: E402
+NAME_TAG = {"PULL-UPS": "pullup", "LAT PULLDOWN": "pulldown", "BENCH PRESS": "bench", "CHEST PRESS": "chestmachine",
+            "BARBELL CURL": "curl", "DUMBBELL CURL": "dumbbellcurl", "SEATED ROW": "row", "SHOULDER PRESS": "shoulderpress"}
+
 def render(v, n):
+    for side in ("a", "b"):  # hard rule: each half must show exactly the exercise named on it
+        o = v[side]; tag = NAME_TAG.get(o["name"]); tags = set(assign.LIB[o["clip"]["id"]]["tags"])
+        if not tag or tag not in tags: sys.exit(f"{v['id']}: '{o['name']}' needs a clip tagged {tag!r}; {o['clip']['id']} shows {assign.LIB[o['clip']['id']]['shows']}")
     k = v["id"]; dur = v.get("dur", 8.0)
     a, b = f"{TMP}/{k}_a.mp4", f"{TMP}/{k}_b.mp4"; half_clip(v["a"]["clip"], dur, a); half_clip(v["b"]["clip"], dur, b)
     ov, cta = overlay(v, k); tc = 3.0

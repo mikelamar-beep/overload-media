@@ -111,7 +111,16 @@ def background(v, k, dur):
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", o])
     return o
 
+sys.path.insert(0, os.path.join(ROOT, "library")); import assign  # noqa: E402
+
+def check_footage(v):
+    """Hard rule: any exercise the words name must be what the clip shows (library/clips.json tags)."""
+    words = " ".join(v["title"]) + " " + v.get("subtitle", "") + " " + " ".join(r.get("note", r.get("text", "")) + " " + r.get("value", "") for r in v["rows"])
+    named = assign.named(words); tags = set(assign.LIB[v["clip"]["id"]]["tags"])
+    if named and not named & tags: sys.exit(f"{v['id']}: words name {named} but clip {v['clip']['id']} shows {assign.LIB[v['clip']['id']]['shows']}")
+
 def render(v, n):
+    check_footage(v)
     k = v["id"]; rows = v["rows"]
     t0, step, hold = 0.9, v.get("step", 1.25), v.get("hold", 3.2)
     dur = round(t0 + step * len(rows) + hold, 2)

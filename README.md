@@ -30,6 +30,13 @@ Mike's decision (Dec 12, 2026): @overloadlifts posts **3 different videos a day*
 - **Chart overlays** (`chart/render_chart.py`, `CHART=chart2.json` for other sets): headline + color-coded rows that slide in, or a checklist variant (rows with `"text"`). **This-or-that polls** (`versus/render_versus.py`): split screen, two matched clips, "Comment 1 or 2". Test slot: 9:30 AM (and open 3 PM slots).
 - **Every caption asks for a one-number or yes/no reply** ("Just the number 👇", "Comment 1 or 2 👇").
 
+## Zero-mistakes rule (Mike, Dec 15, 2026)
+"It's imperative these videos make no mistakes and know what they're talking about." On Dec 15 two library clips were mislabeled (44421/100551 were hanging leg raises tagged as pull-ups; 21272 is a barbell curl tagged as dumbbells), and a pull-up poll went to the queue with leg-raise footage. Since then:
+- Every clip in `library/clips.json` was audited on 6 frames across its usable range (Dec 15). A tag is only allowed if the exercise is visible in EVERY frame of the range. New clips get the same 6-frame check before tagging.
+- `chart/render_chart.py` and `versus/render_versus.py` refuse to render if the words name an exercise the clip isn't tagged with. Batch renderers already run `library/assign.py`.
+- Before queueing ANY video: look at a 1-fps frame grid of the finished file, with its text, and confirm each beat's footage shows what the words say, and that the framing actually shows the movement (bar, grip, weight). If in doubt, don't post it.
+- Every number or claim is either a cited study (named on screen or in the caption) or standard, mainstream guidance. No invented stats.
+
 ## Footage matching (hard rule, Mike Dec 13, 2026)
 
 The footage has to show what the words say: a bench press caption or line gets bench press footage, curls get curls, and so on. Until Dec 13 the renderer cycled 20 dark-warehouse clips at random, and those clips only show ropes, kettlebells, landmine and overhead presses and a bike, so most videos mismatched.
