@@ -1,0 +1,39 @@
+{
+ "batch": "chart1",
+ "note": "Dec 15, 2026: colorful chart-overlay format (inspired by a color-coded 'when to add weight' gym post Mike shared). Own wording and topics; every number either standard double-progression practice or a cited study.",
+ "videos": [
+  {
+   "id": "double-progression-chart",
+   "music": "09-chest-day",
+   "clip": {"id": "47889", "t": 3.0},
+   "pools": "bench",
+   "title": ["SAME WEIGHT FOR", "MONTHS? DO THIS."],
+   "accent": [92, 214, 74],
+   "subtitle": "Double progression: reps first, then weight",
+   "rows": [
+    {"label": "PICK", "value": "8–12 REPS", "note": "Choose a rep range for the lift."},
+    {"label": "BUILD", "value": "+1 REP", "note": "Same weight. Beat last session by a rep."},
+    {"label": "EARN IT", "value": "12 × ALL", "note": "Hit the top of the range on every set."},
+    {"label": "ADD", "value": "+5 LB", "note": "Upper body. Lower body: +10 lb."},
+    {"label": "RESET", "value": "BACK TO 8", "note": "Reps drop with the new weight. Climb again."}
+   ],
+   "tiktok": "Where are you on the ladder right now? Comment 1–5 👇 #gymtok #progressiveoverload #benchpress #gymtips #strengthtraining"
+  },
+  {
+   "id": "weekly-sets-chart",
+   "music": "09-chest-day",
+   "clip": {"id": "100543", "t": 1.5},
+   "pools": "bench",
+   "title": ["HOW MANY SETS", "ACTUALLY GROW MUSCLE?"],
+   "accent": [92, 214, 74],
+   "subtitle": "Weekly sets per muscle · Schoenfeld 2017",
+   "step": 1.4,
+   "rows": [
+    {"label": "UNDER 5", "value": "+5.4%", "note": "Average muscle growth with under 5 weekly sets.", "color": [240, 64, 64]},
+    {"label": "5 TO 9", "value": "+6.6%", "note": "Moderate volume. Better, not best.", "color": [250, 214, 56]},
+    {"label": "10+", "value": "+9.8%", "note": "Most growth in the meta-analysis.", "color": [92, 214, 74]}
+   ],
+   "tiktok": "How many sets per muscle do you do a week? Just the number 👇 #gymtok #hypertrophy #trainingvolume #gymtips #musclegrowth"
+  }
+ ]
+}
