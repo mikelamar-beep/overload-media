@@ -32,7 +32,8 @@ Mike's decision (Dec 12, 2026): @overloadlifts posts **3 different videos a day*
 
 ## Zero-mistakes rule (Mike, Dec 15, 2026)
 "It's imperative these videos make no mistakes and know what they're talking about." On Dec 15 two library clips were mislabeled (44421/100551 were hanging leg raises tagged as pull-ups; 21272 is a barbell curl tagged as dumbbells), and a pull-up poll went to the queue with leg-raise footage. Since then:
-- Every clip in `library/clips.json` was audited on 6 frames across its usable range (Dec 15). A tag is only allowed if the exercise is visible in EVERY frame of the range. New clips get the same 6-frame check before tagging.
+- Every clip in `library/clips.json` was audited (Dec 15). Small thumbnails were NOT enough: they missed 100538 (a chest-supported row, pad on chest, tagged chest press) and 23657 (behind-the-neck press, tagged lat pulldown). Audit and QA frames must be at least 360 px wide. Ask: where is the pad, which way does the weight move, what is the implement (barbell / dumbbell / cable / machine)? A tag is only allowed if that exercise is visible in EVERY frame of the range.
+- Claims: no overreach. E.g. 'split sets over 2 days = more growth' is NOT supported when weekly volume is equal; say only what the evidence says.
 - `chart/render_chart.py` and `versus/render_versus.py` refuse to render if the words name an exercise the clip isn't tagged with. Batch renderers already run `library/assign.py`.
 - Before queueing ANY video: look at a 1-fps frame grid of the finished file, with its text, and confirm each beat's footage shows what the words say, and that the framing actually shows the movement (bar, grip, weight). If in doubt, don't post it.
 - Every number or claim is either a cited study (named on screen or in the caption) or standard, mainstream guidance. No invented stats.
