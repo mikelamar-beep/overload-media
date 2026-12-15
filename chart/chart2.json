@@ -1,0 +1,56 @@
+{
+ "batch": "chart2",
+ "note": "Dec 15, 2026: more chart-overlay posts plus a checklist variant. Rest-time numbers from Schoenfeld et al. 2016 (J Strength Cond Res, trained men, 8 weeks, 3 min vs 1 min). RIR rows are standard definitions.",
+ "videos": [
+  {
+   "id": "rest-time-chart",
+   "music": "06-back-day-1hr",
+   "clip": {"id": "23458", "t": 4.0},
+   "pools": "rest",
+   "title": ["SHORT REST IS", "COSTING YOU GAINS"],
+   "accent": [255, 168, 38],
+   "subtitle": "Rest between sets · Schoenfeld 2016",
+   "step": 1.4,
+   "rows": [
+    {"label": "1 MIN", "value": "LESS", "note": "Less strength and less quad growth over 8 weeks.", "color": [240, 64, 64]},
+    {"label": "3 MIN", "value": "MORE", "note": "More squat and bench strength, more quad growth.", "color": [92, 214, 74]},
+    {"label": "TIP", "value": "BIG LIFTS", "note": "Rest longer on heavy compounds. Time it.", "color": [250, 214, 56]}
+   ],
+   "tiktok": "Be honest: how long do you rest between sets? Comment the minutes 👇 #gymtok #resttime #gymtips #strengthtraining #hypertrophy"
+  },
+  {
+   "id": "rir-chart",
+   "music": "01-arms-day",
+   "clip": {"id": "23635", "t": 1.5},
+   "pools": "curl",
+   "title": ["HOW HARD SHOULD", "YOUR SETS BE?"],
+   "accent": [92, 214, 74],
+   "subtitle": "Reps in reserve: reps you had left",
+   "rows": [
+    {"label": "EASY", "value": "4+ LEFT", "note": "Warm-up weight. Doesn't count as a hard set.", "color": [92, 214, 74]},
+    {"label": "SOLID", "value": "2–3 LEFT", "note": "Good working set. Most sets live here.", "color": [250, 214, 56]},
+    {"label": "HARD", "value": "1 LEFT", "note": "Bar slows down. Great for the last set.", "color": [255, 107, 26]},
+    {"label": "FAILURE", "value": "0 LEFT", "note": "Couldn't do one more. Use it sparingly.", "color": [240, 64, 64]}
+   ],
+   "tiktok": "How many reps do you usually leave in the tank? Just the number 👇 #gymtok #rir #armday #gymtips #hypertrophy"
+  },
+  {
+   "id": "program-stopped-checklist",
+   "music": "04-shoulder-day",
+   "clip": {"id": "23458", "t": 18.0},
+   "pools": "rest",
+   "title": ["5 SIGNS YOUR PROGRAM", "STOPPED WORKING"],
+   "accent": [255, 107, 26],
+   "subtitle": "How many do you check?",
+   "step": 1.1,
+   "rows": [
+    {"text": "Same weights for over a month"},
+    {"text": "You can't remember last week's numbers"},
+    {"text": "Every workout feels random"},
+    {"text": "You skip the lifts you hate"},
+    {"text": "Wiped out and sore every single week"}
+   ],
+   "tiktok": "How many of these did you check? Comment 0–5 👇 #gymtok #gymtips #workoutplan #plateau #progressiveoverload"
+  }
+ ]
+}

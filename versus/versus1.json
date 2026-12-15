@@ -1,0 +1,22 @@
+{
+ "batch": "versus1",
+ "note": "Dec 15, 2026: 'this or that' split-screen polls. Pure opinion polls (no claims), built to drive 1-or-2 comments.",
+ "videos": [
+  {
+   "id": "pullup-vs-pulldown",
+   "music": "06-back-day-1hr",
+   "question": ["WHICH BUILDS", "BIGGER LATS?"],
+   "a": {"name": "PULL-UPS", "clip": {"id": "44421", "t": 4.0}},
+   "b": {"name": "LAT PULLDOWN", "clip": {"id": "100549", "t": 2.0}},
+   "tiktok": "Pull-ups or pulldowns for a wider back? Comment 1 or 2 👇 #gymtok #backday #pullups #latpulldown #gymtips"
+  },
+  {
+   "id": "barbell-vs-dumbbell-curl",
+   "music": "01-arms-day",
+   "question": ["BIGGER BICEPS:", "WHICH CURL WINS?"],
+   "a": {"name": "BARBELL CURL", "clip": {"id": "23457", "t": 1.5}},
+   "b": {"name": "DUMBBELL CURL", "clip": {"id": "21272", "t": 1.0}},
+   "tiktok": "Barbell or dumbbells for arm day? Comment 1 or 2 👇 #gymtok #armday #bicepcurls #biceps #gymtips"
+  }
+ ]
+}

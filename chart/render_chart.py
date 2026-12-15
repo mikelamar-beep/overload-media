@@ -58,7 +58,21 @@ def header_png(v, k):
     p = f"{TMP}/{k}_head.png"; shadowed(c).save(p)
     return p, int(py + 74 + 40)
 
+def check_png(r, i, k):
+    """Checklist style: dark card, orange numbered circle that turns into a check, one bold line."""
+    c = Image.new("RGBA", (CARD_W + 40, ROW_H + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    ox, oy = 20, 14; acc = (255, 107, 26)
+    d.rounded_rectangle([ox, oy, ox + CARD_W, oy + ROW_H], 26, fill=(245, 246, 247, 245))
+    cx, cy, rr = ox + 75, oy + ROW_H / 2, 46
+    d.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], fill=acc)
+    d.line([(cx - 22, cy + 2), (cx - 6, cy + 18), (cx + 24, cy - 16)], fill=(255, 255, 255), width=11, joint="curve")
+    f = font(INTER_B, 44); lines = wrap(d, r["text"], f, CARD_W - 190)[:2]; lh = 52
+    ty = cy - lh * len(lines) / 2
+    for j, ln in enumerate(lines): d.text((ox + 150, ty + j * lh), ln, font=f, fill=(14, 16, 18))
+    p = f"{TMP}/{k}_row{i}.png"; shadowed(c, 10, 150).save(p); return p
+
 def row_png(r, i, k):
+    if "text" in r: return check_png(r, i, k)
     col = tuple(r.get("color", TIER[i]))
     c = Image.new("RGBA", (CARD_W + 40, ROW_H + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
     ox, oy = 20, 14
@@ -129,7 +143,7 @@ def render(v, n):
     print(f"{out}  {dur:.1f}s  audio {mean:.1f} dB")
 
 if __name__ == "__main__":
-    data = json.load(open(os.path.join(HERE, "chart1.json")))
+    data = json.load(open(os.path.join(HERE, os.environ.get("CHART", "chart1.json"))))
     only = set(sys.argv[1:])
     for n, v in enumerate(data["videos"], 1):
         if (not only or v["id"] in only) and not v.get("dropped"): render(v, n)
