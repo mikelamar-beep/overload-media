@@ -97,7 +97,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "at": 1797433220
+   "at": 1797436818
   }
  },
  "hay-75-car-sabbath-date-101": {
@@ -168,7 +168,7 @@
    "views": 36,
    "likes": 0,
    "comments": 0,
-   "at": 1797433220
+   "at": 1797436818
   }
  },
  "hay-36-sabbath-afternoon": {
@@ -203,7 +203,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "at": 1797433220
+   "at": 1797436818
   }
  },
  "hay-76-car-praying-3-years": {
@@ -224,6 +224,14 @@
   "result": {
    "post_id": "18123782257982346",
    "test": true
+  },
+  "metrics": {
+   "views": 102,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "at": 1797436818
   }
  },
  "rt-2026-12-16-1230@reeltalk-facebook": {
@@ -232,6 +240,12 @@
   "result": {
    "post_id": "2621625195007531",
    "test": true
+  },
+  "metrics": {
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "at": 1797436818
   }
  }
 }
