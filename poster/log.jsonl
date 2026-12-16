@@ -36,3 +36,4 @@
 {"id": "hay-118-el-comment-your-conference@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-16T12:30:28-05:00"}
 {"id": "ovl-bench-180@overload-instagram", "channel": "overload-instagram", "attempt": 1, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-16T15:00:19-05:00"}
 {"id": "ovl-bench-180@overload-facebook", "channel": "overload-facebook", "post_id": "1501205776406261_122111011977570733", "event": "posted", "at": "2026-12-16T15:00:35-05:00"}
+{"id": "ovl-bench-180@overload-instagram", "channel": "overload-instagram", "attempt": 2, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-16T15:20:16-05:00"}
