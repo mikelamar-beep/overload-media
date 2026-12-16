@@ -177,29 +177,29 @@
    "page_name": "Reel Talk",
    "app": "Reel Talk",
    "enabled": true,
-   "dry_run": true,
+   "dry_run": false,
    "daily_cap": 6,
    "kinds": [
     "video"
    ],
    "note": "Mirrors every @reeltalk.app TikTok as a Reel (video with sound only). Instagram not created yet: Meta suspended the first new account (Dec 14, 2026). Once an Instagram Business account is linked to the Reel Talk Page, connect with action connect, channel reeltalk-instagram; it goes live after its test post.",
-   "go_live_after_test": true,
-   "page_id": "1538776579316381"
+   "page_id": "1538776579316381",
+   "live_since": "2026-12-16T10:09:36-05:00"
   },
   "reeltalk-facebook": {
    "platform": "facebook",
    "page_name": "Reel Talk",
    "app": "Reel Talk",
    "enabled": true,
-   "dry_run": true,
-   "go_live_after_test": true,
+   "dry_run": false,
    "daily_cap": 4,
    "kinds": [
     "video"
    ],
    "cta": "Free on the App Store: https://apps.apple.com/app/id6843703769",
    "note": "Reel Talk Facebook Page (created Dec 14, 2026, page id 61597782291321). Mirrors every @reeltalk.app TikTok as a Reel. Goes live by itself after the Connect workflow's test post works (action connect, channel reeltalk-facebook).",
-   "page_id": "1538776579316381"
+   "page_id": "1538776579316381",
+   "live_since": "2026-12-16T10:09:45-05:00"
   }
  }
 }

@@ -29,3 +29,7 @@
 {"id": "ovl-c03-chest-week@overload-instagram", "channel": "overload-instagram", "attempt": 2, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-15T21:10:16-05:00"}
 {"id": "ovl-c03-chest-week@overload-instagram", "channel": "overload-instagram", "attempt": 3, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-15T21:30:17-05:00"}
 {"id": "hay-76-car-praying-3-years@haystack-instagram", "channel": "haystack-instagram", "kind": "photos", "media": 7, "event": "dry_run_post", "at": "2026-12-15T21:30:17-05:00"}
+{"channel": "reeltalk-instagram", "event": "connected", "at": "2026-12-16T10:08:53-05:00"}
+{"channel": "reeltalk-instagram", "test_id": "rt-2026-12-16-1230@reeltalk-instagram", "post_id": "18123782257982346", "event": "live", "at": "2026-12-16T10:09:36-05:00"}
+{"channel": "reeltalk-facebook", "event": "connected", "at": "2026-12-16T10:09:37-05:00"}
+{"channel": "reeltalk-facebook", "test_id": "rt-2026-12-16-1230@reeltalk-facebook", "post_id": "2621625195007531", "event": "live", "at": "2026-12-16T10:09:45-05:00"}
