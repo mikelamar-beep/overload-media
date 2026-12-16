@@ -286,5 +286,23 @@
    "comments": 0,
    "at": 1797458439
   }
+ },
+ "rt-2026-12-16-1730": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "rt-2026-12-16-1730@reeltalk-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-16T17:31:14-05:00",
+  "result": {
+   "post_id": "18120116126029889"
+  }
+ },
+ "rt-2026-12-16-1730@reeltalk-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-16T17:31:22-05:00",
+  "result": {
+   "post_id": "1693506352122908"
+  }
  }
 }
