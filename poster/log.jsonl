@@ -33,3 +33,4 @@
 {"channel": "reeltalk-instagram", "test_id": "rt-2026-12-16-1230@reeltalk-instagram", "post_id": "18123782257982346", "event": "live", "at": "2026-12-16T10:09:36-05:00"}
 {"channel": "reeltalk-facebook", "event": "connected", "at": "2026-12-16T10:09:37-05:00"}
 {"channel": "reeltalk-facebook", "test_id": "rt-2026-12-16-1230@reeltalk-facebook", "post_id": "2621625195007531", "event": "live", "at": "2026-12-16T10:09:45-05:00"}
+{"id": "hay-118-el-comment-your-conference@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-16T12:30:28-05:00"}

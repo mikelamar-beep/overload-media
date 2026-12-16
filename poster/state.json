@@ -247,5 +247,21 @@
    "comments": 0,
    "at": 1797440421
   }
+ },
+ "hay-118-el-comment-your-conference": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "rt-2026-12-16-1230": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-118-el-comment-your-conference@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-16T12:30:28-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
