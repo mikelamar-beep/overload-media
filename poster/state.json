@@ -182,5 +182,22 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "ovl-c03-chest-week": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-c03-chest-week@overload-instagram": {
+  "status": "retry",
+  "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
+  "attempts": 1,
+  "retry_at": "2026-12-15T21:05:14-05:00"
+ },
+ "ovl-c03-chest-week@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-15T20:50:30-05:00",
+  "result": {
+   "post_id": "1501205776406261_122110624455570733"
+  }
  }
 }

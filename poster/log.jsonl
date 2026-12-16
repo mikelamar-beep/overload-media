@@ -24,3 +24,5 @@
 {"id": "ovl-weekly-sets@overload-instagram", "channel": "overload-instagram", "attempt": 2, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-15T15:20:16-05:00"}
 {"id": "ovl-weekly-sets@overload-instagram", "channel": "overload-instagram", "attempt": 3, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-15T15:40:15-05:00"}
 {"id": "hay-36-sabbath-afternoon@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-15T19:30:19-05:00"}
+{"id": "ovl-c03-chest-week@overload-instagram", "channel": "overload-instagram", "attempt": 1, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-15T20:50:14-05:00"}
+{"id": "ovl-c03-chest-week@overload-facebook", "channel": "overload-facebook", "post_id": "1501205776406261_122110624455570733", "event": "posted", "at": "2026-12-15T20:50:30-05:00"}
