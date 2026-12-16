@@ -75,3 +75,10 @@ Why there were none until now: the nightly "Haystack AI images" workflow had an 
 - 15 animated stills (`a-*`) were made on Dec 14 with ElevenLabs (gpt-image-2.5-sunburst, 9:16, ~95 credits each) and checked by eye; one stud earring was painted out. They are ready for "image" scenes.
 - **Church look (Mike, Dec 14): churches must look Seventh-day Adventist, never Catholic.** Simple sanctuary: plain wooden pulpit, baptistry window with a river mural, one plain wooden cross, hymn number board, clear windows, a "SABBATH SCHOOL 9:30" sign is a good marker. No altar, candles, statues, crucifix, stained glass or altar cloth. Sabbath lunches: no candlesticks (reads as Jewish Shabbat). Never use the official SDA logo or other church trademarks (implies endorsement).
 - If the free Hugging Face supply stays down, more images can be made with the ElevenLabs connector the same way (set aspect_ratio 9:16 on the node: creative_update_node, then creative_run_flow_nodes with generations_count 1).
+
+
+## Southern countdown (Dec 16, 2026, batch 13): PINNED, don't move
+Batch 13 (126-134) promotes "Haystack Opens at Southern" (Thursday, Jan 21, 2027, 8 PM ET). Every post was scheduled by hand to a fixed date; `state.json` marks them `"pinned": "southern-countdown"`. The daily task must not move, replace or reuse them, and must not post another Southern-dated video.
+- TikTok (Buffer): 126 Dec 16 9:30 PM, 127 Dec 17 12:30 PM, 128 Dec 17 9:30 PM, 129 Dec 18 10:30 AM (these replaced 77, 117, 78, 79, which went back to the unposted pool), then 130 Jan 11 6 PM, 131 Jan 14 6 PM, 132 Jan 20 6 PM, 133 Jan 21 10 AM, 134 Jan 21 8:05 PM. The January ones sit outside the regular slots, so fill the regular slots those days as usual.
+- Facebook (Post HQ `hayfb-*`): 126 Dec 16 8:30 PM, 128 Dec 17 8:30 PM, 130 Jan 11, 131 Jan 14, 132 Jan 20 (6 PM), 133 Jan 21 10 AM, 134 Jan 21 8:05 PM.
+- If the launch date moves, these posts must be edited or deleted (they say "Jan 21, 8 PM" on screen and in the voice).
