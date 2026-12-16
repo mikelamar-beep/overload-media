@@ -303,7 +303,7 @@
   {
    "id": "hay-77-car-red-flags",
    "channel": "haystack-tiktok",
-   "due": "2026-12-16T21:30:00-05:00",
+   "due": "2026-12-23T21:30:00-05:00",
    "kind": "photos",
    "media": [
     "haystack/videos/batch-08/77-car-red-flags/slide-01.jpg",
@@ -319,7 +319,8 @@
    "ai": false,
    "source": "haystack/batch-08",
    "angle": "red-green",
-   "hook": "Red flags in an Adventist match (gently)"
+   "hook": "Red flags in an Adventist match (gently)",
+   "buffer_post": "6b22e4ea6cc3958aef0572e8"
   },
   {
    "id": "hay-122-an-potluck-single",
@@ -922,6 +923,19 @@
    "angle": "debate"
   },
   {
+   "id": "hay-90-card-small-church-timeline",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-23T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-09/90-card-small-church-timeline.mp4"
+   ],
+   "caption": "How fast does news travel at YOUR church? 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #smallchurch #adventistlife #christiandating",
+   "ai": false,
+   "source": "haystack/batch-09",
+   "buffer_post": "6b22e4e81ec38a1df235deea"
+  },
+  {
    "id": "ovl-ohp-180",
    "channel": "overload-tiktok",
    "due": "2026-12-23T12:15:00-05:00",
@@ -942,6 +956,51 @@
    ],
    "angle": "rank",
    "hook": "What's your rank?"
+  },
+  {
+   "id": "hay-94-car-after-first-date",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-23T12:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-09/94-car-after-first-date/slide-01.jpg",
+    "haystack/videos/batch-09/94-car-after-first-date/slide-02.jpg",
+    "haystack/videos/batch-09/94-car-after-first-date/slide-03.jpg",
+    "haystack/videos/batch-09/94-car-after-first-date/slide-04.jpg",
+    "haystack/videos/batch-09/94-car-after-first-date/slide-05.jpg",
+    "haystack/videos/batch-09/94-car-after-first-date/slide-06.jpg",
+    "haystack/videos/batch-09/94-car-after-first-date/slide-07.jpg"
+   ],
+   "caption": "Save this for after your next date 👇\n\nSeventh-day Adventist dating tips.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #firstdate #christiandating #datingtips",
+   "title": "Things to text after a great first date",
+   "ai": false,
+   "source": "haystack/batch-09",
+   "buffer_post": "6b22e4e973b7df8d08947d8c"
+  },
+  {
+   "id": "hay-91-card-would-you-rather",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-23T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-09/91-card-would-you-rather.mp4"
+   ],
+   "caption": "A or B? Comment below 👇\n\nMarriage-minded SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #wouldyourather #adventistlife #christiandating",
+   "ai": false,
+   "source": "haystack/batch-09",
+   "buffer_post": "6b22e4e973b7df8d08947da3"
+  },
+  {
+   "id": "hayfb-91-card-would-you-rather",
+   "channel": "haystack-facebook",
+   "due": "2026-12-23T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-09/91-card-would-you-rather.mp4"
+   ],
+   "caption": "A or B? Tell us below 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-09"
   },
   {
    "id": "ovl-c11-gym-nerves",
