@@ -190,8 +190,8 @@
  "ovl-c03-chest-week@overload-instagram": {
   "status": "retry",
   "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
-  "attempts": 1,
-  "retry_at": "2026-12-15T21:05:14-05:00"
+  "attempts": 2,
+  "retry_at": "2026-12-15T21:25:16-05:00"
  },
  "ovl-c03-chest-week@overload-facebook": {
   "status": "posted",
