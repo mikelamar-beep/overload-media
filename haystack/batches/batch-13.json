@@ -1,0 +1,396 @@
+{
+ "note": "Batch 13 (Dec 16, 2026): Southern countdown for the Haystack Opens at Southern launch (Thursday, Jan 21, 2027, 8 PM ET). Every video is pinned to a date by hand in Buffer (see state.json); the daily task must not move or reuse them. 126-129 go out Dec 16-18 before Southern's winter break; 130-134 go out Jan 11-21 after students return. Cards + animated stills, ElevenLabs voice (nicole).",
+ "approved": true,
+ "pinned": true,
+ "videos": [
+  {
+   "id": "126-sou-save-the-date",
+   "voice": "eleven:nicole",
+   "music": 657,
+   "scenes": [
+    {
+     "card": "navy",
+     "label": "SOUTHERN",
+     "hook": true,
+     "dur": 2.2,
+     "text": "Southern, save the date",
+     "say": "[upbeat] Southern. Save the date."
+    },
+    {
+     "card": "gold",
+     "label": "THURSDAY, JAN 21",
+     "dur": 2.6,
+     "text": "8 PM",
+     "small": "Haystack opens at Southern",
+     "say": "Thursday, January twenty-first, at eight P.M., Haystack opens at Southern."
+    },
+    {
+     "card": "cream",
+     "dur": 2.4,
+     "text": "Everyone who joins before then gets in at the same moment",
+     "say": "Everyone who joins before then gets in at the same moment."
+    },
+    {
+     "card": "sage",
+     "dur": 2.2,
+     "text": "Join before break. Tag your roommate.",
+     "say": "So join before break, and tag your roommate."
+    }
+   ],
+   "end": {
+    "line": "Doors open Jan 21, 8 PM ET.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Southern, Jan 21 at 8 PM 👀 Tag your roommate 👇\n\nAdventist dating app for SDA singles at Southern Adventist University.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "facebook": "Southern Adventist University students: Haystack opens at Southern on Thursday, Jan 21 at 8 PM ET. Everyone who joins before then gets in at the same moment. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern"
+  },
+  {
+   "id": "127-sou-before-break",
+   "voice": "eleven:nicole",
+   "music": 1081,
+   "scenes": [
+    {
+     "card": "navy",
+     "label": "BEFORE BREAK",
+     "hook": true,
+     "dur": 2.4,
+     "text": "Southern, do this before you go home",
+     "say": "[playful] Southern, do this before you go home for break."
+    },
+    {
+     "card": "cream",
+     "label": "FIRST",
+     "dur": 2.2,
+     "text": "Download Haystack",
+     "small": "it's free",
+     "say": "First. Download Haystack. It's free."
+    },
+    {
+     "card": "gold",
+     "label": "NEXT",
+     "dur": 2.2,
+     "text": "Build your profile",
+     "small": "Sabbath, faith, lifestyle",
+     "say": "Next. Build your profile."
+    },
+    {
+     "card": "sage",
+     "label": "THEN",
+     "dur": 2.6,
+     "text": "Jan 21, 8 PM: doors open",
+     "say": "Then on January twenty-first, at eight P.M., the doors open."
+    },
+    {
+     "card": "cream",
+     "dur": 2.0,
+     "text": "Save this so you don't forget",
+     "say": "Save this so you don't forget."
+    }
+   ],
+   "end": {
+    "line": "Doors open Jan 21, 8 PM ET.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Save this before you leave campus 📌 Who's going home single for break? 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #christmasbreak",
+   "facebook": "Southern students, before you head home for break: download Haystack, build your profile, and your stack opens Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern"
+  },
+  {
+   "id": "128-an-sou-home-single",
+   "ai": true,
+   "voice": "eleven:nicole",
+   "music": 655,
+   "scenes": [
+    {
+     "image": "a-young-adults-two",
+     "move": "in",
+     "dur": 2.4,
+     "text": "POV: break is here and you're still single",
+     "say": "[playful] P.O.V. Christmas break is here, and you're still single.",
+     "pos": "top"
+    },
+    {
+     "image": "a-sunset-sabbath",
+     "move": "left",
+     "dur": 2.4,
+     "text": "Mom will ask. Grandma will ask.",
+     "say": "Mom will ask. Grandma will definitely ask."
+    },
+    {
+     "image": "a-vespers-guitar",
+     "move": "up",
+     "dur": 2.4,
+     "text": "Next semester could look different",
+     "say": "[warm] But next semester could look a little different."
+    },
+    {
+     "card": "gold",
+     "label": "SOUTHERN",
+     "dur": 2.6,
+     "text": "Haystack opens Jan 21, 8 PM",
+     "say": "Haystack opens at Southern, January twenty-first, at eight P.M."
+    }
+   ],
+   "end": {
+    "line": "Join now. Doors open Jan 21.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Who's getting the \"so are you seeing anyone?\" question this break? 😅👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #adventisthumor #animation",
+   "facebook": "Who's getting the \"so are you seeing anyone?\" question this break? 😅 Haystack opens at Southern on Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern"
+  },
+  {
+   "id": "129-sou-how-it-works",
+   "voice": "eleven:nicole",
+   "music": 657,
+   "scenes": [
+    {
+     "card": "navy",
+     "label": "HOW IT WORKS",
+     "hook": true,
+     "dur": 2.2,
+     "text": "How Haystack opens at Southern",
+     "say": "Here's how Haystack opens at Southern."
+    },
+    {
+     "card": "cream",
+     "label": "STEP 1",
+     "dur": 2.2,
+     "text": "Join now. You'll see a countdown.",
+     "say": "First. Join now, and you'll see a countdown."
+    },
+    {
+     "card": "gold",
+     "label": "STEP 2",
+     "dur": 2.2,
+     "text": "Finish your profile and add photos",
+     "say": "Next. Finish your profile and add your photos."
+    },
+    {
+     "card": "sage",
+     "label": "STEP 3",
+     "dur": 2.6,
+     "text": "Jan 21 at 8 PM, every stack opens together",
+     "say": "Then on January twenty-first, at eight P.M., every stack opens together."
+    },
+    {
+     "card": "cream",
+     "dur": 2.0,
+     "text": "Questions? Ask in the comments",
+     "say": "Questions? Ask in the comments."
+    }
+   ],
+   "end": {
+    "line": "Doors open Jan 21, 8 PM ET.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "How the Southern launch works 👇 Questions? Drop them below.\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "facebook": "How Haystack opens at Southern: join now, finish your profile, and every stack opens together on Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern"
+  },
+  {
+   "id": "130-sou-welcome-back",
+   "voice": "eleven:nicole",
+   "music": 1081,
+   "scenes": [
+    {
+     "card": "navy",
+     "label": "SOUTHERN",
+     "hook": true,
+     "dur": 2.2,
+     "text": "Welcome back, Southern",
+     "say": "[upbeat] Welcome back, Southern."
+    },
+    {
+     "card": "gold",
+     "label": "10 DAYS",
+     "dur": 2.4,
+     "text": "until Haystack opens",
+     "say": "Ten days until Haystack opens."
+    },
+    {
+     "card": "cream",
+     "dur": 2.4,
+     "text": "Thursday, Jan 21 at 8 PM",
+     "say": "Thursday, January twenty-first, at eight P.M."
+    },
+    {
+     "card": "sage",
+     "dur": 2.2,
+     "text": "Tag a friend who should be there",
+     "say": "Tag a friend who should be there."
+    }
+   ],
+   "end": {
+    "line": "Join now. Doors open Jan 21.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "10 days, Southern ⏳ Tag a friend who should be there 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #springsemester",
+   "facebook": "Welcome back, Southern! Ten days until Haystack opens: Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern"
+  },
+  {
+   "id": "131-sou-one-week",
+   "voice": "eleven:nicole",
+   "music": 655,
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "ONE WEEK",
+     "hook": true,
+     "dur": 2.2,
+     "text": "One week, Southern",
+     "say": "One week, Southern."
+    },
+    {
+     "card": "navy",
+     "dur": 2.4,
+     "text": "Next Thursday at 8 PM, Haystack opens",
+     "say": "Next Thursday at eight P.M., Haystack opens."
+    },
+    {
+     "card": "cream",
+     "dur": 2.4,
+     "text": "Your stack opens with everyone else's",
+     "say": "And your stack opens with everyone else's."
+    },
+    {
+     "card": "sage",
+     "dur": 2.0,
+     "text": "Comment READY if you're in",
+     "say": "Comment ready if you're in."
+    }
+   ],
+   "end": {
+    "line": "Doors open Jan 21, 8 PM ET.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "One week ⏳ Comment READY if you're in 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "facebook": "One week, Southern. Haystack opens Thursday, Jan 21 at 8 PM ET, and every stack opens together. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern"
+  },
+  {
+   "id": "132-sou-tomorrow",
+   "voice": "eleven:nicole",
+   "music": 657,
+   "scenes": [
+    {
+     "card": "navy",
+     "label": "TOMORROW",
+     "hook": true,
+     "dur": 2.2,
+     "text": "Tomorrow night, Southern",
+     "say": "[upbeat] Tomorrow night, Southern."
+    },
+    {
+     "card": "gold",
+     "dur": 2.2,
+     "text": "8 PM Eastern",
+     "small": "Haystack opens",
+     "say": "Eight P.M. Eastern. Haystack opens."
+    },
+    {
+     "card": "cream",
+     "label": "TONIGHT",
+     "dur": 2.4,
+     "text": "Finish your profile and add 3 photos",
+     "say": "Tonight, finish your profile and add three photos."
+    },
+    {
+     "card": "sage",
+     "dur": 2.0,
+     "text": "Tag who needs to see this",
+     "say": "Tag who needs to see this."
+    }
+   ],
+   "end": {
+    "line": "Doors open tomorrow, 8 PM ET.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Tomorrow, 8 PM 👀 Tag who needs to see this 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "facebook": "Tomorrow night at 8 PM ET, Haystack opens at Southern. Finish your profile tonight so you're ready. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern"
+  },
+  {
+   "id": "133-sou-tonight",
+   "voice": "eleven:nicole",
+   "music": 1081,
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "TONIGHT",
+     "hook": true,
+     "dur": 2.2,
+     "text": "Tonight at 8, Southern",
+     "say": "[upbeat] Tonight at eight, Southern."
+    },
+    {
+     "card": "navy",
+     "dur": 2.4,
+     "text": "Haystack opens for everyone at once",
+     "say": "Haystack opens for everyone at once."
+    },
+    {
+     "card": "cream",
+     "dur": 2.4,
+     "text": "Download it today so you're in",
+     "say": "Download it today so you're in."
+    },
+    {
+     "card": "sage",
+     "dur": 2.0,
+     "text": "Send this to your group chat",
+     "say": "Send this to your group chat."
+    }
+   ],
+   "end": {
+    "line": "Doors open tonight, 8 PM ET.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "TONIGHT, 8 PM 🔔 Send this to your group chat 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "facebook": "Tonight at 8 PM ET, Haystack opens at Southern. Download it today so you're in. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern"
+  },
+  {
+   "id": "134-sou-doors-open",
+   "voice": "eleven:nicole",
+   "music": 655,
+   "scenes": [
+    {
+     "card": "navy",
+     "label": "SOUTHERN",
+     "hook": true,
+     "dur": 2.2,
+     "text": "The doors are open",
+     "say": "[excited] Southern, the doors are open."
+    },
+    {
+     "card": "gold",
+     "dur": 2.2,
+     "text": "Your stack is live",
+     "say": "Your stack is live."
+    },
+    {
+     "card": "cream",
+     "dur": 2.4,
+     "text": "Say hi to someone new tonight",
+     "say": "Say hi to someone new tonight."
+    },
+    {
+     "card": "sage",
+     "dur": 2.4,
+     "text": "Share your invite code with a friend",
+     "say": "And share your invite code with a friend."
+    }
+   ],
+   "end": {
+    "line": "Haystack is open at Southern.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Southern, we're open 🎉 Share your invite code below 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "facebook": "Southern, Haystack is open! Your stack is live. Say hi to someone new tonight, and share your invite code with a friend. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  }
+ ]
+}
