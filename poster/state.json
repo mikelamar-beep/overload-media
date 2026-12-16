@@ -188,9 +188,9 @@
   "error": "posted by Buffer, not Post HQ"
  },
  "ovl-c03-chest-week@overload-instagram": {
-  "status": "retry",
+  "status": "failed",
   "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
-  "attempts": 2,
+  "attempts": 3,
   "retry_at": "2026-12-15T21:25:16-05:00"
  },
  "ovl-c03-chest-week@overload-facebook": {
@@ -204,6 +204,18 @@
    "likes": 0,
    "comments": 0,
    "at": 1797386415
+  }
+ },
+ "hay-76-car-praying-3-years": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-76-car-praying-3-years@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-15T21:30:17-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
   }
  }
 }
