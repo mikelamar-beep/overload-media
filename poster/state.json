@@ -170,5 +170,17 @@
    "comments": 0,
    "at": 1797379216
   }
+ },
+ "hay-36-sabbath-afternoon": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-36-sabbath-afternoon@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-15T19:30:19-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
