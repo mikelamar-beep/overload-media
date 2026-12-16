@@ -451,6 +451,10 @@ def connect(args):
             "client_secret": os.environ["META_APP_SECRET"], "fb_exchange_token": args.fb_token}).json()
         pages = requests.get(f"{FB}/me/accounts", timeout=30, params={"access_token": long["access_token"]}).json()
         page = next((x for x in pages.get("data", []) if x["name"] == c["page_name"]), None)
+        if not page and c.get("page_id"):  # Pages reached through a business portfolio are missing from me/accounts
+            r = requests.get(f"{FB}/{c['page_id']}", timeout=30, params={
+                "fields": "id,name,access_token", "access_token": long["access_token"]}).json()
+            page = r if r.get("access_token") else None
         if not page:
             raise SystemExit(f"Page '{c['page_name']}' not found among: {[x['name'] for x in pages.get('data', [])]}")
         tokens[args.channel] = {"page_id": page["id"], "page_token": page["access_token"]}
