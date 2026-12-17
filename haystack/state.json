@@ -181,12 +181,6 @@
    "tiktok": "6b1d9e446424bceeb23447d3",
    "facebook": null
   },
-  "65-card-adventist-flirting": {
-   "date": "2026-12-18",
-   "time": "15:30",
-   "tiktok": "6b1d9e57f30f22d706e3b3b6",
-   "facebook": null
-  },
   "08-adventist-couples": {
    "date": "2026-12-19",
    "time": "21:00",
@@ -229,12 +223,6 @@
    "tiktok": "6b1ef1875f81751efe2648eb",
    "facebook": null
   },
-  "93-car-potluck-people": {
-   "date": "2026-12-20",
-   "time": "12:30",
-   "tiktok": "6b1ef1a15f81751efe265154",
-   "facebook": null
-  },
   "89-card-vespers-text": {
    "date": "2026-12-20",
    "time": "19:30",
@@ -271,40 +259,16 @@
    "tiktok": "6b1d9eecf30f22d706e3d723",
    "facebook": null
   },
-  "125-an-smiling-at-phone": {
-   "date": "2026-12-18",
-   "time": "07:45",
-   "tiktok": "6b1d9eec6424bceeb23477fa",
-   "facebook": null
-  },
   "116-el-waiting-not-wasted": {
    "date": "2026-12-18",
    "time": "12:30",
    "tiktok": "6b1c4c7fa005c256b60af34b",
    "facebook": null
   },
-  "124-an-friday-sunset": {
-   "date": "2026-12-19",
-   "time": "22:00",
-   "tiktok": "6b1d9e58466ad54a078747ed",
-   "facebook": null
-  },
-  "121-el-last-at-the-table": {
-   "date": "2026-12-19",
-   "time": "23:00",
-   "tiktok": "6b1d9e59f30f22d706e3b414",
-   "facebook": null
-  },
   "62-card-sabbath-school-question": {
    "date": "2026-12-21",
    "time": "07:45",
    "tiktok": "6b2041ab84fad2b889a579b6",
-   "facebook": null
-  },
-  "70-car-signs-ya": {
-   "date": "2026-12-21",
-   "time": "12:30",
-   "tiktok": "6b2041ac68a8dfded809be01",
    "facebook": null
   },
   "63-card-dealbreaker-or-not": {
@@ -317,18 +281,6 @@
    "date": "2026-12-21",
    "time": "21:30",
    "tiktok": "6b2041ad68a8dfded809be03",
-   "facebook": null
-  },
-  "64-card-sundown-friday": {
-   "date": "2026-12-22",
-   "time": "07:45",
-   "tiktok": "6b2193098d03dfd0b223e514",
-   "facebook": null
-  },
-  "71-car-first-date-questions": {
-   "date": "2026-12-22",
-   "time": "12:30",
-   "tiktok": "6b21930990530f3f3016cf59",
    "facebook": null
   },
   "66-card-one-conference-over": {
@@ -428,6 +380,54 @@
    "date": "2026-12-23",
    "time": "21:30",
    "tiktok": "6b22e4ea6cc3958aef0572e8",
+   "facebook": null
+  },
+  "135-chat-cheese-sauce": {
+   "date": "2026-12-18",
+   "time": "07:45",
+   "tiktok": "6b242b33adff9e63dda2e125",
+   "facebook": null
+  },
+  "141-skit-grandma-interview": {
+   "date": "2026-12-18",
+   "time": "15:30",
+   "tiktok": "6b242b33b5fafaab5ff3a08c",
+   "facebook": null
+  },
+  "136-chat-mom-pew": {
+   "date": "2026-12-19",
+   "time": "22:00",
+   "tiktok": "6b242b34e9232525cb4ee06f",
+   "facebook": null
+  },
+  "140-skit-memory-verse": {
+   "date": "2026-12-19",
+   "time": "23:00",
+   "tiktok": "6b242b35390dd77b15fb4c44",
+   "facebook": null
+  },
+  "142-skit-turn-to-neighbor": {
+   "date": "2026-12-20",
+   "time": "12:30",
+   "tiktok": "6b242b35390dd77b15fb4cb6",
+   "facebook": null
+  },
+  "143-skit-new-single": {
+   "date": "2026-12-21",
+   "time": "12:30",
+   "tiktok": "6b242b36e9232525cb4ee09f",
+   "facebook": null
+  },
+  "139-chat-sundown-date": {
+   "date": "2026-12-22",
+   "time": "07:45",
+   "tiktok": "6b242b36311b9dd075dcf040",
+   "facebook": null
+  },
+  "144-skit-vegan-date": {
+   "date": "2026-12-22",
+   "time": "12:30",
+   "tiktok": "6b242b37390dd77b15fb4cb9",
    "facebook": null
   }
  }
