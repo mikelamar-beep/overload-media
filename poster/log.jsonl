@@ -47,3 +47,5 @@
 {"id": "ovl-c04-skinny-friend@overload-instagram", "channel": "overload-instagram", "attempt": 1, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-16T20:50:16-05:00"}
 {"id": "ovl-c04-skinny-friend@overload-facebook", "channel": "overload-facebook", "post_id": "1501205776406261_122111094945570733", "event": "posted", "at": "2026-12-16T20:50:30-05:00"}
 {"id": "ovl-c04-skinny-friend@overload-instagram", "channel": "overload-instagram", "attempt": 2, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-16T21:10:15-05:00"}
+{"id": "ovl-c04-skinny-friend@overload-instagram", "channel": "overload-instagram", "attempt": 3, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-16T21:30:33-05:00"}
+{"id": "hay-126-sou-save-the-date@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-16T21:30:33-05:00"}

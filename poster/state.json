@@ -381,9 +381,9 @@
   "error": "posted by Buffer, not Post HQ"
  },
  "ovl-c04-skinny-friend@overload-instagram": {
-  "status": "retry",
+  "status": "failed",
   "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
-  "attempts": 2,
+  "attempts": 3,
   "retry_at": "2026-12-16T21:25:15-05:00"
  },
  "ovl-c04-skinny-friend@overload-facebook": {
@@ -397,6 +397,18 @@
    "likes": 0,
    "comments": 0,
    "at": 1797472818
+  }
+ },
+ "hay-126-sou-save-the-date": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-126-sou-save-the-date@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-16T21:30:33-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
   }
  }
 }
