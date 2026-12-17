@@ -346,10 +346,12 @@ def render_video(v, out_dir, work):
                 img_p = HERE / 'ai' / 'images' / f"{sc['image']}.jpg"
                 zx = KB.get(sc.get('move', ['in', 'left', 'out', 'right', 'up'][n % 5]))
                 z, x, y = (e.format(n=frames) for e in zx)
+                if n == 0 and sc.get('hook'):  # cold-open punch-in: hard zoom over the first 0.3 s, then settle
+                    z = f"if(lt(on,9),1.3-0.025*on,1.075+0.05*(on-9)/{frames})"
                 vf = (f"[0:v]scale={int(W*1.18)}:{int(H*1.18)}:force_original_aspect_ratio=increase,"
                       f"crop={int(W*1.18)}:{int(H*1.18)},setsar=1,"
-                      f"zoompan=z='{z}':x='{x}':y='{y}':d=1:s={W}x{H}:fps={FPS},{GRADE}[bg];"
-                      f"[1:v]format=rgba,fade=in:st={0 if n == 0 else 0.15}:d=0.3:alpha=1,null[cap];"
+                      f"zoompan=z='{z}':x='{x}':y='{y}':d=1:s={W}x{H}:fps={FPS},{GRADE}[bg];" +
+                      ("[1:v]format=rgba,null[cap];" if (n == 0 and sc.get('hook')) else f"[1:v]format=rgba,fade=in:st={0 if n == 0 else 0.15}:d=0.3:alpha=1,null[cap];") +
                       f"[bg][cap]overlay=0:0,format=yuv420p")
                 ins = ['-loop', '1', '-framerate', str(FPS), '-t', str(dur), '-i', str(img_p),
                        '-loop', '1', '-t', str(dur), '-i', str(png)]
@@ -411,7 +413,15 @@ def render_video(v, out_dir, work):
         at = starts[-1] + 0.25 if n == 'end' else starts[n] + (0.05 if n == 0 else 0.2)
         vo_inputs += ['-i', str(wav)]
         fc.append(f"[{mi + 1 + j}:a]adelay={int(at * 1000)}:all=1,volume=1.6[v{j}]"); labels.append(f'[v{j}]')
-    if lines:
+    if v.get('sfx'):
+        sfx_dir = work / 'sfx'; sfx_dir.mkdir(exist_ok=True)
+        make_sfx(sfx_dir)
+        hits = [(0.0, 'thud')] + [(starts[i] + 0.05, 'pop') for i, sc in enumerate(v['scenes']) if sc.get('chat')]
+        for j, (at, kind) in enumerate(hits):
+            k = len(vo_inputs) // 2
+            vo_inputs += ['-i', str(sfx_dir / f'{kind}.wav')]
+            fc.append(f"[{mi + 1 + k}:a]adelay={int(at * 1000)}:all=1,volume={1.4 if kind == 'thud' else 0.7}[f{j}]"); labels.append(f'[f{j}]')
+    if labels:
         fc.append(f"[m]{''.join(labels)}amix=inputs={len(labels) + 1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     else:
         fc.append("[m]anull[a]")
@@ -420,6 +430,23 @@ def render_video(v, out_dir, work):
          '-map', f'[{prev}]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
          '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-r', str(FPS), str(out)])
     return out, total
+
+
+def make_sfx(d):
+    """Synth impact (low sweep + noise burst) and a soft message pop; written once per work dir."""
+    import numpy as np, wave
+    sr = 44100
+    def save(name, a):
+        a = (np.clip(a, -1, 1) * 32000).astype('<i2')
+        with wave.open(str(d / f'{name}.wav'), 'wb') as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(a.tobytes())
+    t = np.arange(int(0.55 * sr)) / sr
+    f = 110 * np.exp(-t * 6) + 42
+    thud = 0.9 * np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 7)
+    thud[:int(0.03 * sr)] += np.random.default_rng(1).normal(0, 0.5, int(0.03 * sr)) * np.linspace(1, 0, int(0.03 * sr))
+    save('thud', thud)
+    t = np.arange(int(0.12 * sr)) / sr
+    save('pop', 0.6 * np.sin(2 * np.pi * (900 + 700 * t / 0.12) * t) * np.exp(-t * 40))
 
 
 def main():

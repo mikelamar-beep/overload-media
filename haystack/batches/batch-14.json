@@ -1,5 +1,5 @@
 {
- "note": "Batch 14 (Dec 17, 2026): skit formats from the Apify competitor research (claude/tiktok-competitor-research-2026-12-17.md in the Haystack project). 135-139 = text-message skits (two ElevenLabs voices, phone-screen 'chat' scenes); 140-144 = animated POV skits with character dialogue (speaker chips, Nicole/Will/Nan voices). Mike asked for these new styles first in the queue.",
+ "note": "Batch 14 (Dec 17, 2026): skit formats from the Apify competitor research (claude/tiktok-competitor-research-2026-12-17.md in the Haystack project). 135-139 = text-message skits (two ElevenLabs voices, phone-screen 'chat' scenes); 140-144 = animated POV skits with character dialogue (speaker chips, Nicole/Will/Nan voices). Mike asked for these new styles first in the queue. Dec 17 PM: hooks rebuilt per Mike (no robotic POV narrator): chat skits open on a full-screen hook card with an emotional first-person line, impact sound and punch-in, then the phone with a pop per message; animated skits cold-open on the character's most confrontational line with a context line, impact and punch-in.",
  "priority": true,
  "approved": true,
  "videos": [
@@ -41,57 +41,53 @@
    ],
    "scenes": [
     {
-     "chat": 0,
-     "text": "POV: he finally texts after vespers",
-     "dur": 1.6,
-     "say": "[playful] P.O.V. he finally texts after vespers",
-     "voice": "eleven:nicole"
+     "card": "navy",
+     "label": "TEXT #3",
+     "text": "He asked THE Adventist question",
+     "dur": 1.4,
+     "say": "[shocked] Three texts in... and he asks THE Adventist question.",
+     "voice": "eleven:nicole",
+     "hook": true,
+     "size": 132
     },
     {
      "chat": 1,
-     "text": "POV: he finally texts after vespers",
      "dur": 1.4,
      "say": "Hey! So good to finally meet you at vespers.",
      "voice": "eleven:will"
     },
     {
      "chat": 2,
-     "text": "POV: he finally texts after vespers",
      "dur": 1.4,
      "say": "You too! Your guitar playing was so good.",
      "voice": "eleven:nicole"
     },
     {
      "chat": 3,
-     "text": "POV: he finally texts after vespers",
      "dur": 1.4,
      "say": "Okay. Serious question before this goes any further.",
      "voice": "eleven:will"
     },
     {
      "chat": 4,
-     "text": "POV: he finally texts after vespers",
      "dur": 1.4,
      "say": "[nervous] Okay...",
      "voice": "eleven:nicole"
     },
     {
      "chat": 5,
-     "text": "POV: he finally texts after vespers",
      "dur": 1.4,
      "say": "Haystacks. Cheese sauce, or no cheese sauce?",
      "voice": "eleven:will"
     },
     {
      "chat": 6,
-     "text": "POV: he finally texts after vespers",
      "dur": 1.4,
      "say": "Is this a test?",
      "voice": "eleven:nicole"
     },
     {
      "chat": 7,
-     "text": "POV: he finally texts after vespers",
      "dur": 1.4,
      "say": "[laughs] Everything is a test. My grandma is reading over my shoulder.",
      "voice": "eleven:will"
@@ -103,7 +99,8 @@
    },
    "tiktok": "Cheese sauce or no cheese sauce? Choose carefully 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #haystacks #christiandating",
    "facebook": "Cheese sauce or no cheese sauce? Choose carefully 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
   },
   {
    "id": "136-chat-mom-pew",
@@ -139,50 +136,47 @@
    ],
    "scenes": [
     {
-     "chat": 0,
-     "text": "POV: you sat next to someone at church ONE time",
-     "dur": 1.6,
-     "say": "[playful] P.O.V. you sat next to someone at church one time",
-     "voice": "eleven:nicole"
+     "card": "gold",
+     "label": "MOM.",
+     "text": "I sat by ONE guy at church. Mom knew in 4 minutes.",
+     "dur": 1.4,
+     "say": "[exasperated] I sat next to one guy at church. My mom knew in four minutes.",
+     "voice": "eleven:nicole",
+     "hook": true,
+     "size": 132
     },
     {
      "chat": 1,
-     "text": "POV: you sat next to someone at church ONE time",
      "dur": 1.4,
      "say": "[curious] Who was that young man next to you in church?",
      "voice": "eleven:nan"
     },
     {
      "chat": 2,
-     "text": "POV: you sat next to someone at church ONE time",
      "dur": 1.4,
      "say": "Mom. It was the only open seat.",
      "voice": "eleven:nicole"
     },
     {
      "chat": 3,
-     "text": "POV: you sat next to someone at church ONE time",
      "dur": 1.4,
      "say": "Sister Johnson says he's a nurse.",
      "voice": "eleven:nan"
     },
     {
      "chat": 4,
-     "text": "POV: you sat next to someone at church ONE time",
      "dur": 1.4,
      "say": "And vegetarian.",
      "voice": "eleven:nan"
     },
     {
      "chat": 5,
-     "text": "POV: you sat next to someone at church ONE time",
      "dur": 1.4,
      "say": "Camp meeting is in June. Just saying.",
      "voice": "eleven:nan"
     },
     {
      "chat": 6,
-     "text": "POV: you sat next to someone at church ONE time",
      "dur": 1.4,
      "say": "[exasperated] Mom!",
      "voice": "eleven:nicole"
@@ -194,7 +188,8 @@
    },
    "tiktok": "Tag the friend whose mom has a church intel network 😂👇\n\nSDA singles, Adventist humor, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #adventisthumor #christianhumor",
    "facebook": "Every Adventist mom has a church intel network 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
   },
   {
    "id": "137-chat-nature-walk-ask",
@@ -230,50 +225,47 @@
    ],
    "scenes": [
     {
-     "chat": 0,
-     "text": "POV: asking her out the most Adventist way possible",
-     "dur": 1.6,
-     "say": "[playful] P.O.V. asking her out the most Adventist way possible",
-     "voice": "eleven:nicole"
+     "card": "sage",
+     "label": "WATCH THIS",
+     "text": "The most Adventist way to ask a girl out",
+     "dur": 1.4,
+     "say": "[confident] Watch me ask her out the most Adventist way possible.",
+     "voice": "eleven:will",
+     "hook": true,
+     "size": 132
     },
     {
      "chat": 1,
-     "text": "POV: asking her out the most Adventist way possible",
      "dur": 1.4,
      "say": "What are you up to this Sabbath?",
      "voice": "eleven:nicole"
     },
     {
      "chat": 2,
-     "text": "POV: asking her out the most Adventist way possible",
      "dur": 1.4,
      "say": "Church. Potluck. Nap. Nature walk. Vespers.",
      "voice": "eleven:will"
     },
     {
      "chat": 3,
-     "text": "POV: asking her out the most Adventist way possible",
      "dur": 1.4,
      "say": "[laughs] So, the usual.",
      "voice": "eleven:nicole"
     },
     {
      "chat": 4,
-     "text": "POV: asking her out the most Adventist way possible",
      "dur": 1.4,
      "say": "Unless you want to come on the nature walk.",
      "voice": "eleven:will"
     },
     {
      "chat": 5,
-     "text": "POV: asking her out the most Adventist way possible",
      "dur": 1.4,
      "say": "Wait. Is this a date?",
      "voice": "eleven:nicole"
     },
     {
      "chat": 6,
-     "text": "POV: asking her out the most Adventist way possible",
      "dur": 1.4,
      "say": "It's a nature walk. With you. So, yes.",
      "voice": "eleven:will"
@@ -286,7 +278,8 @@
    "tiktok": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
    "facebook": "Rate this ask 1 to 10 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "tiktok_ai_label": true
+   "tiktok_ai_label": true,
+   "sfx": true
   },
   {
    "id": "138-chat-pathfinder-knot",
@@ -322,50 +315,47 @@
    ],
    "scenes": [
     {
-     "chat": 0,
-     "text": "POV: your Pathfinder crush texts you 12 years later",
-     "dur": 1.6,
-     "say": "[playful] P.O.V. your Pathfinder crush texts you 12 years later",
-     "voice": "eleven:nicole"
+     "card": "navy",
+     "label": "12 YEARS LATER",
+     "text": "My Camporee crush just texted me",
+     "dur": 1.4,
+     "say": "[gasps] My Camporee crush just texted me. Twelve years later.",
+     "voice": "eleven:nicole",
+     "hook": true,
+     "size": 132
     },
     {
      "chat": 1,
-     "text": "POV: your Pathfinder crush texts you 12 years later",
      "dur": 1.4,
      "say": "Hey! Is this the girl who beat me at knot tying at Camporee?",
      "voice": "eleven:will"
     },
     {
      "chat": 2,
-     "text": "POV: your Pathfinder crush texts you 12 years later",
      "dur": 1.4,
      "say": "That was twelve years ago.",
      "voice": "eleven:nicole"
     },
     {
      "chat": 3,
-     "text": "POV: your Pathfinder crush texts you 12 years later",
      "dur": 1.4,
      "say": "I still think about that square knot.",
      "voice": "eleven:will"
     },
     {
      "chat": 4,
-     "text": "POV: your Pathfinder crush texts you 12 years later",
      "dur": 1.4,
      "say": "Is that supposed to be a pickup line?",
      "voice": "eleven:nicole"
     },
     {
      "chat": 5,
-     "text": "POV: your Pathfinder crush texts you 12 years later",
      "dur": 1.4,
      "say": "It's a Pathfinder line. I have the honor patch for it.",
      "voice": "eleven:will"
     },
     {
      "chat": 6,
-     "text": "POV: your Pathfinder crush texts you 12 years later",
      "dur": 1.4,
      "say": "[laughs softly] Okay. That was kind of cute.",
      "voice": "eleven:nicole"
@@ -378,7 +368,8 @@
    "tiktok": "Were you a Pathfinder? Drop your best honor 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #pathfinders #camporee #adventisthumor",
    "facebook": "Were you a Pathfinder? Drop your best honor 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "tiktok_ai_label": true
+   "tiktok_ai_label": true,
+   "sfx": true
   },
   {
    "id": "139-chat-sundown-date",
@@ -410,43 +401,41 @@
    ],
    "scenes": [
     {
-     "chat": 0,
-     "text": "POV: dating an Adventist who takes sundown seriously",
-     "dur": 1.6,
-     "say": "[playful] P.O.V. dating an Adventist who takes sundown seriously",
-     "voice": "eleven:nicole"
+     "card": "gold",
+     "label": "SUNDOWN 5:41",
+     "text": "He takes sundown VERY seriously",
+     "dur": 1.4,
+     "say": "[laughing] Okay, he takes sundown very, very seriously.",
+     "voice": "eleven:nicole",
+     "hook": true,
+     "size": 132
     },
     {
      "chat": 1,
-     "text": "POV: dating an Adventist who takes sundown seriously",
      "dur": 1.4,
      "say": "Sundown is at five forty one tomorrow.",
      "voice": "eleven:nicole"
     },
     {
      "chat": 2,
-     "text": "POV: dating an Adventist who takes sundown seriously",
      "dur": 1.4,
      "say": "Picking you up at five forty two.",
      "voice": "eleven:will"
     },
     {
      "chat": 3,
-     "text": "POV: dating an Adventist who takes sundown seriously",
      "dur": 1.4,
      "say": "Saturday night pizza?",
      "voice": "eleven:nicole"
     },
     {
      "chat": 4,
-     "text": "POV: dating an Adventist who takes sundown seriously",
      "dur": 1.4,
      "say": "Veggie. Obviously.",
      "voice": "eleven:will"
     },
     {
      "chat": 5,
-     "text": "POV: dating an Adventist who takes sundown seriously",
      "dur": 1.4,
      "say": "Okay. You were raised right.",
      "voice": "eleven:nicole"
@@ -458,7 +447,8 @@
    },
    "tiktok": "What's your go-to Saturday night date after sundown? 👇\n\nAdventist dating app for SDA singles. Sabbath and sundown humor.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sundown #saturdaynight #adventisthumor",
    "facebook": "What's your go-to Saturday night date after sundown? 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
   },
   {
    "id": "140-skit-memory-verse",
@@ -469,22 +459,15 @@
    "scenes": [
     {
      "image": "a-ss-question",
-     "move": "in",
-     "dur": 2.2,
-     "text": "POV: your Sabbath School crush finally talks to you",
-     "say": "[playful] P.O.V. Your Sabbath School crush finally talks to you.",
-     "voice": "eleven:nicole",
-     "pos": "top"
-    },
-    {
-     "image": "a-ss-question",
      "move": "left",
      "dur": 2.2,
      "text": "\"Do you know this week's memory verse?\"",
      "say": "Hey, do you know this week's memory verse?",
      "voice": "eleven:will",
      "pos": "top",
-     "speaker": "HIM"
+     "speaker": "HIM",
+     "small": "(my Sabbath School crush, finally talking to me)",
+     "hook": true
     },
     {
      "image": "a-ss-question",
@@ -523,7 +506,8 @@
    },
    "tiktok": "Be honest, did you ever learn the memory verse? 👇😂\n\nSDA singles, Sabbath School humor, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
    "facebook": "Be honest, did you ever learn the memory verse? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
   },
   {
    "id": "141-skit-grandma-interview",
@@ -534,22 +518,15 @@
    "scenes": [
     {
      "image": "a-grandma-interview",
-     "move": "in",
-     "dur": 2.2,
-     "text": "POV: you bring a date to Grandma's Sabbath lunch",
-     "say": "[playful] P.O.V. You bring a date to Grandma's Sabbath lunch.",
-     "voice": "eleven:nicole",
-     "pos": "top"
-    },
-    {
-     "image": "a-grandma-interview",
      "move": "left",
      "dur": 2.2,
      "text": "\"So. Are you baptized?\"",
      "say": "So. Are you baptized?",
      "voice": "eleven:nan",
      "pos": "top",
-     "speaker": "GRANDMA"
+     "speaker": "GRANDMA",
+     "small": "(I brought a date to Grandma's Sabbath lunch)",
+     "hook": true
     },
     {
      "image": "a-grandma-interview",
@@ -598,7 +575,8 @@
    },
    "tiktok": "What would YOUR grandma ask first? 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistgrandma #sabbathlunch #animation",
    "facebook": "What would YOUR grandma ask first? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
   },
   {
    "id": "142-skit-turn-to-neighbor",
@@ -609,22 +587,15 @@
    "scenes": [
     {
      "image": "a-turn-neighbor",
-     "move": "in",
-     "dur": 2.2,
-     "text": "When the pastor says \"turn to your neighbor\"",
-     "say": "[playful] When the pastor says, turn to your neighbor.",
-     "voice": "eleven:nicole",
-     "pos": "top"
-    },
-    {
-     "image": "a-turn-neighbor",
      "move": "left",
      "dur": 2.2,
      "text": "\"God... has a plan for you.\"",
      "say": "[nervous] God... has a plan for you.",
      "voice": "eleven:will",
      "pos": "top",
-     "speaker": "HIM"
+     "speaker": "HIM",
+     "small": "(when the pastor says \"turn to your neighbor\")",
+     "hook": true
     },
     {
      "image": "a-turn-neighbor",
@@ -662,7 +633,8 @@
    },
    "tiktok": "Tag the person you'd want to turn to 👀👇\n\nAdventist dating app for SDA singles. Church humor.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #churchhumor #adventisthumor #animation",
    "facebook": "Tag the person you'd want to turn to 👀 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
   },
   {
    "id": "143-skit-new-single",
@@ -673,22 +645,15 @@
    "scenes": [
     {
      "image": "a-whisper-new",
-     "move": "in",
-     "dur": 2.2,
-     "text": "When someone new walks into young adult Sabbath School",
-     "say": "[playful] When someone new walks into young adult Sabbath School.",
-     "voice": "eleven:nicole",
-     "pos": "top"
-    },
-    {
-     "image": "a-whisper-new",
      "move": "left",
      "dur": 2.2,
      "text": "\"Who is THAT?\"",
      "say": "[whispers] Who is that?",
      "voice": "eleven:nicole",
      "pos": "top",
-     "speaker": "ME"
+     "speaker": "ME",
+     "small": "(someone new just walked into young adult Sabbath School)",
+     "hook": true
     },
     {
      "image": "a-whisper-new",
@@ -727,7 +692,8 @@
    },
    "tiktok": "Tag your church's unofficial intelligence agency 😂👇\n\nSDA singles, young adult Sabbath School, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
    "facebook": "Tag your church's unofficial intelligence agency 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
   },
   {
    "id": "144-skit-vegan-date",
@@ -738,22 +704,15 @@
    "scenes": [
     {
      "image": "a-vegan-date",
-     "move": "in",
-     "dur": 2.2,
-     "text": "POV: your first date finds out you're vegetarian, not vegan",
-     "say": "[playful] P.O.V. Your first date finds out you're vegetarian, not vegan.",
-     "voice": "eleven:nicole",
-     "pos": "top"
-    },
-    {
-     "image": "a-vegan-date",
      "move": "left",
      "dur": 2.2,
      "text": "\"Wait... so you eat CHEESE?\"",
      "say": "[gasps] Wait. So you eat cheese?",
      "voice": "eleven:will",
      "pos": "top",
-     "speaker": "HIM"
+     "speaker": "HIM",
+     "small": "(first date. I'm vegetarian, not vegan)",
+     "hook": true
     },
     {
      "image": "a-vegan-date",
@@ -792,7 +751,8 @@
    },
    "tiktok": "Vegan, vegetarian or flexitarian? Be honest 👇\n\nAdventist dating app with diet filters for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #vegetarian #vegan #animation",
    "facebook": "Vegan, vegetarian or flexitarian? Be honest 👇 Haystack is the dating app for Seventh-day Adventist singles, with diet filters. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
   }
  ]
 }
