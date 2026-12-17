@@ -90,3 +90,9 @@ Apify competitor research (Haystack project doc `claude/tiktok-competitor-resear
 - **Animated skit** (`"style": "skit"`, `"ai": true`): animated stills with character dialogue; each scene has `"speaker"` (gold name chip: HIM, ME, GRANDMA...) and its own `"voice"`. Captions go `"pos": "top"` (lower collides with the App Store tag).
 - Voices: `eleven:nicole` (her / narrator), `eleven:will` (him, Will - Relaxed Optimist `bIHbv24MWmeRgasZH58o`), `eleven:nan` (grandma/mom, `jVMsZEw3hfmEAe9OUUtS`). One ElevenLabs take per character per video: `tools/eleven_lines.py script|split <batch> <video id> [url] eleven:<name>`.
 - Rotation: skits are the lead style now. Each new batch: about half skits (chat + animated), the rest carousels/cards/voiced stock. Skit hooks are SDA insider humor (potluck, Sabbath School, Pathfinders, sundown, grandma), never app features; Haystack only on the end card and caption.
+
+## Hook rule (Mike, Dec 17, 2026): hit hard in the first second, no robotic "POV" narrator
+- Never open with a flat "P.O.V. ..." narration. Frame one must already carry the hook text, and the voice starts at 0 s.
+- Chat skits: scene 0 is a full-screen hook card (`"card"`, `"label"`, `"size": 132`, `"hook": true`) with an emotional first-person line ("I sat next to ONE guy at church. My mom knew in 4 minutes."), then the phone.
+- Animated skits: cold-open on the character's most confrontational line (`"hook": true`, `"speaker"`, plus a `"small"` context line in parentheses), e.g. GRANDMA: "So. Are you baptized?"
+- `"sfx": true` on the video adds an impact hit at 0 s and a message pop on every chat bubble; image hook scenes get a punch-in zoom and no caption fade.
