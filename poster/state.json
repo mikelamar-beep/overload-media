@@ -428,5 +428,17 @@
   "result": {
    "post_id": "2390849758357961"
   }
+ },
+ "hay-122-an-potluck-single": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-122-an-potluck-single@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-17T07:50:19-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
