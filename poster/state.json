@@ -355,5 +355,22 @@
   "result": {
    "post_id": "2024648048494944"
   }
+ },
+ "ovl-c04-skinny-friend": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-c04-skinny-friend@overload-instagram": {
+  "status": "retry",
+  "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
+  "attempts": 1,
+  "retry_at": "2026-12-16T21:05:16-05:00"
+ },
+ "ovl-c04-skinny-friend@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-16T20:50:30-05:00",
+  "result": {
+   "post_id": "1501205776406261_122111094945570733"
+  }
  }
 }
