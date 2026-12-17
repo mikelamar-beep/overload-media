@@ -1,0 +1,37 @@
+{
+ "note": "Dec 17, 2026: 2-slide relatable hook -> real Overload screen (+ App Store card), the format behind most workout-app breakouts. Hooks are new; proofs state only what each screen shows.",
+ "sets": [
+  {
+   "id": "biceps-count",
+   "pool": "curl",
+   "hook": "POV: you finally counted your weekly biceps sets and it wasn't even 10",
+   "proof": "Sets per muscle, counted every week. Biceps: 9 of 10–20.",
+   "screen": "growth/01.png",
+   "cta": "Know which muscles are short on sets.",
+   "tiktok": "How many biceps sets did you do this week? Just the number 👇 #gymtok #biceps #armday #hypertrophy #gymtips",
+   "still": "23652"
+  },
+  {
+   "id": "stall-flag",
+   "pool": "bench",
+   "hook": "when your app notices your bench stalled before you do",
+   "proof": "No new best in 3 sessions? It flags it and offers a reset to 90%.",
+   "screen": "plateau/01.png",
+   "cta": "Stop grinding the same weight for months.",
+   "tiktok": "How many weeks has your bench been the same? Comment the number 👇 #gymtok #benchpress #plateau #progressiveoverload #gymtips",
+   "still": "47889",
+   "pin": "47889"
+  },
+  {
+   "id": "one-more-rep",
+   "pool": "bench",
+   "hook": "3 weeks stuck at 190×8, then the screen says 190×9",
+   "proof": "Every set gets a number to beat. 190×9 beats 190×8.",
+   "screen": "prshot/01.png",
+   "cta": "One more rep is still a PR.",
+   "tiktok": "Does one extra rep count as a PR? Yes or no 👇 #gymtok #benchpress #newpr #progressiveoverload #gymtips",
+   "still": "47889"
+  }
+ ],
+ "approved": true
+}

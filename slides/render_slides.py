@@ -102,7 +102,7 @@ def render(path):
             assert not cap_named(s) or cap_named(s) & set().union(*[assign.LIB[c]["tags"] for c in assign.clips_for(s["pool"])]), s["id"]
             render6(s, k, out_root); continue
         named = assign.named(s["hook"] + " " + s["tiktok"])
-        im, cid = still(s["pool"], k + 11)
+        im, cid = still_clip(s["pin"], k + 11) if s.get("pin") else still(s["pool"], k + 11)
         tags = set(assign.LIB[cid]["tags"])
         assert not named or named & tags, f"{s['id']}: hook names {named}, still {cid} shows {assign.LIB[cid]['shows']}"
         native_text(im, s["hook"], 360, 76)

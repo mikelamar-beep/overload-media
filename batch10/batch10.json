@@ -1,0 +1,453 @@
+{
+ "batch": 10,
+ "approved": true,
+ "note": "Made Dec 17, 2026 from the Buffer + Apify review: every top post was an 8 s single-claim tip with a number reply; small-account breakouts in the niche (Apify, past month) were study-number myth flips (3 sets vs 1, light vs heavy, 2 sets to failure). Each video names one study on screen. Wordmark endings only.",
+ "videos": [
+  {
+   "id": "sets-1v3",
+   "music": "09-chest-day",
+   "pools": "bench",
+   "app": false,
+   "beats": [
+    {
+     "text": [
+      "1 set per exercise?",
+      "Growth left on the table."
+     ],
+     "clips": [
+      {
+       "id": "47889",
+       "t": 16.2
+      },
+      {
+       "id": "100544",
+       "t": 5.6
+      }
+     ]
+    },
+    {
+     "text": [
+      "Multiple sets: 40% bigger",
+      "growth effect."
+     ],
+     "clips": [
+      {
+       "id": "100543",
+       "t": 8.4
+      }
+     ]
+    },
+    {
+     "text": [
+      "3 hard sets beat 1.",
+      "Krieger 2010 · meta-analysis"
+     ],
+     "clips": [
+      {
+       "id": "100545",
+       "t": 3.2
+      }
+     ]
+    },
+    {
+     "text": [
+      "More sets.",
+      "More muscle."
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "100543",
+       "t": 9.2
+      }
+     ]
+    }
+   ],
+   "tiktok": "1 set or 3 sets per exercise? Comment 1 or 3 👇 Study: Krieger 2010 meta-analysis #gymtok #hypertrophy #benchpress #gymscience #musclegrowth",
+   "approved": true
+  },
+  {
+   "id": "squeeze-curl",
+   "music": "01-arms-day",
+   "pools": "curl",
+   "app": false,
+   "beats": [
+    {
+     "text": [
+      "Just moving the weight",
+      "on curls?"
+     ],
+     "clips": [
+      {
+       "id": "23457",
+       "t": 1.3
+      },
+      {
+       "id": "21272",
+       "t": 3.1
+      }
+     ]
+    },
+    {
+     "text": [
+      "Squeezing the biceps grew",
+      "12.4% vs 6.9%."
+     ],
+     "clips": [
+      {
+       "id": "23635",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "text": [
+      "Think squeeze, not lift.",
+      "Schoenfeld 2018 · 8 weeks"
+     ],
+     "clips": [
+      {
+       "id": "23652",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Same curl.",
+      "Almost 2x the growth."
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "23635",
+       "t": 9.5
+      }
+     ]
+    }
+   ],
+   "tiktok": "Do you think about the muscle when you curl? Yes or no 👇 Study: Schoenfeld et al. 2018 #gymtok #biceps #armday #mindmuscleconnection #gymscience",
+   "approved": true
+  },
+  {
+   "id": "light-heavy",
+   "music": "05-pr-card",
+   "pools": "bench",
+   "app": false,
+   "beats": [
+    {
+     "text": [
+      "Light weight can't",
+      "build muscle?"
+     ],
+     "clips": [
+      {
+       "id": "100543",
+       "t": 6.2
+      },
+      {
+       "id": "47889",
+       "t": 2.7
+      }
+     ]
+    },
+    {
+     "text": [
+      "Heavy vs light:",
+      "same muscle growth."
+     ],
+     "clips": [
+      {
+       "id": "100544",
+       "t": 1.3
+      }
+     ]
+    },
+    {
+     "text": [
+      "When every set went",
+      "to failure."
+     ],
+     "clips": [
+      {
+       "id": "100545",
+       "t": 2.7
+      }
+     ]
+    },
+    {
+     "text": [
+      "Morton 2016",
+      "49 lifters · 12 weeks"
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "100544",
+       "t": 4.8
+      }
+     ]
+    }
+   ],
+   "tiktok": "Heavy or light: which do you train? Comment H or L 👇 Study: Morton et al. 2016 #gymtok #hypertrophy #benchpress #gymscience #musclegrowth",
+   "approved": true
+  },
+  {
+   "id": "reps-or-weight",
+   "music": "08-progress",
+   "pools": "lift",
+   "app": false,
+   "beats": [
+    {
+     "text": [
+      "Can't add a plate",
+      "this week?"
+     ],
+     "clips": [
+      {
+       "id": "100549",
+       "t": 7.7
+      },
+      {
+       "id": "21272",
+       "t": 1.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Adding reps grew the",
+      "same muscle as adding weight."
+     ],
+     "clips": [
+      {
+       "id": "44410",
+       "t": 18.6
+      }
+     ]
+    },
+    {
+     "text": [
+      "8 weeks · 43 lifters",
+      "Plotkin 2022"
+     ],
+     "clips": [
+      {
+       "id": "23652",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "text": [
+      "No plate?",
+      "Add a rep."
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "52099",
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "tiktok": "How long have you been on the same plates? Comment the weeks 👇 Study: Plotkin et al. 2022 #gymtok #progressiveoverload #hypertrophy #gymscience #gymtips",
+   "approved": true
+  },
+  {
+   "id": "dp-ladder",
+   "music": "09-chest-day",
+   "pools": "bench",
+   "app": false,
+   "beats": [
+    {
+     "text": [
+      "3×8 at 185?",
+      "Don't add weight yet."
+     ],
+     "clips": [
+      {
+       "id": "100543",
+       "t": 6.6
+      },
+      {
+       "id": "47889",
+       "t": 12.2
+      }
+     ]
+    },
+    {
+     "text": [
+      "Next week 3×9.",
+      "Then 3×10."
+     ],
+     "clips": [
+      {
+       "id": "100545",
+       "t": 5.7
+      }
+     ]
+    },
+    {
+     "text": [
+      "Hit 3×12?",
+      "Now add 5 lb."
+     ],
+     "clips": [
+      {
+       "id": "100544",
+       "t": 5.1
+      }
+     ]
+    },
+    {
+     "text": [
+      "Back to 3×8.",
+      "That's the loop."
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "100545",
+       "t": 3.2
+      }
+     ]
+    }
+   ],
+   "tiktok": "Where are you on the ladder right now: 8, 10 or 12 reps? 👇 #gymtok #progressiveoverload #benchpress #doubleprogression #gymtips",
+   "approved": true
+  },
+  {
+   "id": "anabolic-window",
+   "music": "07-warm-ups",
+   "pools": [
+    "shake",
+    "water",
+    "water",
+    "shake"
+   ],
+   "app": false,
+   "beats": [
+    {
+     "text": [
+      "Shake within 30 min",
+      "or the gains are gone?"
+     ],
+     "clips": [
+      {
+       "id": "23820",
+       "t": 7.3
+      },
+      {
+       "id": "23820",
+       "t": 1.2
+      }
+     ]
+    },
+    {
+     "text": [
+      "The anabolic window",
+      "is mostly a myth."
+     ],
+     "clips": [
+      {
+       "id": "23348",
+       "t": 8.4
+      }
+     ]
+    },
+    {
+     "text": [
+      "Your daily protein total",
+      "matters far more."
+     ],
+     "clips": [
+      {
+       "id": "23820",
+       "t": 6.7
+      }
+     ]
+    },
+    {
+     "text": [
+      "Schoenfeld 2013",
+      "meta-analysis"
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "23820",
+       "t": 5.7
+      }
+     ]
+    }
+   ],
+   "tiktok": "Do you chug a shake right after you train? Yes or no 👇 Study: Schoenfeld, Aragon & Krieger 2013 #gymtok #protein #proteinshake #gymmyths #nutrition",
+   "approved": true
+  },
+  {
+   "id": "soreness-myth",
+   "music": "10-recovery",
+   "pools": "rest",
+   "app": false,
+   "beats": [
+    {
+     "text": [
+      "Not sore today?",
+      "No growth?"
+     ],
+     "clips": [
+      {
+       "id": "23458",
+       "t": 5.8
+      },
+      {
+       "id": "44439",
+       "t": 1.1
+      }
+     ]
+    },
+    {
+     "text": [
+      "Soreness fades as you adapt.",
+      "Growth doesn't."
+     ],
+     "clips": [
+      {
+       "id": "52083",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "text": [
+      "Chase reps and weight,",
+      "not soreness."
+     ],
+     "clips": [
+      {
+       "id": "52315",
+       "t": 3.1
+      }
+     ]
+    },
+    {
+     "text": [
+      "Progress = growth.",
+      "Pain ≠ growth."
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "23458",
+       "t": 26.5
+      }
+     ]
+    }
+   ],
+   "tiktok": "Do you judge a workout by how sore you are the next day? Yes or no 👇 Review: Schoenfeld & Contreras 2013 #gymtok #doms #gymmyths #hypertrophy #recovery",
+   "approved": true
+  }
+ ]
+}
