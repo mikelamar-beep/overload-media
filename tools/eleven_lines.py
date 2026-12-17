@@ -5,7 +5,9 @@ ElevenLabs is reached through Claude's ElevenLabs connector, not an API key, so 
 Claude session and cached in the repo (vo-cache/<key>.mp3). Renderers read the cache; nothing here calls
 ElevenLabs itself.
 
-Voices (a batch video sets "voice": "eleven:<name>"):
+Voices (a batch video sets "voice": "eleven:<name>"; a scene may set its own for skits):
+  will    = bIHbv24MWmeRgasZH58o  Haystack skits (him)
+  nan     = jVMsZEw3hfmEAe9OUUtS  Haystack skits (grandma / mom)
   nicole  = 54FMJGnzgRE67pxXGHg4  Haystack (warm, conversational American female)
   montana = Jyn1nkIE3PRt6dLoOGyf  Overload (deep, warm American male; myth-bust reels)
   atlas   = CUFzAnEQmwKo5fWiMylE  Overload alt (deep, rich, confident American male)
@@ -38,7 +40,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / 'vo-cache'
-VOICES = {'nicole': '54FMJGnzgRE67pxXGHg4', 'montana': 'Jyn1nkIE3PRt6dLoOGyf', 'atlas': 'CUFzAnEQmwKo5fWiMylE'}
+VOICES = {'nicole': '54FMJGnzgRE67pxXGHg4', 'will': 'bIHbv24MWmeRgasZH58o', 'nan': 'jVMsZEw3hfmEAe9OUUtS', 'montana': 'Jyn1nkIE3PRt6dLoOGyf', 'atlas': 'CUFzAnEQmwKo5fWiMylE'}
 
 
 def voice_id(voice):
@@ -62,7 +64,7 @@ def lines_of(batch):
             continue
         for s in v.get('scenes', []) + [v.get('end') or {}]:
             if s.get('say'):
-                yield voice, s['say']
+                yield s.get('voice', voice), s['say']
 
 
 def need(path):
@@ -91,14 +93,17 @@ def fetch(k, url):
     print(f"{p.relative_to(ROOT)}  {float(d):.2f}s")
 
 
-def video_lines(batch, vid):
+def video_lines(batch, vid, only=None):
+    """Lines of one video; with only='eleven:<name>', just that character's lines (skits have several voices)."""
     v = next(x for x in batch['videos'] if x['id'] == vid)
-    return v['voice'], [s['say'] for s in v['scenes'] + [v.get('end') or {}] if s.get('say')]
+    voice = only or v['voice']
+    return voice, [s['say'] for s in v['scenes'] + [v.get('end') or {}]
+                   if s.get('say') and s.get('voice', v['voice']) == voice]
 
 
-def script(path, vid):
+def script(path, vid, only=None):
     """One ElevenLabs prompt for a whole video (fewer calls, one consistent read): lines on their own paragraphs."""
-    voice, lines = video_lines(json.loads(Path(path).read_text()), vid)
+    voice, lines = video_lines(json.loads(Path(path).read_text()), vid, only)
     print(json.dumps({'voice_id': voice_id(voice), 'lines': len(lines), 'prompt': '\n\n'.join(lines)}, indent=1))
 
 
@@ -115,13 +120,15 @@ def _norm(w):
     return NUM.get(w, w)
 
 
-def split(path, vid, url):
+def split(path, vid, url, only=None):
     """Download a whole-video take and cut it into its lines. Word timings come from faster-whisper (tiny.en,
     pip install faster-whisper): each cut goes in the widest pause within 2 words of where the line's word
     count says it ends. Prints what each piece actually says so it can be checked against the script."""
     import tempfile, numpy as np
     from faster_whisper import WhisperModel
-    voice, lines = video_lines(json.loads(Path(path).read_text()), vid)
+    voice, lines = video_lines(json.loads(Path(path).read_text()), vid, only)
+    if len(lines) == 1:  # one line: keep the whole take
+        CACHE.mkdir(exist_ok=True); fetch(key(voice, lines[0]), url); return
     CACHE.mkdir(exist_ok=True)
     tmp = Path(tempfile.mkdtemp())
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
@@ -164,9 +171,9 @@ if __name__ == '__main__':
         need(sys.argv[2])
     elif cmd == 'fetch' and len(sys.argv) == 4:
         fetch(sys.argv[2], sys.argv[3])
-    elif cmd == 'script' and len(sys.argv) == 4:
-        script(sys.argv[2], sys.argv[3])
-    elif cmd == 'split' and len(sys.argv) == 5:
-        split(sys.argv[2], sys.argv[3], sys.argv[4])
+    elif cmd == 'script' and len(sys.argv) in (4, 5):
+        script(*sys.argv[2:])
+    elif cmd == 'split' and len(sys.argv) in (5, 6):
+        split(*sys.argv[2:])
     else:
         sys.exit(__doc__)

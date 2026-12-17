@@ -82,3 +82,11 @@ Batch 13 (126-134) promotes "Haystack Opens at Southern" (Thursday, Jan 21, 2027
 - TikTok (Buffer): 126 Dec 16 9:30 PM, 127 Dec 17 12:30 PM, 128 Dec 17 9:30 PM, 129 Dec 18 10:30 AM (these replaced 77, 117, 78, 79, which went back to the unposted pool), then 130 Jan 11 6 PM, 131 Jan 14 6 PM, 132 Jan 20 6 PM, 133 Jan 21 10 AM, 134 Jan 21 8:05 PM. The January ones sit outside the regular slots, so fill the regular slots those days as usual.
 - Facebook (Post HQ `hayfb-*`): 126 Dec 16 8:30 PM, 128 Dec 17 8:30 PM, 130 Jan 11, 131 Jan 14, 132 Jan 20 (6 PM), 133 Jan 21 10 AM, 134 Jan 21 8:05 PM.
 - If the launch date moves, these posts must be edited or deleted (they say "Jan 21, 8 PM" on screen and in the voice).
+
+
+## Skit formats (Dec 17, 2026, batch 14)
+Apify competitor research (Haystack project doc `claude/tiktok-competitor-research-2026-12-17.md`): Christian-dating comedy skits get ~10x the views of app-style posts (median 187K vs 18K); SDA insider jokes 61K; real POV dialogue with original audio, 15-60 s. Mike asked for these new styles first in the queue.
+- **Chat skit** (`"style": "chat"`): a phone text thread. Video-level `"thread": [{"from": "me"|"them", "text"}]` and `"chat_name"`; each scene `"chat": k` shows the first k bubbles (k=0 = empty phone for the spoken hook), `"text"` = hook line above the phone. Each bubble is read in its sender's voice (scene `"voice"`). No AI images, so TikTok `isAiGenerated: false`.
+- **Animated skit** (`"style": "skit"`, `"ai": true`): animated stills with character dialogue; each scene has `"speaker"` (gold name chip: HIM, ME, GRANDMA...) and its own `"voice"`. Captions go `"pos": "top"` (lower collides with the App Store tag).
+- Voices: `eleven:nicole` (her / narrator), `eleven:will` (him, Will - Relaxed Optimist `bIHbv24MWmeRgasZH58o`), `eleven:nan` (grandma/mom, `jVMsZEw3hfmEAe9OUUtS`). One ElevenLabs take per character per video: `tools/eleven_lines.py script|split <batch> <video id> [url] eleven:<name>`.
+- Rotation: skits are the lead style now. Each new batch: about half skits (chat + animated), the rest carousels/cards/voiced stock. Skit hooks are SDA insider humor (potluck, Sabbath School, Pathfinders, sundown, grandma), never app features; Haystack only on the end card and caption.

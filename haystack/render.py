@@ -18,6 +18,11 @@ Scene sources (Dec 12, 2026 style mix): each scene uses ONE of
   "clip": <Mixkit id>                 stock footage (default style)
   "card": "cream"|"navy"|"gold"|"sage" a designed text card (text drawn on the card; optional "label", e.g. "RED FLAG")
   "image": "<id>"                      an AI still from ai/images/<id>.jpg with slow Ken Burns motion ("move": in|out|left|right|up)
+  "chat": <k>                          text-message skit: the first k messages of the video's "thread"
+                                       ([{"from": "me"|"them", "text": ...}]) on a phone screen, header "chat_name",
+                                       optional "text" hook above the phone (Dec 17, 2026)
+Skits (Dec 17, 2026): a scene may set its own "voice" (overrides the video's) so two or more characters talk,
+and "speaker" draws a name chip above an image scene's caption.
 A video may mix sources. Videos whose scenes use AI images of people set "ai": true (TikTok isAiGenerated).
 """
 import argparse, json, os, re, subprocess, sys, textwrap, urllib.request
@@ -131,6 +136,12 @@ def caption_png(scene, path):
         yy += step
     shadow = shadow.filter(ImageFilter.GaussianBlur(40))
     out = Image.alpha_composite(shadow, img)
+    spk = EMOJI.sub('', scene.get('speaker', '')).strip().upper()
+    if spk:  # skit speaker name chip just above the caption block
+        cd = ImageDraw.Draw(out); f_s = ImageFont.truetype(FONT['Bold'], 44); sw = cd.textlength(spk, font=f_s)
+        cy = y - 120
+        cd.rounded_rectangle(((W - sw) / 2 - 34, cy, (W + sw) / 2 + 34, cy + 76), 38, fill=GOLD)
+        cd.text(((W - sw) / 2, cy + 12), spk, font=f_s, fill=(255, 255, 255))
     if scene.get('pill', True):
         out = Image.alpha_composite(out, search_pill())
     out.save(path)
@@ -228,6 +239,65 @@ def card_png(scene, path):
     img.convert('RGB').save(path)
 
 
+def chat_png(v, scene, path):
+    """Text-message skit frame: optional hook line on top, then a phone screen with the first k bubbles."""
+    img = Image.new('RGB', (W, H), (245, 231, 204)); d = ImageDraw.Draw(img)
+    for k in range(-H, W, 90):
+        d.line((k, 0, k + H, H), fill=(250, 238, 214), width=22)
+    hook = EMOJI.sub('', scene.get('text', '')).strip()
+    top = 250
+    if hook:
+        f = ImageFont.truetype(FONT['ExtraBold'], 74)
+        hl = wrap(d, hook, f, W - 160)
+        y = 150
+        for l in hl:
+            d.text(((W - d.textlength(l, font=f)) / 2, y), l, font=f, fill=NAVY); y += 84
+        top = y + 40
+    x0, x1, bottom = 70, W - 70, 1250
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((x0, top + 16, x1, bottom + 16), 56, fill=(0, 0, 0, 70))
+    img = Image.alpha_composite(img.convert('RGBA'), sh.filter(ImageFilter.GaussianBlur(26))); d = ImageDraw.Draw(img)
+    d.rounded_rectangle((x0, top, x1, bottom), 56, fill=(255, 255, 255))
+    # header: avatar + name
+    name = EMOJI.sub('', v.get('chat_name', 'Him')).strip()
+    d.rounded_rectangle((x0, top, x1, top + 150), 56, fill=(246, 246, 248))
+    d.rectangle((x0, top + 100, x1, top + 150), fill=(246, 246, 248))
+    d.line((x0, top + 150, x1, top + 150), fill=(225, 225, 230), width=2)
+    cx = W // 2
+    d.ellipse((cx - 38, top + 14, cx + 38, top + 90), fill=(160, 166, 180))
+    fi = ImageFont.truetype(FONT['Bold'], 40)
+    d.text((cx - d.textlength(name[:1].upper(), font=fi) / 2, top + 26), name[:1].upper(), font=fi, fill=(255, 255, 255))
+    fn = ImageFont.truetype(FONT['SemiBold'], 34)
+    d.text((cx - d.textlength(name, font=fn) / 2, top + 100), name, font=fn, fill=(30, 30, 40))
+    # bubbles
+    fb = ImageFont.truetype(FONT['Medium'], 46)
+    msgs = v['thread'][:scene['chat']]
+    blocks = []
+    for m in msgs:
+        t = EMOJI.sub('', m['text']).strip()
+        ls = wrap(d, t, fb, 640)
+        bw = max(d.textlength(l, font=fb) for l in ls) + 64
+        bh = len(ls) * 58 + 40
+        blocks.append((m['from'], ls, bw, bh))
+    avail_top, avail_bot = top + 180, bottom - 40
+    gap = 22
+    while blocks and sum(b[3] + gap for b in blocks) > avail_bot - avail_top:
+        blocks.pop(0)
+    y = avail_top
+    for who, ls, bw, bh in blocks:
+        me = who == 'me'
+        bx0 = x1 - 40 - bw if me else x0 + 40
+        fill, ink = ((10, 132, 255), (255, 255, 255)) if me else ((233, 233, 235), (20, 20, 30))
+        d.rounded_rectangle((bx0, y, bx0 + bw, y + bh), 40, fill=fill)
+        ty = y + 18
+        for l in ls:
+            d.text((bx0 + 32, ty), l, font=fb, fill=ink); ty += 58
+        y += bh + gap
+    if scene.get('pill', True):
+        img = Image.alpha_composite(img, search_pill())
+    img.convert('RGB').save(path)
+
+
 KB = {  # Ken Burns moves on a 1.18x canvas: (zoom expr, x expr, y expr)
     'in': ("1+0.12*on/{n}", "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"),
     'out': ("1.12-0.12*on/{n}", "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"),
@@ -246,7 +316,9 @@ def render_video(v, out_dir, work):
     lines = []  # (wav, scene index or 'end')
     for n, sc in enumerate(v['scenes']):
         png = work / f"{v['id']}-cap{n}.png"
-        if 'card' in sc:
+        if 'chat' in sc:
+            chat_png(v, sc, png)
+        elif 'card' in sc:
             card_png(sc, png)
         else:
             caption_png(sc, png)
@@ -254,10 +326,17 @@ def render_video(v, out_dir, work):
         body = sc['dur']
         if voice and sc.get('say'):
             wav = work / f"{v['id']}-vo{n}.wav"
-            body = max(body, tts(sc['say'], voice, wav) + 0.45)
+            body = max(body, tts(sc['say'], sc.get('voice', voice), wav) + 0.45)
             lines.append((wav, n))
         dur = body + XF
         frames = int(dur * FPS) + 2
+        if 'chat' in sc:  # static phone screen: consecutive scenes crossfade, so each new bubble fades in
+            vf = f"[0:v]scale={W}:{H},setsar=1,fps={FPS},format=yuv420p"
+            ins = ['-loop', '1', '-framerate', str(FPS), '-t', str(dur), '-i', str(png)]
+            run(['ffmpeg', '-y', '-v', 'error', *ins, '-vf', vf, '-t', str(dur), '-an',
+                 '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', str(seg)])
+            parts.append((seg, dur))
+            continue
         if 'card' in sc or 'image' in sc:
             if 'card' in sc:  # the card PNG is the whole frame: gentle punch-in, no grade
                 vf = (f"[0:v]scale={W}:{H},setsar=1,zoompan=z='if(lt(on,8),1.08-0.01*on,1+0.025*(on-8)/{frames})':"
@@ -302,7 +381,7 @@ def render_video(v, out_dir, work):
     end_dur = END_DUR
     if voice and (v.get('end') or {}).get('say'):
         wav = work / f"{v['id']}-vo-end.wav"
-        end_dur = max(END_DUR, tts(v['end']['say'], voice, wav) + 0.9)
+        end_dur = max(END_DUR, tts(v['end']['say'], v['end'].get('voice', voice), wav) + 0.9)
         lines.append((wav, 'end'))
     run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-t', str(end_dur), '-i', str(endpng),
          '-vf', f"fps={FPS},zoompan=z='1+0.0006*on':d=1:s={W}x{H}:fps={FPS},format=yuv420p",
