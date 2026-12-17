@@ -319,7 +319,8 @@
    "tags": [
     "shoulderpress",
     "shoulders",
-    "machine"
+    "machine",
+    "pressmachine"
    ],
    "t": [
     0.5,
@@ -332,7 +333,8 @@
    "tags": [
     "shoulderpress",
     "shoulders",
-    "machine"
+    "machine",
+    "pressmachine"
    ],
    "t": [
     1,
@@ -344,7 +346,8 @@
    "url": "https://assets.mixkit.co/videos/52091/52091-720.mp4",
    "tags": [
     "shoulderpress",
-    "shoulders"
+    "shoulders",
+    "freepress"
    ],
    "t": [
     1,
@@ -356,7 +359,8 @@
    "url": "https://assets.mixkit.co/videos/52099/52099-720.mp4",
    "tags": [
     "shoulderpress",
-    "shoulders"
+    "shoulders",
+    "freepress"
    ],
    "t": [
     1,
@@ -368,7 +372,8 @@
    "url": "https://assets.mixkit.co/videos/52098/52098-720.mp4",
    "tags": [
     "shoulderpress",
-    "shoulders"
+    "shoulders",
+    "freepress"
    ],
    "t": [
     1,

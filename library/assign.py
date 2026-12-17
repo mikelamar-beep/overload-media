@@ -17,7 +17,7 @@ POOLS = {
     "bench": ["bench"], "incline": ["incline"], "chest": ["chest"], "chestfly": ["chestfly"], "machine": ["machine"],
     "curl": ["curl"], "arms": ["arms"], "deadlift": ["deadlift"], "row": ["row"], "pulldown": ["pulldown"],
     "pullup": ["pullup"], "back": ["back"], "shoulderpress": ["shoulderpress"], "water": ["water"], "shake": ["shake"],
-    "rest": ["rest"], "cardio": ["cardio"], "warmup": ["warmup"], "heavy": ["heavy", "deadlift", "bench"],
+    "rest": ["rest"], "cardio": ["cardio"], "warmup": ["warmup"], "freepress": ["freepress"], "machinepress": ["pressmachine"], "heavy": ["heavy", "deadlift", "bench"],
     "lift": ["bench", "curl", "row", "pulldown", "pullup", "shoulderpress", "chestfly", "chestmachine"],
 }
 

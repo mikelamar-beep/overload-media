@@ -36,3 +36,15 @@ Full write-up: Claude doc "Social media playbook: Haystack and Overload" (https:
 - **Overload**: concrete one-principle posts win (double progression 863 views); generic questions lose. Breakouts in the niche: study summaries with animated numbers (380K, 427K), myth flips (228K, 692K), number-first hooks.
 - **Algorithm 2026**: watch time/completion first; own voiceover reportedly ~10% more reach than trending audio alone; repetitive batch-identical posts and AI faces get down-ranked.
 - **Changes**: every Haystack batch now includes at least 4 ElevenLabs-voiced videos (`eleven:nicole`) in the formats above, 17–22 s; no two posts in a row in the same style still applies. Overload voiced formats (myth-bust reels) use ElevenLabs Montana; the voice can now be mixed locally (elevenlabsusercontent.com downloads work from the workspace as of Dec 14), so `vidiq_compose` isn't needed (vidIQ credits are scarce: 150/month).
+
+## Overload style experiments (Mike, Dec 17, 2026: "keep experimenting with video style, concept, design; must be engaging with a strong hook out of the gate")
+- Every Overload batch keeps testing. Of each new batch of 10: 6 in the current best format, 4 in experiment styles (at least 1 style that has never been posted before).
+- First-frame rule for every video: the hook (a number, a claim or a relatable line) is fully readable on frame 0, inside the frame, never cropped by an animation, and it says something the viewer wants answered.
+- Styles so far (renderer: `exp/render_exp.py`, JSON like `exp/exp1.json`, footage through `library/assign.py` as always):
+  - `baseline`: batch10 8 s study tip (`batch10/render.py`).
+  - `slam`: giant stat lands on frame 0 (punch-in, shake, flash), hook under it, then kinetic word-by-word captions with orange keyword boxes.
+  - `verdict`: MYTH/FACT split screen; the fact half is dimmed with a "?" until 1.6 s, then stamps in; ends on the study + takeaway.
+  - `pov`: TikTok-native black-on-white text boxes, one relatable line, punchline swap at 3.5 s. No study.
+- Styles to build next, one per batch until each has run twice: `ranked` (tier list of exercises per muscle, S→D), `countdown` (3-2-1 list, best last), `before-after numbers` (Overload screen of a lift going up week by week, real screens only), `question card` (white card, one question, answers appear as the comments would), `green-screen reaction` to a myth headline (text only, no real person's post).
+- Tracker: put the style name in the "Angle" column for every Overload video. Rank styles by median views and avg watch %; after 4+ posts, drop any style below the baseline median and give its slots to the leader. Report the style ranking in the Monday summary.
+- Exp 1 (Dec 17): slam-protein, verdict-cardio, slam-rest, pov-holidays, verdict-machines, pov-5lb, queued Dec 23–30 between baseline posts.

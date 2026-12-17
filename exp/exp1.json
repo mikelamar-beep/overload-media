@@ -1,0 +1,327 @@
+{
+ "exp": 1,
+ "approved": true,
+ "note": "Dec 17, 2026 style test: 3 new hook styles x 2 videos each (slam = giant stat lands on frame 0 + kinetic captions; verdict = MYTH/FACT split screen; pov = TikTok-native text boxes, relatable line). Baseline to beat: batch10 8 s format. Judge after 48 h on views and avg watch %.",
+ "videos": [
+  {
+   "id": "slam-protein",
+   "style": "slam",
+   "stat": "0.7 g/lb",
+   "music": "06-back-day-1hr",
+   "pools": [
+    "shake",
+    "water",
+    "water",
+    "lift"
+   ],
+   "beats": [
+    {
+     "text": [
+      "Protein a day for max muscle",
+      "past this, gains flatline"
+     ],
+     "clips": [
+      {
+       "id": "23820",
+       "t": 8.6
+      },
+      {
+       "id": "23820",
+       "t": 6.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "*1.6 g/kg* a day",
+      "(about 0.7 g per lb)"
+     ],
+     "clips": [
+      {
+       "id": "23348",
+       "t": 12.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "Morton 2018 meta-analysis",
+      "*49* studies · *1,863* people"
+     ],
+     "clips": [
+      {
+       "id": "23348",
+       "t": 6.1
+      }
+     ]
+    },
+    {
+     "text": [
+      "More protein past that added",
+      "*no* extra muscle"
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "100544",
+       "t": 7.4
+      }
+     ]
+    }
+   ],
+   "tiktok": "Are you hitting 0.7 g of protein per lb? Yes or no 👇 Study: Morton et al. 2018 #gymtok #protein #musclegrowth #gymscience #nutrition"
+  },
+  {
+   "id": "verdict-cardio",
+   "style": "verdict",
+   "music": "04-shoulder-day",
+   "pools": [
+    "cardio",
+    "lift",
+    "lift"
+   ],
+   "beats": [
+    {
+     "text": [
+      "Cardio kills",
+      "your gains"
+     ],
+     "clips": [
+      {
+       "id": "52086",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "text": [
+      "Lifting + cardio:",
+      "no loss in muscle growth"
+     ],
+     "clips": [
+      {
+       "id": "23457",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "text": [
+      "Schumann 2022 meta-analysis",
+      "Do *both*."
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "44410",
+       "t": 3.5
+      }
+     ]
+    }
+   ],
+   "tiktok": "Do you do cardio on lifting days? Yes or no 👇 Study: Schumann et al. 2022 #gymtok #cardio #gymmyths #hypertrophy #gymscience"
+  },
+  {
+   "id": "slam-rest",
+   "style": "slam",
+   "stat": "3 MIN",
+   "music": "09-chest-day",
+   "pools": [
+    "rest",
+    "rest",
+    "bench",
+    "bench"
+   ],
+   "beats": [
+    {
+     "text": [
+      "Rest between sets?",
+      "this grew more muscle"
+     ],
+     "clips": [
+      {
+       "id": "23458",
+       "t": 32.3
+      },
+      {
+       "id": "52083",
+       "t": 3.5
+      }
+     ]
+    },
+    {
+     "text": [
+      "*3 min* rest beat",
+      "*1 min* rest"
+     ],
+     "clips": [
+      {
+       "id": "52315",
+       "t": 3.9
+      }
+     ]
+    },
+    {
+     "text": [
+      "Schoenfeld 2016",
+      "*21* trained men · 8 weeks"
+     ],
+     "clips": [
+      {
+       "id": "100545",
+       "t": 1.3
+      }
+     ]
+    },
+    {
+     "text": [
+      "Rest longer. Lift more.",
+      "*Grow more.*"
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "100543",
+       "t": 1.4
+      }
+     ]
+    }
+   ],
+   "tiktok": "How long do you rest between sets? Comment the minutes 👇 Study: Schoenfeld et al. 2016 #gymtok #resttime #hypertrophy #gymscience #gymtips"
+  },
+  {
+   "id": "pov-holidays",
+   "style": "pov",
+   "music": "02-swap",
+   "pools": [
+    "bench",
+    "bench"
+   ],
+   "beats": [
+    {
+     "text": [
+      "Day 1 back after",
+      "the holidays"
+     ],
+     "clips": [
+      {
+       "id": "100544",
+       "t": 3.0
+      },
+      {
+       "id": "47889",
+       "t": 10.1
+      }
+     ]
+    },
+    {
+     "text": [
+      "Day 1 back after the holidays:",
+      "the bar feels 40 lb heavier"
+     ],
+     "clips": [
+      {
+       "id": "100545",
+       "t": 4.4
+      }
+     ]
+    }
+   ],
+   "tiktok": "How many days off are you taking over the holidays? Comment the number 👇 #gymtok #holidays #gymhumor #benchpress #gymtips"
+  },
+  {
+   "id": "verdict-machines",
+   "style": "verdict",
+   "music": "05-pr-card",
+   "pools": [
+    "machinepress",
+    "freepress",
+    "freepress"
+   ],
+   "beats": [
+    {
+     "text": [
+      "Machines don't build",
+      "real muscle"
+     ],
+     "clips": [
+      {
+       "id": "100533",
+       "t": 0.9
+      },
+      {
+       "id": "100535",
+       "t": 4.4
+      }
+     ]
+    },
+    {
+     "text": [
+      "Machines vs free weights:",
+      "similar muscle growth"
+     ],
+     "clips": [
+      {
+       "id": "52098",
+       "t": 10.3
+      }
+     ]
+    },
+    {
+     "text": [
+      "Haugen 2023 meta-analysis",
+      "Use what you'll *progress*."
+     ],
+     "mark": true,
+     "clips": [
+      {
+       "id": "52091",
+       "t": 4.7
+      }
+     ]
+    }
+   ],
+   "tiktok": "Machines or free weights: which do you use most? Comment M or F 👇 Study: Haugen et al. 2023 #gymtok #shoulderday #gymmyths #hypertrophy #gymscience"
+  },
+  {
+   "id": "pov-5lb",
+   "style": "pov",
+   "music": "08-progress",
+   "pools": [
+    "bench",
+    "bench"
+   ],
+   "beats": [
+    {
+     "text": [
+      "POV: you added 5 lb",
+      "to the bar"
+     ],
+     "clips": [
+      {
+       "id": "100545",
+       "t": 5.1
+      },
+      {
+       "id": "100544",
+       "t": 6.4
+      }
+     ]
+    },
+    {
+     "text": [
+      "POV: you added 5 lb",
+      "and lost 3 reps"
+     ],
+     "clips": [
+      {
+       "id": "47889",
+       "t": 10.8
+      }
+     ]
+    }
+   ],
+   "tiktok": "Build back to your top reps before the next jump. Happened to you? Yes or no 👇 #gymtok #benchpress #progressiveoverload #gymhumor #gymtips"
+  }
+ ]
+}
