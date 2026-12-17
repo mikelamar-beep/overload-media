@@ -498,19 +498,6 @@
    "hook": "How your grandparents met vs how you'll meet"
   },
   {
-   "id": "hay-88-card-starter-pack",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-20T07:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-09/88-card-starter-pack.mp4"
-   ],
-   "caption": "Which item is YOU? Comment the number 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #starterpack #sdahumor",
-   "ai": false,
-   "source": "haystack/batch-09",
-   "buffer_post": "6b1ef1875f81751efe2648eb"
-  },
-  {
    "id": "hay-89-card-vespers-text",
    "channel": "haystack-tiktok",
    "due": "2026-12-20T19:30:00-05:00",
@@ -577,19 +564,6 @@
     "batch9/videos/02-cant-bench-225.mp4"
    ],
    "angle": "debate"
-  },
-  {
-   "id": "hay-62-card-sabbath-school-question",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-21T07:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-07/62-card-sabbath-school-question.mp4"
-   ],
-   "caption": "Which step do YOU always skip? 👇😅\n\nAdventist singles, SDA dating tips.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #sdayoungadults #christiansingles",
-   "ai": false,
-   "source": "haystack/batch-07",
-   "buffer_post": "6b2041ab84fad2b889a579b6"
   },
   {
    "id": "ovl-deadlift-180",
@@ -1565,6 +1539,34 @@
    "caption": "Were you a Pathfinder? Drop your best honor 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "source": "haystack/batch-14"
+  },
+  {
+   "id": "hay-137-chat-nature-walk-ask",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-20T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/137-chat-nature-walk-ask.mp4"
+   ],
+   "caption": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b24378532c07eb2cb698f7c",
+   "angle": "skit"
+  },
+  {
+   "id": "hay-138-chat-pathfinder-knot",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-21T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/138-chat-pathfinder-knot.mp4"
+   ],
+   "caption": "Were you a Pathfinder? Drop your best honor 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #pathfinders #camporee #adventisthumor",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b243786caecfb6710ae0969",
+   "angle": "skit"
   }
  ]
 }
