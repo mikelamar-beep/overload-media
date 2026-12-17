@@ -1528,6 +1528,66 @@
    "ai": false,
    "source": "buffer-asset/6b2277e0d7d084ff1594b37d",
    "hook": "Does true crime make your partner suspicious of YOU too? 🔍👇"
+  },
+  {
+   "id": "rt-2026-12-18-0730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-18T07:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a74af1e10075755070"
+   ],
+   "caption": "Which green flag does your partner have? 💚\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplegoals #movienight #greenflags #relationships",
+   "title": "Which green flag does your partner have? 💚",
+   "ai": false,
+   "source": "buffer-asset/6b23c9a74af1e10075755070",
+   "hook": "Which green flag does your partner have? 💚",
+   "angle": "hook slideshow / red-green flags"
+  },
+  {
+   "id": "rt-2026-12-18-1230",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-18T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a83cbc2550537f538f"
+   ],
+   "caption": "Who's the \"who's that?\" one in your relationship? 🙄\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #relatable #couplecomedy",
+   "title": "Who's the \"who's that?\" one in your relationship? 🙄",
+   "ai": true,
+   "source": "buffer-asset/6b23c9a83cbc2550537f538f",
+   "hook": "Who's the \"who's that?\" one in your relationship? 🙄",
+   "angle": "3D skit / who's that"
+  },
+  {
+   "id": "rt-2026-12-18-1730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-18T17:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a82134fcc0285952f0"
+   ],
+   "caption": "Who are you sending this to? 🛋️\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#movienight #cozynight #couples #datenightideas",
+   "title": "Who are you sending this to? 🛋️",
+   "ai": true,
+   "source": "buffer-asset/6b23c9a82134fcc0285952f0",
+   "hook": "Who are you sending this to? 🛋️",
+   "angle": "share video / cozy night"
+  },
+  {
+   "id": "rt-2026-12-18-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-18T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a84af1e10075755073"
+   ],
+   "caption": "Who steals the blanket in your house? 🥶\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #blankethog #winter",
+   "title": "Who steals the blanket in your house? 🥶",
+   "ai": true,
+   "source": "buffer-asset/6b23c9a84af1e10075755073",
+   "hook": "Who steals the blanket in your house? 🥶",
+   "angle": "3D skit / blanket"
   }
  ]
 }
