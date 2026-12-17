@@ -383,8 +383,8 @@
  "ovl-c04-skinny-friend@overload-instagram": {
   "status": "retry",
   "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
-  "attempts": 1,
-  "retry_at": "2026-12-16T21:05:16-05:00"
+  "attempts": 2,
+  "retry_at": "2026-12-16T21:25:15-05:00"
  },
  "ovl-c04-skinny-friend@overload-facebook": {
   "status": "posted",
