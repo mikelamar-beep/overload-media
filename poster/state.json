@@ -330,5 +330,30 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hayfb-126-sou-save-the-date": {
+  "status": "posted",
+  "posted_at": "2026-12-16T20:30:34-05:00",
+  "result": {
+   "post_id": "1171064815629132"
+  }
+ },
+ "rt-2026-12-16-2030": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "rt-2026-12-16-2030@reeltalk-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-16T20:31:16-05:00",
+  "result": {
+   "post_id": "18141554158632965"
+  }
+ },
+ "rt-2026-12-16-2030@reeltalk-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-16T20:31:24-05:00",
+  "result": {
+   "post_id": "2024648048494944"
+  }
  }
 }

@@ -41,3 +41,6 @@
 {"id": "rt-2026-12-16-1730@reeltalk-instagram", "channel": "reeltalk-instagram", "post_id": "18120116126029889", "event": "posted", "at": "2026-12-16T17:31:14-05:00"}
 {"id": "rt-2026-12-16-1730@reeltalk-facebook", "channel": "reeltalk-facebook", "post_id": "1693506352122908", "event": "posted", "at": "2026-12-16T17:31:22-05:00"}
 {"id": "hay-37-stop-scrolling@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-16T19:30:21-05:00"}
+{"id": "hayfb-126-sou-save-the-date", "channel": "haystack-facebook", "post_id": "1171064815629132", "event": "posted", "at": "2026-12-16T20:30:34-05:00"}
+{"id": "rt-2026-12-16-2030@reeltalk-instagram", "channel": "reeltalk-instagram", "post_id": "18141554158632965", "event": "posted", "at": "2026-12-16T20:31:16-05:00"}
+{"id": "rt-2026-12-16-2030@reeltalk-facebook", "channel": "reeltalk-facebook", "post_id": "2024648048494944", "event": "posted", "at": "2026-12-16T20:31:24-05:00"}
