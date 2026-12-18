@@ -70,3 +70,5 @@
 {"id": "rt-2026-12-18-0730@reeltalk-instagram", "channel": "reeltalk-instagram", "post_id": "18376689760245274", "event": "posted", "at": "2026-12-18T07:31:01-05:00"}
 {"id": "rt-2026-12-18-0730@reeltalk-facebook", "channel": "reeltalk-facebook", "post_id": "1459069449278557", "event": "posted", "at": "2026-12-18T07:31:09-05:00"}
 {"id": "hay-135-chat-cheese-sauce@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-18T07:50:18-05:00"}
+{"id": "hay-79-car-camp-meeting-day-7@haystack-instagram", "channel": "haystack-instagram", "kind": "photos", "media": 7, "event": "dry_run_post", "at": "2026-12-18T10:30:23-05:00"}
+{"id": "hay-129-sou-how-it-works@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-18T10:30:23-05:00"}

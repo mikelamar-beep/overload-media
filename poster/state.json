@@ -678,5 +678,29 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-79-car-camp-meeting-day-7": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-129-sou-how-it-works": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-79-car-camp-meeting-day-7@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-18T10:30:23-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
+ },
+ "hay-129-sou-how-it-works@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-18T10:30:23-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
