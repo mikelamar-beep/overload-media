@@ -44,7 +44,7 @@ Mike's own social scheduler for **Overload, Haystack and Reel Talk**. It works a
    - Get a token: https://developers.facebook.com/tools/explorer → your app → permissions `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `publish_video`, `instagram_basic`, `instagram_content_publish`, `instagram_manage_insights`, `business_management` → Generate Access Token → choose all the Pages.
 5. **Connect accounts**:
    - TikTok: open https://mikelamar-beep.github.io/overload-media/poster/connect.html, enter the client key, pick the account, authorize while logged into that TikTok account, then run the workflow with the code it shows (or paste the code to Claude).
-   - Facebook and Instagram: run https://github.com/mikelamar-beep/overload-media/actions/workflows/poster.yml → Run workflow → action `connect`, channel `haystack-facebook`, code = the Explorer token. Repeat with channel `overload-instagram`, `haystack-instagram` and `reeltalk-instagram` (same token works for all; or just paste the token to Claude).
+   - Facebook and Instagram: run https://github.com/mikelamar-beep/overload-media/actions/workflows/poster.yml → Run workflow → action `connect`, channel `haystack-facebook`, code = the Explorer token. Repeat with channel `overload-instagram`, `haystack-instagram` and `reeltalk-instagram` (same token works for all; or just paste the token to Claude). To connect an Instagram channel from a Facebook channel already connected to the same Page, use code `from:<channel>` (e.g. `from:overload-facebook`); no new token needed.
 6. **Go live**: tell Claude "go live on Post HQ". Claude switches each connected channel from dry run to live, clears the dry-run results, points the daily content tasks at Post HQ instead of Buffer, and you can cancel Buffer. Facebook and Instagram can go live right away (Meta needs no review to post to your own accounts); TikTok goes live once the audit passes (private posts before that would waste content).
 
 ## Haystack (Dec 13, 2026)
@@ -92,3 +92,6 @@ TikTok approved the Post HQ app on Dec 17, 2026. The three TikTok channels have 
 5. TikTok carousels (`kind: photos`) are posted as the music video next to the slide folder (`<folder>.mp4`, from tools/carousel_to_video.py). No sound, no post.
 
 Buffer can be cancelled once every TikTok channel is live and the latest `buffer_until` has passed.
+
+## Overload Instagram (Dec 18, 2026)
+- The Dec 13 connect worked but its save was lost to a push conflict (fixed Dec 14: failed saves now turn the run red, and runs are serialized). Every Overload Instagram post failed with "not connected" until it was reconnected on Dec 18 with code `from:overload-facebook`.

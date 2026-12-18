@@ -459,6 +459,27 @@ def connect(args):
         tokens[args.channel] = {"open_id": r["open_id"], "access_token": r["access_token"], "refresh_token": r["refresh_token"],
                                 "expires_at": time.time() + r["expires_in"], "refresh_expires_at": time.time() + r["refresh_expires_in"],
                                 "scope": r.get("scope"), "connected_at": time.time()}
+    elif (args.fb_token or "").startswith("from:"):
+        # Reuse the Page token another connected channel already holds for the same Facebook Page
+        # (e.g. code "from:overload-facebook" connects overload-instagram without a new Explorer token).
+        src = args.fb_token[5:].strip()
+        s = tokens.get(src)
+        if not s or "page_token" not in s:
+            raise SystemExit(f"{src} has no saved Facebook Page token to reuse; connect with a Graph API Explorer token instead")
+        if CFG["channels"].get(src, {}).get("page_name") != c["page_name"]:
+            raise SystemExit(f"{src} is connected to a different Facebook Page than '{c['page_name']}'")
+        page = requests.get(f"{FB}/{s['page_id']}", timeout=30, params={"fields": "id,name", "access_token": s["page_token"]}).json()
+        if page.get("id") != s["page_id"]:
+            raise SystemExit(f"The saved {src} Page token no longer works: {page.get('error', page)}")
+        tokens[args.channel] = {"page_id": s["page_id"], "page_token": s["page_token"]}
+        if c["platform"] == "instagram":
+            r = requests.get(f"{FB}/{s['page_id']}", timeout=30, params={
+                "fields": "instagram_business_account{id,username}", "access_token": s["page_token"]}).json()
+            acct = r.get("instagram_business_account")
+            if not acct:
+                raise SystemExit(f"No Instagram Business/Creator account is linked to the '{c['page_name']}' Facebook Page "
+                                 f"(or the saved token lacks instagram_basic): {r.get('error', r)}")
+            tokens[args.channel].update(ig_id=acct["id"], ig_username=acct.get("username"))
     else:
         long = requests.get(f"{FB}/oauth/access_token", timeout=30, params={
             "grant_type": "fb_exchange_token", "client_id": os.environ["META_APP_ID"],
