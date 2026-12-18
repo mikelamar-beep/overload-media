@@ -530,5 +530,17 @@
    "comments": 0,
    "at": 1797552024
   }
+ },
+ "hay-38-delight-thyself": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-38-delight-thyself@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-17T19:30:21-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
