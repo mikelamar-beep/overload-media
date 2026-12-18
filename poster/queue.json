@@ -1700,6 +1700,57 @@
    "caption": "Southern, Haystack is open! Your stack is live. Say hi to someone new tonight, and share your invite code with a friend. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "source": "haystack/batch-13"
+  },
+  {
+   "id": "hay-180-real-pew-ex",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-19T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-17/180-real-pew-ex.mp4"
+   ],
+   "caption": "POV: your ex is your pew neighbor 😭 Tag someone who's been there 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #christiansingles",
+   "ai": true,
+   "source": "haystack/batch-17",
+   "buffer_post": "6b25a065025ce1998cb85120"
+  },
+  {
+   "id": "hay-182-real-car-potluck",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-20T10:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-17/182-real-car-potluck.mp4"
+   ],
+   "caption": "\"We should go to potluck sometime.\" Decode this text 👇😂 Comment what he meant.\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #christiansingles",
+   "ai": true,
+   "source": "haystack/batch-17",
+   "buffer_post": "6b25a06554df89886e62399c"
+  },
+  {
+   "id": "hay-181-real-sabbath-ask",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-20T15:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-17/181-real-sabbath-ask.mp4"
+   ],
+   "caption": "\"Are you free Sabbath afternoon?\" Rate his ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #christiansingles",
+   "ai": true,
+   "source": "haystack/batch-17",
+   "buffer_post": "6b25a0dda59049041a6004b1"
+  },
+  {
+   "id": "hayfb-180-real-pew-ex",
+   "channel": "haystack-facebook",
+   "due": "2026-12-19T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-17/180-real-pew-ex.mp4"
+   ],
+   "caption": "POV: your ex is your pew neighbor 😭 Tag someone who's been there 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-17"
   }
  ]
 }
