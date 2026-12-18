@@ -542,5 +542,30 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hayfb-128-an-sou-home-single": {
+  "status": "posted",
+  "posted_at": "2026-12-17T20:30:55-05:00",
+  "result": {
+   "post_id": "4258326777791928"
+  }
+ },
+ "rt-2026-12-17-2030": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "rt-2026-12-17-2030@reeltalk-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-17T20:31:27-05:00",
+  "result": {
+   "post_id": "17935312290427806"
+  }
+ },
+ "rt-2026-12-17-2030@reeltalk-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-17T20:31:36-05:00",
+  "result": {
+   "post_id": "1167686508967608"
+  }
  }
 }
