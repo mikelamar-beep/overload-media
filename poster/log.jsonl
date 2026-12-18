@@ -61,3 +61,5 @@
 {"id": "hayfb-128-an-sou-home-single", "channel": "haystack-facebook", "post_id": "4258326777791928", "event": "posted", "at": "2026-12-17T20:30:55-05:00"}
 {"id": "rt-2026-12-17-2030@reeltalk-instagram", "channel": "reeltalk-instagram", "post_id": "17935312290427806", "event": "posted", "at": "2026-12-17T20:31:27-05:00"}
 {"id": "rt-2026-12-17-2030@reeltalk-facebook", "channel": "reeltalk-facebook", "post_id": "1167686508967608", "event": "posted", "at": "2026-12-17T20:31:36-05:00"}
+{"id": "ovl-c05-30-min-back@overload-instagram", "channel": "overload-instagram", "attempt": 1, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-17T20:50:22-05:00"}
+{"id": "ovl-c05-30-min-back@overload-facebook", "channel": "overload-facebook", "post_id": "1501205776406261_122111558373570733", "event": "posted", "at": "2026-12-17T20:50:38-05:00"}
