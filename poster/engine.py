@@ -480,6 +480,13 @@ def connect(args):
                 raise SystemExit(f"No Instagram Business/Creator account is linked to the '{c['page_name']}' Facebook Page "
                                  f"(or the saved token lacks instagram_basic): {r.get('error', r)}")
             tokens[args.channel].update(ig_id=acct["id"], ig_username=acct.get("username"))
+            # Publishing check without posting: this endpoint needs instagram_content_publish.
+            chk = requests.get(f"{FB}/{acct['id']}/content_publishing_limit", timeout=30, params={
+                "fields": "config,quota_usage", "access_token": s["page_token"]}).json()
+            ok = "data" in chk
+            print("publish_check", "ok" if ok else chk.get("error", chk))
+            log("publish_check", channel=args.channel, ok=ok, username=acct.get("username"),
+                error=None if ok else str(chk.get("error", chk))[:300])
     else:
         long = requests.get(f"{FB}/oauth/access_token", timeout=30, params={
             "grant_type": "fb_exchange_token", "client_id": os.environ["META_APP_ID"],
