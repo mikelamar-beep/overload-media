@@ -1,0 +1,169 @@
+{
+  "note": "Concept 1 'Overload texts you' (Dec 18, 2026). Overload as a petty, deadpan character texting a lifter. Every final screen is a real Overload screen from batch2/screens and the last Overload line only states what that screen shows.",
+  "videos": [
+    {
+      "id": "t1-legs",
+      "notif": "We need to talk about your legs.",
+      "clock": "7:42",
+      "thread": [
+        [
+          "o",
+          "We need to talk about your legs."
+        ],
+        [
+          "u",
+          "what about them"
+        ],
+        [
+          "o",
+          "Exactly."
+        ],
+        [
+          "u",
+          "i did leg extensions"
+        ],
+        [
+          "o",
+          "That's quads. Hamstrings got 3 sets all week."
+        ],
+        [
+          "o",
+          "Here's the receipt."
+        ]
+      ],
+      "screen": "batch2/screens/growth/01.png",
+      "focus": 1.0,
+      "tag": [
+        "Overload counts your sets",
+        "for every muscle, every week."
+      ],
+      "caption": "What would Overload text you? 👇 Overload (Gym Workout Planner on the App Store) counts your sets per muscle. #gymtok #legday #gymhumor #hamstrings #gymtips",
+      "hl": [
+        0.872,
+        0.912
+      ]
+    },
+    {
+      "id": "t2-bench",
+      "notif": "Your bench is stuck. We should talk.",
+      "clock": "6:15",
+      "thread": [
+        [
+          "o",
+          "180 for 5. Again."
+        ],
+        [
+          "u",
+          "it felt heavy today"
+        ],
+        [
+          "o",
+          "No new best in 3 sessions."
+        ],
+        [
+          "u",
+          "ok so what do i do"
+        ],
+        [
+          "o",
+          "Drop to 90%. Build back past it."
+        ],
+        [
+          "o",
+          "I already flagged it."
+        ]
+      ],
+      "screen": "batch2/screens/plateau/01.png",
+      "focus": 1.0,
+      "tag": [
+        "Overload flags a stalled lift",
+        "and tells you what to do."
+      ],
+      "caption": "How long has your bench been stuck? 👇 Overload (Gym Workout Planner on the App Store) flags stalls for you. #gymtok #benchpress #plateau #gymhumor #progressiveoverload",
+      "hl": [
+        0.296,
+        0.462
+      ]
+    },
+    {
+      "id": "t3-ghost",
+      "notif": "You up? It's been 6 days.",
+      "clock": "11:58",
+      "thread": [
+        [
+          "o",
+          "It's been 6 days."
+        ],
+        [
+          "u",
+          "been busy"
+        ],
+        [
+          "o",
+          "You said that Tuesday."
+        ],
+        [
+          "u",
+          "tomorrow. promise"
+        ],
+        [
+          "o",
+          "Cool. I'll remind you at 6."
+        ],
+        [
+          "o",
+          "And if you ghost me again, I'll nudge you."
+        ]
+      ],
+      "screen": "batch2/screens/remind/01.png",
+      "focus": 1.0,
+      "tag": [
+        "Overload reminds you on gym days",
+        "and nudges you when you slip."
+      ],
+      "caption": "What's your best excuse for skipping? 👇 Overload (Gym Workout Planner on the App Store) won't let you ghost the gym. #gymtok #gymhumor #gymmotivation #consistency #gymtips",
+      "hl": [
+        0.668,
+        0.762
+      ]
+    },
+    {
+      "id": "t4-chest",
+      "notif": "Chest again? Really?",
+      "clock": "5:47",
+      "thread": [
+        [
+          "u",
+          "chest day lets go"
+        ],
+        [
+          "o",
+          "You trained chest yesterday."
+        ],
+        [
+          "u",
+          "its international chest day"
+        ],
+        [
+          "o",
+          "That's Monday. It's Friday."
+        ],
+        [
+          "o",
+          "Chest isn't ready till Sunday. Back is up next."
+        ]
+      ],
+      "screen": "batch2/screens/recovery/02.png",
+      "focus": 0.0,
+      "tag": [
+        "Overload tracks recovery",
+        "so you train what's ready."
+      ],
+      "caption": "Be honest: how many chest days a week? 👇 Overload (Gym Workout Planner on the App Store) tracks recovery for every muscle. #gymtok #chestday #gymhumor #recovery #gymbro",
+      "hl": [
+        0.262,
+        0.432
+      ]
+    }
+  ]
+}
