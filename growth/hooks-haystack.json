@@ -43,72 +43,27 @@
   "112-car-potluck-marry-me",
   "113-car-rival-academy-match",
   "114-car-keep-sabbath-special",
-  "115-car-married-friend-knew"
+  "115-car-married-friend-knew",
+  "166-car-attractive-church",
+  "167-car-expect-vs-reality",
+  "168-car-sabbath-afternoon-ranked",
+  "169-car-still-single-replies",
+  "170-car-pastor-potluck",
+  "171-car-long-distance",
+  "172-car-singles-prayer-row",
+  "173-car-non-adventist-friend",
+  "174-car-before-family",
+  "175-car-mom-vs-you",
+  "176-car-sabbath-school-couples",
+  "177-car-green-flags-church-talk",
+  "178-car-too-young-marriage",
+  "179-car-reply-potluck-lol",
+  "164-car-texts-adventist-ranked"
  ],
  "queue": [
   {
-   "angle": "red-green",
-   "hook": "Things that are attractive at church (not the outfit)"
-  },
-  {
-   "angle": "then-now",
-   "hook": "How you thought you'd meet your spouse vs how it's going"
-  },
-  {
-   "angle": "ranked",
-   "hook": "Sabbath afternoon activities, ranked for a second date"
-  },
-  {
-   "angle": "save",
-   "hook": "Save this: what to say when someone asks 'still single?'"
-  },
-  {
-   "angle": "pov",
-   "hook": "POV: the pastor announces a young adult potluck and you're the only one who shows"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When your friend says long distance never works"
-  },
-  {
-   "angle": "pov",
-   "hook": "POV: the pastor asks for singles to stand up for prayer and you're in row two"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When your friend says you should just date a non-Adventist 'for now'"
-  },
-  {
-   "angle": "save",
-   "hook": "Save this: 5 questions to ask before you meet their family"
-  },
-  {
-   "angle": "then-now",
-   "hook": "What your mom wanted for you vs what you want for you"
-  },
-  {
-   "angle": "ranked",
-   "hook": "Sabbath school classes ranked by how many couples they've made"
-  },
-  {
-   "angle": "red-green",
-   "hook": "Green flags in how they talk about their church"
-  },
-  {
-   "angle": "another-person",
-   "hook": "When someone says 'you're too young to be thinking about marriage'"
-  },
-  {
-   "angle": "pov",
-   "hook": "POV: you finally get a reply and it's 'lol we should go to potluck sometime'"
-  },
-  {
    "angle": "save",
    "hook": "Save this: gentle ways to say you're keeping Sabbath"
-  },
-  {
-   "angle": "ranked",
-   "hook": "Adventist texts ranked from 'sweet' to 'overly formal'"
   },
   {
    "angle": "then-now",
@@ -125,6 +80,66 @@
   {
    "angle": "then-now",
    "hook": "How you pictured your wedding at 16 vs what you actually want now"
+  },
+  {
+   "angle": "red-green",
+   "hook": "Green flags in how they handle a disagreement at church"
+  },
+  {
+   "angle": "then-now",
+   "hook": "How you pictured your first date vs how it actually went"
+  },
+  {
+   "angle": "ranked",
+   "hook": "Potluck seats ranked by how fast you'll meet someone"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: 5 ways to start a conversation at vespers"
+  },
+  {
+   "angle": "pov",
+   "hook": "POV: your phone buzzes during sermon and it's your crush"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your mom says 'just be open to everyone at church'"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your friend says 'you're too picky'"
+  },
+  {
+   "angle": "then-now",
+   "hook": "What you looked for at 20 vs what you look for now"
+  },
+  {
+   "angle": "ranked",
+   "hook": "Adventist pickup lines ranked from sweet to too much"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: gentle ways to say you want to wait before getting serious"
+  },
+  {
+   "angle": "pov",
+   "hook": "POV: they ask what your favorite Sabbath tradition is and you freeze"
+  },
+  {
+   "angle": "another-person",
+   "hook": "When your friend sets you up with 'the nicest guy at church'"
+  },
+  {
+   "angle": "ranked",
+   "hook": "Ways to say 'let's pray about it' ranked by how serious you sound"
+  },
+  {
+   "angle": "ranked",
+   "hook": "Things to put on your Sabbath date playlist, ranked"
+  },
+  {
+   "angle": "save",
+   "hook": "Save this: how to tell if they're serious about faith"
   }
  ]
 }
