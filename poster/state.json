@@ -593,9 +593,9 @@
   "error": "posted by Buffer, not Post HQ"
  },
  "ovl-c05-30-min-back@overload-instagram": {
-  "status": "retry",
+  "status": "failed",
   "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)",
-  "attempts": 2,
+  "attempts": 3,
   "retry_at": "2026-12-17T21:25:17-05:00"
  },
  "ovl-c05-30-min-back@overload-facebook": {
@@ -609,6 +609,30 @@
    "likes": 0,
    "comments": 0,
    "at": 1797559220
+  }
+ },
+ "hay-78-car-apps-dont-work": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-128-an-sou-home-single": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-78-car-apps-dont-work@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-17T21:30:24-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
+ },
+ "hay-128-an-sou-home-single@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-17T21:30:24-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
   }
  }
 }

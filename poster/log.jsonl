@@ -64,3 +64,6 @@
 {"id": "ovl-c05-30-min-back@overload-instagram", "channel": "overload-instagram", "attempt": 1, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-17T20:50:22-05:00"}
 {"id": "ovl-c05-30-min-back@overload-facebook", "channel": "overload-facebook", "post_id": "1501205776406261_122111558373570733", "event": "posted", "at": "2026-12-17T20:50:38-05:00"}
 {"id": "ovl-c05-30-min-back@overload-instagram", "channel": "overload-instagram", "attempt": 2, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-17T21:10:17-05:00"}
+{"id": "ovl-c05-30-min-back@overload-instagram", "channel": "overload-instagram", "attempt": 3, "error": "overload-instagram is not connected (run the Connect workflow with a Facebook token)", "event": "error", "at": "2026-12-17T21:30:24-05:00"}
+{"id": "hay-78-car-apps-dont-work@haystack-instagram", "channel": "haystack-instagram", "kind": "photos", "media": 7, "event": "dry_run_post", "at": "2026-12-17T21:30:24-05:00"}
+{"id": "hay-128-an-sou-home-single@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-17T21:30:24-05:00"}
