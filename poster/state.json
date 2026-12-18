@@ -746,5 +746,17 @@
    "comments": 0,
    "at": 1797624025
   }
+ },
+ "hay-141-skit-grandma-interview": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-141-skit-grandma-interview@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-18T15:30:20-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
