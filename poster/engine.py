@@ -166,11 +166,22 @@ def tt_creator(ch, tokens):
     TikTok's Direct Post guidelines require fetching this fresh before every post."""
     return tt_call(tt_tokens(ch, tokens), "/post/publish/creator_info/query/", {})
 
+def tt_as_video(p):
+    """TikToks are always videos with sound. A carousel (slides in a folder) posts as the music video rendered next
+    to it by tools/carousel_to_video.py: <slide folder>.mp4."""
+    if p["kind"] == "video":
+        return p
+    mp4 = p["media"][0].rsplit("/", 1)[0] + ".mp4"
+    if requests.head(media_url(mp4), timeout=20, allow_redirects=True).status_code != 200:
+        raise RuntimeError(f"carousel has no music video yet ({mp4}); render it with tools/carousel_to_video.py and push")
+    return {**p, "kind": "video", "media": [mp4]}
+
 def tt_post(ch, p, tokens, opts=None):
     """opts are the creator's choices from the posting screen (compose.html) or a saved approval:
     privacy, allow_comment, allow_duet, allow_stitch, brand_organic (your brand), brand_content (paid partnership)."""
     c = CFG["channels"][ch]
     opts = opts or p.get("tiktok") or {}
+    p = tt_as_video(p)
     token = tt_tokens(ch, tokens)
     info = tt_call(token, "/post/publish/creator_info/query/", {})
     allowed = info.get("privacy_level_options", [])
@@ -327,6 +338,7 @@ def run(args):
     q = load_queue(); now = dt.datetime.now(TZ)
     if CFG.get("paused"):
         print("paused in config.json"); return
+    tiktok_handoff_check()
     tokens = None
     failures = []
     for p in q["posts"]:
@@ -340,6 +352,8 @@ def run(args):
             p.update(status="skipped", error=f"posted by {ch['handled_by'].title()}, not Post HQ"); continue
         if not ch or not ch.get("enabled"):
             p.update(status="skipped", error="channel disabled or unknown"); continue
+        if ch.get("buffer_until") and due <= dt.datetime.fromisoformat(ch["buffer_until"]):
+            p.update(status="skipped", error="posted by Buffer (queued there before the Post HQ handoff)"); continue
         if ch["platform"] == "tiktok" and ch.get("require_approval") and not p.get("tiktok"):
             p.update(status="skipped", error="not approved on the posting screen (compose.html)"); continue
         if ch.get("blackout") and in_blackout(ch["blackout"], due):
@@ -444,7 +458,7 @@ def connect(args):
             raise SystemExit(f"TikTok rejected the code: {r}")
         tokens[args.channel] = {"open_id": r["open_id"], "access_token": r["access_token"], "refresh_token": r["refresh_token"],
                                 "expires_at": time.time() + r["expires_in"], "refresh_expires_at": time.time() + r["refresh_expires_in"],
-                                "scope": r.get("scope")}
+                                "scope": r.get("scope"), "connected_at": time.time()}
     else:
         long = requests.get(f"{FB}/oauth/access_token", timeout=30, params={
             "grant_type": "fb_exchange_token", "client_id": os.environ["META_APP_ID"],
@@ -554,10 +568,48 @@ def set_config(ch, **changes):
     (HERE / "config.json").write_text(json.dumps(raw, indent=1, ensure_ascii=False) + "\n")
     CFG["channels"][ch] = c
 
+BUFFER_DRAIN_DAYS = 9  # the daily tasks fill Buffer 8 days ahead; Buffer keeps everything it already has
+
+def tiktok_golive(ch, tokens):
+    """Hand a connected TikTok channel from Buffer to Post HQ, once TikTok lets the app post publicly.
+    Until the Content Posting API audit passes, creator_info offers only SELF_ONLY: the channel stays on Buffer."""
+    info = tt_creator(ch, tokens)
+    opts = info.get("privacy_level_options") or []
+    if "PUBLIC_TO_EVERYONE" not in opts:
+        set_config(ch, tiktok_audit="pending")
+        log("golive_waiting", channel=ch, why=f"TikTok allows only {opts}; Content Posting API audit not passed yet")
+        return False
+    now = dt.datetime.now(TZ)
+    until = (now + dt.timedelta(days=BUFFER_DRAIN_DAYS)).replace(hour=23, minute=59, second=0, microsecond=0)
+    set_config(ch, enabled=True, dry_run=False, handled_by=None, require_approval=None, go_live_after_test=None,
+               tiktok_audit="passed", buffer_until=until.isoformat(), live_since=now.isoformat(timespec="seconds"),
+               note=f"Post HQ posts this TikTok from {until:%b %d}; Buffer posts what it already had queued until then.")
+    log("live", channel=ch, nickname=info.get("creator_nickname"), buffer_until=until.isoformat())
+    return True
+
+def tiktok_handoff_check():
+    """Hourly: connected TikTok channels still on Buffer go live as soon as TikTok's audit passes."""
+    st = HERE / "creator" / "_handoff_check.txt"
+    if st.exists() and time.time() - float(st.read_text() or 0) < 3600:
+        return
+    waiting = [k for k, c in CFG["channels"].items() if c["platform"] == "tiktok" and c.get("go_live_after_test")]
+    if not waiting or not TOKENS.exists():
+        return
+    tokens = load_tokens()
+    for ch in waiting:
+        if tokens.get(ch, {}).get("connected_at"):  # only tokens from the approved production app (not the Dec 14 sandbox)
+            try:
+                tiktok_golive(ch, tokens)
+            except Exception as e:  # noqa: BLE001
+                log("golive_error", channel=ch, error=str(e)[:300])
+    st.parent.mkdir(exist_ok=True); st.write_text(str(time.time()))
+
 def golive(ch, tokens=None):
     """Publish one real post now (the next upcoming approved carousel for this app); if it works, switch the channel
     from dry run to live and hand it over from Buffer to Post HQ."""
     c = CFG["channels"][ch]
+    if c["platform"] == "tiktok":
+        return tiktok_golive(ch, tokens or load_tokens())
     now = dt.datetime.now(TZ)
     if c.get("blackout") and in_blackout(c["blackout"], now):
         log("golive_waiting", channel=ch, why="Sabbath pause; run the workflow with action test after sundown Saturday")

@@ -80,3 +80,15 @@ Media are repo paths (served from GitHub Pages) or full `https://` URLs. Reel Ta
 - Instagram: not created yet. Meta suspended the first account made from Business Suite (repeated failed "create new Instagram profile" attempts). Create it later on Mike's phone, switch it to Business, link it to the Reel Talk Page, then connect `reeltalk-instagram`.
 - To connect: run the workflow with action `connect`, channel `reeltalk-facebook` (add `,reeltalk-instagram` once Instagram exists), code = a Graph API Explorer token for the Post HQ app that includes the Reel Talk Page. The test post is the next upcoming Reel Talk TikTok video (video-only channels fall back to videos).
 - The Reel Talk daily task adds each Reel Talk TikTok to queue.json as `reeltalk-tiktok` (handled_by buffer, so Post HQ only uses it as the source for the Facebook/Instagram mirrors). Videos live in reeltalk/videos/.
+
+## TikTok handoff from Buffer (Dec 17, 2026)
+
+TikTok approved the Post HQ app on Dec 17, 2026. The three TikTok channels have `go_live_after_test: true`:
+
+1. Mike puts the production Client key/secret in the repo secrets and connects each account on connect.html, then runs the `connect` action (or sends the code to Claude).
+2. Every hour `run` calls creator_info for each connected TikTok channel. While TikTok offers only `SELF_ONLY` (Content Posting API audit not passed), the channel stays on Buffer (`tiktok_audit: pending`).
+3. Once `PUBLIC_TO_EVERYONE` is offered, the channel goes live: `handled_by` is removed, `buffer_until` is set to the end of the day 9 days out. Buffer posts everything it already had queued up to then; Post HQ posts every queue entry due after it. No double posts, no gap.
+4. The daily tasks read `poster/config.json`: slots at or before `buffer_until` (or any slot while `handled_by` is `buffer`) go to Buffer; later slots go only to `poster/queue.json`, with media committed to this repo (served by Pages).
+5. TikTok carousels (`kind: photos`) are posted as the music video next to the slide folder (`<folder>.mp4`, from tools/carousel_to_video.py). No sound, no post.
+
+Buffer can be cancelled once every TikTok channel is live and the latest `buffer_until` has passed.

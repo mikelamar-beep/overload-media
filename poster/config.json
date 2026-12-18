@@ -51,7 +51,9 @@
     "overload-instagram",
     "overload-facebook"
    ],
-   "handled_by": "buffer"
+   "handled_by": "buffer",
+   "go_live_after_test": true,
+   "note": "Posted by Buffer until this account is connected to the approved Post HQ app and TikTok lets it post publicly; then Post HQ takes over automatically (Buffer drains what it already has queued, see buffer_until)."
   },
   "haystack-tiktok": {
    "platform": "tiktok",
@@ -77,7 +79,8 @@
    ],
    "handled_by": "buffer",
    "require_approval": true,
-   "note": "Posted by Buffer until TikTok approves the Post HQ app. Post HQ posts to TikTok only with the creator's own settings from the posting screen (poster/compose.html), as TikTok's Direct Post rules require."
+   "note": "Posted by Buffer until this account is connected to the approved Post HQ app and TikTok lets it post publicly; then Post HQ takes over automatically (Buffer drains what it already has queued, see buffer_until).",
+   "go_live_after_test": true
   },
   "reeltalk-tiktok": {
    "platform": "tiktok",
@@ -101,7 +104,9 @@
     "reeltalk-instagram",
     "reeltalk-facebook"
    ],
-   "handled_by": "buffer"
+   "handled_by": "buffer",
+   "go_live_after_test": true,
+   "note": "Posted by Buffer until this account is connected to the approved Post HQ app and TikTok lets it post publicly; then Post HQ takes over automatically (Buffer drains what it already has queued, see buffer_until)."
   },
   "haystack-facebook": {
    "platform": "facebook",
