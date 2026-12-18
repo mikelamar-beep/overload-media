@@ -246,6 +246,20 @@
    "buffer_post": "6b1d9e46f30f22d706e3a571"
   },
   {
+   "id": "rt-2026-12-16-1230",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-16T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2126bf86f4d900b4e28ad9"
+   ],
+   "caption": "How long did you two scroll last night before giving up? Be honest 📱👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #movienight #couplesoftiktok #whattowatch #relatable",
+   "title": "How long did you two scroll last night before giving up? Be honest 📱👇",
+   "ai": false,
+   "source": "buffer-asset/6b2126bf86f4d900b4e28ad9",
+   "hook": "How long did you two scroll last night before giving up? Be honest 📱👇"
+  },
+  {
    "id": "ovl-bench-180",
    "channel": "overload-tiktok",
    "due": "2026-12-16T15:00:00-05:00",
@@ -268,6 +282,20 @@
    "hook": "What's your rank?"
   },
   {
+   "id": "rt-2026-12-16-1730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-16T17:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2126bf8d5fc461dda61904"
+   ],
+   "caption": "Who's sending this to their partner tonight? 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #movienight #datenight #couplesoftiktok #sendthistoyourpartner",
+   "title": "Who's sending this to their partner tonight? 🍿👇",
+   "ai": false,
+   "source": "buffer-asset/6b2126bf8d5fc461dda61904",
+   "hook": "Who's sending this to their partner tonight? 🍿👇"
+  },
+  {
    "id": "hay-37-stop-scrolling",
    "channel": "haystack-tiktok",
    "due": "2026-12-16T19:30:00-05:00",
@@ -279,6 +307,32 @@
    "ai": false,
    "source": "haystack/batch-04",
    "buffer_post": "6b19a97b7c2ec52673084bb4"
+  },
+  {
+   "id": "hayfb-126-sou-save-the-date",
+   "channel": "haystack-facebook",
+   "due": "2026-12-16T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/126-sou-save-the-date.mp4"
+   ],
+   "caption": "Southern Adventist University students: Haystack opens at Southern on Thursday, Jan 21 at 8 PM ET. Everyone who joins before then gets in at the same moment. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
+   "source": "haystack/batch-13"
+  },
+  {
+   "id": "rt-2026-12-16-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-16T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2126bfe2b1b883dfe05848"
+   ],
+   "caption": "Who's the real scaredy cat in your house during horror movies? 👻👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #horrormovies #couplesoftiktok #movienight #relationshiphumor",
+   "title": "Who's the real scaredy cat in your house during horror movies? 👻👇",
+   "ai": false,
+   "source": "buffer-asset/6b2126bfe2b1b883dfe05848",
+   "hook": "Who's the real scaredy cat in your house during horror movies? 👻👇"
   },
   {
    "id": "ovl-c04-skinny-friend",
@@ -301,26 +355,31 @@
    "hook": "When your skinny friend asks why he's not growing"
   },
   {
-   "id": "hay-77-car-red-flags",
+   "id": "hay-126-sou-save-the-date",
    "channel": "haystack-tiktok",
-   "due": "2026-12-23T21:30:00-05:00",
-   "kind": "photos",
+   "due": "2026-12-16T21:30:00-05:00",
+   "kind": "video",
    "media": [
-    "haystack/videos/batch-08/77-car-red-flags/slide-01.jpg",
-    "haystack/videos/batch-08/77-car-red-flags/slide-02.jpg",
-    "haystack/videos/batch-08/77-car-red-flags/slide-03.jpg",
-    "haystack/videos/batch-08/77-car-red-flags/slide-04.jpg",
-    "haystack/videos/batch-08/77-car-red-flags/slide-05.jpg",
-    "haystack/videos/batch-08/77-car-red-flags/slide-06.jpg",
-    "haystack/videos/batch-08/77-car-red-flags/slide-07.jpg"
+    "haystack/videos/batch-13/126-sou-save-the-date.mp4"
    ],
-   "caption": "Which red flag would end it for you? Comment the number 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #redflags #christiandating #datingtips",
-   "title": "Red flags in an Adventist match (gently)",
+   "caption": "Southern, Jan 21 at 8 PM 👀 Tag your roommate 👇\n\nAdventist dating app for SDA singles at Southern Adventist University.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
    "ai": false,
-   "source": "haystack/batch-08",
-   "angle": "red-green",
-   "hook": "Red flags in an Adventist match (gently)",
-   "buffer_post": "6b22e4ea6cc3958aef0572e8"
+   "source": "haystack/batch-13",
+   "buffer_post": "6b1ef1275f81751efe263141"
+  },
+  {
+   "id": "rt-2026-12-17-0730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-17T07:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2277dfd7d084ff1594b37c"
+   ],
+   "caption": "What does \"anything's fine\" really mean in your house? Wrong answers only 😅👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #movienight #datenight #couplesoftiktok #relationshiphumor",
+   "title": "What does \"anything's fine\" really mean in your house? Wrong answers only 😅👇",
+   "ai": false,
+   "source": "buffer-asset/6b2277dfd7d084ff1594b37c",
+   "hook": "What does \"anything's fine\" really mean in your house? Wrong answers only 😅👇"
   },
   {
    "id": "hay-122-an-potluck-single",
@@ -336,6 +395,47 @@
    "buffer_post": "6b1d9eecf30f22d706e3d723"
   },
   {
+   "id": "hay-127-sou-before-break",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-17T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/127-sou-before-break.mp4"
+   ],
+   "caption": "Save this before you leave campus 📌 Who's going home single for break? 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #christmasbreak",
+   "ai": false,
+   "source": "haystack/batch-13",
+   "buffer_post": "6b1d9e56bc9ba00e32836e8e"
+  },
+  {
+   "id": "rt-2026-12-17-1230",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-17T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2277dfe4e2ebd4ff71356a"
+   ],
+   "caption": "Who's the spoiler in your relationship? Tag them 🤐👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #spoileralert #couplesoftiktok #movienight #relatable",
+   "title": "Who's the spoiler in your relationship? Tag them 🤐👇",
+   "ai": false,
+   "source": "buffer-asset/6b2277dfe4e2ebd4ff71356a",
+   "hook": "Who's the spoiler in your relationship? Tag them 🤐👇"
+  },
+  {
+   "id": "rt-2026-12-17-1730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-17T17:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2277dfc38d473c32e64435"
+   ],
+   "caption": "Which one does your partner say the most on movie night? 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #movienight #couplesoftiktok #datenight #relationshiphumor",
+   "title": "Which one does your partner say the most on movie night? 🍿👇",
+   "ai": false,
+   "source": "buffer-asset/6b2277dfc38d473c32e64435",
+   "hook": "Which one does your partner say the most on movie night? 🍿👇"
+  },
+  {
    "id": "hay-38-delight-thyself",
    "channel": "haystack-tiktok",
    "due": "2026-12-17T19:30:00-05:00",
@@ -347,6 +447,32 @@
    "ai": false,
    "source": "haystack/batch-04",
    "buffer_post": "6b1afb11187bfa618e79390f"
+  },
+  {
+   "id": "hayfb-128-an-sou-home-single",
+   "channel": "haystack-facebook",
+   "due": "2026-12-17T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/128-an-sou-home-single.mp4"
+   ],
+   "caption": "Who's getting the \"so are you seeing anyone?\" question this break? 😅 Haystack opens at Southern on Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
+   "source": "haystack/batch-13"
+  },
+  {
+   "id": "rt-2026-12-17-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-17T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2277e0d7d084ff1594b37d"
+   ],
+   "caption": "Does true crime make your partner suspicious of YOU too? 🔍👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #truecrime #couplesoftiktok #movienight #relationshiphumor",
+   "title": "Does true crime make your partner suspicious of YOU too? 🔍👇",
+   "ai": false,
+   "source": "buffer-asset/6b2277e0d7d084ff1594b37d",
+   "hook": "Does true crime make your partner suspicious of YOU too? 🔍👇"
   },
   {
    "id": "ovl-c05-30-min-back",
@@ -390,6 +516,48 @@
    "hook": "When someone says Adventist dating apps don't work"
   },
   {
+   "id": "hay-128-an-sou-home-single",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-17T21:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/128-an-sou-home-single.mp4"
+   ],
+   "caption": "Who's getting the \"so are you seeing anyone?\" question this break? 😅👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #adventisthumor #animation",
+   "ai": true,
+   "source": "haystack/batch-13",
+   "buffer_post": "6b1ef13b409ff957988bb796"
+  },
+  {
+   "id": "rt-2026-12-18-0730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-18T07:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a74af1e10075755070"
+   ],
+   "caption": "Which green flag does your partner have? 💚\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplegoals #movienight #greenflags #relationships",
+   "title": "Which green flag does your partner have? 💚",
+   "ai": false,
+   "source": "buffer-asset/6b23c9a74af1e10075755070",
+   "hook": "Which green flag does your partner have? 💚",
+   "angle": "hook slideshow / red-green flags"
+  },
+  {
+   "id": "hay-135-chat-cheese-sauce",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-18T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/135-chat-cheese-sauce.mp4"
+   ],
+   "caption": "Cheese sauce or no cheese sauce? Choose carefully 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #haystacks #christiandating",
+   "ai": false,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b242b33adff9e63dda2e125",
+   "angle": "skit"
+  },
+  {
    "id": "hay-79-car-camp-meeting-day-7",
    "channel": "haystack-tiktok",
    "due": "2026-12-18T10:30:00-05:00",
@@ -411,6 +579,19 @@
    "hook": "POV: you meet someone at camp meeting and it's already day 7"
   },
   {
+   "id": "hay-129-sou-how-it-works",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-18T10:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/129-sou-how-it-works.mp4"
+   ],
+   "caption": "How the Southern launch works 👇 Questions? Drop them below.\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "ai": false,
+   "source": "haystack/batch-13",
+   "buffer_post": "6b1ef149cc218f1d97c3c823"
+  },
+  {
    "id": "hay-116-el-waiting-not-wasted",
    "channel": "haystack-tiktok",
    "due": "2026-12-18T12:30:00-05:00",
@@ -422,6 +603,65 @@
    "ai": false,
    "source": "haystack/batch-11",
    "buffer_post": "6b1c4c7fa005c256b60af34b"
+  },
+  {
+   "id": "rt-2026-12-18-1230",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-18T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a83cbc2550537f538f"
+   ],
+   "caption": "Who's the \"who's that?\" one in your relationship? 🙄\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #relatable #couplecomedy",
+   "title": "Who's the \"who's that?\" one in your relationship? 🙄",
+   "ai": true,
+   "source": "buffer-asset/6b23c9a83cbc2550537f538f",
+   "hook": "Who's the \"who's that?\" one in your relationship? 🙄",
+   "angle": "3D skit / who's that"
+  },
+  {
+   "id": "hay-141-skit-grandma-interview",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-18T15:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/141-skit-grandma-interview.mp4"
+   ],
+   "caption": "What would YOUR grandma ask first? 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistgrandma #sabbathlunch #animation",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b242b33b5fafaab5ff3a08c",
+   "angle": "skit"
+  },
+  {
+   "id": "rt-2026-12-18-1730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-18T17:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a82134fcc0285952f0"
+   ],
+   "caption": "Who are you sending this to? 🛋️\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#movienight #cozynight #couples #datenightideas",
+   "title": "Who are you sending this to? 🛋️",
+   "ai": true,
+   "source": "buffer-asset/6b23c9a82134fcc0285952f0",
+   "hook": "Who are you sending this to? 🛋️",
+   "angle": "share video / cozy night"
+  },
+  {
+   "id": "rt-2026-12-18-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-18T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a84af1e10075755073"
+   ],
+   "caption": "Who steals the blanket in your house? 🥶\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #blankethog #winter",
+   "title": "Who steals the blanket in your house? 🥶",
+   "ai": true,
+   "source": "buffer-asset/6b23c9a84af1e10075755073",
+   "hook": "Who steals the blanket in your house? 🥶",
+   "angle": "3D skit / blanket"
   },
   {
    "id": "ovl-c06-not-training",
@@ -442,6 +682,66 @@
    "source": "slides/set2",
    "angle": "quote",
    "hook": "\"You're not training. You're just exercising.\""
+  },
+  {
+   "id": "rt-2026-12-19-0730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T07:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad5ce613be17aad7f7d"
+   ],
+   "caption": "Who says \"one more episode\" in your house? 😴👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #bingewatching #relatable",
+   "title": "Who says \"one more episode\" in your house? 😴👇",
+   "ai": false,
+   "source": "buffer-asset/6b251ad5ce613be17aad7f7d",
+   "hook": "Who says \"one more episode\" in your house? 😴👇",
+   "angle": "hook slideshow / another-person"
+  },
+  {
+   "id": "rt-2026-12-19-1230",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad64d4707b26cd08cc4"
+   ],
+   "caption": "What's the comfort show you two have rewatched way too many times? 📺👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #comfortshow #movienight #relatable",
+   "title": "What's the comfort show you two have rewatched way too many times? 📺👇",
+   "ai": true,
+   "source": "buffer-asset/6b251ad64d4707b26cd08cc4",
+   "hook": "What's the comfort show you two have rewatched way too many times? 📺👇",
+   "angle": "3D skit / rewatch"
+  },
+  {
+   "id": "rt-2026-12-19-1730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T17:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad6334406d3fb6d20d5"
+   ],
+   "caption": "Which movie-night partner are you? Tag the scroller 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#movienight #couples #datenight #couplesoftiktok",
+   "title": "Which movie-night partner are you? Tag the scroller 🍿👇",
+   "ai": false,
+   "source": "buffer-asset/6b251ad6334406d3fb6d20d5",
+   "hook": "Which movie-night partner are you? Tag the scroller 🍿👇",
+   "angle": "slideshow / types"
+  },
+  {
+   "id": "rt-2026-12-19-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad64d4707b26cd08cc5"
+   ],
+   "caption": "Who falls asleep first and then asks what happened? 😴👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #fellasleep #relationshiphumor",
+   "title": "Who falls asleep first and then asks what happened? 😴👇",
+   "ai": true,
+   "source": "buffer-asset/6b251ad64d4707b26cd08cc5",
+   "hook": "Who falls asleep first and then asks what happened? 😴👇",
+   "angle": "3D skit / go back to where I fell asleep"
   },
   {
    "id": "ovl-c07-shoulder-press",
@@ -477,6 +777,34 @@
    "buffer_post": "6b1d9e57466ad54a078747ec"
   },
   {
+   "id": "hay-136-chat-mom-pew",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-19T22:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/136-chat-mom-pew.mp4"
+   ],
+   "caption": "Tag the friend whose mom has a church intel network 😂👇\n\nSDA singles, Adventist humor, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #adventisthumor #christianhumor",
+   "ai": false,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b242b34e9232525cb4ee06f",
+   "angle": "skit"
+  },
+  {
+   "id": "hay-140-skit-memory-verse",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-19T23:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/140-skit-memory-verse.mp4"
+   ],
+   "caption": "Be honest, did you ever learn the memory verse? 👇😂\n\nSDA singles, Sabbath School humor, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b242b35390dd77b15fb4c44",
+   "angle": "skit"
+  },
+  {
    "id": "hay-80-car-then-vs-now",
    "channel": "haystack-tiktok",
    "due": "2026-12-19T23:45:00-05:00",
@@ -496,6 +824,34 @@
    "source": "haystack/batch-08",
    "angle": "then-now",
    "hook": "How your grandparents met vs how you'll meet"
+  },
+  {
+   "id": "hay-137-chat-nature-walk-ask",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-20T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/137-chat-nature-walk-ask.mp4"
+   ],
+   "caption": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b24378532c07eb2cb698f7c",
+   "angle": "skit"
+  },
+  {
+   "id": "hay-142-skit-turn-to-neighbor",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-20T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/142-skit-turn-to-neighbor.mp4"
+   ],
+   "caption": "Tag the person you'd want to turn to 👀👇\n\nAdventist dating app for SDA singles. Church humor.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #churchhumor #adventisthumor #animation",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b242b35390dd77b15fb4cb6",
+   "angle": "skit"
   },
   {
    "id": "hay-89-card-vespers-text",
@@ -566,6 +922,20 @@
    "angle": "debate"
   },
   {
+   "id": "hay-138-chat-pathfinder-knot",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-21T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/138-chat-pathfinder-knot.mp4"
+   ],
+   "caption": "Were you a Pathfinder? Drop your best honor 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #pathfinders #camporee #adventisthumor",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b243786caecfb6710ae0969",
+   "angle": "skit"
+  },
+  {
    "id": "ovl-deadlift-180",
    "channel": "overload-tiktok",
    "due": "2026-12-21T12:15:00-05:00",
@@ -586,6 +956,20 @@
    ],
    "angle": "rank",
    "hook": "What's your rank?"
+  },
+  {
+   "id": "hay-143-skit-new-single",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-21T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/143-skit-new-single.mp4"
+   ],
+   "caption": "Tag your church's unofficial intelligence agency 😂👇\n\nSDA singles, young adult Sabbath School, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b242b36e9232525cb4ee09f",
+   "angle": "skit"
   },
   {
    "id": "hay-63-card-dealbreaker-or-not",
@@ -669,6 +1053,20 @@
    "angle": "debate"
   },
   {
+   "id": "hay-139-chat-sundown-date",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-22T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/139-chat-sundown-date.mp4"
+   ],
+   "caption": "What's your go-to Saturday night date after sundown? 👇\n\nAdventist dating app for SDA singles. Sabbath and sundown humor.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sundown #saturdaynight #adventisthumor",
+   "ai": false,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b242b36311b9dd075dcf040",
+   "angle": "skit"
+  },
+  {
    "id": "ovl-pullup-rank",
    "channel": "overload-tiktok",
    "due": "2026-12-22T12:15:00-05:00",
@@ -689,6 +1087,20 @@
    ],
    "angle": "rank",
    "hook": "What's your rank?"
+  },
+  {
+   "id": "hay-144-skit-vegan-date",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-22T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/144-skit-vegan-date.mp4"
+   ],
+   "caption": "Vegan, vegetarian or flexitarian? Be honest 👇\n\nAdventist dating app with diet filters for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #vegetarian #vegan #animation",
+   "ai": true,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b242b37390dd77b15fb4cb9",
+   "angle": "skit"
   },
   {
    "id": "hay-66-card-one-conference-over",
@@ -872,27 +1284,26 @@
    "hook": "If you're nervous to walk into the gym, read this"
   },
   {
-   "id": "hay-84-car-auntie-setup",
+   "id": "hay-77-car-red-flags",
    "channel": "haystack-tiktok",
-   "due": "2026-12-24T21:30:00-05:00",
+   "due": "2026-12-23T21:30:00-05:00",
    "kind": "photos",
    "media": [
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-01.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-02.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-03.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-04.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-05.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-06.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-07.jpg"
+    "haystack/videos/batch-08/77-car-red-flags/slide-01.jpg",
+    "haystack/videos/batch-08/77-car-red-flags/slide-02.jpg",
+    "haystack/videos/batch-08/77-car-red-flags/slide-03.jpg",
+    "haystack/videos/batch-08/77-car-red-flags/slide-04.jpg",
+    "haystack/videos/batch-08/77-car-red-flags/slide-05.jpg",
+    "haystack/videos/batch-08/77-car-red-flags/slide-06.jpg",
+    "haystack/videos/batch-08/77-car-red-flags/slide-07.jpg"
    ],
-   "caption": "Tag the auntie who does this 😂👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #sdahumor #adventistlife",
-   "title": "When the potluck auntie tries to set you up with her nephew",
+   "caption": "Which red flag would end it for you? Comment the number 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #redflags #christiandating #datingtips",
+   "title": "Red flags in an Adventist match (gently)",
    "ai": false,
    "source": "haystack/batch-08",
-   "angle": "another-person",
-   "hook": "When the potluck auntie tries to set you up with her nephew",
-   "buffer_post": "6b24365c978e13739a44682b",
-   "slot": "carousel4"
+   "angle": "red-green",
+   "hook": "Red flags in an Adventist match (gently)",
+   "buffer_post": "6b22e4ea6cc3958aef0572e8"
   },
   {
    "id": "ovl-flys-vs-bench",
@@ -907,6 +1318,19 @@
     "batch9/videos/07-flys-vs-bench.mp4"
    ],
    "angle": "debate"
+  },
+  {
+   "id": "hay-137-chat-nature-walk-ask",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-24T07:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/137-chat-nature-walk-ask.mp4"
+   ],
+   "caption": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
+   "ai": false,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b24365b76f5ded18efebbad"
   },
   {
    "id": "ovl-bench-200",
@@ -931,6 +1355,44 @@
    "hook": "What's your rank?"
   },
   {
+   "id": "hay-117-el-three-marriage-questions",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-24T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-11/117-el-three-marriage-questions.mp4"
+   ],
+   "caption": "What question would YOU add? 👇\n\nMarriage-minded dating for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #datingwithpurpose #marriageminded",
+   "ai": false,
+   "source": "haystack/batch-11",
+   "buffer_post": "6b24365b76f5ded18efebbae"
+  },
+  {
+   "id": "hay-138-chat-pathfinder-knot",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-24T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/138-chat-pathfinder-knot.mp4"
+   ],
+   "caption": "Were you a Pathfinder? Drop your best honor 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #pathfinders #camporee #adventisthumor",
+   "ai": false,
+   "source": "haystack/batch-14",
+   "buffer_post": "6b24365ccaecfb6710ad6804"
+  },
+  {
+   "id": "hayfb-138-chat-pathfinder-knot",
+   "channel": "haystack-facebook",
+   "due": "2026-12-24T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-14/138-chat-pathfinder-knot.mp4"
+   ],
+   "caption": "Were you a Pathfinder? Drop your best honor 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-14"
+  },
+  {
    "id": "ovl-c12-rest-days",
    "channel": "overload-tiktok",
    "due": "2026-12-24T20:45:00-05:00",
@@ -951,6 +1413,29 @@
    "hook": "When your friend says rest days are for the weak"
   },
   {
+   "id": "hay-84-car-auntie-setup",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-24T21:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-08/84-car-auntie-setup/slide-01.jpg",
+    "haystack/videos/batch-08/84-car-auntie-setup/slide-02.jpg",
+    "haystack/videos/batch-08/84-car-auntie-setup/slide-03.jpg",
+    "haystack/videos/batch-08/84-car-auntie-setup/slide-04.jpg",
+    "haystack/videos/batch-08/84-car-auntie-setup/slide-05.jpg",
+    "haystack/videos/batch-08/84-car-auntie-setup/slide-06.jpg",
+    "haystack/videos/batch-08/84-car-auntie-setup/slide-07.jpg"
+   ],
+   "caption": "Tag the auntie who does this 😂👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #sdahumor #adventistlife",
+   "title": "When the potluck auntie tries to set you up with her nephew",
+   "ai": false,
+   "source": "haystack/batch-08",
+   "angle": "another-person",
+   "hook": "When the potluck auntie tries to set you up with her nephew",
+   "buffer_post": "6b24365c978e13739a44682b",
+   "slot": "carousel4"
+  },
+  {
    "id": "ovl-ten-pullups",
    "channel": "overload-tiktok",
    "due": "2026-12-25T07:15:00-05:00",
@@ -965,6 +1450,41 @@
    "angle": "debate"
   },
   {
+   "id": "hay-155-skit-mom-pew",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-25T07:45:00-05:00",
+   "caption": "Tag the person whose mom already knows 😂👇\n\nAdventist humor for SDA singles. Church parking lot intel. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #adventisthumor #animation",
+   "ai": true,
+   "source": "haystack/batch-15",
+   "buffer_post": "6b258c56582f23ac1b027ca3",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-15/155-skit-mom-pew.mp4"
+   ]
+  },
+  {
+   "id": "hay-166-car-attractive-church",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-25T10:30:00-05:00",
+   "caption": "Which one is you? Comment the number 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #christiansingles #sdahumor",
+   "ai": false,
+   "source": "haystack/batch-16",
+   "buffer_post": "6b258c576fd6c774bcc59ad1",
+   "kind": "photos",
+   "media": [
+    "haystack/videos/batch-16/166-car-attractive-church/slide-01.jpg",
+    "haystack/videos/batch-16/166-car-attractive-church/slide-02.jpg",
+    "haystack/videos/batch-16/166-car-attractive-church/slide-03.jpg",
+    "haystack/videos/batch-16/166-car-attractive-church/slide-04.jpg",
+    "haystack/videos/batch-16/166-car-attractive-church/slide-05.jpg",
+    "haystack/videos/batch-16/166-car-attractive-church/slide-06.jpg",
+    "haystack/videos/batch-16/166-car-attractive-church/slide-07.jpg"
+   ],
+   "title": "Things that are attractive at church (not the outfit)",
+   "angle": "red-green",
+   "slot": "carousel4"
+  },
+  {
    "id": "ovl-ohp-bodyweight",
    "channel": "overload-tiktok",
    "due": "2026-12-25T12:15:00-05:00",
@@ -977,6 +1497,44 @@
     "batch9/videos/08-ohp-bodyweight.mp4"
    ],
    "angle": "debate"
+  },
+  {
+   "id": "hay-151-el-single-christmas",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-25T12:30:00-05:00",
+   "caption": "Single this Christmas? Comment AMEN if you needed this 🎄🙏👇\n\nFor Seventh-day Adventist singles who are waiting well. Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiansingles #singlechristmas #waitingongod",
+   "ai": false,
+   "source": "haystack/batch-15",
+   "buffer_post": "6b258c5744cf8408dae07172",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-15/151-el-single-christmas.mp4"
+   ]
+  },
+  {
+   "id": "hayfb-151-el-single-christmas",
+   "channel": "haystack-facebook",
+   "due": "2026-12-25T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-15/151-el-single-christmas.mp4"
+   ],
+   "caption": "Single this Christmas? Comment AMEN if you needed this 🎄🙏 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-15"
+  },
+  {
+   "id": "hay-157-card-tier-sabbath-lunch",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-25T15:30:00-05:00",
+   "caption": "Where would YOU put the veggie loaf? 👇😂\n\nAdventist dating app for SDA singles. Sabbath lunch humor.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathlunch #tierlist #adventisthumor",
+   "ai": false,
+   "source": "haystack/batch-15",
+   "buffer_post": "6b258c582b182f5020c2898f",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-15/157-card-tier-sabbath-lunch.mp4"
+   ]
   },
   {
    "id": "ovl-c13-bench-12wk",
@@ -1019,58 +1577,6 @@
    "hook": "Starting the gym in January? Don't make these 4 mistakes"
   },
   {
-   "id": "hay-126-sou-save-the-date",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-16T21:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/126-sou-save-the-date.mp4"
-   ],
-   "caption": "Southern, Jan 21 at 8 PM 👀 Tag your roommate 👇\n\nAdventist dating app for SDA singles at Southern Adventist University.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
-   "ai": false,
-   "source": "haystack/batch-13",
-   "buffer_post": "6b1ef1275f81751efe263141"
-  },
-  {
-   "id": "hay-127-sou-before-break",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-17T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/127-sou-before-break.mp4"
-   ],
-   "caption": "Save this before you leave campus 📌 Who's going home single for break? 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #christmasbreak",
-   "ai": false,
-   "source": "haystack/batch-13",
-   "buffer_post": "6b1d9e56bc9ba00e32836e8e"
-  },
-  {
-   "id": "hay-128-an-sou-home-single",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-17T21:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/128-an-sou-home-single.mp4"
-   ],
-   "caption": "Who's getting the \"so are you seeing anyone?\" question this break? 😅👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #adventisthumor #animation",
-   "ai": true,
-   "source": "haystack/batch-13",
-   "buffer_post": "6b1ef13b409ff957988bb796"
-  },
-  {
-   "id": "hay-129-sou-how-it-works",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-18T10:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/129-sou-how-it-works.mp4"
-   ],
-   "caption": "How the Southern launch works 👇 Questions? Drop them below.\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
-   "ai": false,
-   "source": "haystack/batch-13",
-   "buffer_post": "6b1ef149cc218f1d97c3c823"
-  },
-  {
    "id": "hay-130-sou-welcome-back",
    "channel": "haystack-tiktok",
    "due": "2027-01-11T18:00:00-05:00",
@@ -1082,6 +1588,18 @@
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229eab8148cfba390181a5"
+  },
+  {
+   "id": "hayfb-130-sou-welcome-back",
+   "channel": "haystack-facebook",
+   "due": "2027-01-11T18:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/130-sou-welcome-back.mp4"
+   ],
+   "caption": "Welcome back, Southern! Ten days until Haystack opens: Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
+   "source": "haystack/batch-13"
   },
   {
    "id": "hay-131-sou-one-week",
@@ -1097,6 +1615,18 @@
    "buffer_post": "6b229eabb131f094f19c66f8"
   },
   {
+   "id": "hayfb-131-sou-one-week",
+   "channel": "haystack-facebook",
+   "due": "2027-01-14T18:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/131-sou-one-week.mp4"
+   ],
+   "caption": "One week, Southern. Haystack opens Thursday, Jan 21 at 8 PM ET, and every stack opens together. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
+   "source": "haystack/batch-13"
+  },
+  {
    "id": "hay-132-sou-tomorrow",
    "channel": "haystack-tiktok",
    "due": "2027-01-20T18:00:00-05:00",
@@ -1108,6 +1638,18 @@
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229eacb131f094f19c66f9"
+  },
+  {
+   "id": "hayfb-132-sou-tomorrow",
+   "channel": "haystack-facebook",
+   "due": "2027-01-20T18:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/132-sou-tomorrow.mp4"
+   ],
+   "caption": "Tomorrow night at 8 PM ET, Haystack opens at Southern. Finish your profile tonight so you're ready. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
+   "source": "haystack/batch-13"
   },
   {
    "id": "hay-133-sou-tonight",
@@ -1123,6 +1665,18 @@
    "buffer_post": "6b229eac42d849b43ea9c210"
   },
   {
+   "id": "hayfb-133-sou-tonight",
+   "channel": "haystack-facebook",
+   "due": "2027-01-21T10:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-13/133-sou-tonight.mp4"
+   ],
+   "caption": "Tonight at 8 PM ET, Haystack opens at Southern. Download it today so you're in. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
+   "source": "haystack/batch-13"
+  },
+  {
    "id": "hay-134-sou-doors-open",
    "channel": "haystack-tiktok",
    "due": "2027-01-21T20:05:00-05:00",
@@ -1136,78 +1690,6 @@
    "buffer_post": "6b229ead42d849b43ea9c215"
   },
   {
-   "id": "hayfb-126-sou-save-the-date",
-   "channel": "haystack-facebook",
-   "due": "2026-12-16T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/126-sou-save-the-date.mp4"
-   ],
-   "caption": "Southern Adventist University students: Haystack opens at Southern on Thursday, Jan 21 at 8 PM ET. Everyone who joins before then gets in at the same moment. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
-   "source": "haystack/batch-13"
-  },
-  {
-   "id": "hayfb-128-an-sou-home-single",
-   "channel": "haystack-facebook",
-   "due": "2026-12-17T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/128-an-sou-home-single.mp4"
-   ],
-   "caption": "Who's getting the \"so are you seeing anyone?\" question this break? 😅 Haystack opens at Southern on Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
-   "source": "haystack/batch-13"
-  },
-  {
-   "id": "hayfb-130-sou-welcome-back",
-   "channel": "haystack-facebook",
-   "due": "2027-01-11T18:00:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/130-sou-welcome-back.mp4"
-   ],
-   "caption": "Welcome back, Southern! Ten days until Haystack opens: Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
-   "source": "haystack/batch-13"
-  },
-  {
-   "id": "hayfb-131-sou-one-week",
-   "channel": "haystack-facebook",
-   "due": "2027-01-14T18:00:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/131-sou-one-week.mp4"
-   ],
-   "caption": "One week, Southern. Haystack opens Thursday, Jan 21 at 8 PM ET, and every stack opens together. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
-   "source": "haystack/batch-13"
-  },
-  {
-   "id": "hayfb-132-sou-tomorrow",
-   "channel": "haystack-facebook",
-   "due": "2027-01-20T18:00:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/132-sou-tomorrow.mp4"
-   ],
-   "caption": "Tomorrow night at 8 PM ET, Haystack opens at Southern. Finish your profile tonight so you're ready. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
-   "source": "haystack/batch-13"
-  },
-  {
-   "id": "hayfb-133-sou-tonight",
-   "channel": "haystack-facebook",
-   "due": "2027-01-21T10:00:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-13/133-sou-tonight.mp4"
-   ],
-   "caption": "Tonight at 8 PM ET, Haystack opens at Southern. Download it today so you're in. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
-   "source": "haystack/batch-13"
-  },
-  {
    "id": "hayfb-134-sou-doors-open",
    "channel": "haystack-facebook",
    "due": "2027-01-21T20:05:00-05:00",
@@ -1218,415 +1700,6 @@
    "caption": "Southern, Haystack is open! Your stack is live. Say hi to someone new tonight, and share your invite code with a friend. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "source": "haystack/batch-13"
-  },
-  {
-   "id": "rt-2026-12-16-1230",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-16T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2126bf86f4d900b4e28ad9"
-   ],
-   "caption": "How long did you two scroll last night before giving up? Be honest 📱👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #movienight #couplesoftiktok #whattowatch #relatable",
-   "title": "How long did you two scroll last night before giving up? Be honest 📱👇",
-   "ai": false,
-   "source": "buffer-asset/6b2126bf86f4d900b4e28ad9",
-   "hook": "How long did you two scroll last night before giving up? Be honest 📱👇"
-  },
-  {
-   "id": "rt-2026-12-16-1730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-16T17:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2126bf8d5fc461dda61904"
-   ],
-   "caption": "Who's sending this to their partner tonight? 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #movienight #datenight #couplesoftiktok #sendthistoyourpartner",
-   "title": "Who's sending this to their partner tonight? 🍿👇",
-   "ai": false,
-   "source": "buffer-asset/6b2126bf8d5fc461dda61904",
-   "hook": "Who's sending this to their partner tonight? 🍿👇"
-  },
-  {
-   "id": "rt-2026-12-16-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-16T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2126bfe2b1b883dfe05848"
-   ],
-   "caption": "Who's the real scaredy cat in your house during horror movies? 👻👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #horrormovies #couplesoftiktok #movienight #relationshiphumor",
-   "title": "Who's the real scaredy cat in your house during horror movies? 👻👇",
-   "ai": false,
-   "source": "buffer-asset/6b2126bfe2b1b883dfe05848",
-   "hook": "Who's the real scaredy cat in your house during horror movies? 👻👇"
-  },
-  {
-   "id": "rt-2026-12-17-0730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-17T07:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2277dfd7d084ff1594b37c"
-   ],
-   "caption": "What does \"anything's fine\" really mean in your house? Wrong answers only 😅👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #movienight #datenight #couplesoftiktok #relationshiphumor",
-   "title": "What does \"anything's fine\" really mean in your house? Wrong answers only 😅👇",
-   "ai": false,
-   "source": "buffer-asset/6b2277dfd7d084ff1594b37c",
-   "hook": "What does \"anything's fine\" really mean in your house? Wrong answers only 😅👇"
-  },
-  {
-   "id": "rt-2026-12-17-1230",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-17T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2277dfe4e2ebd4ff71356a"
-   ],
-   "caption": "Who's the spoiler in your relationship? Tag them 🤐👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #spoileralert #couplesoftiktok #movienight #relatable",
-   "title": "Who's the spoiler in your relationship? Tag them 🤐👇",
-   "ai": false,
-   "source": "buffer-asset/6b2277dfe4e2ebd4ff71356a",
-   "hook": "Who's the spoiler in your relationship? Tag them 🤐👇"
-  },
-  {
-   "id": "rt-2026-12-17-1730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-17T17:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2277dfc38d473c32e64435"
-   ],
-   "caption": "Which one does your partner say the most on movie night? 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #movienight #couplesoftiktok #datenight #relationshiphumor",
-   "title": "Which one does your partner say the most on movie night? 🍿👇",
-   "ai": false,
-   "source": "buffer-asset/6b2277dfc38d473c32e64435",
-   "hook": "Which one does your partner say the most on movie night? 🍿👇"
-  },
-  {
-   "id": "rt-2026-12-17-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-17T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2277e0d7d084ff1594b37d"
-   ],
-   "caption": "Does true crime make your partner suspicious of YOU too? 🔍👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplestiktok #truecrime #couplesoftiktok #movienight #relationshiphumor",
-   "title": "Does true crime make your partner suspicious of YOU too? 🔍👇",
-   "ai": false,
-   "source": "buffer-asset/6b2277e0d7d084ff1594b37d",
-   "hook": "Does true crime make your partner suspicious of YOU too? 🔍👇"
-  },
-  {
-   "id": "rt-2026-12-18-0730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-18T07:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a74af1e10075755070"
-   ],
-   "caption": "Which green flag does your partner have? 💚\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplegoals #movienight #greenflags #relationships",
-   "title": "Which green flag does your partner have? 💚",
-   "ai": false,
-   "source": "buffer-asset/6b23c9a74af1e10075755070",
-   "hook": "Which green flag does your partner have? 💚",
-   "angle": "hook slideshow / red-green flags"
-  },
-  {
-   "id": "rt-2026-12-18-1230",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-18T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a83cbc2550537f538f"
-   ],
-   "caption": "Who's the \"who's that?\" one in your relationship? 🙄\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #relatable #couplecomedy",
-   "title": "Who's the \"who's that?\" one in your relationship? 🙄",
-   "ai": true,
-   "source": "buffer-asset/6b23c9a83cbc2550537f538f",
-   "hook": "Who's the \"who's that?\" one in your relationship? 🙄",
-   "angle": "3D skit / who's that"
-  },
-  {
-   "id": "rt-2026-12-18-1730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-18T17:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a82134fcc0285952f0"
-   ],
-   "caption": "Who are you sending this to? 🛋️\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#movienight #cozynight #couples #datenightideas",
-   "title": "Who are you sending this to? 🛋️",
-   "ai": true,
-   "source": "buffer-asset/6b23c9a82134fcc0285952f0",
-   "hook": "Who are you sending this to? 🛋️",
-   "angle": "share video / cozy night"
-  },
-  {
-   "id": "rt-2026-12-18-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-18T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b23c9a84af1e10075755073"
-   ],
-   "caption": "Who steals the blanket in your house? 🥶\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #blankethog #winter",
-   "title": "Who steals the blanket in your house? 🥶",
-   "ai": true,
-   "source": "buffer-asset/6b23c9a84af1e10075755073",
-   "hook": "Who steals the blanket in your house? 🥶",
-   "angle": "3D skit / blanket"
-  },
-  {
-   "id": "hay-135-chat-cheese-sauce",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-18T07:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/135-chat-cheese-sauce.mp4"
-   ],
-   "caption": "Cheese sauce or no cheese sauce? Choose carefully 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #haystacks #christiandating",
-   "ai": false,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b242b33adff9e63dda2e125",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-141-skit-grandma-interview",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-18T15:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/141-skit-grandma-interview.mp4"
-   ],
-   "caption": "What would YOUR grandma ask first? 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistgrandma #sabbathlunch #animation",
-   "ai": true,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b242b33b5fafaab5ff3a08c",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-136-chat-mom-pew",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-19T22:00:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/136-chat-mom-pew.mp4"
-   ],
-   "caption": "Tag the friend whose mom has a church intel network 😂👇\n\nSDA singles, Adventist humor, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #adventisthumor #christianhumor",
-   "ai": false,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b242b34e9232525cb4ee06f",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-140-skit-memory-verse",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-19T23:00:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/140-skit-memory-verse.mp4"
-   ],
-   "caption": "Be honest, did you ever learn the memory verse? 👇😂\n\nSDA singles, Sabbath School humor, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
-   "ai": true,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b242b35390dd77b15fb4c44",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-142-skit-turn-to-neighbor",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-20T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/142-skit-turn-to-neighbor.mp4"
-   ],
-   "caption": "Tag the person you'd want to turn to 👀👇\n\nAdventist dating app for SDA singles. Church humor.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #churchhumor #adventisthumor #animation",
-   "ai": true,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b242b35390dd77b15fb4cb6",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-143-skit-new-single",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-21T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/143-skit-new-single.mp4"
-   ],
-   "caption": "Tag your church's unofficial intelligence agency 😂👇\n\nSDA singles, young adult Sabbath School, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
-   "ai": true,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b242b36e9232525cb4ee09f",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-139-chat-sundown-date",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-22T07:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/139-chat-sundown-date.mp4"
-   ],
-   "caption": "What's your go-to Saturday night date after sundown? 👇\n\nAdventist dating app for SDA singles. Sabbath and sundown humor.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sundown #saturdaynight #adventisthumor",
-   "ai": false,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b242b36311b9dd075dcf040",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-144-skit-vegan-date",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-22T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/144-skit-vegan-date.mp4"
-   ],
-   "caption": "Vegan, vegetarian or flexitarian? Be honest 👇\n\nAdventist dating app with diet filters for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #vegetarian #vegan #animation",
-   "ai": true,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b242b37390dd77b15fb4cb9",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-137-chat-nature-walk-ask",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-24T07:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/137-chat-nature-walk-ask.mp4"
-   ],
-   "caption": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
-   "ai": false,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b24365b76f5ded18efebbad"
-  },
-  {
-   "id": "hay-117-el-three-marriage-questions",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-24T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-11/117-el-three-marriage-questions.mp4"
-   ],
-   "caption": "What question would YOU add? 👇\n\nMarriage-minded dating for Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #datingwithpurpose #marriageminded",
-   "ai": false,
-   "source": "haystack/batch-11",
-   "buffer_post": "6b24365b76f5ded18efebbae"
-  },
-  {
-   "id": "hay-138-chat-pathfinder-knot",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-24T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/138-chat-pathfinder-knot.mp4"
-   ],
-   "caption": "Were you a Pathfinder? Drop your best honor 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #pathfinders #camporee #adventisthumor",
-   "ai": false,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b24365ccaecfb6710ad6804"
-  },
-  {
-   "id": "hayfb-138-chat-pathfinder-knot",
-   "channel": "haystack-facebook",
-   "due": "2026-12-24T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/138-chat-pathfinder-knot.mp4"
-   ],
-   "caption": "Were you a Pathfinder? Drop your best honor 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-14"
-  },
-  {
-   "id": "hay-137-chat-nature-walk-ask",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-20T07:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/137-chat-nature-walk-ask.mp4"
-   ],
-   "caption": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
-   "ai": true,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b24378532c07eb2cb698f7c",
-   "angle": "skit"
-  },
-  {
-   "id": "hay-138-chat-pathfinder-knot",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-21T07:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/138-chat-pathfinder-knot.mp4"
-   ],
-   "caption": "Were you a Pathfinder? Drop your best honor 👇😂\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #pathfinders #camporee #adventisthumor",
-   "ai": true,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b243786caecfb6710ae0969",
-   "angle": "skit"
-  },
-  {
-   "id": "rt-2026-12-19-0730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T07:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad5ce613be17aad7f7d"
-   ],
-   "caption": "Who says \"one more episode\" in your house? 😴👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #bingewatching #relatable",
-   "title": "Who says \"one more episode\" in your house? 😴👇",
-   "ai": false,
-   "source": "buffer-asset/6b251ad5ce613be17aad7f7d",
-   "hook": "Who says \"one more episode\" in your house? 😴👇",
-   "angle": "hook slideshow / another-person"
-  },
-  {
-   "id": "rt-2026-12-19-1230",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad64d4707b26cd08cc4"
-   ],
-   "caption": "What's the comfort show you two have rewatched way too many times? 📺👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #comfortshow #movienight #relatable",
-   "title": "What's the comfort show you two have rewatched way too many times? 📺👇",
-   "ai": true,
-   "source": "buffer-asset/6b251ad64d4707b26cd08cc4",
-   "hook": "What's the comfort show you two have rewatched way too many times? 📺👇",
-   "angle": "3D skit / rewatch"
-  },
-  {
-   "id": "rt-2026-12-19-1730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T17:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad6334406d3fb6d20d5"
-   ],
-   "caption": "Which movie-night partner are you? Tag the scroller 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#movienight #couples #datenight #couplesoftiktok",
-   "title": "Which movie-night partner are you? Tag the scroller 🍿👇",
-   "ai": false,
-   "source": "buffer-asset/6b251ad6334406d3fb6d20d5",
-   "hook": "Which movie-night partner are you? Tag the scroller 🍿👇",
-   "angle": "slideshow / types"
-  },
-  {
-   "id": "rt-2026-12-19-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad64d4707b26cd08cc5"
-   ],
-   "caption": "Who falls asleep first and then asks what happened? 😴👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #fellasleep #relationshiphumor",
-   "title": "Who falls asleep first and then asks what happened? 😴👇",
-   "ai": true,
-   "source": "buffer-asset/6b251ad64d4707b26cd08cc5",
-   "hook": "Who falls asleep first and then asks what happened? 😴👇",
-   "angle": "3D skit / go back to where I fell asleep"
   }
  ]
 }
