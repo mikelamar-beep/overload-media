@@ -1567,6 +1567,66 @@
    "source": "haystack/batch-14",
    "buffer_post": "6b243786caecfb6710ae0969",
    "angle": "skit"
+  },
+  {
+   "id": "rt-2026-12-19-0730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T07:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad5ce613be17aad7f7d"
+   ],
+   "caption": "Who says \"one more episode\" in your house? 😴👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #bingewatching #relatable",
+   "title": "Who says \"one more episode\" in your house? 😴👇",
+   "ai": false,
+   "source": "buffer-asset/6b251ad5ce613be17aad7f7d",
+   "hook": "Who says \"one more episode\" in your house? 😴👇",
+   "angle": "hook slideshow / another-person"
+  },
+  {
+   "id": "rt-2026-12-19-1230",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T12:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad64d4707b26cd08cc4"
+   ],
+   "caption": "What's the comfort show you two have rewatched way too many times? 📺👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #comfortshow #movienight #relatable",
+   "title": "What's the comfort show you two have rewatched way too many times? 📺👇",
+   "ai": true,
+   "source": "buffer-asset/6b251ad64d4707b26cd08cc4",
+   "hook": "What's the comfort show you two have rewatched way too many times? 📺👇",
+   "angle": "3D skit / rewatch"
+  },
+  {
+   "id": "rt-2026-12-19-1730",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T17:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad6334406d3fb6d20d5"
+   ],
+   "caption": "Which movie-night partner are you? Tag the scroller 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#movienight #couples #datenight #couplesoftiktok",
+   "title": "Which movie-night partner are you? Tag the scroller 🍿👇",
+   "ai": false,
+   "source": "buffer-asset/6b251ad6334406d3fb6d20d5",
+   "hook": "Which movie-night partner are you? Tag the scroller 🍿👇",
+   "angle": "slideshow / types"
+  },
+  {
+   "id": "rt-2026-12-19-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad64d4707b26cd08cc5"
+   ],
+   "caption": "Who falls asleep first and then asks what happened? 😴👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #fellasleep #relationshiphumor",
+   "title": "Who falls asleep first and then asks what happened? 😴👇",
+   "ai": true,
+   "source": "buffer-asset/6b251ad64d4707b26cd08cc5",
+   "hook": "Who falls asleep first and then asks what happened? 😴👇",
+   "angle": "3D skit / go back to where I fell asleep"
   }
  ]
 }
