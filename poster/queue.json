@@ -1693,21 +1693,6 @@
    "source": "haystack/batch-17"
   },
   {
-   "id": "rt-2026-12-19-1730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T17:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b26764b8802ed390b7e2d84"
-   ],
-   "caption": "Play this with the person next to you. Comment your score out of 5 👇 #couplesgame #thisorthat #couplesoftiktok #movienight #datenight",
-   "title": "Pick for your person",
-   "ai": true,
-   "source": "buffer-asset/6b26764b8802ed390b7e2d84",
-   "hook": "Pick for your person",
-   "angle": "quiz"
-  },
-  {
    "id": "rt-2026-12-19-2030",
    "channel": "reeltalk-tiktok",
    "due": "2026-12-19T20:30:00-05:00",
