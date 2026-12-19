@@ -684,66 +684,6 @@
    "hook": "\"You're not training. You're just exercising.\""
   },
   {
-   "id": "rt-2026-12-19-0730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T07:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad5ce613be17aad7f7d"
-   ],
-   "caption": "Who says \"one more episode\" in your house? 😴👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #bingewatching #relatable",
-   "title": "Who says \"one more episode\" in your house? 😴👇",
-   "ai": false,
-   "source": "buffer-asset/6b251ad5ce613be17aad7f7d",
-   "hook": "Who says \"one more episode\" in your house? 😴👇",
-   "angle": "hook slideshow / another-person"
-  },
-  {
-   "id": "rt-2026-12-19-1230",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad64d4707b26cd08cc4"
-   ],
-   "caption": "What's the comfort show you two have rewatched way too many times? 📺👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #comfortshow #movienight #relatable",
-   "title": "What's the comfort show you two have rewatched way too many times? 📺👇",
-   "ai": true,
-   "source": "buffer-asset/6b251ad64d4707b26cd08cc4",
-   "hook": "What's the comfort show you two have rewatched way too many times? 📺👇",
-   "angle": "3D skit / rewatch"
-  },
-  {
-   "id": "rt-2026-12-19-1730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T17:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad6334406d3fb6d20d5"
-   ],
-   "caption": "Which movie-night partner are you? Tag the scroller 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#movienight #couples #datenight #couplesoftiktok",
-   "title": "Which movie-night partner are you? Tag the scroller 🍿👇",
-   "ai": false,
-   "source": "buffer-asset/6b251ad6334406d3fb6d20d5",
-   "hook": "Which movie-night partner are you? Tag the scroller 🍿👇",
-   "angle": "slideshow / types"
-  },
-  {
-   "id": "rt-2026-12-19-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-19T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b251ad64d4707b26cd08cc5"
-   ],
-   "caption": "Who falls asleep first and then asks what happened? 😴👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #fellasleep #relationshiphumor",
-   "title": "Who falls asleep first and then asks what happened? 😴👇",
-   "ai": true,
-   "source": "buffer-asset/6b251ad64d4707b26cd08cc5",
-   "hook": "Who falls asleep first and then asks what happened? 😴👇",
-   "angle": "3D skit / go back to where I fell asleep"
-  },
-  {
    "id": "ovl-c07-shoulder-press",
    "channel": "overload-tiktok",
    "due": "2026-12-19T20:45:00-05:00",
@@ -1753,64 +1693,34 @@
    "source": "haystack/batch-17"
   },
   {
-   "id": "rt-2026-12-20-0730",
+   "id": "rt-2026-12-19-1730",
    "channel": "reeltalk-tiktok",
-   "due": "2026-12-20T07:30:00-05:00",
+   "due": "2026-12-19T17:30:00-05:00",
    "kind": "video",
    "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b266c1971214e902cea4784"
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b26764b8802ed390b7e2d84"
    ],
-   "caption": "Who's the \"not that one\" vetoer in your relationship? 🙃👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #datenight #relatable",
-   "title": "Who's the \"not that one\" vetoer in your relationship? 🙃👇",
-   "ai": false,
-   "source": "buffer-asset/6b266c1971214e902cea4784",
-   "hook": "Who's the \"not that one\" vetoer in your relationship? 🙃👇",
-   "angle": "hook slideshow / another-person"
+   "caption": "Play this with the person next to you. Comment your score out of 5 👇 #couplesgame #thisorthat #couplesoftiktok #movienight #datenight",
+   "title": "Pick for your person",
+   "ai": true,
+   "source": "buffer-asset/6b26764b8802ed390b7e2d84",
+   "hook": "Pick for your person",
+   "angle": "quiz"
   },
   {
-   "id": "rt-2026-12-20-1230",
+   "id": "rt-2026-12-19-2030",
    "channel": "reeltalk-tiktok",
-   "due": "2026-12-20T12:30:00-05:00",
+   "due": "2026-12-19T20:30:00-05:00",
    "kind": "video",
    "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b266c1a269aecb79898113d"
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b26764b8802ed390b7e2d86"
    ],
-   "caption": "Subtitles on or off in your house? Be honest 🙉👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #subtitles #movienight #relationshiphumor",
-   "title": "Subtitles on or off in your house? Be honest 🙉👇",
+   "caption": "Date night verdict: 3 movies you should NOT put on together. Which one did you learn the hard way? 🎬 #datenight #movienight #moviestowatch #couplesoftiktok #movierecommendations",
+   "title": "Do NOT put these on for date night",
    "ai": true,
-   "source": "buffer-asset/6b266c1a269aecb79898113d",
-   "hook": "Subtitles on or off in your house? Be honest 🙉👇",
-   "angle": "3D skit / subtitles"
-  },
-  {
-   "id": "rt-2026-12-20-1730",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-20T17:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b266c1a443dbef9c09adea2"
-   ],
-   "caption": "Who would you send this to? 🍿👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#movienight #couples #datenight #sendthistoyourpartner",
-   "title": "Who would you send this to? 🍿👇",
-   "ai": true,
-   "source": "buffer-asset/6b266c1a443dbef9c09adea2",
-   "hook": "Who would you send this to? 🍿👇",
-   "angle": "share video / rate together"
-  },
-  {
-   "id": "rt-2026-12-20-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-20T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b266c1a6543c7db530f28b5"
-   ],
-   "caption": "What's the latest you've started a long movie together? 🥱👇\n\nSearch \"Reel Talk couples\" on the App Store. It's free.\n\n#couplesoftiktok #movienight #latenight #relatable",
-   "title": "What's the latest you've started a long movie together? 🥱👇",
-   "ai": true,
-   "source": "buffer-asset/6b266c1a6543c7db530f28b5",
-   "hook": "What's the latest you've started a long movie together? 🥱👇",
-   "angle": "3D skit / 3-hour movie"
+   "source": "buffer-asset/6b26764b8802ed390b7e2d86",
+   "hook": "Do NOT put these on for date night",
+   "angle": "verdict"
   }
  ]
 }
