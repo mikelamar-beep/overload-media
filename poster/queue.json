@@ -1691,6 +1691,81 @@
    "caption": "POV: your ex is your pew neighbor 😭 Tag someone who's been there 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "source": "haystack/batch-17"
+  },
+  {
+   "id": "rt-2026-12-19-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-19T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b26847a69a69db1854d5aee"
+   ],
+   "caption": "a shark documentary absolutely counts and I will die on this hill 🦈 #couples #movienight #relationships #couplecomedy #datenight\n\nWe settle it with Reel Talk now. Search \"Reel Talk couples\" on the App Store.",
+   "title": "shark documentary counts",
+   "ai": true,
+   "source": "buffer-asset/6b26847a69a69db1854d5aee",
+   "hook": "shark documentary counts",
+   "angle": "ai-couple-veo"
+  },
+  {
+   "id": "rt-2026-12-20-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-20T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b26847b2c7fae4670f22774"
+   ],
+   "caption": "he picked the horror movie btw 🍿😭 #couples #horrormovie #movienight #couplecomedy #relationships",
+   "title": "he picked the horror movie",
+   "ai": true,
+   "source": "buffer-asset/6b26847b2c7fae4670f22774",
+   "hook": "he picked the horror movie",
+   "angle": "ai-couple-veo"
+  },
+  {
+   "id": "rt-2026-12-21-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-21T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b26847b2c7fae4670f22776"
+   ],
+   "caption": "\"i'm watching\" 😴 every single movie night #couples #movienight #fellasleep #couplecomedy #relationships",
+   "title": "i'm watching",
+   "ai": true,
+   "source": "buffer-asset/6b26847b2c7fae4670f22776",
+   "hook": "i'm watching",
+   "angle": "ai-couple-veo"
+  },
+  {
+   "id": "rt-2026-12-22-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-22T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b26847b77d4b76b4452f8d4"
+   ],
+   "caption": "movie night rules are non-negotiable 🛌 #couples #blankethog #movienight #couplecomedy #relationships\n\nWe pick movies with Reel Talk now. Search \"Reel Talk couples\" on the App Store.",
+   "title": "movie night rules",
+   "ai": true,
+   "source": "buffer-asset/6b26847b77d4b76b4452f8d4",
+   "hook": "movie night rules",
+   "angle": "ai-couple-veo"
+  },
+  {
+   "id": "rt-2026-12-23-2030",
+   "channel": "reeltalk-tiktok",
+   "due": "2026-12-23T20:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b26847b69a69db1854d5af0"
+   ],
+   "caption": "watching ahead on OUR show is a crime 📺👀 #couples #watchingahead #bingewatch #couplecomedy #relationships",
+   "title": "watching ahead on our show",
+   "ai": true,
+   "source": "buffer-asset/6b26847b69a69db1854d5af0",
+   "hook": "watching ahead on our show",
+   "angle": "ai-couple-veo"
   }
  ]
 }
