@@ -884,5 +884,23 @@
   "result": {
    "post_id": "1690160212496918"
   }
+ },
+ "ovl-c07-shoulder-press": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-c07-shoulder-press@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-19T20:50:51-05:00",
+  "result": {
+   "post_id": "18041359196914026"
+  }
+ },
+ "ovl-c07-shoulder-press@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-19T20:50:59-05:00",
+  "result": {
+   "post_id": "1501205776406261_122112442545570733"
+  }
  }
 }
