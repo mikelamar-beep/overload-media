@@ -986,5 +986,17 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-182-real-car-potluck": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-182-real-car-potluck@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-20T10:20:40-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
