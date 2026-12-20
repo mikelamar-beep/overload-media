@@ -962,5 +962,17 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-80-car-then-vs-now": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-80-car-then-vs-now@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-19T23:50:21-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
