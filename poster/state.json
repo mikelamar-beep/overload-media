@@ -998,5 +998,23 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "ovl-chart3-bench-rarity": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-chart3-bench-rarity@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-20T11:50:58-05:00",
+  "result": {
+   "post_id": "18161463496531354"
+  }
+ },
+ "ovl-chart3-bench-rarity@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-20T11:51:06-05:00",
+  "result": {
+   "post_id": "2218782778715483"
+  }
  }
 }
