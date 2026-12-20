@@ -1042,5 +1042,17 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-181-real-sabbath-ask": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-181-real-sabbath-ask@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-20T15:20:18-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }

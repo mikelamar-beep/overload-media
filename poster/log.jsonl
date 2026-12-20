@@ -100,3 +100,4 @@
 {"id": "ovl-chart3-bench-rarity@overload-instagram", "channel": "overload-instagram", "post_id": "18161463496531354", "event": "posted", "at": "2026-12-20T11:50:58-05:00"}
 {"id": "ovl-chart3-bench-rarity@overload-facebook", "channel": "overload-facebook", "post_id": "2218782778715483", "event": "posted", "at": "2026-12-20T11:51:06-05:00"}
 {"id": "hay-142-skit-turn-to-neighbor@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-20T12:30:22-05:00"}
+{"id": "hay-181-real-sabbath-ask@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-20T15:20:18-05:00"}
