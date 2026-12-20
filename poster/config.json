@@ -33,8 +33,8 @@
    "platform": "tiktok",
    "handle": "overloadlifts",
    "app": "Overload",
-   "enabled": false,
-   "dry_run": true,
+   "enabled": true,
+   "dry_run": false,
    "daily_cap": 6,
    "privacy": "PUBLIC_TO_EVERYONE",
    "slots": {
@@ -51,9 +51,10 @@
     "overload-instagram",
     "overload-facebook"
    ],
-   "handled_by": "buffer",
-   "go_live_after_test": true,
-   "note": "Posted by Buffer until this account is connected to the approved Post HQ app and TikTok lets it post publicly; then Post HQ takes over automatically (Buffer drains what it already has queued, see buffer_until)."
+   "note": "Post HQ posts this TikTok from Dec 29; Buffer posts what it already had queued until then.",
+   "tiktok_audit": "passed",
+   "buffer_until": "2026-12-29T23:59:00-05:00",
+   "live_since": "2026-12-20T17:38:59-05:00"
   },
   "haystack-tiktok": {
    "platform": "tiktok",
