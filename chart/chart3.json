@@ -1,0 +1,25 @@
+{
+ "batch": "chart3",
+ "note": "Dec 20, 2026: 'How rare is your bench?' tier chart (Mike shared a viral GFN graphic). Our version uses Overload's own men's strength standards at 180 lb bodyweight (0.75/1/1.5/2x BW), not made-up population percentages.",
+ "videos": [
+  {
+   "id": "bench-rarity-chart",
+   "music": "09-chest-day",
+   "clip": {"id": "47889", "t": 3.0},
+   "pools": "bench",
+   "title": ["HOW RARE IS", "YOUR BENCH?"],
+   "accent": [240, 64, 64],
+   "subtitle": "180 lb lifter · Overload strength standards",
+   "step": 1.1,
+   "hold": 3.6,
+   "rows": [
+    {"label": "UNDER 135", "value": "BEGINNER", "note": "Everyone starts here. Log every set.", "color": [92, 214, 74]},
+    {"label": "135 LB", "value": "NOVICE", "note": "0.75× bodyweight. The first plate.", "color": [250, 214, 56]},
+    {"label": "180 LB", "value": "SOLID", "note": "Your bodyweight on the bar. Intermediate.", "color": [255, 168, 38]},
+    {"label": "270 LB", "value": "RARE", "note": "1.5× bodyweight. Advanced. Years of work.", "color": [255, 107, 26]},
+    {"label": "360 LB", "value": "ELITE", "note": "2× bodyweight. Very few ever get here.", "color": [240, 64, 64]}
+   ],
+   "tiktok": "Be honest: what's your bench and bodyweight? 👇 #gymtok #benchpress #strengthstandards #gymbros #powerlifting"
+  }
+ ]
+}
