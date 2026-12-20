@@ -1030,5 +1030,17 @@
    "comments": 0,
    "at": 1797786023
   }
+ },
+ "hay-142-skit-turn-to-neighbor": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-142-skit-turn-to-neighbor@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-20T12:30:22-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
