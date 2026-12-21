@@ -1979,6 +1979,21 @@
    "caption": "Southern, Haystack is open! Your stack is live. Say hi to someone new tonight, and share your invite code with a friend. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "source": "haystack/batch-13"
+  },
+  {
+   "id": "ovlig-ai-hammer-curl",
+   "channel": "overload-instagram",
+   "due": "2026-12-21T15:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/ai-hammer-curl.mp4"
+   ],
+   "caption": "Save this for arm day 💪 Hammer curls hit more than your biceps: the neutral grip puts more work on your brachialis and brachioradialis. Do you do them? Yes or no 👇 Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #hammercurls #armday #forearms #biceps #gymtips",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy/ai",
+   "angle": "muscle-map"
   }
  ]
 }
