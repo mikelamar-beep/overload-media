@@ -1186,5 +1186,15 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "overload-reddit-20261223": {
+  "status": "posted",
+  "posted_at": "2026-12-21T09:31:50-05:00",
+  "result": {
+   "post_id": "010b35ae-9c77-4f07-b742-329f1446cc67",
+   "sr": "u/Ok-Counter-290",
+   "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1yq89gi",
+   "test": true
+  }
  }
 }

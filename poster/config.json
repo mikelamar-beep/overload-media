@@ -210,8 +210,7 @@
   "overload-reddit": {
    "platform": "reddit",
    "enabled": true,
-   "dry_run": true,
-   "go_live_after_test": true,
+   "dry_run": false,
    "daily_cap": 1,
    "kinds": [
     "text",
@@ -232,13 +231,15 @@
    ],
    "allowed_sr": [],
    "note": "Mike's founder Reddit account, via bundle.social. Posts only to its own profile (sr = u/<user>, set on connect) plus any subreddit added to allowed_sr after checking that sub's self-promotion rules. Queue entries carry reddit: {title, body, sr?, link?, flair_id?}; written by the daily Reddit task. Goes live after its connect test post.",
-   "bundle_team": "ad73a822-8ce0-476c-a315-f016aef61c04"
+   "bundle_team": "ad73a822-8ce0-476c-a315-f016aef61c04",
+   "reddit_user": "Ok-Counter-290",
+   "sr": "u/Ok-Counter-290",
+   "live_since": "2026-12-21T09:31:50-05:00"
   },
   "haystack-reddit": {
    "platform": "reddit",
    "enabled": true,
-   "dry_run": true,
-   "go_live_after_test": true,
+   "dry_run": false,
    "daily_cap": 1,
    "kinds": [
     "text",
@@ -259,7 +260,10 @@
    ],
    "allowed_sr": [],
    "note": "Same Reddit account and bundle.social team as overload-reddit. Profile posts only until a subreddit is added to allowed_sr. Sabbath blackout.",
-   "bundle_team": "ad73a822-8ce0-476c-a315-f016aef61c04"
+   "bundle_team": "ad73a822-8ce0-476c-a315-f016aef61c04",
+   "reddit_user": "Ok-Counter-290",
+   "sr": "u/Ok-Counter-290",
+   "live_since": "2026-12-21T09:31:51-05:00"
   }
  }
 }
