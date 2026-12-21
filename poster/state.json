@@ -1214,5 +1214,17 @@
   "result": {
    "post_id": "1501205776406261_122113139661570733"
   }
+ },
+ "hay-143-skit-new-single": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-143-skit-new-single@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-21T12:30:22-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
