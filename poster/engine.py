@@ -451,6 +451,17 @@ def reddit_autoconnect():
                 reddit_connect(ch, c["bundle_team"])
             except (RuntimeError, SystemExit) as e:
                 log("reddit_waiting", channel=ch, why=str(e)[:300]); break
+        elif c.get("platform") == "reddit" and c.get("bundle_team"):
+            # Reddit lets a Google sign-up rename its account once: follow the new username
+            try:
+                acct = next((a for a in bs("GET", f"/team/{c['bundle_team']}").get("socialAccounts") or []
+                             if a["type"] == "REDDIT" and not a.get("deletedAt")), None)
+            except RuntimeError as e:
+                log("reddit_check_error", channel=ch, error=str(e)[:200]); continue
+            user = acct and (acct.get("username") or acct.get("userUsername"))
+            if user and user != c.get("reddit_user"):
+                set_config(ch, reddit_user=user, sr=f"u/{user}")
+                log("reddit_renamed", channel=ch, reddit_user=user)
 
 
 # ---------- run ----------
