@@ -1009,21 +1009,6 @@
    "angle": "skit"
   },
   {
-   "id": "ovlig-ai-hammer-curl",
-   "channel": "overload-instagram",
-   "due": "2026-12-21T15:00:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/ai-hammer-curl.mp4"
-   ],
-   "caption": "Save this for arm day 💪 Hammer curls hit more than your biceps: the neutral grip puts more work on your brachialis and brachioradialis. Do you do them? Yes or no 👇 Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #hammercurls #armday #forearms #biceps #gymtips",
-   "title": null,
-   "ai": true,
-   "first_comment": null,
-   "source": "anatomy/ai",
-   "angle": "muscle-map"
-  },
-  {
    "id": "hay-190-motion-nobody-tells",
    "channel": "haystack-tiktok",
    "due": "2026-12-21T17:00:00-05:00",
@@ -1091,26 +1076,6 @@
    "angle": "ai-couple-veo"
   },
   {
-   "id": "ovl-c09-arms-stuck",
-   "channel": "overload-tiktok",
-   "due": "2026-12-21T20:45:00-05:00",
-   "kind": "photos",
-   "media": [
-    "slides/set2/c09-arms-stuck/1.jpg",
-    "slides/set2/c09-arms-stuck/2.jpg",
-    "slides/set2/c09-arms-stuck/3.jpg",
-    "slides/set2/c09-arms-stuck/4.jpg",
-    "slides/set2/c09-arms-stuck/5.jpg",
-    "slides/set2/c09-arms-stuck/6.jpg"
-   ],
-   "caption": "How many arm sets do you do a week? 👇 Overload (Gym Workout Planner on the App Store) counts them. #gymtok #armday #biceps #curls #hypertrophy",
-   "title": "Why your arms stopped growing (it's not your genetics)",
-   "ai": false,
-   "source": "slides/set2",
-   "angle": "myth",
-   "hook": "Why your arms stopped growing (it's not your genetics)"
-  },
-  {
    "id": "hay-82-car-too-picky",
    "channel": "haystack-tiktok",
    "due": "2026-12-21T21:30:00-05:00",
@@ -1161,26 +1126,19 @@
    "angle": "skit"
   },
   {
-   "id": "ovl-pullup-rank",
-   "channel": "overload-tiktok",
+   "id": "ovlig-ai-hammer-curl",
+   "channel": "overload-instagram",
    "due": "2026-12-22T12:15:00-05:00",
-   "caption": "How many strict pull-ups can you do in a row? Be honest 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #pullups #calisthenics #backday #gymbros",
-   "ai": false,
-   "source": "slides/rank1",
-   "buffer_post": "6b1fdee4067d12b51caf7d68",
-   "kind": "photos",
+   "kind": "video",
    "media": [
-    "slides/rank1/pullup-rank/1.jpg",
-    "slides/rank1/pullup-rank/2.jpg",
-    "slides/rank1/pullup-rank/3.jpg",
-    "slides/rank1/pullup-rank/4.jpg",
-    "slides/rank1/pullup-rank/5.jpg",
-    "slides/rank1/pullup-rank/6.jpg",
-    "slides/rank1/pullup-rank/7.jpg",
-    "slides/rank1/pullup-rank/8.jpg"
+    "anatomy/videos/ai-hammer-curl.mp4"
    ],
-   "angle": "rank",
-   "hook": "What's your rank?"
+   "caption": "Save this for arm day 💪 Hammer curls hit more than your biceps: the neutral grip puts more work on your brachialis and brachioradialis. Do you do them? Yes or no 👇 Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #hammercurls #armday #forearms #biceps #gymtips",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy/ai",
+   "angle": "muscle-map"
   },
   {
    "id": "hay-144-skit-vegan-date",
@@ -1262,26 +1220,6 @@
    "source": "buffer-asset/6b26847b77d4b76b4452f8d4",
    "hook": "movie night rules",
    "angle": "ai-couple-veo"
-  },
-  {
-   "id": "ovl-c10-first-pullup",
-   "channel": "overload-tiktok",
-   "due": "2026-12-22T20:45:00-05:00",
-   "kind": "photos",
-   "media": [
-    "slides/set2/c10-first-pullup/1.jpg",
-    "slides/set2/c10-first-pullup/2.jpg",
-    "slides/set2/c10-first-pullup/3.jpg",
-    "slides/set2/c10-first-pullup/4.jpg",
-    "slides/set2/c10-first-pullup/5.jpg",
-    "slides/set2/c10-first-pullup/6.jpg"
-   ],
-   "caption": "How many pull-ups can you do right now? 👇 #gymtok #pullups #backworkout #gymtips #calisthenics",
-   "title": "Can't do a single pull-up? Do this for 6 weeks",
-   "ai": false,
-   "source": "slides/set2",
-   "angle": "save",
-   "hook": "Can't do a single pull-up? Do this for 6 weeks"
   },
   {
    "id": "hay-83-car-before-serious",
@@ -1427,26 +1365,6 @@
    "angle": "ai-couple-veo"
   },
   {
-   "id": "ovl-c11-gym-nerves",
-   "channel": "overload-tiktok",
-   "due": "2026-12-23T20:45:00-05:00",
-   "kind": "photos",
-   "media": [
-    "slides/set2/c11-gym-nerves/1.jpg",
-    "slides/set2/c11-gym-nerves/2.jpg",
-    "slides/set2/c11-gym-nerves/3.jpg",
-    "slides/set2/c11-gym-nerves/4.jpg",
-    "slides/set2/c11-gym-nerves/5.jpg",
-    "slides/set2/c11-gym-nerves/6.jpg"
-   ],
-   "caption": "Send this to someone who's nervous to start 💪👇 Overload (Gym Workout Planner on the App Store) plans it for you. #gymtok #gymanxiety #beginnergym #gymtips #fitnessjourney",
-   "title": "If you're nervous to walk into the gym, read this",
-   "ai": false,
-   "source": "slides/set2",
-   "angle": "another-person",
-   "hook": "If you're nervous to walk into the gym, read this"
-  },
-  {
    "id": "hay-77-car-red-flags",
    "channel": "haystack-tiktok",
    "due": "2026-12-23T21:30:00-05:00",
@@ -1569,26 +1487,6 @@
    "source": "buffer-asset/6b286ec93bc763acbf48e663",
    "hook": "the 40-minute scroll ends tonight",
    "angle": "hook-split"
-  },
-  {
-   "id": "ovl-c12-rest-days",
-   "channel": "overload-tiktok",
-   "due": "2026-12-24T20:45:00-05:00",
-   "kind": "photos",
-   "media": [
-    "slides/set2/c12-rest-days/1.jpg",
-    "slides/set2/c12-rest-days/2.jpg",
-    "slides/set2/c12-rest-days/3.jpg",
-    "slides/set2/c12-rest-days/4.jpg",
-    "slides/set2/c12-rest-days/5.jpg",
-    "slides/set2/c12-rest-days/6.jpg"
-   ],
-   "caption": "How many rest days do you take a week? 👇 #gymtok #restday #recovery #gymtips #musclegrowth",
-   "title": "When your friend says rest days are for the weak",
-   "ai": false,
-   "source": "slides/set2",
-   "angle": "another-person",
-   "hook": "When your friend says rest days are for the weak"
   },
   {
    "id": "hay-85-car-heard-every-sabbath",
@@ -1729,24 +1627,24 @@
    "angle": "hook-split"
   },
   {
-   "id": "ovl-c13-bench-12wk",
+   "id": "ovl-c09-arms-stuck",
    "channel": "overload-tiktok",
-   "due": "2026-12-25T20:45:00-05:00",
+   "due": "2026-12-26T12:15:00-05:00",
    "kind": "photos",
    "media": [
-    "slides/set2/c13-bench-12wk/1.jpg",
-    "slides/set2/c13-bench-12wk/2.jpg",
-    "slides/set2/c13-bench-12wk/3.jpg",
-    "slides/set2/c13-bench-12wk/4.jpg",
-    "slides/set2/c13-bench-12wk/5.jpg",
-    "slides/set2/c13-bench-12wk/6.jpg"
+    "slides/set2/c09-arms-stuck/1.jpg",
+    "slides/set2/c09-arms-stuck/2.jpg",
+    "slides/set2/c09-arms-stuck/3.jpg",
+    "slides/set2/c09-arms-stuck/4.jpg",
+    "slides/set2/c09-arms-stuck/5.jpg",
+    "slides/set2/c09-arms-stuck/6.jpg"
    ],
-   "caption": "What's your bench right now? 👇 Overload (Gym Workout Planner on the App Store) sets your next target. #gymtok #benchpress #chestday #progressiveoverload #newpr",
-   "title": "How newer lifters add 20 lbs to their bench in 12 weeks",
+   "caption": "How many arm sets do you do a week? 👇 Overload (Gym Workout Planner on the App Store) counts them. #gymtok #armday #biceps #curls #hypertrophy",
+   "title": "Why your arms stopped growing (it's not your genetics)",
    "ai": false,
    "source": "slides/set2",
-   "angle": "save",
-   "hook": "How newer lifters add 20 lbs to their bench in 12 weeks"
+   "angle": "myth",
+   "hook": "Why your arms stopped growing (it's not your genetics)"
   },
   {
    "id": "ovl-c14-january",
@@ -1833,6 +1731,26 @@
    "buffer_post": "6b282abfc7a6e541bd5b8004"
   },
   {
+   "id": "ovl-c10-first-pullup",
+   "channel": "overload-tiktok",
+   "due": "2026-12-27T12:15:00-05:00",
+   "kind": "photos",
+   "media": [
+    "slides/set2/c10-first-pullup/1.jpg",
+    "slides/set2/c10-first-pullup/2.jpg",
+    "slides/set2/c10-first-pullup/3.jpg",
+    "slides/set2/c10-first-pullup/4.jpg",
+    "slides/set2/c10-first-pullup/5.jpg",
+    "slides/set2/c10-first-pullup/6.jpg"
+   ],
+   "caption": "How many pull-ups can you do right now? 👇 #gymtok #pullups #backworkout #gymtips #calisthenics",
+   "title": "Can't do a single pull-up? Do this for 6 weeks",
+   "ai": false,
+   "source": "slides/set2",
+   "angle": "save",
+   "hook": "Can't do a single pull-up? Do this for 6 weeks"
+  },
+  {
    "id": "hay-125-an-smiling-at-phone",
    "channel": "haystack-tiktok",
    "due": "2026-12-27T12:30:00-05:00",
@@ -1871,6 +1789,26 @@
    "source": "haystack/batch-07"
   },
   {
+   "id": "ovl-c11-gym-nerves",
+   "channel": "overload-tiktok",
+   "due": "2026-12-27T20:45:00-05:00",
+   "kind": "photos",
+   "media": [
+    "slides/set2/c11-gym-nerves/1.jpg",
+    "slides/set2/c11-gym-nerves/2.jpg",
+    "slides/set2/c11-gym-nerves/3.jpg",
+    "slides/set2/c11-gym-nerves/4.jpg",
+    "slides/set2/c11-gym-nerves/5.jpg",
+    "slides/set2/c11-gym-nerves/6.jpg"
+   ],
+   "caption": "Send this to someone who's nervous to start 💪👇 Overload (Gym Workout Planner on the App Store) plans it for you. #gymtok #gymanxiety #beginnergym #gymtips #fitnessjourney",
+   "title": "If you're nervous to walk into the gym, read this",
+   "ai": false,
+   "source": "slides/set2",
+   "angle": "another-person",
+   "hook": "If you're nervous to walk into the gym, read this"
+  },
+  {
    "id": "hay-160-card-things-mom-says",
    "channel": "haystack-tiktok",
    "due": "2026-12-28T07:45:00-05:00",
@@ -1882,6 +1820,26 @@
    "media": [
     "haystack/videos/batch-15/160-card-things-mom-says.mp4"
    ]
+  },
+  {
+   "id": "ovl-c12-rest-days",
+   "channel": "overload-tiktok",
+   "due": "2026-12-28T12:15:00-05:00",
+   "kind": "photos",
+   "media": [
+    "slides/set2/c12-rest-days/1.jpg",
+    "slides/set2/c12-rest-days/2.jpg",
+    "slides/set2/c12-rest-days/3.jpg",
+    "slides/set2/c12-rest-days/4.jpg",
+    "slides/set2/c12-rest-days/5.jpg",
+    "slides/set2/c12-rest-days/6.jpg"
+   ],
+   "caption": "How many rest days do you take a week? 👇 #gymtok #restday #recovery #gymtips #musclegrowth",
+   "title": "When your friend says rest days are for the weak",
+   "ai": false,
+   "source": "slides/set2",
+   "angle": "another-person",
+   "hook": "When your friend says rest days are for the weak"
   },
   {
    "id": "hay-156-skit-hymnal-share",
@@ -1922,6 +1880,26 @@
    "source": "haystack/batch-15"
   },
   {
+   "id": "ovl-c13-bench-12wk",
+   "channel": "overload-tiktok",
+   "due": "2026-12-28T20:45:00-05:00",
+   "kind": "photos",
+   "media": [
+    "slides/set2/c13-bench-12wk/1.jpg",
+    "slides/set2/c13-bench-12wk/2.jpg",
+    "slides/set2/c13-bench-12wk/3.jpg",
+    "slides/set2/c13-bench-12wk/4.jpg",
+    "slides/set2/c13-bench-12wk/5.jpg",
+    "slides/set2/c13-bench-12wk/6.jpg"
+   ],
+   "caption": "What's your bench right now? 👇 Overload (Gym Workout Planner on the App Store) sets your next target. #gymtok #benchpress #chestday #progressiveoverload #newpr",
+   "title": "How newer lifters add 20 lbs to their bench in 12 weeks",
+   "ai": false,
+   "source": "slides/set2",
+   "angle": "save",
+   "hook": "How newer lifters add 20 lbs to their bench in 12 weeks"
+  },
+  {
    "id": "hay-87-car-single-vs-taken",
    "channel": "haystack-tiktok",
    "due": "2026-12-28T21:30:00-05:00",
@@ -1942,6 +1920,28 @@
    "title": "When your married friend says 'enjoy being single'",
    "angle": "another-person",
    "slot": "carousel4"
+  },
+  {
+   "id": "ovl-pullup-rank",
+   "channel": "overload-tiktok",
+   "due": "2026-12-29T12:15:00-05:00",
+   "caption": "How many strict pull-ups can you do in a row? Be honest 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #pullups #calisthenics #backday #gymbros",
+   "ai": false,
+   "source": "slides/rank1",
+   "buffer_post": "6b1fdee4067d12b51caf7d68",
+   "kind": "photos",
+   "media": [
+    "slides/rank1/pullup-rank/1.jpg",
+    "slides/rank1/pullup-rank/2.jpg",
+    "slides/rank1/pullup-rank/3.jpg",
+    "slides/rank1/pullup-rank/4.jpg",
+    "slides/rank1/pullup-rank/5.jpg",
+    "slides/rank1/pullup-rank/6.jpg",
+    "slides/rank1/pullup-rank/7.jpg",
+    "slides/rank1/pullup-rank/8.jpg"
+   ],
+   "angle": "rank",
+   "hook": "What's your rank?"
   },
   {
    "id": "hay-130-sou-welcome-back",

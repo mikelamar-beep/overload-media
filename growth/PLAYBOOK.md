@@ -1,5 +1,12 @@
 # TikTok growth playbook: Overload, Haystack + Reel Talk (Dec 13, 2026)
 
+## HARD LIMIT: 2 Overload posts a day (Mike, Dec 21, 2026)
+Overrides everything older, here and in task prompts, including test and experiment slots.
+- At most 2 posts per calendar day (ET) on each Overload account: TikTok, Instagram, Facebook.
+- Before scheduling, count EVERY post that day at any time: Buffer (scheduled and sent) plus poster/queue.json. If the day already has 2, it is full, even if the 9:30 AM or 6:30 PM slot looks open. Buffer also holds some posts after `buffer_until`; they count.
+- A new video idea replaces a queued post or takes the next day with room. Never add a third.
+- Post HQ enforces this with `daily_cap: 2`; Buffer does not, so check before every create_post. Late overflow would post after midnight, so never queue a third entry.
+
 Mike's goal: many more views. Research (Dec 13, 2026) says the indie apps that grow on TikTok post lots of slideshows across several accounts. So the plan is more volume, carousel-first, and a daily feedback loop. The daily scheduled tasks read this file.
 
 ## HARD RULE: never post a TikTok without sound (Mike, Dec 13, 2026)

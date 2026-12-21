@@ -35,7 +35,7 @@
    "app": "Overload",
    "enabled": true,
    "dry_run": false,
-   "daily_cap": 6,
+   "daily_cap": 2,
    "privacy": "PUBLIC_TO_EVERYONE",
    "slots": {
     "video": [
@@ -136,7 +136,7 @@
    "app": "Overload",
    "enabled": true,
    "dry_run": false,
-   "daily_cap": 3,
+   "daily_cap": 2,
    "slots": {
     "video": [
      "18:30"
@@ -155,7 +155,7 @@
    "app": "Overload",
    "enabled": true,
    "dry_run": false,
-   "daily_cap": 6,
+   "daily_cap": 2,
    "kinds": [
     "video",
     "photos"
