@@ -25,19 +25,20 @@
     "best app for lifting"
    ],
    "must": [
-    "workout app",
-    "gym app",
-    "fitness app",
-    "lifting app",
+    "app",
+    "apps",
     "tracker",
-    "track my",
-    "log my",
-    "logging app",
-    "planner",
+    "tracking",
+    "logbook",
+    "spreadsheet",
     "fitbod",
     "hevy",
     "strong app",
-    "progressive overload app"
+    "progressive overload",
+    "what to lift",
+    "program",
+    "routine",
+    "plateau"
    ],
    "exclude": [
     "calorie",
@@ -46,7 +47,11 @@
     "sleep",
     "step count",
     "period tracker",
-    "habit tracker"
+    "habit tracker",
+    "injury",
+    "pain",
+    "surgery",
+    "steroid"
    ],
    "watch_subreddits": [
     "Fitness",
@@ -96,6 +101,28 @@
     "dating_advice",
     "OnlineDating",
     "Advice"
+   ],
+   "home_subreddits": [
+    "adventist",
+    "SeventhDayAdventist",
+    "SDA"
+   ],
+   "home_must": [
+    "dating",
+    "date",
+    "single",
+    "singles",
+    "marry",
+    "married",
+    "marriage",
+    "relationship",
+    "girlfriend",
+    "boyfriend",
+    "spouse",
+    "partner",
+    "wife",
+    "husband",
+    "lonely"
    ]
   }
  }
