@@ -101,7 +101,7 @@ Buffer can be cancelled once every TikTok channel is live and the latest `buffer
 Overload and Haystack only (Mike, Dec 21, 2026: Reel Talk is out of scope). Two parts: a **radar** that finds conversations where an app genuinely helps, and a **profile** Post HQ posts from to start conversations.
 
 **Why it's built this way.** Reddit stopped handing out API keys (Responsible Builder Policy, Nov 2025; new requests closed Oct 31, 2026) and blocked logged-out `.json` in May 2026. So:
-- Search is free: the radar reads each app's watched subreddits through the public Arctic Shift API (https://arctic-shift.photon-reddit.com), a Reddit archive a few minutes to hours behind live. No key, no credits. (If an `APIFY_TOKEN` secret is ever added it switches to Apify's site-wide search instead.)
+- Search is free: the radar reads each app's watched subreddits through the public Arctic Shift API (https://arctic-shift.photon-reddit.com), a Reddit archive that runs about 4 days behind live (Dec 2026), so leads are up to a week old. No key, no credits. (If an `APIFY_TOKEN` secret is ever added it switches to Apify's site-wide search instead.)
 - Posting runs through **bundle.social** (it holds an approved Reddit API app; free plan = 20 posts/month, API included). One founder Reddit account, shared by the three channels.
 - **Replies in other people's threads are drafted, not auto-posted.** Automated promo comments are what Reddit's spam filters and subreddit mods ban accounts for (and Reddit now requires bot accounts to carry an "App" label). The daily Reddit task drafts a reply for each good lead; Mike posts it from the same account with one tap. Profile posts (and any subreddit Mike adds to `allowed_sr` after reading its rules) go out automatically.
 
