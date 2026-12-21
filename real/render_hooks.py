@@ -146,7 +146,8 @@ def logcard(tt):
     return card
 
 def h2():
-    clip = os.path.join(HERE, "clips", "h2-bench.mp4"); fs = frames(clip); tA = len(fs) / FPS
+    # Real Mixkit 100543 (full reps to the chest). Both Veo takes stopped short of the chest (Mike, Dec 20).
+    clip = os.path.join(HERE, "clips", "h2-bench-real.mp4"); fs = frames(clip); tA = len(fs) / FPS
     T_S1 = tA; T_S2 = T_S1 + 3.4; T_E = T_S2 + 3.4; dur = T_E + END
     s1 = screen("plateau/01.png", ["Overload catches the stall", "and tells you what to do."], 0.0, [0.30, 0.46])
     s2 = screen("prshot/01.png", ["Then it sets your", "next PR target."], 0.0, [0.29, 0.45])
@@ -166,7 +167,7 @@ def h2():
             elif tt < T_E: im = s2(tt - T_S2)
             else: im = end_card(tt - T_E, pre="Ready to stop guessing?")
             yield im
-    mix("h2-bench", gen(), clip, tA, dur, ev, clip_vol=1.2, music_lo=0.3)
+    mix("h2-bench", gen(), clip, tA, dur, ev, clip_vol=1.0, music_lo=0.5)
 
 # ---------- audio mix ----------
 def mix(name, frame_iter, clip, tA, dur, events, clip_vol, music_lo):
