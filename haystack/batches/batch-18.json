@@ -1,0 +1,35 @@
+{
+ "note": "Batch 18 (Dec 20, 2026): two concepts from Mike's trndr hook list + the nicksrv.clips motion-graphics style. 190 = hook #12 'Here's what nobody tells you about...' numbered 1-of-3 motion explainer with ElevenLabs Nicole voice, mascot, AI animated stills and the real Dealbreakers screen. 191 = hooks #10/#42 'Let's settle this once and for all' split-screen regular apps vs Adventist dating carousel (rendered to a music video for TikTok). Renderers in haystack/motion/.",
+ "priority": true,
+ "approved": true,
+ "app_store_url": "https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+ "videos": [
+  {
+   "id": "190-motion-nobody-tells",
+   "format": "motion",
+   "renderer": "haystack/motion/nobody_tells.py",
+   "voice": "eleven:nicole",
+   "ai": true,
+   "hook": "Here's what nobody tells you about Adventist dating",
+   "angle": "nobody-tells",
+   "images": [
+    "a-scroll-tired",
+    "a-camp-meeting",
+    "a-vegan-date",
+    "a-nature-walk"
+   ],
+   "tiktok": "Number 2 is a dealbreaker for half of us 😂 Which one is the most true? Comment 1, 2 or 3 👇\n\nAdventist dating app for SDA singles, Seventh-day Adventist.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #christiandating #sdahumor",
+   "facebook": "Here's what nobody tells you about Adventist dating 😂 Which one is the most true? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇"
+  },
+  {
+   "id": "191-vs-settle-this",
+   "format": "carousel",
+   "renderer": "haystack/motion/versus_slides.py",
+   "ai": false,
+   "hook": "Let's settle this: regular dating apps vs Adventist dating",
+   "angle": "versus",
+   "tiktok": "Be honest, which side is your love life right now? Comment LEFT or RIGHT 👇😅\n\nAdventist dating app for SDA singles, Seventh-day Adventist.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #sdahumor #christiansingles",
+   "facebook": "Let's settle this once and for all 😅 Which side would you swipe on? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇"
+  }
+ ]
+}
