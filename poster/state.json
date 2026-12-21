@@ -1142,5 +1142,23 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "ovl-cant-bench-225": {
+  "status": "skipped",
+  "error": "posted by Buffer (queued there before the Post HQ handoff)"
+ },
+ "ovl-cant-bench-225@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-21T07:21:02-05:00",
+  "result": {
+   "post_id": "18218002141367790"
+  }
+ },
+ "ovl-cant-bench-225@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-21T07:21:09-05:00",
+  "result": {
+   "post_id": "1166331076290227"
+  }
  }
 }
