@@ -24,8 +24,8 @@ QUESTION = re.compile(r"\?|\b(recommend|suggest|looking for|any (good|apps?)|whi
 
 def fetch(app, cfg):
     token = os.environ.get("APIFY_TOKEN")
-    if not token:
-        raise SystemExit("APIFY_TOKEN secret is missing (https://console.apify.com/settings/integrations)")
+    if not token:  # the daily Claude task runs the actor through its Apify connector and passes --from-file instead
+        raise LookupError("no APIFY_TOKEN")
     body = {"searchQueries": cfg["queries"], "sort": "new", "timeFilter": "week",
             "postedAfter": TOPICS["posted_after"], "maxPostsPerSource": TOPICS["max_posts_per_query"],
             "includeComments": False, "includeNsfw": False, "deduplicatePosts": True}
@@ -70,6 +70,8 @@ def main():
             continue
         try:
             items = json.loads(Path(a.from_file).read_text()) if a.from_file else fetch(app, cfg)
+        except LookupError:
+            print("no APIFY_TOKEN secret; the daily Reddit task feeds the radar instead"); return
         except Exception as e:  # noqa: BLE001
             errors.append(f"{app}: {e}"); print("error", app, e); continue
         for it in items:

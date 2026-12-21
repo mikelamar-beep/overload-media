@@ -258,31 +258,6 @@
    ],
    "allowed_sr": [],
    "note": "Same Reddit account and bundle.social team as overload-reddit. Profile posts only until a subreddit is added to allowed_sr. Sabbath blackout."
-  },
-  "reeltalk-reddit": {
-   "platform": "reddit",
-   "enabled": true,
-   "dry_run": true,
-   "go_live_after_test": true,
-   "daily_cap": 1,
-   "kinds": [
-    "text",
-    "video",
-    "photos"
-   ],
-   "app": "Reel Talk",
-   "weekly_cap": 1,
-   "min_gap_hours": 120,
-   "slots": {
-    "text": [
-     "20:10"
-    ]
-   },
-   "days": [
-    "Sun"
-   ],
-   "allowed_sr": [],
-   "note": "Same Reddit account and bundle.social team as overload-reddit. Profile posts only until a subreddit is added to allowed_sr."
   }
  }
 }
