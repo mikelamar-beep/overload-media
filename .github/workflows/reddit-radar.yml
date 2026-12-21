@@ -1,9 +1,9 @@
 name: Post HQ Reddit radar
-# Once a day: search Reddit for conversations about each app (poster/reddit/topics.json) and save new leads to
+# Every 6 hours: search Reddit for conversations about each app (poster/reddit/topics.json) and save new leads to
 # poster/reddit/radar.json. The daily Reddit task (a Claude scheduled task) drafts replies from it.
 on:
   schedule:
-    - cron: "41 9 * * *"   # 4:41 AM Eastern
+    - cron: "41 3,9,15,21 * * *"   # every 6 hours (4:41 AM Eastern is one run)
   workflow_dispatch:
 concurrency:
   group: post-hq

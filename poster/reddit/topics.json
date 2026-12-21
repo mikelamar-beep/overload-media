@@ -1,5 +1,5 @@
 {
- "note": "Reddit radar topics. reddit_radar.py searches Reddit (via the Apify actor automation-lab/reddit-scraper) for each app's queries once a day, keeps posts that match `must` (any word), drops `exclude`, and writes new leads to radar.json. The daily Reddit task drafts replies for the best leads. Overload and Haystack only (Mike, Dec 21, 2026). Edit freely.",
+ "note": "Reddit radar topics (Overload and Haystack only, Mike Dec 21, 2026). reddit_radar.py reads the newest posts of each app's watch_subreddits from the free Arctic Shift API every 6 hours (or runs the Apify search queries if an APIFY_TOKEN secret exists), keeps posts matching `must` (any word) minus `exclude`, and writes new leads to radar.json. The daily Reddit task drafts replies for the best leads.",
  "actor": "automation-lab~reddit-scraper",
  "posted_after": "2 days",
  "max_posts_per_query": 8,
@@ -25,30 +25,46 @@
     "best app for lifting"
    ],
    "must": [
-    "app",
+    "workout app",
+    "gym app",
+    "fitness app",
+    "lifting app",
     "tracker",
-    "track",
-    "log",
+    "track my",
+    "log my",
+    "logging app",
     "planner",
     "fitbod",
     "hevy",
-    "strong app"
+    "strong app",
+    "progressive overload app"
    ],
    "exclude": [
     "calorie",
-    "running app",
-    "strava"
+    "running",
+    "strava",
+    "sleep",
+    "step count",
+    "period tracker",
+    "habit tracker"
    ],
    "watch_subreddits": [
-    "fitness",
+    "Fitness",
     "workout",
     "weightroom",
     "GYM",
     "beginnerfitness",
-    "bodyweightfitness",
     "naturalbodybuilding",
     "homegym",
-    "xxfitness"
+    "xxfitness",
+    "gainit",
+    "StrongLifts5x5",
+    "bodybuilding",
+    "WorkoutRoutines",
+    "FitnessApps",
+    "iphone",
+    "ios",
+    "AppleWatch"
    ]
   },
   "Haystack": {
@@ -72,9 +88,14 @@
    "watch_subreddits": [
     "adventist",
     "SeventhDayAdventist",
+    "SDA",
     "ChristianDating",
     "Christianity",
-    "dating"
+    "TrueChristian",
+    "dating",
+    "dating_advice",
+    "OnlineDating",
+    "Advice"
    ]
   }
  }

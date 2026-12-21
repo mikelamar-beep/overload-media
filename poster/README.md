@@ -101,11 +101,11 @@ Buffer can be cancelled once every TikTok channel is live and the latest `buffer
 Overload and Haystack only (Mike, Dec 21, 2026: Reel Talk is out of scope). Two parts: a **radar** that finds conversations where an app genuinely helps, and a **profile** Post HQ posts from to start conversations.
 
 **Why it's built this way.** Reddit stopped handing out API keys (Responsible Builder Policy, Nov 2025; new requests closed Oct 31, 2026) and blocked logged-out `.json` in May 2026. So:
-- Search runs through the Apify actor `automation-lab/reddit-scraper` (about $1.15 per 1,000 posts; each app's daily run is capped at $0.05, so it stays inside Apify's free $5/month).
+- Search is free: the radar reads each app's watched subreddits through the public Arctic Shift API (https://arctic-shift.photon-reddit.com), a Reddit archive a few minutes to hours behind live. No key, no credits. (If an `APIFY_TOKEN` secret is ever added it switches to Apify's site-wide search instead.)
 - Posting runs through **bundle.social** (it holds an approved Reddit API app; free plan = 20 posts/month, API included). One founder Reddit account, shared by the three channels.
 - **Replies in other people's threads are drafted, not auto-posted.** Automated promo comments are what Reddit's spam filters and subreddit mods ban accounts for (and Reddit now requires bot accounts to carry an "App" label). The daily Reddit task drafts a reply for each good lead; Mike posts it from the same account with one tap. Profile posts (and any subreddit Mike adds to `allowed_sr` after reading its rules) go out automatically.
 
-**Radar** — `poster/reddit_radar.py`, `.github/workflows/reddit-radar.yml` (daily 4:41 AM ET). Topics, queries and filter words per app live in `poster/reddit/topics.json`. New leads land in `poster/reddit/radar.json` with a 0–100 `fit` score (matches the app's words, asks for a recommendation, small/early thread). Lead `status`: `new` → `drafted` → `replied` / `skip`.
+**Radar** — `poster/reddit_radar.py`, `.github/workflows/reddit-radar.yml` (every 6 hours). Topics, queries and filter words per app live in `poster/reddit/topics.json`. New leads land in `poster/reddit/radar.json` with a 0–100 `fit` score (matches the app's words, asks for a recommendation, small/early thread). Lead `status`: `new` → `drafted` → `replied` / `skip`.
 
 **Daily Reddit task** (Claude scheduled task "Post HQ Reddit radar + replies", ~6:50 AM ET): reads radar.json, picks at most 3 leads per app worth answering (a real question, under ~3 days old, sub allows mentioning tools), writes a reply that answers the question first and discloses "I built X" only where the sub allows it, saves them to `poster/reddit/replies/<date>.md`, marks the leads `drafted`, and keeps the profile posting queue stocked.
 
@@ -119,5 +119,5 @@ Video/photo entries (`kind` video/photos with `media`) post as a Reddit video; `
 **Setup (Mike, ~15 minutes):**
 1. Reddit account for posting (one founder account for all three apps, e.g. a "Mike who builds apps" handle). Use it like a person for a few days (upvote, a couple of normal comments) before promoting anything; brand-new accounts get filtered.
 2. bundle.social free account: https://bundle.social/auth/sign-up → create a team → connect Reddit (sign in as that account) → copy the team id and an API key.
-3. GitHub secret `BUNDLE_SOCIAL_API_KEY` at https://github.com/mikelamar-beep/overload-media/settings/secrets/actions. No Apify token is needed: the daily Claude task runs the radar through the Apify connector (`python3 poster/reddit_radar.py --from-file <items.json> --app <App>`). `APIFY_TOKEN` is optional; with it the GitHub workflow also runs the radar.
+3. GitHub secret `BUNDLE_SOCIAL_API_KEY` at https://github.com/mikelamar-beep/overload-media/settings/secrets/actions. The radar needs nothing.
 4. Connect: run https://github.com/mikelamar-beep/overload-media/actions/workflows/poster.yml with action `connect`, channel `overload-reddit,haystack-reddit`, code = the team id (or paste the team id to Claude). The first channel makes one real test post on the profile; once it works, the other goes live without another test post.
