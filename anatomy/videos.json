@@ -1,0 +1,637 @@
+[
+ {
+  "id": "map-hammer-curl",
+  "vo": "hammer",
+  "title": "HAMMER CURLS",
+  "side": "front",
+  "crop": [
+   -20,
+   165,
+   750,
+   0
+  ],
+  "crop_end": [
+   10,
+   185,
+   720,
+   0
+  ],
+  "word_y": 1600,
+  "music": "01-arms-day.mp4",
+  "primary": [
+   [
+    61,
+    null
+   ],
+   [
+    64,
+    null
+   ]
+  ],
+  "secondary": [
+   [
+    26,
+    null
+   ],
+   [
+    27,
+    null
+   ]
+  ],
+  "labels": [
+   {
+    "word": 15,
+    "at": [
+     525,
+     450
+    ],
+    "text_xy": [
+     690,
+     560
+    ],
+    "anchor": "right",
+    "text": "BRACHIALIS\n(under the biceps)",
+    "primary": false
+   },
+   {
+    "word": 17,
+    "at": [
+     573,
+     585
+    ],
+    "text_xy": [
+     800,
+     1300
+    ],
+    "anchor": "right",
+    "text": "BRACHIORADIALIS"
+   }
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      108.7,
+      671.5
+     ],
+     [
+      83.9,
+      659.3
+     ],
+     [
+      61.2,
+      643.5
+     ],
+     [
+      41.1,
+      624.5
+     ],
+     [
+      24.1,
+      602.7
+     ],
+     [
+      10.5,
+      578.6
+     ],
+     [
+      0.7,
+      552.8
+     ],
+     [
+      -5.2,
+      525.7
+     ],
+     [
+      -7.0,
+      498.2
+     ],
+     [
+      -4.6,
+      470.6
+     ],
+     [
+      1.8,
+      443.7
+     ],
+     [
+      12.1,
+      418.1
+     ],
+     [
+      26.2,
+      394.3
+     ],
+     [
+      43.6,
+      372.8
+     ],
+     [
+      64.1,
+      354.2
+     ]
+    ],
+    "period": 2.4
+   }
+  ],
+  "hl": [
+   "brachialis",
+   "brachioradialis",
+   "thickness",
+   "arm"
+  ],
+  "end_worked": [
+   "forearms",
+   "biceps"
+  ],
+  "sources": "ExRx hammer curl: target brachioradialis; synergists brachialis, biceps. Neutral grip shifts work toward brachialis/brachioradialis (standard guidance)."
+ },
+ {
+  "id": "map-lateral-raise",
+  "vo": "lateral",
+  "title": "LATERAL RAISES",
+  "side": "front",
+  "crop": [
+   -130,
+   150,
+   860,
+   0
+  ],
+  "crop_end": [
+   -100,
+   165,
+   830,
+   0
+  ],
+  "word_y": 1560,
+  "music": "04-shoulder-day.mp4",
+  "oy": 260,
+  "primary": [
+   [
+    37,
+    {
+     "x": [
+      196,
+      246
+     ]
+    }
+   ],
+   [
+    38,
+    {
+     "x": [
+      530,
+      480
+     ]
+    }
+   ]
+  ],
+  "labels": [
+   {
+    "word": 5,
+    "at": [
+     522,
+     345
+    ],
+    "text_xy": [
+     1050,
+     330
+    ],
+    "anchor": "right",
+    "text": "SIDE DELT"
+   }
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      102.4,
+      626.9
+     ],
+     [
+      78.2,
+      616.9
+     ],
+     [
+      55.0,
+      604.8
+     ],
+     [
+      32.9,
+      590.7
+     ],
+     [
+      12.2,
+      574.8
+     ],
+     [
+      -7.1,
+      557.1
+     ],
+     [
+      -24.8,
+      537.8
+     ],
+     [
+      -40.7,
+      517.1
+     ],
+     [
+      -54.8,
+      495.0
+     ],
+     [
+      -66.9,
+      471.8
+     ],
+     [
+      -76.9,
+      447.6
+     ],
+     [
+      -84.8,
+      422.6
+     ],
+     [
+      -90.4,
+      397.1
+     ],
+     [
+      -93.9,
+      371.1
+     ],
+     [
+      -95.0,
+      345.0
+     ]
+    ],
+    "period": 2.2
+   },
+   {
+    "pts": [
+     [
+      623.6,
+      626.9
+     ],
+     [
+      647.8,
+      616.9
+     ],
+     [
+      671.0,
+      604.8
+     ],
+     [
+      693.1,
+      590.7
+     ],
+     [
+      713.8,
+      574.8
+     ],
+     [
+      733.1,
+      557.1
+     ],
+     [
+      750.8,
+      537.8
+     ],
+     [
+      766.7,
+      517.1
+     ],
+     [
+      780.8,
+      495.0
+     ],
+     [
+      792.9,
+      471.8
+     ],
+     [
+      802.9,
+      447.6
+     ],
+     [
+      810.8,
+      422.6
+     ],
+     [
+      816.4,
+      397.1
+     ],
+     [
+      819.9,
+      371.1
+     ],
+     [
+      821.0,
+      345.0
+     ]
+    ],
+    "period": 2.2
+   }
+  ],
+  "hl": [
+   "wider",
+   "side",
+   "delts",
+   "shoulder",
+   "height"
+  ],
+  "end_worked": [
+   "shoulders"
+  ],
+  "sources": "ExRx dumbbell lateral raise: target lateral deltoid. Raise to about shoulder height (standard guidance)."
+ },
+ {
+  "id": "map-romanian-deadlift",
+  "vo": "rdl",
+  "title": "ROMANIAN DEADLIFTS",
+  "side": "back",
+  "crop": [
+   850,
+   420,
+   1314,
+   0
+  ],
+  "crop_end": [
+   870,
+   440,
+   1294,
+   0
+  ],
+  "word_y": 1690,
+  "music": "06-back-day-1hr.mp4",
+  "primary": [
+   [
+    34,
+    null
+   ],
+   [
+    35,
+    null
+   ],
+   [
+    36,
+    null
+   ],
+   [
+    37,
+    null
+   ],
+   [
+    38,
+    null
+   ],
+   [
+    39,
+    null
+   ],
+   [
+    40,
+    null
+   ],
+   [
+    41,
+    null
+   ],
+   [
+    29,
+    null
+   ],
+   [
+    31,
+    null
+   ]
+  ],
+  "secondary": [
+   [
+    17,
+    null
+   ],
+   [
+    18,
+    null
+   ]
+  ],
+  "labels": [
+   {
+    "word": 4,
+    "at": [
+     1160,
+     870
+    ],
+    "text_xy": [
+     1050,
+     1420
+    ],
+    "anchor": "right",
+    "text": "HAMSTRINGS"
+   },
+   {
+    "word": 6,
+    "at": [
+     1140,
+     700
+    ],
+    "text_xy": [
+     1050,
+     820
+    ],
+    "anchor": "right",
+    "text": "GLUTES"
+   },
+   {
+    "word": 7,
+    "at": [
+     1049,
+     565
+    ],
+    "text_xy": [
+     30,
+     430
+    ],
+    "anchor": "left",
+    "text": "LOWER BACK\n(holds you steady)",
+    "primary": false
+   }
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      940,
+      640
+     ],
+     [
+      940,
+      1090
+     ]
+    ],
+    "period": 2.6
+   },
+   {
+    "pts": [
+     [
+      1224,
+      640
+     ],
+     [
+      1224,
+      1090
+     ]
+    ],
+    "period": 2.6
+   }
+  ],
+  "hl": [
+   "hamstrings",
+   "glutes",
+   "hips",
+   "stretch",
+   "close"
+  ],
+  "end_worked": [
+   "hamstrings",
+   "glutes",
+   "lowerback"
+  ],
+  "sources": "ExRx barbell straight-leg / Romanian deadlift: hamstrings and glutes, erector spinae stabilize. Hinge cues are standard coaching."
+ },
+ {
+  "id": "map-incline-press",
+  "vo": "incline",
+  "title": "INCLINE PRESS",
+  "side": "front",
+  "crop": [
+   60,
+   175,
+   670,
+   0
+  ],
+  "crop_end": [
+   95,
+   195,
+   635,
+   0
+  ],
+  "word_y": 1640,
+  "music": "09-chest-day.mp4",
+  "primary": [
+   [
+    0,
+    {
+     "y": [
+      317,
+      385
+     ]
+    }
+   ],
+   [
+    1,
+    {
+     "y": [
+      317,
+      385
+     ]
+    }
+   ]
+  ],
+  "secondary": [
+   [
+    37,
+    {
+     "x": [
+      278,
+      228
+     ]
+    }
+   ],
+   [
+    38,
+    {
+     "x": [
+      448,
+      498
+     ]
+    }
+   ],
+   [
+    28,
+    null
+   ],
+   [
+    29,
+    null
+   ]
+  ],
+  "labels": [
+   {
+    "word": 10,
+    "at": [
+     300,
+     345
+    ],
+    "text_xy": [
+     30,
+     440
+    ],
+    "anchor": "left",
+    "text": "UPPER CHEST"
+   },
+   {
+    "word": 13,
+    "at": [
+     462,
+     335
+    ],
+    "text_xy": [
+     1050,
+     440
+    ],
+    "anchor": "right",
+    "text": "FRONT DELT",
+    "primary": false
+   },
+   {
+    "word": 16,
+    "at": [
+     503,
+     455
+    ],
+    "text_xy": [
+     1050,
+     1000
+    ],
+    "anchor": "right",
+    "text": "TRICEPS",
+    "primary": false
+   }
+  ],
+  "inset": [
+   {
+    "type": "angle",
+    "xy": [
+     90,
+     1420
+    ],
+    "word": 19
+   }
+  ],
+  "hl": [
+   "upper",
+   "chest",
+   "30",
+   "degrees",
+   "incline"
+  ],
+  "end_worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "sources": "Rodriguez-Ridao et al. 2020 (IJERPH 17:7339): 30 deg incline gave the most clavicular pec activation; steeper shifted toward anterior delt."
+ }
+]

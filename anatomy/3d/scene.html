@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html><head><style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { clone as skClone } from 'three/addons/utils/SkeletonUtils.js';
+
+const W = 1080, H = 1920;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.AgXToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.shadowMap.enabled = true;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0b0d10);
+scene.fog = new THREE.Fog(0x0b0d10, 6, 12);
+const camera = new THREE.PerspectiveCamera(30, W / H, 0.1, 50);
+
+scene.add(new THREE.HemisphereLight(0xbfd4ff, 0x1a1d22, 0.9));
+const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(2.5, 4, 3); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); scene.add(key);
+const rim = new THREE.DirectionalLight(0x6fa8ff, 2.6); rim.position.set(-3, 3, -3); scene.add(rim);
+const rim2 = new THREE.DirectionalLight(0xffffff, 0.8); rim2.position.set(3, 2, -2); scene.add(rim2);
+
+// floor: dark disc with a soft glow ring
+const floor = new THREE.Mesh(new THREE.CircleGeometry(1.4, 96), new THREE.MeshStandardMaterial({ color: 0x15181c, roughness: 0.6, metalness: 0.2 }));
+floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+const ring = new THREE.Mesh(new THREE.RingGeometry(1.36, 1.42, 128), new THREE.MeshBasicMaterial({ color: 0xff6b1a, transparent: true, opacity: 0.55 }));
+ring.rotation.x = -Math.PI / 2; ring.position.y = 0.002; scene.add(ring);
+
+const canon = (nm) => { let s = nm.replace(/^mixamorig\d*:?/, '').replace(/[.:]/g, '').toLowerCase(); const m = s.match(/^(left|right)(.*)$/); return m ? m[2] + (m[1] === 'left' ? 'l' : 'r') : s; };
+const glowUniforms = { uPulse: { value: 1 }, uOn: { value: 1 }, uMask: { value: 0 } };
+let model, bells = []; window.OCC = []; window.BLACK = new THREE.MeshBasicMaterial({ color: 0x000000 }); window.bones = {}; const bones = window.bones;
+const loader = new GLTFLoader();
+loader.load(window.MODEL||'ybot.glb', (g) => {
+  model = g.scene; scene.add(model);
+  model.traverse((o) => {
+    if (o.isBone) bones[canon(o.name)] = o;
+    if (o.isSkinnedMesh) {
+      o.castShadow = true; o.frustumCulled = false;
+      const isJoint = /joints/i.test(o.name) || /joints/i.test(o.material.name);
+      const mat = new THREE.MeshPhysicalMaterial({ color: isJoint ? 0x5d6670 : 0xaab6c4, roughness: 0.38, metalness: 0.05, clearcoat: 0.5, clearcoatRoughness: 0.35 });
+      if (!isJoint) addGlow(o, mat); else window.OCC.push(o);
+      o.material = mat;
+    }
+  });
+  model.updateMatrixWorld(true);
+  const bx = new THREE.Box3().setFromObject(model, true); const hgt = bx.max.y - bx.min.y;
+  console.log('box', JSON.stringify(bx), hgt);
+  model.scale.multiplyScalar(1.8 / hgt); model.updateMatrixWorld(true);
+  const bx2 = new THREE.Box3().setFromObject(model, true); model.position.y -= bx2.min.y; model.updateMatrixWorld(true);
+  console.log('box2', JSON.stringify(new THREE.Box3().setFromObject(model, true)));
+  for (let k = 0; k < 2; k++) bells.push(makeBell());
+  for (const b of Object.values(bones)) b.userData.bind = b.quaternion.clone();
+  window.READY = true;
+});
+
+function makeBell() {
+  const grp = new THREE.Group();
+  const m = new THREE.MeshStandardMaterial({ color: 0x23272c, roughness: 0.45, metalness: 0.6 });
+  const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.16, 16), new THREE.MeshStandardMaterial({ color: 0x9aa3ad, metalness: 0.9, roughness: 0.3 }));
+  grp.add(handle);
+  for (const s of [-1, 1]) {
+    const head = new THREE.Mesh(new THREE.CylinderGeometry(0.046, 0.046, 0.06, 6), m);
+    head.position.y = s * 0.105; head.castShadow = true; grp.add(head);
+  }
+  scene.add(grp); return grp;
+}
+
+// Glow: vertices skinned mostly to the forearm, on its thumb side and upper two-thirds (brachioradialis) = orange;
+// vertices on the upper arm's front (biceps / brachialis region) = amber. Decided from the bind pose (T-pose, palms down).
+function addGlow(mesh, mat) {
+  // Decided in the bind pose (T-pose, palms down, facing +z): for each arm segment, a vertex's angle around the bone
+  // axis, measured from straight up (+y) toward the front (+z). Brachioradialis = upper ~70% of the forearm on its
+  // thumb / front-top side; biceps + brachialis region = front of the lower 3/4 of the upper arm.
+  const geo = mesh.geometry, sk = mesh.skeleton;
+  const idx = (n) => sk.bones.findIndex((b) => canon(b.name) === canon(n));
+  mesh.updateMatrixWorld(true); sk.pose();
+  const bw = (n) => { const v = new THREE.Vector3(); sk.bones[idx(n)].getWorldPosition(v); return v; };
+  const segs = [];
+  for (const S of ['l', 'r']) {
+    const A = bw('arm' + S), B = bw('forearm' + S), C = bw('hand' + S);
+    segs.push({ k: 'up', A, B }, { k: 'fore', A: B, B: C });
+  }
+  const L = segs[0].A.distanceTo(segs[0].B);
+  const pos = geo.attributes.position, n = pos.count, prim = new Float32Array(n), sec = new Float32Array(n);
+  const p = new THREE.Vector3(), ax = new THREE.Vector3(), o = new THREE.Vector3();
+  const sm = (e0, e1, x) => { const t = Math.min(1, Math.max(0, (x - e0) / (e1 - e0))); return t * t * (3 - 2 * t); };
+  const band = (x, a, b, f) => sm(a - f, a + f, x) * (1 - sm(b - f, b + f, x));
+  for (let i = 0; i < n; i++) {
+    p.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+    let best = null, bd = 1e9, bt = 0, bo = null;
+    for (const sg of segs) {
+      ax.subVectors(sg.B, sg.A); const len = ax.length(); ax.normalize();
+      const t = o.subVectors(p, sg.A).dot(ax) / len;
+      if (t < -0.05 || t > 1.05) continue;
+      const off = o.clone().sub(ax.clone().multiplyScalar(t * len));
+      const d = off.length();
+      if (d < bd) { bd = d; best = sg; bt = t; bo = off; }
+    }
+    if (!best || bd > 0.4 * L) continue;
+    const phi = Math.atan2(bo.z, bo.y) * 180 / Math.PI;   // 0 = up, 90 = front
+    if (best.k === 'fore') prim[i] = band(phi, 0, 130, 18) * band(bt, 0.04, 0.72, 0.08);
+    else sec[i] = band(phi, 45, 140, 18) * band(bt, 0.3, 0.95, 0.07);
+  }
+  geo.setAttribute('gPrim', new THREE.BufferAttribute(prim, 1));
+  geo.setAttribute('gSec', new THREE.BufferAttribute(sec, 1));
+  mat.onBeforeCompile = (sh2) => {
+    sh2.uniforms.uPulse = glowUniforms.uPulse; sh2.uniforms.uOn = glowUniforms.uOn; sh2.uniforms.uMask = glowUniforms.uMask;
+    sh2.vertexShader = sh2.vertexShader.replace('#include <common>', '#include <common>\nattribute float gPrim; attribute float gSec; varying float vP; varying float vS;')
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvP = gPrim; vS = gSec;');
+    sh2.fragmentShader = sh2.fragmentShader.replace('#include <common>', '#include <common>\nuniform float uPulse; uniform float uOn; uniform float uMask; varying float vP; varying float vS;')
+      .replace('#include <dithering_fragment>', '#include <dithering_fragment>\n if (uMask > 0.5) gl_FragColor = vec4(clamp(vP*1.5,0.,1.), clamp(vS*1.5,0.,1.), 0., 1.);')
+      .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance += uOn * (vec3(1.0,0.28,0.02) * vP * 0.55 + vec3(1.0,0.5,0.04) * vS * 0.2) * uPulse;\n diffuseColor.rgb = mix(diffuseColor.rgb, vec3(1.0,0.3,0.04), clamp(vP*uOn,0.,1.));\n diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.98,0.55,0.08), clamp(vS*uOn,0.,1.)*0.95);');
+  };
+}
+
+// ---- posing ---------------------------------------------------------------------------------------------------
+const tmpQ = new THREE.Quaternion(), v1 = new THREE.Vector3(), v2 = new THREE.Vector3();
+function aim(bone, child, dirWorld) {
+  // rotate `bone` so the vector bone->child points along dirWorld
+  bone.updateMatrixWorld(true);
+  const a = bone.getWorldPosition(new THREE.Vector3()), b = child.getWorldPosition(new THREE.Vector3());
+  const cur = b.sub(a).normalize();
+  const q = new THREE.Quaternion().setFromUnitVectors(cur, dirWorld.clone().normalize());
+  const wq = bone.getWorldQuaternion(new THREE.Quaternion());
+  const pq = bone.parent.getWorldQuaternion(new THREE.Quaternion());
+  bone.quaternion.copy(pq.invert().multiply(q.multiply(wq)));
+  bone.updateMatrixWorld(true);
+}
+function twist(bone, child, angle) {
+  bone.updateMatrixWorld(true);
+  const a = bone.getWorldPosition(new THREE.Vector3()), b = child.getWorldPosition(new THREE.Vector3());
+  const axis = b.sub(a).normalize();
+  const q = new THREE.Quaternion().setFromAxisAngle(axis, angle);
+  const wq = bone.getWorldQuaternion(new THREE.Quaternion()), pq = bone.parent.getWorldQuaternion(new THREE.Quaternion());
+  bone.quaternion.copy(pq.invert().multiply(q.multiply(wq))); bone.updateMatrixWorld(true);
+}
+
+function rotWorld(bone, axis, angle) {
+  bone.updateMatrixWorld(true);
+  const q = new THREE.Quaternion().setFromAxisAngle(axis, angle);
+  const wq = bone.getWorldQuaternion(new THREE.Quaternion()), pq = bone.parent.getWorldQuaternion(new THREE.Quaternion());
+  bone.quaternion.copy(pq.invert().multiply(q.multiply(wq))); bone.updateMatrixWorld(true);
+}
+function fist(S) {
+  const sgn = S === 'l' ? -1 : 1, Z = new THREE.Vector3(0, 0, 1), X = new THREE.Vector3(1, 0, 0);
+  for (const f of ['index', 'middle', 'ring', 'pinky'])
+    for (const [j, a] of [[1, 62], [2, 80], [3, 55]]) { const b = bones['hand' + f + j + S]; if (b) rotWorld(b, Z, sgn * THREE.MathUtils.degToRad(a)); }
+  const t1 = bones['handthumb1' + S], t2 = bones['handthumb2' + S];
+  const t3 = bones['handthumb3' + S];
+  if (t1) rotWorld(t1, X, THREE.MathUtils.degToRad(40));
+  if (t2) rotWorld(t2, Z, sgn * THREE.MathUtils.degToRad(55));
+  if (t3) rotWorld(t3, Z, sgn * THREE.MathUtils.degToRad(40));
+}
+window.POSE = (t) => {
+  for (const b of Object.values(bones)) b.quaternion.copy(b.userData.bind);
+  model.updateMatrixWorld(true);
+  fist('l'); fist('r');
+  const P = 2.4;   // one rep
+  const ph = (t % P) / P;
+  // smooth up (0-0.42), squeeze, down (0.5-0.95)
+  let u = ph < 0.42 ? ph / 0.42 : ph < 0.5 ? 1 : ph < 0.95 ? 1 - (ph - 0.5) / 0.45 : 0;
+  u = u * u * (3 - 2 * u);
+  const theta = THREE.MathUtils.degToRad(8 + 122 * u);
+  model.traverse((o) => o.isBone && o.quaternion.identity && null);
+  for (const s of ['Left', 'Right']) {
+    const S = s === 'Left' ? 'l' : 'r';
+    const sx = s === 'Left' ? 1 : -1;  // character's left is +x
+    aim(bones['arm' + S], bones['forearm' + S], new THREE.Vector3(0.1 * sx, -1, 0.04));
+    twist(bones['arm' + S], bones['forearm' + S], 0);
+    aim(bones['forearm' + S], bones['hand' + S], new THREE.Vector3(0.06 * sx, -Math.cos(theta), Math.sin(theta)));
+  }
+  // relaxed hands, chest up
+  model.updateMatrixWorld(true);
+  for (let k = 0; k < 2; k++) {
+    const s = k ? 'Right' : 'Left'; const S = k ? 'r' : 'l';
+    const wp = (n) => bones[n + S].getWorldPosition(new THREE.Vector3());
+    const grip = wp('handthumb2').lerp(wp('handmiddle2'), 0.55).lerp(wp('handmiddle1'), 0.25);
+    bells[k].position.copy(grip);
+    const axis = wp('handindex1').sub(wp('handpinky1')).normalize();   // handle runs along the knuckle line
+    bells[k].quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), axis);
+  }
+  glowUniforms.uPulse.value = 0.8 + 0.2 * Math.sin(t * 2 * Math.PI / 1.3);
+};
+
+window.FRAME = (t, T) => {
+  if (window.CAMYAW === undefined) POSE(t);
+  const yaw = window.CAMYAW !== undefined ? THREE.MathUtils.degToRad(window.CAMYAW) : THREE.MathUtils.degToRad(-34 + 46 * (t / T));     // slow orbit
+  const r = 3.6, cy = 1.12;
+  camera.position.set(Math.sin(yaw) * r, cy + 0.1, Math.cos(yaw) * r);
+  camera.lookAt(0, cy, 0);
+  renderer.render(scene, camera);
+  const img = renderer.domElement.toDataURL('image/jpeg', 0.92);
+  glowUniforms.uMask.value = 1; const bgc = scene.background; scene.background = new THREE.Color(0); scene.fog = null;
+  const hide = [floor, ring, ...bells]; hide.forEach((o) => o.visible = false);
+  window.OCC.forEach((m) => { m.userData.mat = m.material; m.material = window.BLACK; });
+  renderer.render(scene, camera);
+  const mask = renderer.domElement.toDataURL('image/png');
+  window.OCC.forEach((m) => { m.material = m.userData.mat; });
+  hide.forEach((o) => o.visible = true); glowUniforms.uMask.value = 0; scene.background = bgc; scene.fog = new THREE.Fog(0x0b0d10, 6, 12);
+  // screen positions for labels
+  const out = {};
+  const proj = (v) => { const p = v.clone().project(camera); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H]; };
+  for (const s of ['Left', 'Right']) {
+    const S = s === 'Left' ? 'l' : 'r';
+    const a = bones['arm' + S].getWorldPosition(new THREE.Vector3()), f = bones['forearm' + S].getWorldPosition(new THREE.Vector3()), h = bones['hand' + S].getWorldPosition(new THREE.Vector3());
+    out[s] = { upper: proj(a.clone().lerp(f, 0.6).add(new THREE.Vector3(0, 0, 0.04))), fore: proj(f.clone().lerp(h, 0.35).add(new THREE.Vector3(0, 0, 0.03))), elbow: proj(f), hand: proj(h) };
+  }
+  return { pts: out, img, mask };
+};
+</script></body></html>
