@@ -1,0 +1,38 @@
+{
+ "note": "Reddit radar topics. reddit_radar.py searches Reddit (via the Apify actor automation-lab/reddit-scraper) for each app's queries once a day, keeps posts that match `must` (any word), drops `exclude`, and writes new leads to radar.json. The daily Reddit task drafts replies for the best leads. Edit freely.",
+ "actor": "automation-lab~reddit-scraper",
+ "posted_after": "2 days",
+ "max_posts_per_query": 8,
+ "max_usd_per_app_run": 0.05,
+ "keep_days": 14,
+ "skip_subreddits": ["fitnesscirclejerk", "dating_advice_nsfw"],
+ "apps": {
+  "Overload": {
+   "channel": "overload-reddit",
+   "store": "https://apps.apple.com/app/apple-store/id6834923496?pt=129312181&ct=reddit&mt=8",
+   "pitch": "Overload (Gym Workout Planner on the App Store): builds your workout and tells you exactly what to lift next session for progressive overload.",
+   "queries": ["workout tracker app", "progressive overload app", "app to track lifts", "Fitbod alternative", "Strong app alternative", "Hevy alternative", "gym workout planner app", "best app for lifting"],
+   "must": ["app", "tracker", "track", "log", "planner", "fitbod", "hevy", "strong app"],
+   "exclude": ["calorie", "running app", "strava"],
+   "watch_subreddits": ["fitness", "workout", "weightroom", "GYM", "beginnerfitness", "bodyweightfitness", "naturalbodybuilding", "homegym", "xxfitness"]
+  },
+  "Haystack": {
+   "channel": "haystack-reddit",
+   "store": "https://apps.apple.com/app/apple-store/id6837753816?pt=129312181&ct=reddit&mt=8",
+   "pitch": "Haystack: a dating app made for Seventh-day Adventist singles.",
+   "queries": ["adventist dating", "SDA dating", "seventh day adventist single", "dating as an adventist", "adventist singles app", "dating someone who keeps sabbath"],
+   "must": ["adventist", "sda", "sabbath"],
+   "exclude": [],
+   "watch_subreddits": ["adventist", "SeventhDayAdventist", "ChristianDating", "Christianity", "dating"]
+  },
+  "Reel Talk": {
+   "channel": "reeltalk-reddit",
+   "store": "https://apps.apple.com/app/apple-store/id6843703769?pt=129312181&ct=reddit&mt=8",
+   "pitch": "Reel Talk: a shared watchlist for couples that recommends what to watch together.",
+   "queries": ["app to track shows and movies", "watchlist app for couples", "what to watch with my partner", "TV Time alternative", "Trakt alternative", "Letterboxd for tv shows", "shared watchlist app"],
+   "must": ["app", "watchlist", "watch list", "track", "partner", "girlfriend", "boyfriend", "wife", "husband", "couple"],
+   "exclude": [],
+   "watch_subreddits": ["televisionsuggestions", "MovieSuggestions", "television", "movies", "iosapps", "relationship_advice"]
+  }
+ }
+}

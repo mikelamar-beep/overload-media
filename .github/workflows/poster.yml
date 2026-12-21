@@ -12,7 +12,7 @@ on:
         description: "channel key(s) from poster/config.json, comma-separated for connect/test (e.g. haystack-facebook,haystack-instagram)"
         default: ""
       code:
-        description: "connect only: TikTok code shown on the connect page, or a Facebook user token"
+        description: "connect only: TikTok code shown on the connect page, a Facebook user token, or (Reddit) the bundle.social team id"
         default: ""
       options:
         description: "posting screen only: the creator's TikTok settings as JSON"
@@ -46,6 +46,7 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           META_APP_ID: ${{ secrets.META_APP_ID }}
           META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          BUNDLE_SOCIAL_API_KEY: ${{ secrets.BUNDLE_SOCIAL_API_KEY }}
           ACTION: ${{ github.event.inputs.action || 'run' }}
           CHANNEL: ${{ github.event.inputs.channel }}
           CODE: ${{ github.event.inputs.code }}

@@ -1,0 +1,42 @@
+name: Post HQ Reddit radar
+# Once a day: search Reddit for conversations about each app (poster/reddit/topics.json) and save new leads to
+# poster/reddit/radar.json. The daily Reddit task (a Claude scheduled task) drafts replies from it.
+on:
+  schedule:
+    - cron: "41 9 * * *"   # 4:41 AM Eastern
+  workflow_dispatch:
+concurrency:
+  group: post-hq
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: poster
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Search Reddit
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python3 poster/reddit_radar.py
+      - name: Save leads
+        if: always()
+        run: |
+          git config user.name "Post HQ"; git config user.email "posthq@users.noreply.github.com"
+          git add poster/reddit/radar.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "Reddit radar $(date -u +%F)"
+            for i in 1 2 3; do
+              if git pull -q --rebase origin main && git push -q origin main; then exit 0; fi
+              git rebase --abort 2>/dev/null || true; sleep 5
+            done
+            exit 1
+          fi
