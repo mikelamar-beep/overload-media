@@ -1913,6 +1913,60 @@
       "source": "buffer-asset/6b2879ef019212962db75edd",
       "hook": "horror vs rom-com, settled in 2 seconds",
       "angle": "hook-split"
+    },
+    {
+      "id": "hay-190-motion-nobody-tells",
+      "channel": "haystack-tiktok",
+      "due": "2026-12-21T17:00:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/videos/batch-18/190-motion-nobody-tells.mp4"
+      ],
+      "caption": "Number 2 is a dealbreaker for half of us 😂 Which one is the most true? Comment 1, 2 or 3 👇\n\nAdventist dating app for SDA singles, Seventh-day Adventist.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistlife #christiandating #sdahumor",
+      "ai": true,
+      "source": "haystack/batch-18",
+      "angle": "nobody-tells",
+      "hook": "Here's what nobody tells you about Adventist dating",
+      "buffer_post": "6b287e7ee5e3a1422b3dfbe6"
+    },
+    {
+      "id": "hayfb-190-motion-nobody-tells",
+      "channel": "haystack-facebook",
+      "due": "2026-12-21T17:00:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/videos/batch-18/190-motion-nobody-tells.mp4"
+      ],
+      "caption": "Here's what nobody tells you about Adventist dating 😂 Which one is the most true? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+      "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+      "source": "haystack/batch-18"
+    },
+    {
+      "id": "hay-191-vs-settle-this",
+      "channel": "haystack-tiktok",
+      "due": "2026-12-22T17:00:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/videos/batch-18/191-vs-settle-this.mp4"
+      ],
+      "caption": "Be honest, which side is your love life right now? Comment LEFT or RIGHT 👇😅\n\nAdventist dating app for SDA singles, Seventh-day Adventist.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #sdahumor #christiansingles",
+      "ai": false,
+      "source": "haystack/batch-18",
+      "angle": "versus",
+      "hook": "Let's settle this: regular dating apps vs Adventist dating",
+      "buffer_post": "6b287e7ff2c012c1b794df0f"
+    },
+    {
+      "id": "hayfb-191-vs-settle-this",
+      "channel": "haystack-facebook",
+      "due": "2026-12-22T17:00:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/videos/batch-18/191-vs-settle-this.mp4"
+      ],
+      "caption": "Let's settle this once and for all 😅 Which side would you swipe on? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+      "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+      "source": "haystack/batch-18"
     }
   ]
 }
