@@ -24,22 +24,6 @@
     "gym workout planner app",
     "best app for lifting"
    ],
-   "must": [
-    "app",
-    "apps",
-    "tracker",
-    "tracking",
-    "logbook",
-    "spreadsheet",
-    "fitbod",
-    "hevy",
-    "strong app",
-    "progressive overload",
-    "what to lift",
-    "program",
-    "routine",
-    "plateau"
-   ],
    "exclude": [
     "calorie",
     "running",
@@ -51,7 +35,19 @@
     "injury",
     "pain",
     "surgery",
-    "steroid"
+    "steroid",
+    "giving away",
+    "i'm a certified",
+    "my app",
+    "i built",
+    "i made an app",
+    "calisthenics app",
+    "food",
+    "barcode",
+    "macro",
+    "macros",
+    "nutrition",
+    "diet"
    ],
    "watch_subreddits": [
     "Fitness",
@@ -67,9 +63,34 @@
     "bodybuilding",
     "WorkoutRoutines",
     "FitnessApps",
-    "iphone",
-    "ios",
-    "AppleWatch"
+    "PowerBuilding",
+    "GymMotivation"
+   ],
+   "groups": [
+    [
+     "app",
+     "apps",
+     "tracker",
+     "tracking app",
+     "logbook",
+     "log my workouts",
+     "logging",
+     "spreadsheet",
+     "fitbod",
+     "hevy",
+     "strong app",
+     "jefit"
+    ]
+   ],
+   "bonus": [
+    "progressive overload",
+    "what to lift",
+    "program",
+    "routine",
+    "plateau",
+    "recommend",
+    "switch",
+    "free"
    ]
   },
   "Haystack": {
@@ -83,11 +104,6 @@
     "dating as an adventist",
     "adventist singles app",
     "dating someone who keeps sabbath"
-   ],
-   "must": [
-    "adventist",
-    "sda",
-    "sabbath"
    ],
    "exclude": [],
    "watch_subreddits": [
@@ -107,23 +123,55 @@
     "SeventhDayAdventist",
     "SDA"
    ],
-   "home_must": [
-    "dating",
-    "date",
-    "single",
-    "singles",
-    "marry",
-    "married",
-    "marriage",
-    "relationship",
-    "girlfriend",
-    "boyfriend",
-    "spouse",
-    "partner",
-    "wife",
-    "husband",
-    "lonely"
+   "groups": [
+    [
+     "adventist",
+     "adventists",
+     "sda",
+     "seventh-day",
+     "seventh day"
+    ],
+    [
+     "dating",
+     "date",
+     "dates",
+     "single",
+     "singles",
+     "marry",
+     "marriage",
+     "relationship",
+     "girlfriend",
+     "boyfriend",
+     "spouse",
+     "dating app"
+    ]
+   ],
+   "home_groups": [
+    [
+     "dating",
+     "date",
+     "dates",
+     "single",
+     "singles",
+     "marry",
+     "marriage",
+     "relationship",
+     "girlfriend",
+     "boyfriend",
+     "spouse",
+     "dating app"
+    ]
+   ],
+   "bonus": [
+    "app",
+    "meet",
+    "where",
+    "how do",
+    "lonely",
+    "small church"
    ]
   }
- }
+ },
+ "min_fit": 70,
+ "max_new_per_app": 15
 }

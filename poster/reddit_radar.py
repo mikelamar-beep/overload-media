@@ -73,20 +73,24 @@ def text_of(it):
     return " ".join(str(it.get(k) or "") for k in ("title", "selftext", "body", "text", "content"))
 
 
+def has(t, w):
+    return re.search(r"\b" + re.escape(w) + r"\b", t) is not None
+
 def fit(it, cfg):
-    """0-100: matches the app's words, asks for a recommendation, has room to be seen (not buried, not dead)."""
+    """0-100. Every word group must match (home subreddits use home_groups); then a recommendation-style question,
+    a small early thread, and bonus words raise the score."""
     t = text_of(it).lower()
-    home = (it.get("subreddit") or "").lower() in {x.lower() for x in cfg.get("home_subreddits", [])}
-    words = cfg["must"] + (cfg.get("home_must", []) if home else [])
-    if not any(re.search(r"\b" + re.escape(w) + r"\b", t) for w in words) or any(w in t for w in cfg["exclude"]):
+    if any(w in t for w in cfg["exclude"]):
         return 0
-    s = 40 + 10 * min(3, sum(bool(re.search(r"\b" + re.escape(w) + r"\b", t)) for w in words))
+    home = (it.get("subreddit") or "").lower() in {x.lower() for x in cfg.get("home_subreddits", [])}
+    groups = cfg.get("home_groups") if home and cfg.get("home_groups") else cfg["groups"]
+    if not all(any(has(t, w) for w in g) for g in groups):
+        return 0
+    s = 50 + 5 * min(4, sum(has(t, w) for g in groups for w in g)) + 5 * min(2, sum(has(t, w) for w in cfg.get("bonus", [])))
     if QUESTION.search(it.get("title") or ""):
-        s += 20
+        s += 15
     n = it.get("numComments") or 0
-    s += 10 if n < 30 else (0 if n < 150 else -20)  # an early, small thread is where a reply gets read
-    if (it.get("subreddit") or "").lower() in {x.lower() for x in cfg.get("watch_subreddits", [])}:
-        s += 5
+    s += 5 if n < 30 else (0 if n < 150 else -20)  # an early, small thread is where a reply gets read
     return max(0, min(100, s))
 
 
@@ -107,6 +111,7 @@ def main():
             items = json.loads(Path(a.from_file).read_text()) if a.from_file else fetch(app, cfg)
         except Exception as e:  # noqa: BLE001
             errors.append(f"{app}: {e}"); print("error", app, e); continue
+        fresh = []
         for it in items:
             if it.get("type") not in (None, "post") or not it.get("url"):
                 continue
@@ -115,15 +120,17 @@ def main():
             if key in known or (it.get("author") or "").lower() in me or (it.get("subreddit") or "").lower() in skip:
                 continue
             score = fit(it, cfg)
-            if score < 50:
+            if score < TOPICS.get("min_fit", 70):
                 continue
             body = re.sub(r"\s+", " ", str(it.get("selftext") or it.get("body") or it.get("text") or "")).strip()
-            radar["leads"].append({"id": key, "app": app, "url": it["url"], "title": it.get("title"),
+            fresh.append({"id": key, "app": app, "url": it["url"], "title": it.get("title"),
                                    "subreddit": it.get("subreddit"), "author": it.get("author"),
                                    "created": it.get("createdAt"), "comments": it.get("numComments"),
                                    "score": it.get("score"), "snippet": body[:600], "fit": score,
                                    "first_seen": now.isoformat(timespec="minutes"), "status": "new"})
-            known.add(key); added += 1
+            known.add(key)
+        fresh.sort(key=lambda l: -l["fit"])
+        radar["leads"] += fresh[:TOPICS.get("max_new_per_app", 15)]; added += len(fresh[:TOPICS.get("max_new_per_app", 15)])
     cutoff = (now - dt.timedelta(days=TOPICS["keep_days"])).isoformat()
     radar["leads"] = sorted([l for l in radar["leads"] if l["first_seen"] >= cutoff],
                             key=lambda l: (l["status"] != "new", -l["fit"], l["first_seen"]))
