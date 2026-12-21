@@ -1054,5 +1054,17 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hay-89-card-vespers-text": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-89-card-vespers-text@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-20T19:30:37-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
