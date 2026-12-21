@@ -96,3 +96,7 @@ Apify competitor research (Haystack project doc `claude/tiktok-competitor-resear
 - Chat skits: scene 0 is a full-screen hook card (`"card"`, `"label"`, `"size": 132`, `"hook": true`) with an emotional first-person line ("I sat next to ONE guy at church. My mom knew in 4 minutes."), then the phone.
 - Animated skits: cold-open on the character's most confrontational line (`"hook": true`, `"speaker"`, plus a `"small"` context line in parentheses), e.g. GRANDMA: "So. Are you baptized?"
 - `"sfx": true` on the video adds an impact hit at 0 s and a message pop on every chat bubble; image hook scenes get a punch-in zoom and no caption fade.
+
+## Content rules: camp meeting and Sabbath (Mike, Dec 21, 2026)
+- Camp meeting is about the speakers. People rally around big-name Adventist speakers, so the angle is the crowd they draw (new faces, three conferences in one tent, "who's speaking?"). No "everyone is your cousin" jokes about camp meeting.
+- Sabbath (including Sabbath afternoon and Sabbath lunch) is never framed as a date. Date night is Saturday night after sundown.
