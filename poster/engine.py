@@ -15,10 +15,16 @@ this repo (or full https URLs, see media_url); TikTok photos are pulled from Git
   python3 poster/engine.py creator CH     TikTok creator info for the posting screen (poster/creator/CH.json)
   python3 poster/engine.py publish CH --options JSON --request R   post one queued item now with the creator's settings
   python3 poster/engine.py approve CH --options JSON --request R   save the creator's settings for a scheduled post
-  python3 poster/engine.py test CH        Facebook/Instagram: one real post now; on success the channel goes live
+  python3 poster/engine.py test CH        Facebook/Instagram/Reddit: one real post now; on success the channel goes live
+  python3 poster/engine.py connect CH --code TEAM_ID     Reddit: link the bundle.social team that holds the Reddit account
 
 Secrets (GitHub Actions secrets): POSTER_KEY (any long password; encrypts poster/tokens.enc),
-TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, META_APP_ID, META_APP_SECRET.
+TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, META_APP_ID, META_APP_SECRET, BUNDLE_SOCIAL_API_KEY (Reddit).
+
+Reddit: Reddit stopped issuing new API keys (Responsible Builder Policy, Nov 2025; new requests closed Oct 31, 2026),
+so Reddit posts go out through bundle.social's API (free plan: 20 posts a month), from Mike's own Reddit account.
+Post HQ only posts to that account's own profile or subreddits listed in the channel's `allowed_sr`.
+Replies in other people's threads are drafted by the daily Reddit task and posted by Mike himself.
 """
 import shutil, subprocess
 import argparse, datetime as dt, json, math, os, re, sys, time
@@ -37,6 +43,8 @@ APPROVALS = HERE / "approvals.json"   # TikTok choices saved from the posting sc
 STATE_KEYS = ("status", "posted_at", "dry_run", "result", "error", "attempts", "retry_at", "metrics")
 TT = "https://open.tiktokapis.com/v2"
 FB = "https://graph.facebook.com/v21.0"
+BS = "https://api.bundle.social/api/v1"
+REDDIT_MONTHLY_CAP = 20  # bundle.social free plan: 20 posts a month across all Reddit channels
 
 
 # ---------- storage ----------
@@ -329,10 +337,91 @@ def ig_post(ch, p, tokens):
     return {"post_id": r["id"]}
 
 
+# ---------- Reddit (through bundle.social) ----------
+def bs(method, path, **kw):
+    key = os.environ.get("BUNDLE_SOCIAL_API_KEY")
+    if not key:
+        raise RuntimeError("BUNDLE_SOCIAL_API_KEY secret is missing")
+    r = requests.request(method, f"{BS}{path}", headers={"x-api-key": key}, timeout=120, **kw)
+    j = r.json() if r.content else {}
+    if r.status_code >= 300:
+        raise RuntimeError(f"bundle.social {method} {path}: {r.status_code} {str(j)[:400]}")
+    return j
+
+def reddit_title(p):
+    """A Reddit title from a post: its own reddit.title, else the first sentence of the caption without hashtags,
+    emojis, links or the app plug (Reddit titles read like a person talking, not an ad)."""
+    t = (p.get("reddit") or {}).get("title") or p.get("title") or p["caption"]
+    t = re.sub(r"https?://\S+|#\w+|[^\w\s.,!?'\"()%&:;/-]", " ", t)
+    t = re.split(r"(?<=[.!?])\s|\n", t.strip())[0]
+    t = re.sub(r"\s+", " ", t).strip(" -:")
+    if len(t) < 8:
+        raise RuntimeError("no usable Reddit title; add reddit.title to the queue entry")
+    return t[:300]
+
+def rd_post(ch, p, tokens=None):
+    c = CFG["channels"][ch]
+    team = c.get("bundle_team")
+    if not team:
+        raise RuntimeError(f"{ch} is not connected (run the workflow with action connect, channel {ch}, code = bundle.social team id)")
+    rd = p.get("reddit") or {}
+    sr = rd.get("sr") or c.get("sr")
+    allowed = {x.lower() for x in [c.get("sr")] + c.get("allowed_sr", []) if x}
+    if not sr or sr.lower() not in allowed:
+        raise RuntimeError(f"{sr} is not in {ch}'s allowed subreddits ({sorted(allowed)}); Post HQ never posts elsewhere")
+    data = {"sr": sr, "text": reddit_title(p), "nsfw": False}
+    body = rd.get("body")
+    first = rd.get("first_comment") or p.get("first_comment")
+    if rd.get("link"):
+        data["link"] = rd["link"]
+    elif p.get("media"):
+        media = tt_as_video(p)["media"] if p["kind"] == "photos" and not c.get("galleries") else p["media"]
+        data["uploadIds"] = [bs("POST", "/upload/from-url", json={"url": media_url(m), "teamId": team})["id"] for m in media[:10]]
+        if body:  # Reddit media posts carry their text as the first comment
+            first = f"{body}\n\n{first}" if first else body
+            body = None
+    if body:
+        data["description"] = body[:30000]
+    if rd.get("flair_id"):
+        data["flairId"] = rd["flair_id"]
+    req = {"teamId": team, "title": data["text"][:100], "postDate": dt.datetime.now(dt.timezone.utc).isoformat(),
+           "status": "SCHEDULED", "socialAccountTypes": ["REDDIT"], "data": {"REDDIT": data},
+           "referenceKey": p["id"][:128]}
+    if first:
+        req["firstComment"] = {"REDDIT": first[:10000]}
+    post = bs("POST", "/post", json=req)
+    for _ in range(30):  # bundle.social publishes within a minute or two
+        st = post.get("status")
+        if st == "POSTED":
+            ext = json.dumps(post.get("externalData") or {})
+            link = re.search(r"https://(?:www\.)?reddit\.com/[^\"]+", ext)
+            return {"post_id": post["id"], "sr": sr, "url": link.group(0) if link else None}
+        if st in ("ERROR", "DELETED"):
+            raise RuntimeError(f"Reddit post failed: {str(post.get('error') or post.get('errors') or post)[:400]}")
+        time.sleep(8)
+        post = bs("GET", f"/post/{post['id']}")
+    return {"post_id": post["id"], "sr": sr, "note": f"still {post.get('status')}"}
+
+def reddit_room(q, p, ch, now):
+    """Reddit is easy to over-post: per-channel weekly cap and minimum gap, plus the 20-a-month plan limit."""
+    real = [o for o in q["posts"] if o["status"] == "posted" and not o.get("dry_run")
+            and CFG["channels"].get(o["channel"], {}).get("platform") == "reddit" and o.get("posted_at")]
+    ago = lambda o: (now - dt.datetime.fromisoformat(o["posted_at"])).total_seconds() / 3600
+    if sum(ago(o) < 24 * 30 for o in real) >= REDDIT_MONTHLY_CAP:
+        return "monthly Reddit limit (20) reached"
+    mine = [o for o in real if o["channel"] == p["channel"]]
+    if sum(ago(o) < 24 * 7 for o in mine) >= ch.get("weekly_cap", 2):
+        return "weekly Reddit cap reached"
+    if any(ago(o) < ch.get("min_gap_hours", 48) for o in mine):
+        return "too soon after the last Reddit post"
+    return None
+
+
 # ---------- run ----------
 def already_posted(q, p):
-    key = (p["channel"], tuple(p["media"]))
-    return any(o is not p and o["status"] == "posted" and (o["channel"], tuple(o["media"])) == key for o in q["posts"])
+    def key(o):  # text posts (Reddit) have no media: compare titles instead
+        return (o["channel"], tuple(o["media"]) or ((o.get("reddit") or {}).get("title") or o.get("title") or o["id"],))
+    return any(o is not p and o["status"] == "posted" and key(o) == key(p) for o in q["posts"])
 
 def run(args):
     q = load_queue(); now = dt.datetime.now(TZ)
@@ -364,6 +453,16 @@ def run(args):
                     and o.get("posted_at", "")[:10] == now.date().isoformat())
         if today >= ch.get("daily_cap", 99):
             continue  # try again next run / tomorrow
+        if ch["platform"] == "reddit" and not (ch.get("dry_run") or args.dry):
+            why = reddit_room(q, p, ch, now)
+            if why:
+                if p.get("mirror_of"):
+                    p.update(status="skipped", error=why)
+                elif (now - due).total_seconds() < 5 * 3600:
+                    continue  # its own post: wait for room (missed after 6 h)
+                else:
+                    p.update(status="skipped", error=why)
+                continue
         if (now - due).total_seconds() > 6 * 3600:
             p.update(status="missed", error="more than 6 h late"); log("missed", id=p["id"]); continue
         if ch.get("dry_run") or args.dry:
@@ -372,7 +471,7 @@ def run(args):
             continue
         tokens = tokens if tokens is not None else load_tokens()
         try:
-            res = {"tiktok": tt_post, "facebook": fb_post, "instagram": ig_post}[ch["platform"]](p["channel"], p, tokens)
+            res = {"tiktok": tt_post, "facebook": fb_post, "instagram": ig_post, "reddit": rd_post}[ch["platform"]](p["channel"], p, tokens)
             p.update(status="posted", posted_at=dt.datetime.now(TZ).isoformat(timespec="seconds"), result=res, error=None)
             log("posted", id=p["id"], channel=p["channel"], **res)
         except Exception as e:  # noqa: BLE001
@@ -421,7 +520,7 @@ def metrics(args):
                     vals = {x["name"]: x["values"][0]["value"] for x in r.get("data", [])}
                     if vals:
                         p["metrics"] = {**vals, "at": int(now)}
-            else:
+            elif c["platform"] == "facebook":
                 token = tokens[ch]["page_token"]
                 for p in posts:
                     r = requests.get(f"{FB}/{p['result']['post_id']}", timeout=30, params={
@@ -459,6 +558,23 @@ def connect(args):
         tokens[args.channel] = {"open_id": r["open_id"], "access_token": r["access_token"], "refresh_token": r["refresh_token"],
                                 "expires_at": time.time() + r["expires_in"], "refresh_expires_at": time.time() + r["refresh_expires_in"],
                                 "scope": r.get("scope"), "connected_at": time.time()}
+    elif c["platform"] == "reddit":
+        team = bs("GET", f"/team/{(args.code or '').strip()}")
+        acct = next((a for a in team.get("socialAccounts") or [] if a["type"] == "REDDIT" and not a.get("deletedAt")), None)
+        if not acct:
+            raise SystemExit(f"bundle.social team '{team.get('name')}' has no Reddit account connected yet")
+        user = acct.get("username") or acct.get("userUsername")
+        set_config(args.channel, bundle_team=team["id"], reddit_user=user, sr=f"u/{user}")
+        log("connected", channel=args.channel, reddit_user=user)
+        twin = next((k for k, o in CFG["channels"].items() if k != args.channel and o.get("platform") == "reddit"
+                     and o.get("bundle_team") == team["id"] and o.get("live_since")), None)
+        if twin and c.get("go_live_after_test"):  # same account already proved it can post: no second test post
+            set_config(args.channel, dry_run=False, go_live_after_test=None,
+                       live_since=dt.datetime.now(TZ).isoformat(timespec="seconds"))
+            log("live", channel=args.channel, via=twin)
+        elif c.get("go_live_after_test"):
+            golive(args.channel)
+        return
     elif (args.fb_token or "").startswith("from:"):
         # Reuse the Page token another connected channel already holds for the same Facebook Page
         # (e.g. code "from:overload-facebook" connects overload-instagram without a new Explorer token).
@@ -646,7 +762,7 @@ def golive(ch, tokens=None):
     q = load_queue()
     upcoming = [p for p in q["posts"] if p["status"] == "scheduled" and p["due"] > now.isoformat()
                 and CFG["channels"].get(p["channel"], {}).get("app") == c["app"]]
-    pick = next((p for p in upcoming if p["channel"] == ch and p["kind"] == "photos"), None)  # its own mirror, if any
+    pick = next((p for p in upcoming if p["channel"] == ch and (p["kind"] == "photos" or c["platform"] == "reddit")), None)  # its own post, if any
     if not pick:  # otherwise the app's next TikTok carousel, posted to this channel too
         tts = [p for p in upcoming if CFG["channels"][p["channel"]]["platform"] == "tiktok"
                and p["kind"] in c.get("kinds", ["video", "photos"])]
@@ -659,7 +775,7 @@ def golive(ch, tokens=None):
     if already_posted(q, pick):
         raise SystemExit(f"{pick['id']} is already posted on {ch}")
     try:
-        res = {"facebook": fb_post, "instagram": ig_post}[c["platform"]](ch, pick, tokens)
+        res = {"facebook": fb_post, "instagram": ig_post, "reddit": rd_post}[c["platform"]](ch, pick, tokens)
     except Exception as e:  # noqa: BLE001
         log("golive_failed", channel=ch, id=pick["id"], error=str(e)[:400])
         raise SystemExit(f"Test post on {ch} failed, channel stays in dry run: {e}")

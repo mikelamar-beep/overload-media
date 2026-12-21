@@ -206,6 +206,58 @@
    "note": "Reel Talk Facebook Page (created Dec 14, 2026, page id 61597782291321). Mirrors every @reeltalk.app TikTok as a Reel. Goes live by itself after the Connect workflow's test post works (action connect, channel reeltalk-facebook).",
    "page_id": "1538776579316381",
    "live_since": "2026-12-16T10:09:45-05:00"
+  },
+  "overload-reddit": {
+   "platform": "reddit",
+   "enabled": true,
+   "dry_run": true,
+   "go_live_after_test": true,
+   "daily_cap": 1,
+   "kinds": [
+    "text",
+    "video",
+    "photos"
+   ],
+   "app": "Overload",
+   "weekly_cap": 2,
+   "min_gap_hours": 60,
+   "slots": {
+    "text": [
+     "12:10"
+    ]
+   },
+   "days": [
+    "Tue",
+    "Fri"
+   ],
+   "allowed_sr": [],
+   "note": "Mike's founder Reddit account, via bundle.social. Posts only to its own profile (sr = u/<user>, set on connect) plus any subreddit added to allowed_sr after checking that sub's self-promotion rules. Queue entries carry reddit: {title, body, sr?, link?, flair_id?}; written by the daily Reddit task. Goes live after its connect test post."
+  },
+  "haystack-reddit": {
+   "platform": "reddit",
+   "enabled": true,
+   "dry_run": true,
+   "go_live_after_test": true,
+   "daily_cap": 1,
+   "kinds": [
+    "text",
+    "video",
+    "photos"
+   ],
+   "app": "Haystack",
+   "weekly_cap": 1,
+   "min_gap_hours": 120,
+   "blackout": "sabbath",
+   "slots": {
+    "text": [
+     "19:40"
+    ]
+   },
+   "days": [
+    "Wed"
+   ],
+   "allowed_sr": [],
+   "note": "Same Reddit account and bundle.social team as overload-reddit. Profile posts only until a subreddit is added to allowed_sr. Sabbath blackout."
   }
  }
 }
