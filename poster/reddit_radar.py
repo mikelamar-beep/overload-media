@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Post HQ Reddit radar: find fresh Reddit conversations where each app genuinely helps.
 
-Reddit closed self-service API keys (Nov 2025) and logged-out .json (May 2026), so search runs through the Apify
-actor automation-lab/reddit-scraper (pay per post, about $1.15 per 1,000; each app run is capped by
-max_usd_per_app_run in reddit/topics.json). Runs daily in .github/workflows/reddit-radar.yml.
+Reddit closed self-service API keys (Nov 2025) and logged-out .json (May 2026). Free source: the Arctic Shift API
+(https://arctic-shift.photon-reddit.com, a public Reddit archive, minutes-to-hours behind live). The radar reads the
+newest posts of each app's watch_subreddits and keeps those matching its words. If an APIFY_TOKEN secret exists it uses
+the Apify actor's site-wide Reddit search instead. Runs every 6 hours in .github/workflows/reddit-radar.yml.
 
   APIFY_TOKEN=... python3 poster/reddit_radar.py          writes poster/reddit/radar.json
   python3 poster/reddit_radar.py --from-file items.json --app Overload   score a saved actor dataset (testing)
@@ -22,10 +23,37 @@ RADAR = HERE / "radar.json"
 QUESTION = re.compile(r"\?|\b(recommend|suggest|looking for|any (good|apps?)|which app|best app|alternative|what (app|do you use)|help me)\b", re.I)
 
 
+AS = "https://arctic-shift.photon-reddit.com/api/posts/search"
+
+def arctic(app, cfg):
+    """Newest posts of each watched subreddit since posted_after (paged, at most 5 x 100 per sub), in the actor's shape."""
+    hours = int(TOPICS["posted_after"].split()[0]) * (24 if "day" in TOPICS["posted_after"] else 1)
+    after = int(dt.datetime.now(dt.timezone.utc).timestamp()) - hours * 3600
+    out = []
+    for sub in cfg["watch_subreddits"]:
+        since = after
+        for _ in range(5):
+            r = requests.get(AS, timeout=60, headers={"User-Agent": "PostHQ-radar/1.0"},
+                             params={"subreddit": sub, "after": since, "limit": 100, "sort": "asc"})
+            if r.status_code >= 300:
+                print("arctic-shift", sub, r.status_code, r.text[:200]); break
+            rows = r.json().get("data") or []
+            for p in rows:
+                if p.get("removed_by_category") or p.get("selftext") in ("[removed]", "[deleted]") or p.get("over_18"):
+                    continue
+                out.append({"type": "post", "id": p["id"], "url": "https://www.reddit.com" + p["permalink"],
+                            "title": p.get("title"), "selftext": p.get("selftext"), "subreddit": p.get("subreddit"),
+                            "author": p.get("author"), "numComments": p.get("num_comments"), "score": p.get("score"),
+                            "createdAt": dt.datetime.fromtimestamp(p["created_utc"], dt.timezone.utc).isoformat()})
+            if len(rows) < 100:
+                break
+            since = rows[-1]["created_utc"]
+    return out
+
 def fetch(app, cfg):
     token = os.environ.get("APIFY_TOKEN")
-    if not token:  # the daily Claude task runs the actor through its Apify connector and passes --from-file instead
-        raise LookupError("no APIFY_TOKEN")
+    if not token:
+        return arctic(app, cfg)
     body = {"searchQueries": cfg["queries"], "sort": "new", "timeFilter": "week",
             "postedAfter": TOPICS["posted_after"], "maxPostsPerSource": TOPICS["max_posts_per_query"],
             "includeComments": False, "includeNsfw": False, "deduplicatePosts": True}
@@ -70,8 +98,6 @@ def main():
             continue
         try:
             items = json.loads(Path(a.from_file).read_text()) if a.from_file else fetch(app, cfg)
-        except LookupError:
-            print("no APIFY_TOKEN secret; the daily Reddit task feeds the radar instead"); return
         except Exception as e:  # noqa: BLE001
             errors.append(f"{app}: {e}"); print("error", app, e); continue
         for it in items:
