@@ -1,5 +1,5 @@
 {
- "note": "Reddit radar topics (Overload and Haystack only, Mike Dec 21, 2026). reddit_radar.py reads the newest posts of each app's watch_subreddits from the free Arctic Shift API every 6 hours (or runs the Apify search queries if an APIFY_TOKEN secret exists), keeps posts matching `must` (any word) minus `exclude`, and writes new leads to radar.json. The daily Reddit task drafts replies for the best leads. Arctic Shift runs ~4 days behind live Reddit (checked Dec 21, 2026), hence the 7-day window.",
+ "note": "Reddit radar topics (Overload and Haystack only, Mike Dec 21, 2026). reddit_radar.py reads the newest posts of each app's watch_subreddits from the free Arctic Shift API every 6 hours (or runs the Apify search queries if an APIFY_TOKEN secret exists), keeps posts matching `must` (any word) minus `exclude`, and writes new leads to radar.json. The daily Reddit task drafts replies for the best leads. Arctic Shift runs ~4 days behind live Reddit (checked Dec 21, 2026), hence the 7-day window. Ranking (Mike, Dec 21): more comments/upvotes and newer threads first.",
  "actor": "automation-lab~reddit-scraper",
  "posted_after": "7 days",
  "max_posts_per_query": 8,
@@ -172,6 +172,6 @@
    ]
   }
  },
- "min_fit": 70,
+ "min_fit": 65,
  "max_new_per_app": 15
 }
