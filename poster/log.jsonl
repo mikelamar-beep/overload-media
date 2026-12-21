@@ -108,3 +108,4 @@
 {"id": "rt-2026-12-20-2030@reeltalk-facebook", "channel": "reeltalk-facebook", "post_id": "1041385038354524", "event": "posted", "at": "2026-12-20T20:31:04-05:00"}
 {"id": "ovl-c08-deadlift-back@overload-instagram", "channel": "overload-instagram", "post_id": "17947136943389813", "event": "posted", "at": "2026-12-20T20:50:51-05:00"}
 {"id": "ovl-c08-deadlift-back@overload-facebook", "channel": "overload-facebook", "post_id": "1501205776406261_122112846627570733", "event": "posted", "at": "2026-12-20T20:51:04-05:00"}
+{"id": "hay-81-car-verses-waiting@haystack-instagram", "channel": "haystack-instagram", "kind": "photos", "media": 7, "event": "dry_run_post", "at": "2026-12-21T00:00:22-05:00"}
