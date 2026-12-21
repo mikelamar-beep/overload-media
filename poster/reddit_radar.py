@@ -12,7 +12,7 @@ the Apify actor's site-wide Reddit search instead. Runs every 6 hours in .github
 radar.json: {"updated": ..., "leads": [{id, app, url, title, subreddit, author, created, comments, score, snippet,
 query, fit, first_seen, status}]}. status is "new" until the daily Reddit task marks it "drafted", "replied" or "skip".
 """
-import argparse, datetime as dt, json, os, re, sys, time
+import argparse, datetime as dt, json, math, os, re, sys, time
 from pathlib import Path
 
 import requests
@@ -77,8 +77,9 @@ def has(t, w):
     return re.search(r"\b" + re.escape(w) + r"\b", t) is not None
 
 def fit(it, cfg):
-    """0-100. Every word group must match (home subreddits use home_groups); then a recommendation-style question,
-    a small early thread, and bonus words raise the score."""
+    """0-100. Every word group must match (home subreddits use home_groups). Then reach wins (Mike, Dec 21, 2026:
+    pick threads with more comments and engagement, and newer ones): comments, upvotes and age drive the score,
+    plus a recommendation-style question and bonus words."""
     t = text_of(it).lower()
     if any(w in t for w in cfg["exclude"]):
         return 0
@@ -86,11 +87,17 @@ def fit(it, cfg):
     groups = cfg.get("home_groups") if home and cfg.get("home_groups") else cfg["groups"]
     if not all(any(has(t, w) for w in g) for g in groups):
         return 0
-    s = 50 + 5 * min(4, sum(has(t, w) for g in groups for w in g)) + 5 * min(2, sum(has(t, w) for w in cfg.get("bonus", [])))
+    s = 40 + 3 * min(3, sum(has(t, w) for g in groups for w in g)) + 3 * min(2, sum(has(t, w) for w in cfg.get("bonus", [])))
     if QUESTION.search(it.get("title") or ""):
-        s += 15
-    n = it.get("numComments") or 0
-    s += 5 if n < 30 else (0 if n < 150 else -20)  # an early, small thread is where a reply gets read
+        s += 8
+    n, up = it.get("numComments") or 0, max(0, it.get("score") or 0)
+    s += min(22, round(5 * math.log2(1 + n)))     # 3 comments +10, 15 +20, 40+ +22
+    s += min(10, round(3 * math.log2(1 + up)))     # upvotes
+    try:
+        age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(str(it.get("createdAt")).replace("Z", "+00:00"))).total_seconds() / 3600
+        s += max(0, round(12 - age_h / 12))        # newest +12, fading to 0 at 6 days
+    except (TypeError, ValueError):
+        pass
     return max(0, min(100, s))
 
 
@@ -133,7 +140,7 @@ def main():
         radar["leads"] += fresh[:TOPICS.get("max_new_per_app", 15)]; added += len(fresh[:TOPICS.get("max_new_per_app", 15)])
     cutoff = (now - dt.timedelta(days=TOPICS["keep_days"])).isoformat()
     radar["leads"] = sorted([l for l in radar["leads"] if l["first_seen"] >= cutoff],
-                            key=lambda l: (l["status"] != "new", -l["fit"], l["first_seen"]))
+                            key=lambda l: (l["status"] != "new", -l["fit"], -(l.get("comments") or 0), str(l.get("created") or "")))
     radar.update(updated=now.isoformat(timespec="minutes"), errors=errors)
     RADAR.write_text(json.dumps(radar, indent=1, ensure_ascii=False) + "\n")
     print(f"added {added} leads; {sum(l['status'] == 'new' for l in radar['leads'])} new in radar.json")
