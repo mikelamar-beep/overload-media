@@ -1196,5 +1196,23 @@
    "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1yq89gi",
    "test": true
   }
+ },
+ "ovl-deadlift-180": {
+  "status": "skipped",
+  "error": "posted by Buffer (queued there before the Post HQ handoff)"
+ },
+ "ovl-deadlift-180@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-21T12:21:14-05:00",
+  "result": {
+   "post_id": "18121297136023786"
+  }
+ },
+ "ovl-deadlift-180@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-21T12:21:33-05:00",
+  "result": {
+   "post_id": "1501205776406261_122113139661570733"
+  }
  }
 }
