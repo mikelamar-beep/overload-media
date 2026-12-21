@@ -1,5 +1,28 @@
 # TikTok growth playbook: Overload, Haystack + Reel Talk (Dec 13, 2026)
 
+## HAYSTACK RULES (Mike, Dec 21, 2026) — override everything below for Haystack
+Mike: "drop to 2x a day, only the best of the best get posted, pre-posting QA, we can't get <100 views a video."
+
+**Why:** Buffer data, 58 posts, Nov 27–Dec 20. Median views by how many Haystack posts went out in the 24 h before: 0 = 149, 1 = 169, 2 = 121, 3 = 122, 4 = 109, **5 or more = 5** (9 of 13 stayed under 10 views). Bursts stall the account.
+
+**Slots: exactly 2 a day, no 4th carousel slot.** Sun–Thu 12:30 PM and 7:30 PM; Fri 7:45 AM and 12:30 PM; Sat 9:00 PM and 11:00 PM (ET). Never more than 2 posts in any 24 h, except the pinned Southern countdown (on those days, drop regular posts to stay at 2).
+
+**An empty slot beats a weak post.** Never fill a slot with a video that fails the gate.
+
+**The gate (every video, before it is queued):**
+1. `python3 tools/tiktok_qa.py <video> --against <the last 6 posted and queued videos> --caption "<caption>"`. Any BLOCK: don't post. Two or more WARNs: fix or drop. An "opening looks like a recent post" warning always means drop or redesign.
+2. View frames at 0, 0.7 and 2 s. The hook must be readable on frame 0, name a specific situation, and make you want the answer. If you'd scroll past it, drop it.
+3. End card: 1.2 s or less (`tools/trim_endcard.py`). Voiced videos end right after "Haystack."; never cut a word.
+4. Length 8–16 s. In our data, shorter videos hold a larger share of viewers (rank correlation -0.43, 43 posts). Nothing else the checker measures predicted views, so it is a filter for broken or repetitive videos, not a view predictor. The frame review decides.
+5. No plain text-card or white-box carousel template more than twice a week. Lead with animated skits, chat skits and people on camera.
+6. Captions: ask a real question. No "comment AMEN / ME / READY".
+
+**Stall brake:** before queueing, look at the last 3 posts that are 12+ hours old. If all 3 are under 20 views, post nothing for 24 h, then resume at 1 a day until one passes 100.
+
+**Judge a format after 4 posts:** median under 100 = retire it.
+
+`state.json` entries with `"benched"` were pulled on Dec 21 by this gate; never queue them again without a redesign.
+
 ## HARD LIMIT: 2 Overload posts a day (Mike, Dec 21, 2026)
 Overrides everything older, here and in task prompts, including test and experiment slots.
 - At most 2 posts per calendar day (ET) on each Overload account: TikTok, Instagram, Facebook.

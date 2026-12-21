@@ -62,7 +62,7 @@
    "app": "Haystack",
    "enabled": false,
    "dry_run": true,
-   "daily_cap": 6,
+   "daily_cap": 2,
    "privacy": "PUBLIC_TO_EVERYONE",
    "blackout": "sabbath",
    "slots": {

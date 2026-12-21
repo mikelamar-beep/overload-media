@@ -14,6 +14,7 @@ Every TikTok, on every account (Overload, Haystack, Reel Talk and any new one), 
 - `state.json` – what has been queued (video id → date, Buffer post ids).
 
 ## Posting schedule (America/New_York)
+**Superseded Dec 21, 2026: 2 TikToks a day, each through the QA gate. See "HAYSTACK RULES" at the top of growth/PLAYBOOK.md.** Older schedule, for reference:
 TikTok: 3 videos a day (Mike, Dec 12, 2026). Sun–Thu 7:45 AM, 12:30 PM, 7:30 PM; Friday 7:45 AM, 12:30 PM, 3:30 PM (all before sundown); Saturday 9:00 PM, 10:00 PM, 11:00 PM (after sundown, safe year-round).
 Facebook: still 1 a day, at the TikTok evening slot (Sun–Thu 7:30 PM, Fri 12:30 PM, Sat 9:00 PM), using the same video as that TikTok slot. Morning/midday TikTok videos are TikTok-only.
 Every slot gets a different video; a video is never posted twice to the same channel.
