@@ -417,6 +417,42 @@ def reddit_room(q, p, ch, now):
     return None
 
 
+def reddit_connect(ch, team_id):
+    """Link a Reddit channel to the bundle.social team holding the Reddit account; go live (one test post for the
+    first channel on that account, none for the others)."""
+    c = CFG["channels"][ch]
+    team = bs("GET", f"/team/{team_id}")
+    acct = next((a for a in team.get("socialAccounts") or [] if a["type"] == "REDDIT" and not a.get("deletedAt")), None)
+    if not acct:
+        raise RuntimeError(f"bundle.social team '{team.get('name')}' has no Reddit account connected yet")
+    user = acct.get("username") or acct.get("userUsername")
+    set_config(ch, bundle_team=team["id"], reddit_user=user, sr=f"u/{user}")
+    log("connected", channel=ch, reddit_user=user)
+    twin = next((k for k, o in CFG["channels"].items() if k != ch and o.get("platform") == "reddit"
+                 and o.get("bundle_team") == team["id"] and o.get("live_since")), None)
+    if twin and c.get("go_live_after_test"):
+        set_config(ch, dry_run=False, go_live_after_test=None, live_since=dt.datetime.now(TZ).isoformat(timespec="seconds"))
+        log("live", channel=ch, via=twin)
+    elif c.get("go_live_after_test"):
+        golive(ch)
+
+def reddit_autoconnect():
+    """Every 10-minute run: Reddit channels with a bundle_team but no account yet connect themselves as soon as the
+    BUNDLE_SOCIAL_API_KEY secret exists and a Reddit account is linked in that team (checked at most hourly)."""
+    if not os.environ.get("BUNDLE_SOCIAL_API_KEY"):
+        return
+    st = HERE / "creator" / "_reddit_check.txt"
+    if st.exists() and time.time() - float(st.read_text() or 0) < 3600:
+        return
+    st.parent.mkdir(exist_ok=True); st.write_text(str(time.time()))
+    for ch, c in sorted(CFG["channels"].items(), key=lambda kv: kv[1].get("app") != "Overload"):  # Overload first: one test post only
+        if c.get("platform") == "reddit" and c.get("bundle_team") and not c.get("reddit_user"):
+            try:
+                reddit_connect(ch, c["bundle_team"])
+            except (RuntimeError, SystemExit) as e:
+                log("reddit_waiting", channel=ch, why=str(e)[:300]); break
+
+
 # ---------- run ----------
 def already_posted(q, p):
     def key(o):  # text posts (Reddit) have no media: compare titles instead
@@ -428,6 +464,10 @@ def run(args):
     if CFG.get("paused"):
         print("paused in config.json"); return
     tiktok_handoff_check()
+    try:
+        reddit_autoconnect()
+    except Exception as e:  # noqa: BLE001
+        log("reddit_autoconnect_error", error=str(e)[:300])
     tokens = None
     failures = []
     for p in q["posts"]:
@@ -559,21 +599,7 @@ def connect(args):
                                 "expires_at": time.time() + r["expires_in"], "refresh_expires_at": time.time() + r["refresh_expires_in"],
                                 "scope": r.get("scope"), "connected_at": time.time()}
     elif c["platform"] == "reddit":
-        team = bs("GET", f"/team/{(args.code or '').strip()}")
-        acct = next((a for a in team.get("socialAccounts") or [] if a["type"] == "REDDIT" and not a.get("deletedAt")), None)
-        if not acct:
-            raise SystemExit(f"bundle.social team '{team.get('name')}' has no Reddit account connected yet")
-        user = acct.get("username") or acct.get("userUsername")
-        set_config(args.channel, bundle_team=team["id"], reddit_user=user, sr=f"u/{user}")
-        log("connected", channel=args.channel, reddit_user=user)
-        twin = next((k for k, o in CFG["channels"].items() if k != args.channel and o.get("platform") == "reddit"
-                     and o.get("bundle_team") == team["id"] and o.get("live_since")), None)
-        if twin and c.get("go_live_after_test"):  # same account already proved it can post: no second test post
-            set_config(args.channel, dry_run=False, go_live_after_test=None,
-                       live_since=dt.datetime.now(TZ).isoformat(timespec="seconds"))
-            log("live", channel=args.channel, via=twin)
-        elif c.get("go_live_after_test"):
-            golive(args.channel)
+        reddit_connect(args.channel, (args.code or c.get("bundle_team") or "").strip())
         return
     elif (args.fb_token or "").startswith("from:"):
         # Reuse the Page token another connected channel already holds for the same Facebook Page

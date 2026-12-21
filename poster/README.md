@@ -118,6 +118,6 @@ Video/photo entries (`kind` video/photos with `media`) post as a Reddit video; `
 
 **Setup (Mike, ~15 minutes):**
 1. Reddit account for posting (one founder account for all three apps, e.g. a "Mike who builds apps" handle). Use it like a person for a few days (upvote, a couple of normal comments) before promoting anything; brand-new accounts get filtered.
-2. bundle.social free account: https://bundle.social/auth/sign-up → create a team → connect Reddit (sign in as that account) → copy the team id and an API key.
+2. bundle.social: account and team "Post HQ Reddit" already created (Dec 21, signed up with GitHub; API key "Post HQ GitHub" exists). Only step left there: Social accounts -> Reddit -> Connect, signed in as the Reddit account.
 3. GitHub secret `BUNDLE_SOCIAL_API_KEY` at https://github.com/mikelamar-beep/overload-media/settings/secrets/actions. The radar needs nothing.
-4. Connect: run https://github.com/mikelamar-beep/overload-media/actions/workflows/poster.yml with action `connect`, channel `overload-reddit,haystack-reddit`, code = the team id (or paste the team id to Claude). The first channel makes one real test post on the profile; once it works, the other goes live without another test post.
+4. Connect: automatic. Post HQ checks hourly; once `BUNDLE_SOCIAL_API_KEY` is set and a Reddit account is connected in the bundle.social team (id `ad73a822-8ce0-476c-a315-f016aef61c04`, already in config.json), it links both channels, makes one test post on the profile (the queued Overload intro post) and goes live.
