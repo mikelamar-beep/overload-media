@@ -1,0 +1,562 @@
+{
+  "_about": "Founder-led Overload videos (Mike on camera). Batch F1, written Dec 21, 2026. Read by founder/edit_founder.py. Spoken text is what Mike says; [BRACKETS] are filled in by Mike on camera with his real numbers. 'inserts' put a real app screen recording (or a fallback still) on screen starting at the cue phrase. 'list' items pop in at their cue word and stay until list_end.",
+  "brand": {
+    "orange": "FF6B1A",
+    "font": "Inter Display Black",
+    "app_name": "Overload: Gym Workout Planner",
+    "store_line": "Free on the App Store"
+  },
+  "screens": {
+    "S1": {
+      "what": "Setup: tap a muscle group (Chest), drag the time slider to 45 min, tap Build",
+      "secs": 8,
+      "fallback": "batch2/screens/recovery/01.png"
+    },
+    "S2": {
+      "what": "The built workout list: scroll slowly so warm-up sets and a superset are visible",
+      "secs": 8,
+      "fallback": "batch2/screens/block/02.png"
+    },
+    "S3": {
+      "what": "Workout view on Bench: the PR SHOT card ('beats your best') + set rows",
+      "secs": 6,
+      "fallback": "batch2/screens/prshot/01.png"
+    },
+    "S4": {
+      "what": "Log a set (tap the weight/reps, tap done), let the rest timer start and run 3 seconds",
+      "secs": 7,
+      "fallback": "batch2/screens/rest/01.png"
+    },
+    "S5": {
+      "what": "The PR moment / PR list for one lift",
+      "secs": 5,
+      "fallback": "batch2/screens/prshot/03.png"
+    },
+    "S6": {
+      "what": "Progress tab: this week's workouts + sets per muscle, scroll slowly",
+      "secs": 6,
+      "fallback": "batch2/screens/streak/02.png"
+    },
+    "S7": {
+      "what": "Progress tab: growth check (strength % up per muscle), scroll slowly",
+      "secs": 6,
+      "fallback": "batch2/screens/growth/01.png"
+    },
+    "S8": {
+      "what": "Time picker: drag from 20 min all the way to 2 hrs and back to 45",
+      "secs": 6,
+      "fallback": "batch2/screens/block/01.png"
+    },
+    "S9": {
+      "what": "F12 day only: build a 20-min Chest workout (tap Chest, set 20 min, Build), then scroll the list",
+      "secs": 8,
+      "fallback": null
+    }
+  },
+  "videos": [
+    {
+      "id": "F01",
+      "title": "I'm 48. This is how I train now.",
+      "format": "Age-credibility talking head + lift cutaways",
+      "why": "Age-first hooks were the biggest outliers for men 35-55: @iamdonburch 'I'm 53. This is how I train now' 86x his median; @brandonrasean 'I'm going to be 42 next year' 64x.",
+      "target_secs": "30-35",
+      "location": "Gym, against a plain wall or the rack, no other members in frame",
+      "wardrobe": "Plain dark tee (black/charcoal). No logos.",
+      "hook_text": "I'M 48. THIS IS HOW I TRAIN NOW.",
+      "hook_key": "48",
+      "spoken": "I'm 48. I've got kids, a full-time job, and about 45 minutes. So this is how I train now. Six days a week, one muscle group a day. Every session starts with warm-up sets, because at 48 I can't walk in cold and max out. Then there's one goal: beat last week. One more rep or five more pounds. That's it. I got tired of tracking that in my notes app, so I built an app that does it for me. It's called Overload.",
+      "parts": [
+        "A: whole script to camera, one take"
+      ],
+      "broll": [
+        "G1 walking into the gym, phone low, 4 sec",
+        "G2 one warm-up set, light weight, side angle, 5 sec",
+        "G3 one hard working set, last 2 reps, 6 sec"
+      ],
+      "cutaways": [
+        {
+          "cue": "six days a week",
+          "broll": "G1",
+          "dur": 2.4
+        },
+        {
+          "cue": "warm-up sets",
+          "broll": "G2",
+          "dur": 2.6
+        },
+        {
+          "cue": "beat last week",
+          "broll": "G3",
+          "dur": 2.8
+        }
+      ],
+      "inserts": [
+        {
+          "cue": "built an app",
+          "screen": "S3",
+          "dur": 3.6
+        }
+      ],
+      "music": "bed",
+      "tiktok_caption": "48, full-time job, 45 minutes a day. Here's the whole system 👇 How old are you and still lifting? Just the number. Overload (Gym Workout Planner on the App Store)\n#gymtok #over40fitness #progressiveoverload #dadstrength #buildinpublic",
+      "ig_caption": "48. Full-time job. Kids. 45 minutes.\n\nThis is how I train now:\n→ 6 days, one muscle group a day\n→ warm-up sets every session\n→ beat last week: one more rep or 5 more lbs\n\nI built Overload so I'd stop tracking it in my notes app. On the App Store.\n\nHow old are you and still lifting? Just the number 👇\n\n#over40fitness #progressiveoverload #musclebuilding #dadstrength #fitover40"
+    },
+    {
+      "id": "F02",
+      "title": "I'm 48 and I built my own workout app",
+      "format": "Founder origin story, car talking head",
+      "why": "The core of the Boston Reels pitch: founder-to-camera origin. Car talking heads are low-effort and broke out (@shanemichaelstv 66x).",
+      "target_secs": "35-40",
+      "location": "Your car, parked, right after a workout. Phone on a dash/vent mount at eye level, windshield light on your face.",
+      "wardrobe": "Same gym tee, a little sweaty is fine (it's proof).",
+      "hook_text": "I'M 48 AND I BUILT MY OWN WORKOUT APP",
+      "hook_key": "BUILT",
+      "spoken": "I'm 48 and I built my own workout app. Here's why. My problem was never motivation. It was walking into the gym with no plan and no idea what I did last week. Every app I tried either made me build workouts by hand, or ran a program made for a 22-year-old. So I built my own. I tell it which muscles and how much time I've got, 20 minutes or two hours, and it builds the workout, warm-ups included, and tells me exactly what to beat. I'm not a big company. It's just me. It's called Overload, and it's on the App Store.",
+      "parts": [
+        "A: whole script, one take"
+      ],
+      "broll": [],
+      "cutaways": [],
+      "inserts": [
+        {
+          "cue": "which muscles",
+          "screen": "S1",
+          "dur": 3.4
+        },
+        {
+          "cue": "warm-ups included",
+          "screen": "S2",
+          "dur": 3.0
+        }
+      ],
+      "music": "none",
+      "tiktok_caption": "Built this because nothing fit a 48-year-old with 45 minutes. What's the one thing your workout app gets wrong? 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #buildinpublic #indieapp #over40fitness #workoutapp",
+      "ig_caption": "I'm 48 and I built my own workout app.\n\nNot a startup. Not a team. Just a guy who was tired of walking into the gym with no plan.\n\nTell it your muscles + your time (20 min to 2 hrs) → it builds the workout, warm-ups included, and tells you exactly what to beat.\n\nOverload: Gym Workout Planner. On the App Store.\n\nWhat's the one thing your workout app gets wrong? 👇\n\n#buildinpublic #indieapp #over40fitness #workoutapp #progressiveoverload"
+    },
+    {
+      "id": "F03",
+      "title": "Same weight for 3 months? This is why.",
+      "format": "One-principle explainer with app screen payoff",
+      "why": "@stefantantari progressive-overload explainer: 691K, 44x median, 24 sec, voice only. Concrete one-principle posts already win on @overloadlifts (double progression was the best performer).",
+      "target_secs": "28-32",
+      "location": "Gym, standing next to a loaded bar or dumbbell rack",
+      "wardrobe": "Dark tee",
+      "hook_text": "SAME WEIGHT FOR 3 MONTHS?",
+      "hook_key": "3 MONTHS",
+      "spoken": "If you've been lifting the same weight for three months, this is why you're not growing. Your muscles adapt to what you give them. Same thing every week, no reason to change. Pick a rep range, say 8 to 12. When you hit 12 on every set, add weight and drop back to 8. Then build back up. That's double progression, and it works whether you're 25 or 50. My app does the math, so I always know the number to beat.",
+      "parts": [
+        "A: whole script, one take"
+      ],
+      "broll": [
+        "G4 dumbbell press, a set of 12 (count on fingers is fine), 6 sec",
+        "G5 loading a heavier dumbbell / adding a plate, 3 sec"
+      ],
+      "cutaways": [
+        {
+          "cue": "hit 12",
+          "broll": "G4",
+          "dur": 2.4
+        },
+        {
+          "cue": "add weight",
+          "broll": "G5",
+          "dur": 2.0
+        }
+      ],
+      "inserts": [
+        {
+          "cue": "does the math",
+          "screen": "S3",
+          "dur": 3.4
+        }
+      ],
+      "list": [
+        {
+          "cue": "8 to 12",
+          "text": "PICK A RANGE: 8–12"
+        },
+        {
+          "cue": "hit 12",
+          "text": "HIT 12 ON EVERY SET"
+        },
+        {
+          "cue": "add weight",
+          "text": "ADD WEIGHT → BACK TO 8"
+        }
+      ],
+      "list_end": "double progression",
+      "music": "bed",
+      "tiktok_caption": "Double progression in 30 seconds. Save it for your next session. What rep range do you live in? 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #progressiveoverload #hypertrophy #gymtips #over40fitness",
+      "ig_caption": "Same weight for 3 months = same body for 3 months.\n\nDouble progression:\n1. Pick a range (8–12)\n2. Hit 12 on every set\n3. Add weight, drop back to 8\n4. Repeat\n\nWorks at 25. Works at 50. Overload does the math for you (on the App Store).\n\nSave this for your next session.\n\n#progressiveoverload #hypertrophy #gymtips #musclebuilding #over40fitness"
+    },
+    {
+      "id": "F04",
+      "title": "My 6-day split at 48",
+      "format": "Talking head with checklist that fills in on screen",
+      "why": "@jtkellyfit 'The best workout split' with items appearing on screen: 402K, 64x median. @aryc.fitness 'My current 6 day split': 46x. Screenshot/save bait.",
+      "target_secs": "25-30",
+      "location": "Gym, seated on a bench, facing camera",
+      "wardrobe": "Dark tee",
+      "hook_text": "MY 6-DAY SPLIT AT 48",
+      "hook_key": "48",
+      "confirm": "Say your REAL days. Change the days below in the script (and tell me) if your split is different.",
+      "spoken": "People ask how I train at 48. Six days, one muscle group a day. Monday, chest. Tuesday, back. Wednesday, shoulders. Thursday, legs. Friday, arms. Saturday, whatever's lagging. Sunday I rest. Is a bro split perfect for everybody? No. But it's the one I'll actually show up for, and showing up beats a perfect plan you quit. Screenshot this if you need a place to start.",
+      "parts": [
+        "A: whole script, one take"
+      ],
+      "broll": [],
+      "cutaways": [],
+      "inserts": [],
+      "list": [
+        {
+          "cue": "Monday",
+          "text": "MON · CHEST"
+        },
+        {
+          "cue": "Tuesday",
+          "text": "TUE · BACK"
+        },
+        {
+          "cue": "Wednesday",
+          "text": "WED · SHOULDERS"
+        },
+        {
+          "cue": "Thursday",
+          "text": "THU · LEGS"
+        },
+        {
+          "cue": "Friday",
+          "text": "FRI · ARMS"
+        },
+        {
+          "cue": "Saturday",
+          "text": "SAT · WEAK POINT"
+        },
+        {
+          "cue": "Sunday",
+          "text": "SUN · REST"
+        }
+      ],
+      "list_end": "END",
+      "music": "bed",
+      "tiktok_caption": "My split at 48. What's yours? Drop it like MON/TUE/WED 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #workoutsplit #brosplit #over40fitness #gymroutine",
+      "ig_caption": "My 6-day split at 48:\nMON chest\nTUE back\nWED shoulders\nTHU legs\nFRI arms\nSAT weak point\nSUN rest\n\nNot perfect for everyone. Perfect for showing up. Overload builds each day to fit my time (on the App Store).\n\nWhat's yours? 👇\n\n#workoutsplit #brosplit #over40fitness #gymroutine #musclebuilding"
+    },
+    {
+      "id": "F05",
+      "title": "PR or not? Week [N]",
+      "format": "Recurring series: setup to camera, real lift, result",
+      "why": "@60plusfitnessjourney narrating a PR attempt: 220K, 75x median. A weekly series gives people a reason to follow and come back.",
+      "target_secs": "20-30",
+      "location": "Gym, at the station for the lift",
+      "wardrobe": "Dark tee",
+      "series": true,
+      "hook_text": "WEEK [N]: PR OR NOT?",
+      "hook_key": "PR",
+      "spoken": "Week [N] of trying to hit a PR every single week. Last week I got [WEIGHT] for [REPS] on [LIFT]. Today the app says [TARGET WEIGHT] for [TARGET REPS]. Let's see. ... [Got it. / Missed it by one.] Either way it's logged, and next week's number is already waiting.",
+      "parts": [
+        "A: setup line to camera (before the lift)",
+        "B: the full set, camera on tripod, side angle, let natural sound run",
+        "C: result line to camera, still breathing hard (record right after racking)"
+      ],
+      "broll": [],
+      "cutaways": [],
+      "inserts": [
+        {
+          "cue": "app says",
+          "screen": "S3",
+          "dur": 2.6
+        },
+        {
+          "cue": "logged",
+          "screen": "S5",
+          "dur": 2.4
+        }
+      ],
+      "music": "none",
+      "edit_note": "Part B (the set) keeps its natural gym sound, uncut: run the editor with --keep 2.",
+      "tiktok_caption": "Week [N] of chasing a PR every week at 48. Did I get it? Should I go heavier next week? Yes or no 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #prday #progressiveoverload #over40fitness #benchpress",
+      "ig_caption": "Week [N]: PR or not?\n\nEvery week I try to beat last week. Some weeks I get it, some weeks I don't. Either way it's logged and next week's number is waiting.\n\nFollow along 👊 Overload: Gym Workout Planner is on the App Store.\n\n#prday #progressiveoverload #over40fitness #strengthtraining #gymmotivation"
+    },
+    {
+      "id": "F06",
+      "title": "Guys over 40 don't need a new program",
+      "format": "Hot take, single shot",
+      "why": "Opinion-led talking heads aimed at men 40+ broke out (@petercoyle.coaching 43x, @scottf.patterson 127x). Debate one-liners already work on @overloadlifts.",
+      "target_secs": "20-25",
+      "location": "Gym, walking slowly toward the camera OR standing at the rack",
+      "wardrobe": "Dark tee",
+      "hook_text": "MOST GUYS OVER 40 DON'T NEED A NEW PROGRAM",
+      "hook_key": "OVER 40",
+      "spoken": "Most guys over 40 don't need a new program. They need a logbook. If you can't tell me what you benched last Tuesday, you're guessing. And guessing feels like working hard while nothing changes. Write it down. Paper, notes app, whatever. Or use the app I built for exactly this. Just stop guessing.",
+      "parts": [
+        "A: whole script, one take"
+      ],
+      "broll": [],
+      "cutaways": [],
+      "inserts": [
+        {
+          "cue": "app I built",
+          "screen": "S7",
+          "dur": 2.8
+        }
+      ],
+      "music": "none",
+      "tiktok_caption": "Agree or disagree? One word 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #over40fitness #hottake #progressiveoverload #liftingtips",
+      "ig_caption": "Most guys over 40 don't need a new program.\n\nThey need a logbook.\n\nIf you can't say what you benched last Tuesday, you're guessing. Paper, notes app, or Overload (on the App Store). Just stop guessing.\n\nAgree or disagree? 👇\n\n#over40fitness #liftingtips #progressiveoverload #strengthtraining #menshealth"
+    },
+    {
+      "id": "F07",
+      "title": "45 minutes. That's what I get.",
+      "format": "Dad/time-crunch talking head + app demo",
+      "why": "Busy-dad framing is the gap: the 40+ breakouts are coaches, not dads with a job. The time picker is Overload's clearest difference (20 min to 2 hrs).",
+      "target_secs": "25-30",
+      "location": "Car in the gym parking lot before the workout, morning light",
+      "wardrobe": "Hoodie over gym tee",
+      "hook_text": "45 MINUTES. THAT'S WHAT I GET.",
+      "hook_key": "45 MINUTES",
+      "spoken": "Forty-five minutes. That's what I get. Full-time job, family, a couple side businesses. So here's how I make 45 count. Supersets on the small stuff. Short rest on isolation work. Full rest on the big lifts. I tell the app I've got 45 minutes, it builds the workout to fit, and it lands right around 45. No standing around figuring out what's next.",
+      "parts": [
+        "A: whole script, one take"
+      ],
+      "broll": [
+        "G6 superset: two dumbbell moves back to back, 5 sec"
+      ],
+      "cutaways": [
+        {
+          "cue": "supersets",
+          "broll": "G6",
+          "dur": 2.4
+        }
+      ],
+      "inserts": [
+        {
+          "cue": "45 minutes, it builds",
+          "screen": "S8",
+          "dur": 3.2
+        },
+        {
+          "cue": "workout to fit",
+          "screen": "S2",
+          "dur": 2.6
+        }
+      ],
+      "music": "bed",
+      "tiktok_caption": "How much time do you actually get to train? Just the number of minutes 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #busydad #dadstrength #over40fitness #supersets",
+      "ig_caption": "45 minutes. That's what I get.\n\n→ supersets on the small stuff\n→ short rest on isolation\n→ full rest on the big lifts\n\nI tell Overload 45 minutes and it builds the workout to fit (on the App Store).\n\nHow many minutes do you get? 👇\n\n#busydad #dadstrength #over40fitness #supersets #workoutplan"
+    },
+    {
+      "id": "F08",
+      "title": "The one thing I don't skip at 48",
+      "format": "Tip + demo",
+      "why": "Over-40 safety tips ('DO NOT bench over 40 until...' @coachtahj_ 36x) pull this audience. Warm-up sets are built into Overload and are a real need of yours.",
+      "target_secs": "25-30",
+      "location": "Gym, at the bench",
+      "wardrobe": "Dark tee",
+      "hook_text": "THE ONE THING I DON'T SKIP AT 48",
+      "hook_key": "DON'T SKIP",
+      "spoken": "Here's the one thing I don't skip at 48. Warm-up sets. Before my first working set I do two or three lighter sets and build up, something like half, then around three quarters of my working weight. It's not cardio. It's practice reps for the exact lift I'm about to do. My app puts them in automatically, so I never skip them.",
+      "parts": [
+        "A: whole script, one take"
+      ],
+      "broll": [
+        "G7 empty bar / light warm-up set on bench, 4 sec",
+        "G8 adding plates between warm-up sets, 3 sec"
+      ],
+      "cutaways": [
+        {
+          "cue": "two or three lighter sets",
+          "broll": "G7",
+          "dur": 2.6
+        },
+        {
+          "cue": "three quarters",
+          "broll": "G8",
+          "dur": 2.2
+        }
+      ],
+      "inserts": [
+        {
+          "cue": "puts them in",
+          "screen": "S2",
+          "dur": 3.0
+        }
+      ],
+      "list": [
+        {
+          "cue": "half",
+          "text": "SET 1 · ~50%"
+        },
+        {
+          "cue": "three quarters",
+          "text": "SET 2 · ~75%"
+        },
+        {
+          "cue": "practice reps",
+          "text": "THEN WORK SETS"
+        }
+      ],
+      "list_end": "puts them in",
+      "music": "bed",
+      "tiktok_caption": "Do you warm up or go straight to working sets? Honest answer 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #warmup #over40fitness #benchpress #liftingtips",
+      "ig_caption": "The one thing I don't skip at 48: warm-up sets.\n\n~50% → ~75% → work sets.\nPractice reps for the exact lift, not cardio.\n\nOverload builds them into every workout (on the App Store).\n\n#warmup #over40fitness #liftingtips #benchpress #strengthtraining"
+    },
+    {
+      "id": "F09",
+      "title": "\"How do you know what weight to use?\"",
+      "format": "Answering a common question, phone in hand",
+      "why": "@xxdreambody101xx creator + app screen: 1.9M, 49x. The hook shows the question as plain text, never a made-up TikTok comment.",
+      "target_secs": "20-25",
+      "location": "Gym, holding the phone with Overload open, turning it to camera on the cue",
+      "wardrobe": "Dark tee",
+      "hook_text": "\"HOW DO YOU KNOW WHAT WEIGHT TO USE?\"",
+      "hook_key": "WEIGHT",
+      "spoken": "How do I know what weight to use? I don't guess anymore. This tells me. It looks at what I did last time. If I hit the top of my rep range, it adds weight. If I didn't, it keeps the weight and I chase more reps. Heavy days and volume days rotate on their own. I just show up and beat the number.",
+      "parts": [
+        "A: whole script, phone in hand; on 'This tells me' turn the screen toward the lens for 2 sec"
+      ],
+      "broll": [],
+      "cutaways": [],
+      "inserts": [
+        {
+          "cue": "what I did last time",
+          "screen": "S3",
+          "dur": 3.0
+        },
+        {
+          "cue": "heavy days",
+          "screen": "S2",
+          "dur": 2.4
+        }
+      ],
+      "music": "bed",
+      "tiktok_caption": "No more guessing at the rack. How do YOU pick your weight? 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #progressiveoverload #workoutapp #gymtips #over40fitness",
+      "ig_caption": "\"How do you know what weight to use?\"\n\nI don't guess. Overload checks last session:\n→ hit the top of your range = add weight\n→ didn't = same weight, chase reps\n→ heavy + volume days rotate on their own\n\nOn the App Store.\n\n#progressiveoverload #workoutapp #gymtips #over40fitness #strengthtraining"
+    },
+    {
+      "id": "F10",
+      "title": "3 things I wish I knew about lifting at 25",
+      "format": "Listicle talking head",
+      "why": "'Things I wish I knew' is in your saved hook list; age-contrast posts ('What you trained like at 20 vs after 30', @noneckbecht 45x) pull 35-55 men.",
+      "target_secs": "30-35",
+      "location": "Home garage or porch, natural light, standing",
+      "wardrobe": "Casual tee or flannel (off-duty dad look)",
+      "hook_text": "3 THINGS I WISH I KNEW AT 25",
+      "hook_key": "AT 25",
+      "spoken": "Three things I wish I knew about lifting at 25. One: write everything down. You can't beat a number you don't remember. Two: soreness isn't the goal. The weight going up over time is. Three: the program you'll do for a year beats the perfect one you'll do for a month. I'm 48 now, and those three are basically why I built my app.",
+      "parts": [
+        "A: whole script, one take"
+      ],
+      "broll": [],
+      "cutaways": [],
+      "inserts": [
+        {
+          "cue": "built my app",
+          "screen": "S7",
+          "dur": 2.8
+        }
+      ],
+      "list": [
+        {
+          "cue": "One",
+          "text": "1 · WRITE IT DOWN"
+        },
+        {
+          "cue": "Two",
+          "text": "2 · WEIGHT UP > SORENESS"
+        },
+        {
+          "cue": "Three:",
+          "text": "3 · A YEAR > A MONTH"
+        }
+      ],
+      "list_end": "I'm 48 now",
+      "music": "bed",
+      "tiktok_caption": "What would you tell 25-year-old you? One line 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #liftingtips #over40fitness #gymadvice #progressiveoverload",
+      "ig_caption": "3 things I wish I knew at 25:\n\n1. Write everything down.\n2. Soreness isn't the goal. The weight going up is.\n3. The plan you'll do for a year beats the perfect one you'll do for a month.\n\nSave this. Send it to someone who's 25.\n\n#liftingtips #gymadvice #over40fitness #progressiveoverload #musclebuilding"
+    },
+    {
+      "id": "F11",
+      "title": "Building a workout app at 48: honest update #[N]",
+      "format": "Build-in-public desk update (recurring)",
+      "why": "Builder-in-public is the founder angle no gym creator can copy, and it turns viewers into testers. Numbers come from your real RevenueCat/PostHog dashboards; I fill them in, nothing invented.",
+      "target_secs": "30-40",
+      "location": "At your Mac, Overload on screen behind you or phone in hand",
+      "wardrobe": "Whatever you wear at work",
+      "series": true,
+      "hook_text": "I BUILT A WORKOUT APP AT 48. HONEST UPDATE.",
+      "hook_key": "HONEST",
+      "spoken": "I launched a workout app on the App Store at 48. Here's the honest update. [X] people have downloaded it. [Y] worked out in it this week. The most requested thing is [FEATURE], and this week I shipped [WHAT SHIPPED]. If you lift and you've got an opinion, tell me what to build next. I read every comment.",
+      "parts": [
+        "A: whole script, one take (I send you the filled-in numbers the morning you film)"
+      ],
+      "broll": [],
+      "cutaways": [],
+      "inserts": [
+        {
+          "cue": "this week I shipped",
+          "screen": "S6",
+          "dur": 3.0
+        }
+      ],
+      "music": "none",
+      "tiktok_caption": "Indie app, one guy, 48. What should I build next? 👇 Overload (Gym Workout Planner on the App Store)\n#buildinpublic #indieapp #gymtok #appdeveloper #over40",
+      "ig_caption": "Honest update #[N] on building a workout app at 48.\n\nTell me what to build next. I read every comment 👇\n\n#buildinpublic #indieapp #appdeveloper #workoutapp #over40"
+    },
+    {
+      "id": "F12",
+      "title": "My entire workout when I only have 20 minutes",
+      "format": "Voiceover over gym clips + app screens (minimal on-camera)",
+      "why": "Routine walk-throughs with voiceover broke out (@donmirlfit 51x). Gives a filming-light option for weeks you're short on time.",
+      "target_secs": "30-35",
+      "location": "Gym on a day you only have 20 minutes; car afterward for the rest of the script",
+      "wardrobe": "Dark tee",
+      "hook_text": "MY WHOLE WORKOUT IN 20 MINUTES",
+      "hook_key": "20 MINUTES",
+      "spoken": "Twenty minutes. That's all I had today, so here's the whole thing. I told the app chest, twenty minutes. Two warm-up sets on incline press, then three working sets. Superset flyes with push-ups. One drop set to finish. Done in twenty. Short sessions still count when the numbers go up.",
+      "parts": [
+        "A: hook line to camera in the gym, 3 sec",
+        "B: the rest of the script to camera in the car after the workout (the exercise clips cover most of it)"
+      ],
+      "broll": [
+        "G9 incline press warm-up",
+        "G10 incline press working set",
+        "G11 flyes into push-ups",
+        "G12 drop set, last reps"
+      ],
+      "cutaways": [
+        {
+          "cue": "warm-up sets",
+          "broll": "G9",
+          "dur": 2.4
+        },
+        {
+          "cue": "three working sets",
+          "broll": "G10",
+          "dur": 2.8
+        },
+        {
+          "cue": "flyes",
+          "broll": "G11",
+          "dur": 3.0
+        },
+        {
+          "cue": "drop set",
+          "broll": "G12",
+          "dur": 2.6
+        }
+      ],
+      "inserts": [
+        {
+          "cue": "told the app",
+          "screen": "S9",
+          "dur": 2.8
+        }
+      ],
+      "music": "bed",
+      "verify": "Film this on a day you really only have 20 minutes, not as the end of a longer session. The exercises you say must match the clips (zero-mistakes rule): if you do different moves, say those moves.",
+      "tiktok_caption": "20 minutes still counts. What's your go-to short workout? 👇 Overload (Gym Workout Planner on the App Store)\n#gymtok #20minuteworkout #chestday #busydad #over40fitness",
+      "ig_caption": "20 minutes. Whole workout.\n\n→ 2 warm-up sets, incline press\n→ 3 working sets\n→ flyes superset push-ups\n→ 1 drop set\n\nOverload built it to fit 20 min (on the App Store).\n\n#20minuteworkout #chestday #busydad #over40fitness #supersets"
+    }
+  ]
+}

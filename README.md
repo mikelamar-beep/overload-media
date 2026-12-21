@@ -6,6 +6,9 @@ Every TikTok, on every account (Overload, Haystack, Reel Talk and any new one), 
 
 Finished marketing videos for the Overload app (@overloadlifts), hosted here so Buffer can pull them for scheduled TikTok posts.
 
+## Founder-led videos (Mike on camera, from Dec 21, 2026)
+Scripts, editor and rules: `founder/README.md`. Founder videos take the 6:30 PM slot on Mon/Wed/Fri; the autopilot keeps its other slots.
+
 ## Haystack
 
 The `haystack/` folder holds the Haystack (Adventist dating app) video pipeline, scripts and finished videos. See `haystack/README.md`.
