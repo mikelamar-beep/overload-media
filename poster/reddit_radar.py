@@ -12,7 +12,7 @@ the Apify actor's site-wide Reddit search instead. Runs every 6 hours in .github
 radar.json: {"updated": ..., "leads": [{id, app, url, title, subreddit, author, created, comments, score, snippet,
 query, fit, first_seen, status}]}. status is "new" until the daily Reddit task marks it "drafted", "replied" or "skip".
 """
-import argparse, datetime as dt, json, os, re, sys
+import argparse, datetime as dt, json, os, re, sys, time
 from pathlib import Path
 
 import requests
@@ -33,8 +33,12 @@ def arctic(app, cfg):
     for sub in cfg["watch_subreddits"]:
         since = after
         for _ in range(5):
-            r = requests.get(AS, timeout=60, headers={"User-Agent": "PostHQ-radar/1.0"},
-                             params={"subreddit": sub, "after": since, "limit": 100, "sort": "asc"})
+            for attempt in range(4):  # Arctic Shift asks callers to slow down (HTTP 422 "Timeout"): back off and retry
+                time.sleep(2 + attempt * 6)
+                r = requests.get(AS, timeout=90, headers={"User-Agent": "PostHQ-radar/1.0"},
+                                 params={"subreddit": sub, "after": since, "limit": 100, "sort": "asc"})
+                if r.status_code not in (422, 429, 500, 502, 503, 504):
+                    break
             if r.status_code >= 300:
                 print("arctic-shift", sub, r.status_code, r.text[:200]); break
             rows = r.json().get("data") or []
@@ -48,6 +52,7 @@ def arctic(app, cfg):
             if len(rows) < 100:
                 break
             since = rows[-1]["created_utc"]
+    print(f"{app}: {len(out)} recent posts read from {len(cfg['watch_subreddits'])} subreddits")
     return out
 
 def fetch(app, cfg):
@@ -71,9 +76,11 @@ def text_of(it):
 def fit(it, cfg):
     """0-100: matches the app's words, asks for a recommendation, has room to be seen (not buried, not dead)."""
     t = text_of(it).lower()
-    if not any(w in t for w in cfg["must"]) or any(w in t for w in cfg["exclude"]):
+    home = (it.get("subreddit") or "").lower() in {x.lower() for x in cfg.get("home_subreddits", [])}
+    words = cfg["must"] + (cfg.get("home_must", []) if home else [])
+    if not any(re.search(r"\b" + re.escape(w) + r"\b", t) for w in words) or any(w in t for w in cfg["exclude"]):
         return 0
-    s = 40 + 10 * min(3, sum(w in t for w in cfg["must"]))
+    s = 40 + 10 * min(3, sum(bool(re.search(r"\b" + re.escape(w) + r"\b", t)) for w in words))
     if QUESTION.search(it.get("title") or ""):
         s += 20
     n = it.get("numComments") or 0
