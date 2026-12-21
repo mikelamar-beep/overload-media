@@ -1209,31 +1209,6 @@
    "source": "haystack/batch-18"
   },
   {
-   "id": "hay-66-card-one-conference-over",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-22T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-07/66-card-one-conference-over.mp4"
-   ],
-   "caption": "How many singles at YOUR church? Be honest 👇\n\nMeet Seventh-day Adventist singles near you and beyond.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sdayoungadults #adventistchurch #christiansingles",
-   "ai": false,
-   "source": "haystack/batch-07",
-   "buffer_post": "6b21930a93c5b5ab8e49e3df"
-  },
-  {
-   "id": "hayfb-66-card-one-conference-over",
-   "channel": "haystack-facebook",
-   "due": "2026-12-22T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-07/66-card-one-conference-over.mp4"
-   ],
-   "caption": "How many singles at your church? Be honest 😂 Haystack helps Seventh-day Adventist singles meet beyond their home church. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-07"
-  },
-  {
    "id": "rt-2026-12-22-2030",
    "channel": "reeltalk-tiktok",
    "due": "2026-12-22T20:30:00-05:00",
@@ -1468,20 +1443,6 @@
    "angle": "debate"
   },
   {
-   "id": "hay-137-chat-nature-walk-ask",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-24T07:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-14/137-chat-nature-walk-ask.mp4"
-   ],
-   "caption": "Which speaker gets YOU to camp meeting? 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #adventisthumor #adventistlife",
-   "ai": false,
-   "source": "haystack/batch-14",
-   "buffer_post": "6b24365b76f5ded18efebbad",
-   "title": "How Adventists actually meet new people (camp meeting speakers)"
-  },
-  {
    "id": "ovl-bench-200",
    "channel": "overload-tiktok",
    "due": "2026-12-24T12:15:00-05:00",
@@ -1575,29 +1536,6 @@
    "source": "slides/set2",
    "angle": "another-person",
    "hook": "When your friend says rest days are for the weak"
-  },
-  {
-   "id": "hay-84-car-auntie-setup",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-24T21:30:00-05:00",
-   "kind": "photos",
-   "media": [
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-01.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-02.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-03.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-04.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-05.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-06.jpg",
-    "haystack/videos/batch-08/84-car-auntie-setup/slide-07.jpg"
-   ],
-   "caption": "Tag the auntie who does this 😂👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #sdahumor #adventistlife",
-   "title": "When the potluck auntie tries to set you up with her nephew",
-   "ai": false,
-   "source": "haystack/batch-08",
-   "angle": "another-person",
-   "hook": "When the potluck auntie tries to set you up with her nephew",
-   "buffer_post": "6b24365c978e13739a44682b",
-   "slot": "carousel4"
   },
   {
    "id": "ovl-ten-pullups",
@@ -1818,21 +1756,6 @@
    "ai": false,
    "source": "haystack/batch-07",
    "buffer_post": "6b282abfc7a6e541bd5b8004"
-  },
-  {
-   "id": "hay-100-vo-potluck-first-date",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-27T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-09/100-vo-potluck-first-date.mp4"
-   ],
-   "caption": "Hot take: camp meeting is the best singles mixer. Agree or disagree? 👇\n\nSeventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #sdayoungadults #christiandating",
-   "ai": false,
-   "source": "haystack/batch-09",
-   "buffer_post": "6b282abf1ade8fa540ba51fc",
-   "title": "Hot take: camp meeting is the best singles mixer",
-   "hook": "Hot take: camp meeting is the best singles mixer"
   },
   {
    "id": "hay-65-card-adventist-flirting",

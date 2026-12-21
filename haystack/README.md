@@ -97,6 +97,9 @@ Apify competitor research (Haystack project doc `claude/tiktok-competitor-resear
 - Animated skits: cold-open on the character's most confrontational line (`"hook": true`, `"speaker"`, plus a `"small"` context line in parentheses), e.g. GRANDMA: "So. Are you baptized?"
 - `"sfx": true` on the video adds an impact hit at 0 s and a message pop on every chat bubble; image hook scenes get a punch-in zoom and no caption fade.
 
+## HARD RULE: never say "conference" (Mike, Dec 21, 2026)
+Nobody talks about "conferences" like that. Never use "conference" (or "conferences") in any Haystack script, voiceover, on-screen text, title or caption: no "one conference over", "what's your conference?", "three conferences in one tent". Say it the way people do: "the next town over", "a few churches over", "a few states away", "people from all over", "what church do you go to?". Before queueing a batch, grep it: `grep -ril conference haystack/batches/batch-NN.json` must print nothing. Pulled from the queue on Dec 21 for this: 66, 84, 100, 137 (Buffer posts moved to drafts).
+
 ## Content rules: camp meeting and Sabbath (Mike, Dec 21, 2026)
-- Camp meeting is about the speakers. People rally around big-name Adventist speakers, so the angle is the crowd they draw (new faces, three conferences in one tent, "who's speaking?"). No "everyone is your cousin" jokes about camp meeting.
+- Camp meeting is about the speakers. People rally around big-name Adventist speakers, so the angle is the crowd they draw (new faces, people from all over in one tent, "who's speaking?"). No "everyone is your cousin" jokes about camp meeting.
 - Sabbath (including Sabbath afternoon and Sabbath lunch) is never framed as a date. Date night is Saturday night after sundown.
