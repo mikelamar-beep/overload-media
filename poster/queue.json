@@ -1905,13 +1905,13 @@
       "due": "2026-12-25T20:30:00-05:00",
       "kind": "video",
       "media": [
-        "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b286ec9cbd811272168ab9a"
+        "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b2879ef019212962db75edd"
       ],
-      "caption": "settle it in the comments: subtitles ON or OFF? 👇 #couples #subtitles #movienight #couplecomedy #relationships",
-      "title": "subtitles ON or OFF",
+      "caption": "horror vs rom-com, settled in 2 seconds 🍿 Search \"Reel Talk couples\" on the App Store. It's free. #couples #movienight #datenight #whattowatch #relationships",
+      "title": "horror vs rom-com, settled in 2 seconds",
       "ai": true,
-      "source": "buffer-asset/6b286ec9cbd811272168ab9a",
-      "hook": "subtitles ON or OFF",
+      "source": "buffer-asset/6b2879ef019212962db75edd",
+      "hook": "horror vs rom-com, settled in 2 seconds",
       "angle": "hook-split"
     }
   ]
