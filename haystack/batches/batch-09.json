@@ -442,30 +442,30 @@
   },
   {
    "id": "100-vo-potluck-first-date",
-   "voice": "af_heart",
+   "voice": "eleven:nicole",
    "music": 292,
    "scenes": [
     {
-     "clip": 4205,
+     "clip": 48410,
      "start": 1,
      "dur": 2.4,
-     "text": "Hot take: Sabbath lunch is the best first date",
-     "say": "Hot take. Sabbath lunch is the best first date.",
+     "text": "Hot take: camp meeting is the best singles mixer",
+     "say": "Hot take. Camp meeting is the best singles mixer there is.",
      "pos": "top"
     },
     {
-     "clip": 21632,
+     "clip": 12587,
      "start": 1,
-     "dur": 2.3,
-     "text": "No pressure, good food, people nearby",
-     "say": "No pressure. Good food. People nearby."
+     "dur": 2.6,
+     "text": "Big-name speaker = three conferences in one tent",
+     "say": "Book a big-name speaker, and three conferences show up in one tent."
     },
     {
      "clip": 5901,
      "start": 3,
-     "dur": 2.3,
-     "text": "You meet his friends before date two",
-     "say": "You meet their friends before date two."
+     "dur": 2.4,
+     "text": "More new faces in one week than your church sees all year",
+     "say": "More new faces in one week than your church sees all year."
     },
     {
      "clip": 4624,
@@ -479,9 +479,10 @@
     "line": "Find someone who gets it.",
     "say": "Haystack. Search Haystack Adventist Dating on the App Store."
    },
-   "tiktok": "Hot take: Sabbath lunch is the best first date. Agree or disagree? 👇\n\nSeventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathlunch #firstdate #christiandating",
-   "facebook": "Agree or disagree? Sabbath lunch as a first date 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+   "tiktok": "Hot take: camp meeting is the best singles mixer. Agree or disagree? 👇\n\nSeventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #sdayoungadults #christiandating",
+   "facebook": "Hot take: camp meeting is the best singles mixer. Agree or disagree? 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "note": "Dec 21 rewrite (Mike): Sabbath can't be framed as a date; camp meeting = crowds drawn by big-name speakers."
   },
   {
    "id": "101-vo-nature-walk",

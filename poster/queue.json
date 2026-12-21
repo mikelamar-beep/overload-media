@@ -813,11 +813,12 @@
    "media": [
     "haystack/videos/batch-14/137-chat-nature-walk-ask.mp4"
    ],
-   "caption": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
+   "caption": "Which speaker gets YOU to camp meeting? 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #adventisthumor #adventistlife",
    "ai": true,
    "source": "haystack/batch-14",
    "buffer_post": "6b24378532c07eb2cb698f7c",
-   "angle": "skit"
+   "angle": "skit",
+   "title": "How Adventists actually meet new people (camp meeting speakers)"
   },
   {
    "id": "hay-182-real-car-potluck",
@@ -1474,10 +1475,11 @@
    "media": [
     "haystack/videos/batch-14/137-chat-nature-walk-ask.mp4"
    ],
-   "caption": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
+   "caption": "Which speaker gets YOU to camp meeting? 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #adventisthumor #adventistlife",
    "ai": false,
    "source": "haystack/batch-14",
-   "buffer_post": "6b24365b76f5ded18efebbad"
+   "buffer_post": "6b24365b76f5ded18efebbad",
+   "title": "How Adventists actually meet new people (camp meeting speakers)"
   },
   {
    "id": "ovl-bench-200",
@@ -1825,10 +1827,12 @@
    "media": [
     "haystack/videos/batch-09/100-vo-potluck-first-date.mp4"
    ],
-   "caption": "Hot take: Sabbath lunch is the best first date. Agree or disagree? 👇\n\nSeventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathlunch #firstdate #christiandating",
+   "caption": "Hot take: camp meeting is the best singles mixer. Agree or disagree? 👇\n\nSeventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #sdayoungadults #christiandating",
    "ai": false,
    "source": "haystack/batch-09",
-   "buffer_post": "6b282abf1ade8fa540ba51fc"
+   "buffer_post": "6b282abf1ade8fa540ba51fc",
+   "title": "Hot take: camp meeting is the best singles mixer",
+   "hook": "Hot take: camp meeting is the best singles mixer"
   },
   {
    "id": "hay-65-card-adventist-flirting",

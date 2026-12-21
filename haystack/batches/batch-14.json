@@ -200,36 +200,36 @@
    "thread": [
     {
      "from": "them",
-     "text": "What are you up to this Sabbath?"
+     "text": "You going to camp meeting this summer?"
     },
     {
      "from": "me",
-     "text": "Church, potluck, nap, nature walk, vespers"
+     "text": "Depends. Who's speaking?"
     },
     {
      "from": "them",
-     "text": "So... the usual"
+     "text": "Doug Batchelor Sabbath morning. Ty Gibson at night"
     },
     {
      "from": "me",
-     "text": "Unless you want to come on the nature walk"
+     "text": "Say less. I'm there"
     },
     {
      "from": "them",
-     "text": "Wait is this a date?"
+     "text": "So is every young adult in three conferences 👀"
     },
     {
      "from": "me",
-     "text": "It's a nature walk. With you. So yes"
+     "text": "Save me a seat?"
     }
    ],
    "scenes": [
     {
      "card": "sage",
      "label": "WATCH THIS",
-     "text": "The most Adventist way to ask a girl out",
+     "text": "How Adventists actually meet new people",
      "dur": 1.4,
-     "say": "[confident] Watch me ask her out the most Adventist way possible.",
+     "say": "[confident] This is how Adventists actually meet new people.",
      "voice": "eleven:will",
      "hook": true,
      "size": 132
@@ -237,37 +237,37 @@
     {
      "chat": 1,
      "dur": 1.4,
-     "say": "What are you up to this Sabbath?",
+     "say": "You going to camp meeting this summer?",
      "voice": "eleven:nicole"
     },
     {
      "chat": 2,
      "dur": 1.4,
-     "say": "Church. Potluck. Nap. Nature walk. Vespers.",
+     "say": "Depends. Who's speaking?",
      "voice": "eleven:will"
     },
     {
      "chat": 3,
      "dur": 1.4,
-     "say": "[laughs] So, the usual.",
+     "say": "Doug Batchelor Sabbath morning. Ty Gibson at night.",
      "voice": "eleven:nicole"
     },
     {
      "chat": 4,
      "dur": 1.4,
-     "say": "Unless you want to come on the nature walk.",
+     "say": "[excited] Say less. I'm there.",
      "voice": "eleven:will"
     },
     {
      "chat": 5,
      "dur": 1.4,
-     "say": "Wait. Is this a date?",
+     "say": "[teasing] So is every young adult in three conferences.",
      "voice": "eleven:nicole"
     },
     {
      "chat": 6,
      "dur": 1.4,
-     "say": "It's a nature walk. With you. So, yes.",
+     "say": "Save me a seat?",
      "voice": "eleven:will"
     }
    ],
@@ -275,11 +275,12 @@
     "line": "Meet Adventist singles who get it.",
     "say": "Haystack. Search Haystack Adventist Dating on the App Store."
    },
-   "tiktok": "Rate this ask 1 to 10 👇😂\n\nAdventist dating app for SDA singles. Sabbath date ideas.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #sabbathdate #adventisthumor",
-   "facebook": "Rate this ask 1 to 10 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "tiktok": "Which speaker gets YOU to camp meeting? 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #adventisthumor #adventistlife",
+   "facebook": "Which speaker gets YOU to camp meeting? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "tiktok_ai_label": true,
-   "sfx": true
+   "sfx": true,
+   "note": "Dec 21 rewrite (Mike): camp meeting angle is the big-name speakers drawing crowds; no Sabbath-afternoon date."
   },
   {
    "id": "138-chat-pathfinder-knot",

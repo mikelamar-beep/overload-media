@@ -18,25 +18,26 @@ sys.path.insert(0, str(HERE))
 from render import end_card, search_pill, wrap, make_sfx, NAVY, GOLD, CREAM, FONT, W, H  # noqa: E402
 
 FPS = 30
-END = 35.6
+END = 37.4
 IMG = HERE / 'ai' / 'images'
 SCREEN = Path('/home/claude/haystack-app/assets/store/raw/filters-section.png')
 INK = NAVY
 
 # segment: (start, end, image, tile number)
-SEGS = [(0.0, 3.2, 'a-scroll-tired', None), (3.2, 9.2, 'a-camp-meeting', 1),
-        (9.2, 16.9, 'a-vegan-date', 2), (16.9, 22.3, 'a-nature-walk', 3)]
-PLUG, ENDCARD = 22.3, 31.1
+SEGS = [(0.0, 3.4, 'a-scroll-tired', None), (3.4, 10.8, 'a-camp-meeting', 1),
+        (10.8, 18.5, 'a-vegan-date', 2), (18.5, 24.0, 'a-phone-hope', 3)]
+PLUG, ENDCARD = 24.0, 33.0
+D = PLUG - 22.3   # plug animation times below were written for PLUG 22.3
 
 # text items: (start, segment index, kind, text). kinds: small, big, gold, strike, chip
 TEXT = [
-    (-0.3, 0, 'big', "Here's what nobody tells you about"), (1.6, 0, 'huge', 'ADVENTIST DATING'),
-    (3.9, 1, 'big', 'The pool is tiny.'), (6.0, 1, 'small', "Every match is somebody's cousin from camp meeting."),
-    (10.0, 2, 'small', "The first-date question isn't"), (11.5, 2, 'strike', '"What do you do?"'),
-    (12.9, 2, 'chip', 'Vegan?'), (13.9, 2, 'chip', 'Vegetarian?'), (14.9, 2, 'chip', 'Clean meats?'),
-    (18.2, 3, 'big', "Friday night isn't date night."), (20.6, 3, 'gold', 'Sabbath afternoon is.'),
+    (-0.3, 0, 'big', "Here's what nobody tells you about"), (2.2, 0, 'huge', 'ADVENTIST DATING'),
+    (4.3, 1, 'big', 'The pool is tiny.'), (6.6, 1, 'small', "New faces only show up when a big-name speaker packs the camp meeting tent."),
+    (11.5, 2, 'small', "The first-date question isn't"), (13.2, 2, 'strike', '"What do you do?"'),
+    (15.3, 2, 'chip', 'Vegan?'), (16.2, 2, 'chip', 'Vegetarian?'), (17.1, 2, 'chip', 'Clean meats?'),
+    (19.3, 3, 'big', "Friday night isn't date night."), (21.7, 3, 'gold', 'Saturday night after sundown is.'),
 ]
-STRIKE_AT = 12.7
+STRIKE_AT = 14.0
 
 
 def font(k, s):
@@ -232,27 +233,27 @@ def plug_frame(t):
     p = ease((t - PLUG) / 0.35)
     f1 = font('SemiBold', 60); a = "That's why we built"
     d.text(((W - d.textlength(a, font=f1)) / 2, 150 - 40 * (1 - p)), a, font=f1, fill=CREAM + (int(255 * p),))
-    if t >= 23.1:
-        q = back((t - 23.1) / 0.35)
+    if t >= (23.1 + D):
+        q = back((t - (23.1 + D)) / 0.35)
         s = max(1, int(220 * q)); ic = ICON.resize((s, s), Image.BILINEAR)
         f2 = font('ExtraBold', 140); d = ImageDraw.Draw(img)
         tw = d.textlength('Haystack', font=f2); x0 = int((W - (220 + 30 + tw)) / 2)
         img.alpha_composite(ic, (x0 + (220 - s) // 2, 300 + (220 - s) // 2))
         d = ImageDraw.Draw(img)
-        d.text((x0 + 250, 330), 'Haystack', font=f2, fill=(255, 255, 255, int(255 * ease((t - 23.1) / 0.25))))
-    if t >= 24.2:
-        q = ease((t - 24.2) / 0.3); f3 = font('Bold', 58)
+        d.text((x0 + 250, 330), 'Haystack', font=f2, fill=(255, 255, 255, int(255 * ease((t - (23.1 + D)) / 0.25))))
+    if t >= (24.2 + D):
+        q = ease((t - (24.2 + D)) / 0.3); f3 = font('Bold', 58)
         for i, l in enumerate(['Free dating app made', 'just for Adventists']):
             d.text(((W - d.textlength(l, font=f3)) / 2, 580 + i * 72 + 30 * (1 - q)), l, font=f3, fill=GOLD + (int(255 * q),))
-    if t >= 26.8:
-        q = ease((t - 26.8) / 0.5)
+    if t >= (26.8 + D):
+        q = ease((t - (26.8 + D)) / 0.5)
         y = int(800 + (H - 800) * (1 - q))
         img.alpha_composite(SCR, ((W - SCR.width) // 2, y))
         # pulse rings on the Diet and Sabbath picks
-        if t >= 27.5:
-            d = ImageDraw.Draw(img); k = (t - 27.5) % 1.0
+        if t >= (27.5 + D):
+            d = ImageDraw.Draw(img); k = (t - (27.5 + D)) % 1.0
             sx = (W - SCR.width) // 2 + 30; sy = y + 22; sc = SW / 777
-            for (x0, y0, x1, y1), at in [((39, 330, 420, 418), 27.5), ((39, 786, 598, 864), 28.0)]:
+            for (x0, y0, x1, y1), at in [((39, 330, 420, 418), (27.5 + D)), ((39, 786, 598, 864), (28.0 + D))]:
                 if t >= at:
                     r = int(14 * k)
                     d.rounded_rectangle((sx + x0 * sc - r, sy + y0 * sc - r, sx + x1 * sc + r, sy + y1 * sc + r),
@@ -341,7 +342,7 @@ def frame(t, mouth):
     if t >= PLUG:
         return img
     k = max(0, min(len(mouth) - 1, int(t * FPS) - 4))
-    m = float(mouth[k]) if t < 34.0 else 0.0
+    m = float(mouth[k]) if t < END - 1.5 else 0.0
     bob = math.sin(t * 5) * 6
     L, (ox, oy) = mascot(830, 1480 + bob, 0.26, m, (int(t * 10) % 37) == 0 and t > 1, math.sin(t * 2.2) * 4)
     img.alpha_composite(L, (ox, oy))
@@ -361,8 +362,8 @@ def main(voice, music, out):
             print('frame', i, '/', n, flush=True)
     ff.stdin.close(); ff.wait()
     sfx = Path('/tmp/hm/sfx'); sfx.mkdir(exist_ok=True); make_sfx(sfx)
-    hits = [(0.0, 'thud'), (1.6, 'thud'), (3.2, 'thud'), (9.2, 'thud'), (16.9, 'thud'), (23.1, 'thud'),
-            (12.9, 'pop'), (13.9, 'pop'), (14.9, 'pop'), (26.8, 'pop')]
+    hits = [(0.0, 'thud'), (2.2, 'thud')] + [(s[0], 'thud') for s in SEGS[1:]] + [(23.1 + D, 'thud'),
+            (15.3, 'pop'), (16.2, 'pop'), (17.1, 'pop'), (26.8 + D, 'pop')]
     ins = ['-i', str(tmp), '-i', voice, '-stream_loop', '-1', '-ss', '6', '-i', music]
     fc = ['[1:a]adelay=150:all=1,volume=1.0[v]', f'[2:a]atrim=0:{END},volume=0.13,afade=t=out:st={END - 1.5}:d=1.5[m]']
     labels = ['[v]', '[m]']
