@@ -32,7 +32,7 @@ p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt
                       '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', str(tmp)], stdin=subprocess.PIPE)
 for i in range(N):
     t = i / R.FPS
-    z = 1.0 + 0.07 * (0.5 - 0.5 * math.cos(math.pi * min(1, t / T_end)))   # slow push-in
+    z = 1.0 + float(__import__("os").environ.get("ZOOM", "0.07")) * (0.5 - 0.5 * math.cos(math.pi * min(1, t / T_end)))   # slow push-in (ZOOM=0 to turn off)
     M = np.float32([[z, 0, R.W / 2 * (1 - z)], [0, z, R.H * 0.42 * (1 - z)]])
     frame = cv2.warpAffine(clip[i % L], M, (R.W, R.H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
     # darken the top and bottom a touch so the text reads
