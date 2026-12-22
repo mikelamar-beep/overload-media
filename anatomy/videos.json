@@ -833,5 +833,280 @@
    "shoulders"
   ],
   "sources": "Standard lateral raise cues (ExRx): lead with the elbows, raise to about shoulder height, controlled lowering. Free Kokoro voice (am_michael)."
+ },
+ {
+  "id": "map-hammer-tips",
+  "vo": "hammer-tips",
+  "title": "HAMMER CURLS",
+  "side": "front",
+  "crop": [
+   -20,
+   165,
+   750,
+   0
+  ],
+  "crop_end": [
+   10,
+   185,
+   720,
+   0
+  ],
+  "word_y": 1600,
+  "music": "01-arms-day.mp4",
+  "primary": [
+   [
+    61,
+    null
+   ],
+   [
+    64,
+    null
+   ]
+  ],
+  "secondary": [
+   [
+    26,
+    null
+   ],
+   [
+    27,
+    null
+   ]
+  ],
+  "labels": [
+   {
+    "word": 15,
+    "at": [
+     525,
+     450
+    ],
+    "text_xy": [
+     690,
+     560
+    ],
+    "anchor": "right",
+    "text": "BRACHIALIS\n(under the biceps)",
+    "primary": false
+   },
+   {
+    "word": 17,
+    "at": [
+     573,
+     585
+    ],
+    "text_xy": [
+     800,
+     1300
+    ],
+    "anchor": "right",
+    "text": "BRACHIORADIALIS"
+   }
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      108.7,
+      671.5
+     ],
+     [
+      83.9,
+      659.3
+     ],
+     [
+      61.2,
+      643.5
+     ],
+     [
+      41.1,
+      624.5
+     ],
+     [
+      24.1,
+      602.7
+     ],
+     [
+      10.5,
+      578.6
+     ],
+     [
+      0.7,
+      552.8
+     ],
+     [
+      -5.2,
+      525.7
+     ],
+     [
+      -7.0,
+      498.2
+     ],
+     [
+      -4.6,
+      470.6
+     ],
+     [
+      1.8,
+      443.7
+     ],
+     [
+      12.1,
+      418.1
+     ],
+     [
+      26.2,
+      394.3
+     ],
+     [
+      43.6,
+      372.8
+     ],
+     [
+      64.1,
+      354.2
+     ]
+    ],
+    "period": 2.4
+   }
+  ],
+  "hl": [
+   "mistakes",
+   "swinging",
+   "elbows",
+   "bottom",
+   "pin",
+   "down"
+  ],
+  "end_worked": [
+   "forearms",
+   "biceps"
+  ],
+  "sources": "Standard hammer curl cues (ExRx): no swinging, elbows fixed at the sides, full range of motion. Free Kokoro voice."
+ },
+ {
+  "id": "map-incline-tips",
+  "vo": "incline-tips",
+  "title": "INCLINE PRESS",
+  "side": "front",
+  "crop": [
+   60,
+   175,
+   670,
+   0
+  ],
+  "crop_end": [
+   95,
+   195,
+   635,
+   0
+  ],
+  "word_y": 1640,
+  "music": "09-chest-day.mp4",
+  "primary": [
+   [
+    0,
+    {
+     "y": [
+      317,
+      385
+     ]
+    }
+   ],
+   [
+    1,
+    {
+     "y": [
+      317,
+      385
+     ]
+    }
+   ]
+  ],
+  "secondary": [
+   [
+    37,
+    {
+     "x": [
+      278,
+      228
+     ]
+    }
+   ],
+   [
+    38,
+    {
+     "x": [
+      448,
+      498
+     ]
+    }
+   ],
+   [
+    28,
+    null
+   ],
+   [
+    29,
+    null
+   ]
+  ],
+  "labels": [
+   {
+    "word": 10,
+    "at": [
+     300,
+     345
+    ],
+    "text_xy": [
+     30,
+     440
+    ],
+    "anchor": "left",
+    "text": "UPPER CHEST"
+   },
+   {
+    "word": 13,
+    "at": [
+     462,
+     335
+    ],
+    "text_xy": [
+     1050,
+     440
+    ],
+    "anchor": "right",
+    "text": "FRONT DELT",
+    "primary": false
+   },
+   {
+    "word": 16,
+    "at": [
+     503,
+     455
+    ],
+    "text_xy": [
+     1050,
+     1000
+    ],
+    "anchor": "right",
+    "text": "TRICEPS",
+    "primary": false
+   }
+  ],
+  "inset": [],
+  "hl": [
+   "steep",
+   "30",
+   "degrees",
+   "upper",
+   "chest",
+   "delts"
+  ],
+  "end_worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "sources": "Rodriguez-Ridao et al. 2020 (IJERPH 17:7339): 30 deg gave the most upper-chest activation; steeper angles shifted work to the front delts. Free Kokoro voice."
  }
 ]

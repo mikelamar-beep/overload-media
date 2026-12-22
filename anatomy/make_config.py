@@ -39,4 +39,6 @@ V = [
       sources='Rodriguez-Ridao et al. 2020 (IJERPH 17:7339): 30 deg incline gave the most clavicular pec activation; steeper shifted toward anterior delt.'),
 ]
 V.append({**[v for v in V if v['id']=='map-lateral-raise'][0], 'id': 'map-lateral-tips', 'vo': 'lateral-tips', 'hl': ['wrong', 'elbows', 'shoulder', 'height', 'lighter', 'slowly'], 'sources': 'Standard lateral raise cues (ExRx): lead with the elbows, raise to about shoulder height, controlled lowering. Free Kokoro voice (am_michael).'})
+V.append({**[v for v in V if v['id']=='map-hammer-curl'][0], 'id': 'map-hammer-tips', 'vo': 'hammer-tips', 'hl': ['mistakes', 'swinging', 'elbows', 'bottom', 'pin', 'down'], 'sources': 'Standard hammer curl cues (ExRx): no swinging, elbows fixed at the sides, full range of motion. Free Kokoro voice.'})
+V.append({**[v for v in V if v['id']=='map-incline-press'][0], 'id': 'map-incline-tips', 'vo': 'incline-tips', 'hl': ['steep', '30', 'degrees', 'upper', 'chest', 'delts'], 'inset': [], 'sources': 'Rodriguez-Ridao et al. 2020 (IJERPH 17:7339): 30 deg gave the most upper-chest activation; steeper angles shifted work to the front delts. Free Kokoro voice.'})
 json.dump(V, open('videos.json', 'w'), indent=1)
