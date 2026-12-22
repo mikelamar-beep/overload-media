@@ -133,3 +133,4 @@
 {"channel": "reeltalk-tiktok", "event": "connected", "at": "2026-12-22T13:12:10-05:00"}
 {"channel": "reeltalk-tiktok", "nickname": "reeltalk.app", "buffer_until": "2026-12-31T23:59:00-05:00", "event": "live", "at": "2026-12-22T13:12:10-05:00"}
 {"id": "hay-160-card-things-mom-says", "channel": "haystack-tiktok", "via": "compose", "error": "TikTok /post/publish/video/init/: {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '20261222182018ECF4576C0F17C9112876'}", "event": "error", "at": "2026-12-22T13:20:19-05:00"}
+{"id": "hayfb-191-vs-settle-this", "channel": "haystack-facebook", "post_id": "1756050036032682", "event": "posted", "at": "2026-12-22T17:00:38-05:00"}
