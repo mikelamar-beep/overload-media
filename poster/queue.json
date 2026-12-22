@@ -1184,26 +1184,18 @@
    }
   },
   {
-   "id": "ovl-ohp-180",
+   "id": "ovl-rep-speed-chart",
    "channel": "overload-tiktok",
    "due": "2026-12-23T12:15:00-05:00",
-   "caption": "Overhead press is the humbling lift. What's yours? 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #overheadpress #shoulderday #strengthstandards #gymbros",
-   "ai": false,
-   "source": "slides/rank1",
-   "buffer_post": "6b1fdee5067d12b51caf7d69",
-   "kind": "photos",
+   "kind": "video",
    "media": [
-    "slides/rank1/ohp-180/1.jpg",
-    "slides/rank1/ohp-180/2.jpg",
-    "slides/rank1/ohp-180/3.jpg",
-    "slides/rank1/ohp-180/4.jpg",
-    "slides/rank1/ohp-180/5.jpg",
-    "slides/rank1/ohp-180/6.jpg",
-    "slides/rank1/ohp-180/7.jpg",
-    "slides/rank1/ohp-180/8.jpg"
+    "chart/videos/01-rep-speed-chart.mp4"
    ],
-   "angle": "rank",
-   "hook": "What's your rank?"
+   "caption": "Save this for arm day 💪 A meta-analysis of 8 studies (Schoenfeld, Ogborn & Krieger 2015) found no difference in muscle growth between 2 and 6 seconds per rep. Superslow reps (10+ seconds) looked worse. Control the weight, don't crawl it. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #hypertrophy #tempo #gymscience #armday",
+   "ai": false,
+   "angle": "chart",
+   "source": "chart/chart5.json",
+   "replaced": "ovl-ohp-180"
   },
   {
    "id": "hay-156-skit-hymnal-share",
@@ -1295,26 +1287,18 @@
    "replaced": "ovl-flys-vs-bench"
   },
   {
-   "id": "ovl-bench-200",
+   "id": "ovl-weekly-sets-chart",
    "channel": "overload-tiktok",
    "due": "2026-12-24T12:15:00-05:00",
-   "caption": "You asked for 200 lb bodyweight. Where does your bench land? 👇 Ranks from Overload (Gym Workout Planner on the App Store) #gymtok #benchpress #strengthstandards #gymbros #powerlifting",
-   "ai": false,
-   "source": "slides/rank1",
-   "buffer_post": "6b1fdee6c7b251fe0d776d75",
-   "kind": "photos",
+   "kind": "video",
    "media": [
-    "slides/rank1/bench-200/1.jpg",
-    "slides/rank1/bench-200/2.jpg",
-    "slides/rank1/bench-200/3.jpg",
-    "slides/rank1/bench-200/4.jpg",
-    "slides/rank1/bench-200/5.jpg",
-    "slides/rank1/bench-200/6.jpg",
-    "slides/rank1/bench-200/7.jpg",
-    "slides/rank1/bench-200/8.jpg"
+    "chart/videos/02-weekly-sets-chart.mp4"
    ],
-   "angle": "rank",
-   "hook": "What's your rank?"
+   "caption": "Save this for chest day 📊 A meta-analysis (Schoenfeld, Ogborn & Krieger 2017) found 10+ weekly sets per muscle gave the most growth (+9.8%), vs +6.6% for 5-9 sets and +5.4% under 5. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #hypertrophy #trainingvolume #gymscience #musclegrowth",
+   "ai": false,
+   "angle": "chart",
+   "source": "chart/chart1.json",
+   "replaced": "ovl-bench-200"
   },
   {
    "id": "hay-190-motion-nobody-tells",
@@ -1372,18 +1356,18 @@
    "angle": "hook-split"
   },
   {
-   "id": "ovl-ten-pullups",
+   "id": "ovl-sleep-chart",
    "channel": "overload-tiktok",
    "due": "2026-12-25T07:15:00-05:00",
-   "caption": "How many strict pull-ups can you do? Just the number 👇 #gymtok #pullups #backday #calisthenics #gymbros",
-   "ai": false,
-   "source": "batch9",
-   "buffer_post": "6b1fdee7c7b251fe0d776d76",
    "kind": "video",
    "media": [
-    "batch9/videos/05-ten-pullups.mp4"
+    "chart/videos/02-sleep-chart.mp4"
    ],
-   "angle": "debate"
+   "caption": "Save this for rest day 😴 In a small study of 13 adults (Lamon et al. 2021), one night without sleep cut muscle protein synthesis by 18%, raised cortisol 21% and dropped testosterone 24%. Sleep is part of the program. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #sleep #recovery #musclegrowth #gymscience",
+   "ai": false,
+   "angle": "chart",
+   "source": "chart/chart5.json",
+   "replaced": "ovl-ten-pullups"
   },
   {
    "id": "hay-151-el-single-christmas",
@@ -1587,24 +1571,18 @@
    "buffer_post": "6b287e7ff2c012c1b794df0f"
   },
   {
-   "id": "ovl-c11-gym-nerves",
+   "id": "ovl-rest-time-chart",
    "channel": "overload-tiktok",
    "due": "2026-12-27T20:45:00-05:00",
-   "kind": "photos",
+   "kind": "video",
    "media": [
-    "slides/set2/c11-gym-nerves/1.jpg",
-    "slides/set2/c11-gym-nerves/2.jpg",
-    "slides/set2/c11-gym-nerves/3.jpg",
-    "slides/set2/c11-gym-nerves/4.jpg",
-    "slides/set2/c11-gym-nerves/5.jpg",
-    "slides/set2/c11-gym-nerves/6.jpg"
+    "chart/videos/01-rest-time-chart.mp4"
    ],
-   "caption": "Send this to someone who's nervous to start 💪👇 Overload (Gym Workout Planner on the App Store) plans it for you. #gymtok #gymanxiety #beginnergym #gymtips #fitnessjourney",
-   "title": "If you're nervous to walk into the gym, read this",
+   "caption": "Save this for squat and bench day ⏱️ In an 8-week study (Schoenfeld et al. 2016), resting 3 minutes between sets built more squat and bench strength and more thigh muscle than resting 1 minute. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #resttime #strengthtraining #hypertrophy #gymscience",
    "ai": false,
-   "source": "slides/set2",
-   "angle": "another-person",
-   "hook": "If you're nervous to walk into the gym, read this"
+   "angle": "chart",
+   "source": "chart/chart2.json",
+   "replaced": "ovl-c11-gym-nerves"
   },
   {
    "id": "ovl-frequency-chart",
