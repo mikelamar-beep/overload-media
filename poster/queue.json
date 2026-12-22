@@ -1077,6 +1077,21 @@
    "angle": "muscle-map"
   },
   {
+   "id": "ovlfb-ai-hammer-curl",
+   "channel": "overload-facebook",
+   "due": "2026-12-22T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/ai-hammer-curl.mp4"
+   ],
+   "caption": "Save this for arm day 💪 Hammer curls hit more than your biceps: the neutral grip puts more work on your brachialis and brachioradialis. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #hammercurls #armday #forearms #biceps #gymtips",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy",
+   "angle": "ai-muscle"
+  },
+  {
    "id": "hay-144-skit-vegan-date",
    "channel": "haystack-tiktok",
    "due": "2026-12-22T12:30:00-05:00",
@@ -1659,6 +1674,81 @@
    "replaced": "ovl-pullup-rank"
   },
   {
+   "id": "ovl-ai-lateral-tips-instagram",
+   "channel": "overload-instagram",
+   "due": "2027-01-03T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/ai-lateral-tips.mp4"
+   ],
+   "caption": "Save this for shoulder day 💪 Lateral raises: lead with your elbows, not your hands, stop at shoulder height, go lighter and lower it slowly. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy",
+   "angle": "ai-muscle"
+  },
+  {
+   "id": "ovl-ai-lateral-tips-facebook",
+   "channel": "overload-facebook",
+   "due": "2027-01-03T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/ai-lateral-tips.mp4"
+   ],
+   "caption": "Save this for shoulder day 💪 Lateral raises: lead with your elbows, not your hands, stop at shoulder height, go lighter and lower it slowly. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy",
+   "angle": "ai-muscle"
+  },
+  {
+   "id": "ovl-ai-incline-tips-instagram",
+   "channel": "overload-instagram",
+   "due": "2027-01-03T20:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/ai-incline-tips.mp4"
+   ],
+   "caption": "Save this for chest day 💪 About 30° put the most work on the upper chest; steeper angles shifted it to the front delts (Rodríguez-Ridao et al. 2020). Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #inclinebench #upperchest #chestday #gymscience",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy",
+   "angle": "ai-muscle"
+  },
+  {
+   "id": "ovl-ai-incline-tips-facebook",
+   "channel": "overload-facebook",
+   "due": "2027-01-03T20:45:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/ai-incline-tips.mp4"
+   ],
+   "caption": "Save this for chest day 💪 About 30° put the most work on the upper chest; steeper angles shifted it to the front delts (Rodríguez-Ridao et al. 2020). Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #inclinebench #upperchest #chestday #gymscience",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy",
+   "angle": "ai-muscle"
+  },
+  {
+   "id": "ovl-ai-hammer-tips-instagram",
+   "channel": "overload-instagram",
+   "due": "2027-01-04T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/ai-hammer-tips.mp4"
+   ],
+   "caption": "Save this for arm day 💪 Three hammer curl mistakes: swinging the weight, letting your elbows drift forward, cutting the bottom short. Pin your elbows and go all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #forearms #gymtips",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy",
+   "angle": "ai-muscle"
+  },
+  {
    "id": "hayfb-130-sou-welcome-back",
    "channel": "haystack-facebook",
    "due": "2027-01-11T18:00:00-05:00",
@@ -1784,14 +1874,14 @@
    "buffer_post": "6b229ead42d849b43ea9c215"
   },
   {
-   "id": "ovlfb-ai-hammer-curl",
+   "id": "ovl-ai-hammer-tips-facebook",
    "channel": "overload-facebook",
-   "due": "2026-12-22T12:15:00-05:00",
+   "due": "2027-01-04T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/ai-hammer-curl.mp4"
+    "anatomy/videos/ai-hammer-tips.mp4"
    ],
-   "caption": "Save this for arm day 💪 Hammer curls hit more than your biceps: the neutral grip puts more work on your brachialis and brachioradialis. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #hammercurls #armday #forearms #biceps #gymtips",
+   "caption": "Save this for arm day 💪 Three hammer curl mistakes: swinging the weight, letting your elbows drift forward, cutting the bottom short. Pin your elbows and go all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #forearms #gymtips",
    "title": null,
    "ai": true,
    "first_comment": null,
