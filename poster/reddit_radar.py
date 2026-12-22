@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Post HQ Reddit radar: find fresh Reddit conversations where each app genuinely helps.
 
-Reddit closed self-service API keys (Nov 2025) and logged-out .json (May 2026). Free source: the Arctic Shift API
-(https://arctic-shift.photon-reddit.com, a public Reddit archive, minutes-to-hours behind live). The radar reads the
+Reddit closed self-service API keys (Nov 2025) and logged-out .json (May 2026). Free sources, tried in order:
+the Arctic Shift API (https://arctic-shift.photon-reddit.com, a public Reddit archive, ~4 days behind live), then
+PullPush (https://api.pullpush.io, another public archive), then Reddit's public subreddit RSS (no comment counts).
+Arctic Shift returned HTTP 500 "Technical difficulties" for every sub on Dec 21-22, 2026, hence the fallbacks. The radar reads the
 newest posts of each app's watch_subreddits and keeps those matching its words. If an APIFY_TOKEN secret exists it uses
 the Apify actor's site-wide Reddit search instead. Runs every 6 hours in .github/workflows/reddit-radar.yml.
 
@@ -24,41 +26,127 @@ QUESTION = re.compile(r"\?|\b(recommend|suggest|looking for|any (good|apps?)|whi
 
 
 AS = "https://arctic-shift.photon-reddit.com/api/posts/search"
+PP = "https://api.pullpush.io/reddit/search/submission/"
+UA = {"User-Agent": "PostHQ-radar/1.1 (by u/Ok-Counter-290)"}
+WARN = []   # source outages that a fallback covered; saved to radar.json "warnings"
 
-def arctic(app, cfg):
-    """Newest posts of each watched subreddit since posted_after (paged, at most 5 x 100 per sub), in the actor's shape."""
+
+def window_start():
     hours = int(TOPICS["posted_after"].split()[0]) * (24 if "day" in TOPICS["posted_after"] else 1)
-    after = int(dt.datetime.now(dt.timezone.utc).timestamp()) - hours * 3600
-    out = []
+    return int(dt.datetime.now(dt.timezone.utc).timestamp()) - hours * 3600
+
+
+def as_item(p):
+    """A Pushshift-shaped post (Arctic Shift, PullPush) in the actor's shape, or None if removed/NSFW."""
+    if p.get("removed_by_category") or p.get("selftext") in ("[removed]", "[deleted]") or p.get("over_18"):
+        return None
+    link = p.get("permalink") or f"/r/{p.get('subreddit')}/comments/{p['id']}/"
+    return {"type": "post", "id": p["id"], "url": "https://www.reddit.com" + link,
+            "title": p.get("title"), "selftext": p.get("selftext"), "subreddit": p.get("subreddit"),
+            "author": p.get("author"), "numComments": p.get("num_comments"), "score": p.get("score"),
+            "createdAt": dt.datetime.fromtimestamp(int(float(p["created_utc"])), dt.timezone.utc).isoformat()}
+
+
+def paged(name, url, params_for, cfg):
+    """Read each watched subreddit oldest-first since the window start, 5 x 100 per sub. Returns (items, failed subs)."""
+    out, failed = [], []
     for sub in cfg["watch_subreddits"]:
-        since = after
+        since = window_start()
         for _ in range(5):
-            for attempt in range(4):  # Arctic Shift asks callers to slow down (HTTP 422 "Timeout"): back off and retry
+            r = None
+            for attempt in range(4):  # these archives ask callers to slow down (422/429) or blip (5xx): back off, retry
                 time.sleep(2 + attempt * 6)
-                r = requests.get(AS, timeout=90, headers={"User-Agent": "PostHQ-radar/1.0"},
-                                 params={"subreddit": sub, "after": since, "limit": 100, "sort": "asc"})
+                try:
+                    r = requests.get(url, timeout=90, headers=UA, params=params_for(sub, since))
+                except requests.RequestException as e:
+                    print(name, sub, "network", e); r = None; continue
                 if r.status_code not in (422, 429, 500, 502, 503, 504):
                     break
-            if r.status_code >= 300:
-                print("arctic-shift", sub, r.status_code, r.text[:200]); break
-            rows = r.json().get("data") or []
-            for p in rows:
-                if p.get("removed_by_category") or p.get("selftext") in ("[removed]", "[deleted]") or p.get("over_18"):
-                    continue
-                out.append({"type": "post", "id": p["id"], "url": "https://www.reddit.com" + p["permalink"],
-                            "title": p.get("title"), "selftext": p.get("selftext"), "subreddit": p.get("subreddit"),
-                            "author": p.get("author"), "numComments": p.get("num_comments"), "score": p.get("score"),
-                            "createdAt": dt.datetime.fromtimestamp(p["created_utc"], dt.timezone.utc).isoformat()})
+            if r is None or r.status_code >= 300:
+                print(name, sub, getattr(r, "status_code", "-"), (r.text[:200] if r is not None else ""))
+                failed.append(sub); break
+            try:
+                rows = r.json().get("data") or []
+            except (ValueError, AttributeError):
+                print(name, sub, "not JSON", r.text[:200]); failed.append(sub); break
+            out += [x for x in map(as_item, rows) if x]
             if len(rows) < 100:
                 break
-            since = rows[-1]["created_utc"]
-    print(f"{app}: {len(out)} recent posts read from {len(cfg['watch_subreddits'])} subreddits")
-    return out
+            since = int(float(rows[-1]["created_utc"]))
+        if len(failed) >= 3 and not out:   # source is down: stop hammering it, let the next source try
+            failed += [s for s in cfg["watch_subreddits"] if s not in failed and s != sub]; break
+    return out, failed
+
+
+def arctic(cfg):
+    return paged("arctic-shift", AS, lambda sub, since: {"subreddit": sub, "after": since, "limit": 100, "sort": "asc"}, cfg)
+
+
+def pullpush(cfg):
+    return paged("pullpush", PP, lambda sub, since: {"subreddit": sub, "after": since, "size": 100,
+                                                     "sort": "asc", "sort_type": "created_utc"}, cfg)
+
+
+def rss(cfg):
+    """Last resort: Reddit's public RSS of each sub's newest posts (no comment or vote counts)."""
+    import xml.etree.ElementTree as ET
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out, failed, since = [], [], window_start()
+    for sub in cfg["watch_subreddits"]:
+        time.sleep(3)
+        try:
+            r = requests.get(f"https://www.reddit.com/r/{sub}/new/.rss", params={"limit": 100}, timeout=60, headers=UA)
+            if r.status_code >= 300:
+                raise RuntimeError(r.status_code)
+            feed = ET.fromstring(r.content)
+        except Exception as e:  # noqa: BLE001
+            print("rss", sub, e); failed.append(sub); continue
+        for en in feed.findall("a:entry", ns):
+            link = (en.find("a:link", ns).get("href") or "").split("?")[0]
+            m = re.search(r"/comments/([a-z0-9]+)/", link)
+            when = en.findtext("a:published", "", ns) or en.findtext("a:updated", "", ns)
+            try:
+                if not m or dt.datetime.fromisoformat(when).timestamp() < since:
+                    continue
+            except ValueError:
+                continue
+            body = re.sub(r"<[^>]+>", " ", en.findtext("a:content", "", ns))
+            body = re.sub(r"\s+", " ", body.replace("&#32;", " ").replace("&quot;", '"').replace("&amp;", "&")).strip()
+            body = re.sub(r"submitted by .*$", "", body).strip()
+            out.append({"type": "post", "id": m.group(1), "url": link, "title": en.findtext("a:title", "", ns),
+                        "selftext": body, "subreddit": sub,
+                        "author": (en.findtext("a:author/a:name", "", ns) or "").removeprefix("/u/"),
+                        "numComments": None, "score": None, "createdAt": when})
+    return out, failed
+
+
+def free_sources(app, cfg):
+    """Arctic Shift, then PullPush, then RSS: the first source that reads most watched subs wins.
+    Raises if every source fails, so radar.json "errors" shows it (it used to fail silently)."""
+    best = None
+    for name, fn in (("arctic-shift", arctic), ("pullpush", pullpush), ("reddit-rss", rss)):
+        items, failed = fn(cfg)
+        print(f"{app}: {name}: {len(items)} recent posts from {len(cfg['watch_subreddits']) - len(failed)}"
+              f"/{len(cfg['watch_subreddits'])} subreddits")
+        if failed:
+            WARN.append(f"{app}: {name} failed for {len(failed)} subreddits")
+        if items and (best is None or len(items) > len(best[1])):
+            best = (name, items)
+        if items and len(failed) <= len(cfg["watch_subreddits"]) // 3:
+            break
+    if not best:
+        raise RuntimeError("every free source failed (arctic-shift, pullpush, reddit-rss)")
+    SOURCES[app] = best[0]
+    return best[1]
+
+
+SOURCES = {}
+
 
 def fetch(app, cfg):
     token = os.environ.get("APIFY_TOKEN")
     if not token:
-        return arctic(app, cfg)
+        return free_sources(app, cfg)
     body = {"searchQueries": cfg["queries"], "sort": "new", "timeFilter": "week",
             "postedAfter": TOPICS["posted_after"], "maxPostsPerSource": TOPICS["max_posts_per_query"],
             "includeComments": False, "includeNsfw": False, "deduplicatePosts": True}
@@ -141,7 +229,7 @@ def main():
     cutoff = (now - dt.timedelta(days=TOPICS["keep_days"])).isoformat()
     radar["leads"] = sorted([l for l in radar["leads"] if l["first_seen"] >= cutoff],
                             key=lambda l: (l["status"] != "new", -l["fit"], -(l.get("comments") or 0), str(l.get("created") or "")))
-    radar.update(updated=now.isoformat(timespec="minutes"), errors=errors)
+    radar.update(updated=now.isoformat(timespec="minutes"), errors=errors, warnings=WARN, sources=SOURCES)
     RADAR.write_text(json.dumps(radar, indent=1, ensure_ascii=False) + "\n")
     print(f"added {added} leads; {sum(l['status'] == 'new' for l in radar['leads'])} new in radar.json")
     if errors and not added:

@@ -1,0 +1,15 @@
+name: radar fallback test (temporary)
+on:
+  push:
+    branches: [radar-free-fallbacks]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - run: python3 poster/reddit_radar.py || true
+      - run: python3 -c "import json;r=json.load(open('poster/reddit/radar.json'));print({k:v for k,v in r.items() if k!='leads'});[print(l['app'],l['fit'],l['comments'],l['created'],l['subreddit'],l['title'],l['url']) for l in r['leads'] if l['status']=='new']"
