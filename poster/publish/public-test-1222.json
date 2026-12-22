@@ -1,0 +1,9 @@
+{
+ "request": "public-test-1222",
+ "channel": "haystack-tiktok",
+ "id": "hay-160-card-things-mom-says",
+ "status": "failed",
+ "at": "2026-12-22T13:20:17-05:00",
+ "error": "TikTok /post/publish/video/init/: {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '20261222182018ECF4576C0F17C9112876'}",
+ "done_at": "2026-12-22T13:20:19-05:00"
+}
