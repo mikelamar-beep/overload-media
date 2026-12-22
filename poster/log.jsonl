@@ -120,3 +120,4 @@
 {"id": "ovl-deadlift-180@overload-facebook", "channel": "overload-facebook", "post_id": "1501205776406261_122113139661570733", "event": "posted", "at": "2026-12-21T12:21:33-05:00"}
 {"id": "hay-143-skit-new-single@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-21T12:30:22-05:00"}
 {"id": "hayfb-190-motion-nobody-tells", "channel": "haystack-facebook", "post_id": "2634779170300737", "event": "posted", "at": "2026-12-21T17:00:35-05:00"}
+{"id": "hayfb-63-card-dealbreaker-or-not", "channel": "haystack-facebook", "post_id": "1162802803298085", "event": "posted", "at": "2026-12-21T19:30:35-05:00"}
