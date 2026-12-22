@@ -1238,6 +1238,19 @@
    "slot": "carousel4"
   },
   {
+   "id": "haystack-reddit-20261223",
+   "channel": "haystack-reddit",
+   "due": "2026-12-23T19:40:00-05:00",
+   "kind": "text",
+   "media": [],
+   "caption": "",
+   "reddit": {
+    "title": "Sabbath-keeping singles: do you keep dates off the Sabbath, or is it the best time to get to know someone?",
+    "body": "I'm building a dating app for Seventh-day Adventist singles on my own, and I keep thinking about how dating fits around the Sabbath. Some people see Sabbath afternoons as the natural time to get to know someone, through church, a fellowship lunch or a walk outside. Others keep dating plans off the Sabbath entirely and save that time for worship and family. If you keep the Sabbath, how do you handle dates between Friday sundown and Saturday sundown?",
+    "sr": "u/Ok-Counter-290"
+   }
+  },
+  {
    "id": "rt-2026-12-23-2030",
    "channel": "reeltalk-tiktok",
    "due": "2026-12-23T20:30:00-05:00",
@@ -1369,6 +1382,19 @@
    "media": [
     "haystack/videos/tight/151-el-single-christmas.mp4"
    ]
+  },
+  {
+   "id": "overload-reddit-20261225",
+   "channel": "overload-reddit",
+   "due": "2026-12-25T12:10:00-05:00",
+   "kind": "text",
+   "media": [],
+   "caption": "",
+   "reddit": {
+    "title": "When a lift stalls for a few weeks, what do you change first?",
+    "body": "I'm a solo developer building an iPhone workout planner, so I spend a lot of time thinking about what should happen when progress stops. The usual options seem to be dropping the weight and building back up, changing the rep range, adding a set, or swapping in a variation of the exercise. Each one seems to work for some people and not for others. When one of your lifts stalls, what do you try first, and how long do you give it before changing something?",
+    "sr": "u/Ok-Counter-290"
+   }
   },
   {
    "id": "ovl-ohp-bodyweight",
@@ -1634,6 +1660,19 @@
    "source": "slides/set2",
    "angle": "save",
    "hook": "How newer lifters add 20 lbs to their bench in 12 weeks"
+  },
+  {
+   "id": "overload-reddit-20261229",
+   "channel": "overload-reddit",
+   "due": "2026-12-29T12:10:00-05:00",
+   "kind": "text",
+   "media": [],
+   "caption": "",
+   "reddit": {
+    "title": "Do you plan deloads ahead of time, or only take one when you feel beat up?",
+    "body": "Building a workout planner on my own has me reading a lot of programs, and they handle deloads very differently. Some schedule a lighter week every fourth or fifth week no matter what, while others only cut volume once performance starts slipping. My app, Overload: Gym Workout Planner, tells you what to lift next session, so I keep wondering how much a deload should be planned versus reacted to. Do you deload on a schedule, by feel, or not at all?",
+    "sr": "u/Ok-Counter-290"
+   }
   },
   {
    "id": "ovl-pullup-rank",
