@@ -127,3 +127,4 @@
 {"id": "ovl-two-sets-failure@overload-facebook", "channel": "overload-facebook", "post_id": "1568511442004822", "event": "posted", "at": "2026-12-22T07:21:01-05:00"}
 {"id": "ovlig-ai-hammer-curl", "channel": "overload-instagram", "post_id": "17946755307392290", "event": "posted", "at": "2026-12-22T12:21:02-05:00"}
 {"id": "ovlfb-ai-hammer-curl", "channel": "overload-facebook", "post_id": "1810266536724516", "event": "posted", "at": "2026-12-22T12:21:11-05:00"}
+{"id": "hay-144-skit-vegan-date@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-22T12:30:25-05:00"}
