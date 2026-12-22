@@ -23,6 +23,23 @@ Mike: "drop to 2x a day, only the best of the best get posted, pre-posting QA, w
 
 `state.json` entries with `"benched"` were pulled on Dec 21 by this gate; never queue them again without a redesign.
 
+## OVERLOAD FORMAT RULES (Mike, Dec 22, 2026): "the AI muscle video and the colorful charts work best"
+**Data:** Buffer metrics, 35 @overloadlifts TikToks, Dec 12-21. Median 139 views, about 40% average watch.
+- **AI muscle video** (`anatomy/compose_ai.py`, 1 post): 619 views in under 24 h, 6.3 s average watch (54% of 11.6 s, the most watch time of any post), 27 likes (4.4% of views, the best like rate).
+- **Color charts** (`chart/render_chart.py`): weekly-sets chart 631 views at 65% watched (the best retention of any post); bench-rarity chart 284 views with 7 shares; double-progression ladder 182.
+- **Study-backed tips get shared:** "same plates" 17 shares, bench rarity 7, heavy-vs-light (Morton) 6. Generic questions with no number get about 0.
+- **Losers:** app-demo and promo videos 14 s or longer (90-125 views, 15-30% watched); "tag the friend" humor (139-232); "Overload texts you" skit (90).
+- **Comments: 0 on all 35 posts.** "Comment a number" and "yes or no" asks don't work here. Drop them.
+
+**Rules from now on (Overload TikTok, Instagram and Facebook):**
+1. Each week of 14 posts: at least 4 AI muscle videos and 4 color charts. The rest are 8 s study tips with one named study and a number on frame 0. No new generic-question or promo videos; when a slot holds one, replace it.
+2. AI muscle videos: one ElevenLabs still (gpt-image-2.5-sunburst, 9:16, about 190 credits), then ONE 4 s rep in Veo 3.1 Lite (9:16, 720p, audio off, still wired as BOTH start_frame and end_frame, about 730 credits), looped by `anatomy/compose_ai.py` under a Montana voiceover. Prompt for the glow to stay on; don't ask for it to get brighter (that made the dumbbells see-through). Check every rep frame for full range of motion, correct grip and solid equipment before queueing. Each one must name the exact muscles and be correct anatomy (ExRx or a cited study).
+3. Charts: 3-5 colored rows, a full-chart hold at the end so people save it, footage that matches the exercise (library guard).
+4. Length: 8-12 s. Nothing over 12 s unless it's voiced and the voice carries it.
+5. Captions: open with "Save this for ___ day" or the study's finding, then one short real question. No "comment the number / yes or no / tag a friend".
+6. Every video names Overload only at the end (end card, plus one line in the caption).
+7. Judge every format after 4 posts on views and average watch %; anything with a median under 150 views gets retired.
+
 ## HARD LIMIT: 2 Overload posts a day (Mike, Dec 21, 2026)
 Overrides everything older, here and in task prompts, including test and experiment slots.
 - At most 2 posts per calendar day (ET) on each Overload account: TikTok, Instagram, Facebook.
