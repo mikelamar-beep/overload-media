@@ -130,6 +130,8 @@ def free_sources(app, cfg):
               f"/{len(cfg['watch_subreddits'])} subreddits")
         if failed:
             WARN.append(f"{app}: {name} failed for {len(failed)} subreddits")
+        elif not items:
+            WARN.append(f"{app}: {name} answered but had no posts from the last {TOPICS['posted_after']} (stale archive)")
         if items and (best is None or len(items) > len(best[1])):
             best = (name, items)
         if items and len(failed) <= len(cfg["watch_subreddits"]) // 3:
