@@ -38,4 +38,5 @@ V = [
       hl=['upper', 'chest', '30', 'degrees', 'incline'], end_worked=['chest', 'shoulders', 'triceps'],
       sources='Rodriguez-Ridao et al. 2020 (IJERPH 17:7339): 30 deg incline gave the most clavicular pec activation; steeper shifted toward anterior delt.'),
 ]
+V.append({**[v for v in V if v['id']=='map-lateral-raise'][0], 'id': 'map-lateral-tips', 'vo': 'lateral-tips', 'hl': ['wrong', 'elbows', 'shoulder', 'height', 'lighter', 'slowly'], 'sources': 'Standard lateral raise cues (ExRx): lead with the elbows, raise to about shoulder height, controlled lowering. Free Kokoro voice (am_michael).'})
 json.dump(V, open('videos.json', 'w'), indent=1)

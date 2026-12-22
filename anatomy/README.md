@@ -50,3 +50,16 @@ Cost about 1,150 ElevenLabs credits per video. Check `account_get_usage` first (
 5. **Compose**: `python3 anatomy/compose_ai.py anatomy/ai/<name>-rep.mp4 map-<name> ai-<name>` (ZOOM=0 if the arms
    reach the frame edge). Check audio (mean above -30 dB) and a frame grid, then queue it per growth/PLAYBOOK.md with
    isAiGenerated true.
+
+## Free version when ElevenLabs credits run out (Dec 22, 2026)
+Mike doesn't want to buy credits. Free fallback that still looks like the winning format:
+- **Reuse an approved rep loop** (`anatomy/ai/*-rep-shorts.mp4`: hammer, lateral, incline) with a NEW script on the
+  same exercise (mistakes, cues, myth, sets/reps), so the visuals stay the AI mannequin. Space repeats of the same
+  exercise at least 5 days apart.
+- **Free voice: Kokoro TTS** (open source, runs here in about 8 s): `pip install --break-system-packages kokoro-onnx soundfile`;
+  model files from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ (kokoro-v1.0.onnx,
+  voices-v1.0.bin); `Kokoro(onnx, voices).create(text, voice="am_michael", speed=1.0, lang="en-us")` -> wav -> mp3 at
+  `vo/<name>.mp3`; word timings with faster-whisper (word_timestamps=True) into `vo/words.json`; add a config with
+  `V.append({**<existing exercise config>, 'id': 'map-<name>', 'vo': '<name>', 'hl': [...]})` in make_config.py, run it,
+  then `compose_ai.py <rep-shorts.mp4> map-<name> ai-<name>`. Sample: `videos/ai-lateral-tips.mp4`.
+- New exercises still need ElevenLabs (still + Veo), so make those after the 5th when credits reset.
