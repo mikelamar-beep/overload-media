@@ -128,3 +128,5 @@
 {"id": "ovlig-ai-hammer-curl", "channel": "overload-instagram", "post_id": "17946755307392290", "event": "posted", "at": "2026-12-22T12:21:02-05:00"}
 {"id": "ovlfb-ai-hammer-curl", "channel": "overload-facebook", "post_id": "1810266536724516", "event": "posted", "at": "2026-12-22T12:21:11-05:00"}
 {"id": "hay-144-skit-vegan-date@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-22T12:30:25-05:00"}
+{"channel": "haystack-tiktok", "event": "connected", "at": "2026-12-22T13:06:21-05:00"}
+{"channel": "haystack-tiktok", "nickname": "Haystack: SDA Dating App", "buffer_until": "2026-12-31T23:59:00-05:00", "event": "live", "at": "2026-12-22T13:06:22-05:00"}
