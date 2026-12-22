@@ -51,9 +51,9 @@
     "overload-instagram",
     "overload-facebook"
    ],
-   "note": "Post HQ posts this TikTok from Dec 29; Buffer posts what it already had queued until then.",
+   "note": "Post HQ posts this TikTok from Jan 5; Buffer posts what it already had queued through Jan 4.",
    "tiktok_audit": "passed",
-   "buffer_until": "2026-12-29T23:59:00-05:00",
+   "buffer_until": "2027-01-04T23:59:00-05:00",
    "live_since": "2026-12-20T17:38:59-05:00"
   },
   "haystack-tiktok": {
