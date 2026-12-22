@@ -1,0 +1,28 @@
+name: Tool usage
+# Prints how much of the free Hugging Face and bundle.social plans is used. Project HQ's daily refresh reads the log.
+on:
+  schedule:
+    - cron: '20 8 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['usage/check.py', '.github/workflows/tool-usage.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            usage
+            poster/config.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests 'huggingface_hub>=2.8'
+      - run: python3 usage/check.py
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          BUNDLE_SOCIAL_API_KEY: ${{ secrets.BUNDLE_SOCIAL_API_KEY }}
