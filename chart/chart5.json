@@ -1,0 +1,36 @@
+{
+ "batch": "chart5",
+ "note": "Dec 22, 2026 (evening run). Sources checked Dec 22: Schoenfeld, Ogborn & Krieger 2015, Sports Med 45:577 (8 studies, 204 subjects; no hypertrophy difference at 2-6 s per rep, 0.5-8 s similar in one isokinetic study, superslow >10 s suboptimal), per Schoenfeld's own summary at lookgreatnaked.com; Lamon et al. 2021, Physiol Rep 9:e14660 (13 adults, one night total sleep deprivation: MPS -18%, cortisol +21%, testosterone -24%), PMC7785053.",
+ "videos": [
+  {
+   "id": "rep-speed-chart",
+   "music": "01-arms-day",
+   "clip": {"id": "23652", "t": 1.0},
+   "title": ["HOW SLOW SHOULD", "YOUR REPS BE?"],
+   "accent": [92, 214, 74],
+   "subtitle": "Seconds per rep · Schoenfeld 2015",
+   "step": 1.4,
+   "rows": [
+    {"label": "2-6 SEC", "value": "SAME GROWTH", "note": "No difference across 8 studies with sets taken to failure.", "color": [92, 214, 74]},
+    {"label": "0.5-8 SEC", "value": "SIMILAR", "note": "Still similar growth in one isokinetic study.", "color": [250, 214, 56]},
+    {"label": "10+ SEC", "value": "WORSE", "note": "Superslow reps looked worse for growth.", "color": [240, 64, 64]}
+   ],
+   "tiktok": "Save this for arm day 💪 A meta-analysis of 8 studies (Schoenfeld, Ogborn & Krieger 2015) found no difference in muscle growth between 2 and 6 seconds per rep. Superslow reps (10+ seconds) looked worse. Control the weight, don't crawl it. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #hypertrophy #tempo #gymscience #armday"
+  },
+  {
+   "id": "sleep-chart",
+   "music": "10-recovery",
+   "clip": {"id": "44439", "t": 1.0},
+   "title": ["ONE NIGHT WITHOUT", "SLEEP DOES THIS"],
+   "accent": [240, 64, 64],
+   "subtitle": "1 night of no sleep · Lamon 2021",
+   "step": 1.4,
+   "rows": [
+    {"label": "MUSCLE BUILDING", "value": "-18%", "note": "Muscle protein synthesis fell the next day.", "color": [240, 64, 64]},
+    {"label": "CORTISOL", "value": "+21%", "note": "The stress hormone went up.", "color": [255, 168, 38]},
+    {"label": "TESTOSTERONE", "value": "-24%", "note": "Dropped after a single sleepless night.", "color": [240, 64, 64]}
+   ],
+   "tiktok": "Save this for rest day 😴 In a small study of 13 adults (Lamon et al. 2021), one night without sleep cut muscle protein synthesis by 18%, raised cortisol 21% and dropped testosterone 24%. Sleep is part of the program. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #sleep #recovery #musclegrowth #gymscience"
+  }
+ ]
+}
