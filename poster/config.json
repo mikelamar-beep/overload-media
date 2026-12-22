@@ -33,8 +33,8 @@
    "platform": "tiktok",
    "handle": "overloadlifts",
    "app": "Overload",
-   "enabled": true,
-   "dry_run": false,
+   "enabled": false,
+   "dry_run": true,
    "daily_cap": 2,
    "privacy": "PUBLIC_TO_EVERYONE",
    "slots": {
@@ -51,17 +51,18 @@
     "overload-instagram",
     "overload-facebook"
    ],
-   "note": "Post HQ posts this TikTok from Jan 5; Buffer posts what it already had queued through Jan 4.",
-   "tiktok_audit": "passed",
-   "buffer_until": "2027-01-04T23:59:00-05:00",
-   "live_since": "2026-12-20T17:38:59-05:00"
+   "note": "Posted by Buffer. On Dec 22, 2026 TikTok refused a public Post HQ post (unaudited_client_can_only_post_to_private_accounts): the Post HQ app must pass TikTok's Content Posting API audit first. Post HQ re-checks every 6 hours and takes over by itself once TikTok accepts public posts.",
+   "tiktok_audit": "pending",
+   "handled_by": "buffer",
+   "go_live_after_test": true,
+   "buffer_until": "2027-12-31T23:59:00-05:00"
   },
   "haystack-tiktok": {
    "platform": "tiktok",
    "handle": "haystackdatingapp",
    "app": "Haystack",
-   "enabled": true,
-   "dry_run": false,
+   "enabled": false,
+   "dry_run": true,
    "daily_cap": 2,
    "privacy": "PUBLIC_TO_EVERYONE",
    "blackout": "sabbath",
@@ -78,17 +79,17 @@
    "mirror_to": [
     "haystack-instagram"
    ],
-   "note": "Post HQ posts this TikTok from Dec 31; Buffer posts what it already had queued until then.",
-   "tiktok_audit": "passed",
-   "buffer_until": "2026-12-31T23:59:00-05:00",
-   "live_since": "2026-12-22T13:06:22-05:00"
+   "note": "Posted by Buffer. On Dec 22, 2026 TikTok refused a public Post HQ post (unaudited_client_can_only_post_to_private_accounts): the Post HQ app must pass TikTok's Content Posting API audit first. Post HQ re-checks every 6 hours and takes over by itself once TikTok accepts public posts.",
+   "tiktok_audit": "pending",
+   "handled_by": "buffer",
+   "go_live_after_test": true
   },
   "reeltalk-tiktok": {
    "platform": "tiktok",
    "handle": "reeltalk.app",
    "app": "Reel Talk",
-   "enabled": true,
-   "dry_run": false,
+   "enabled": false,
+   "dry_run": true,
    "daily_cap": 6,
    "privacy": "PUBLIC_TO_EVERYONE",
    "slots": {
@@ -105,10 +106,10 @@
     "reeltalk-instagram",
     "reeltalk-facebook"
    ],
-   "note": "Post HQ posts this TikTok from Dec 31; Buffer posts what it already had queued until then.",
-   "tiktok_audit": "passed",
-   "buffer_until": "2026-12-31T23:59:00-05:00",
-   "live_since": "2026-12-22T13:12:10-05:00"
+   "note": "Posted by Buffer. On Dec 22, 2026 TikTok refused a public Post HQ post (unaudited_client_can_only_post_to_private_accounts): the Post HQ app must pass TikTok's Content Posting API audit first. Post HQ re-checks every 6 hours and takes over by itself once TikTok accepts public posts.",
+   "tiktok_audit": "pending",
+   "handled_by": "buffer",
+   "go_live_after_test": true
   },
   "haystack-facebook": {
    "platform": "facebook",

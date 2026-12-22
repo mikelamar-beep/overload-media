@@ -121,3 +121,7 @@ Video/photo entries (`kind` video/photos with `media`) post as a Reddit video; `
 2. bundle.social: account and team "Post HQ Reddit" already created (Dec 21, signed up with GitHub; API key "Post HQ GitHub" exists). Only step left there: Social accounts -> Reddit -> Connect, signed in as the Reddit account.
 3. GitHub secret `BUNDLE_SOCIAL_API_KEY` at https://github.com/mikelamar-beep/overload-media/settings/secrets/actions. The radar needs nothing.
 4. Connect: automatic. Post HQ checks hourly; once `BUNDLE_SOCIAL_API_KEY` is set and a Reddit account is connected in the bundle.social team (id `ad73a822-8ce0-476c-a315-f016aef61c04`, already in config.json), it links both channels, makes one test post on the profile (the queued Overload intro post) and goes live.
+
+## TikTok audit is still needed (Dec 22, 2026)
+
+All three TikToks are connected to the production app, but a real public post was refused with `unaudited_client_can_only_post_to_private_accounts`. `creator_info` listing `PUBLIC_TO_EVERYONE` only means the ACCOUNT is public; it does NOT mean the app passed the audit (that mistake switched the channels live on Dec 20 and 22). So every TikTok is back on Buffer (`handled_by: buffer`). Every 6 hours the engine starts a public post without uploading a video (`tiktok_public_ok`); when TikTok accepts it, the channel hands off by itself as described above. Don't cancel Buffer before that. Audit form: https://developers.tiktok.com/app/7718901235902056468/live.

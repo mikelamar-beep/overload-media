@@ -494,6 +494,8 @@ def run(args):
             p.update(status="skipped", error="channel disabled or unknown"); continue
         if ch.get("buffer_until") and due <= dt.datetime.fromisoformat(ch["buffer_until"]):
             p.update(status="skipped", error="posted by Buffer (queued there before the Post HQ handoff)"); continue
+        if ch["platform"] == "tiktok" and p.get("buffer_post"):
+            p.update(status="skipped", error="scheduled in Buffer (buffer_post); posting it here too would double it"); continue
         if ch["platform"] == "tiktok" and ch.get("require_approval") and not p.get("tiktok"):
             p.update(status="skipped", error="not approved on the posting screen (compose.html)"); continue
         if ch.get("blackout") and in_blackout(ch["blackout"], due):
@@ -751,27 +753,47 @@ def set_config(ch, **changes):
 
 BUFFER_DRAIN_DAYS = 9  # the daily tasks fill Buffer 8 days ahead; Buffer keeps everything it already has
 
-def tiktok_golive(ch, tokens):
-    """Hand a connected TikTok channel from Buffer to Post HQ, once TikTok lets the app post publicly.
-    Until the Content Posting API audit passes, creator_info offers only SELF_ONLY: the channel stays on Buffer."""
-    info = tt_creator(ch, tokens)
-    opts = info.get("privacy_level_options") or []
+def tiktok_public_ok(ch, tokens):
+    """Will TikTok accept a PUBLIC post from this app on this account? Returns (ok, why).
+    creator_info can't tell: its privacy options follow the account's own setting (a public account lists
+    PUBLIC_TO_EVERYONE even when the app is unaudited). So start a public post and never upload the video:
+    an unaudited app is refused here, and an unfinished upload publishes nothing."""
+    opts = tt_creator(ch, tokens).get("privacy_level_options") or []
     if "PUBLIC_TO_EVERYONE" not in opts:
-        set_config(ch, tiktok_audit="pending")
-        log("golive_waiting", channel=ch, why=f"TikTok allows only {opts}; Content Posting API audit not passed yet")
+        return False, f"TikTok allows only {opts} on this account"
+    size = 1_000_000
+    try:
+        tt_call(tt_tokens(ch, tokens), "/post/publish/video/init/", {
+            "post_info": {"title": "", "privacy_level": "PUBLIC_TO_EVERYONE", "disable_comment": False,
+                          "disable_duet": False, "disable_stitch": False},
+            "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": size, "total_chunk_count": 1}})
+    except RuntimeError as e:
+        if "unaudited_client" in str(e):
+            return False, "Content Posting API audit not passed yet (TikTok refuses public posts from this app)"
+        raise
+    return True, ""
+
+def tiktok_golive(ch, tokens):
+    """Hand a connected TikTok channel from Buffer to Post HQ, once TikTok accepts public posts from the app.
+    Until the Content Posting API audit passes, the channel stays on Buffer."""
+    ok, why = tiktok_public_ok(ch, tokens)
+    if not ok:
+        if CFG["channels"][ch].get("tiktok_audit") != "pending":
+            set_config(ch, tiktok_audit="pending")
+        log("golive_waiting", channel=ch, why=why)
         return False
     now = dt.datetime.now(TZ)
     until = (now + dt.timedelta(days=BUFFER_DRAIN_DAYS)).replace(hour=23, minute=59, second=0, microsecond=0)
     set_config(ch, enabled=True, dry_run=False, handled_by=None, require_approval=None, go_live_after_test=None,
                tiktok_audit="passed", buffer_until=until.isoformat(), live_since=now.isoformat(timespec="seconds"),
                note=f"Post HQ posts this TikTok from {until:%b %d}; Buffer posts what it already had queued until then.")
-    log("live", channel=ch, nickname=info.get("creator_nickname"), buffer_until=until.isoformat())
+    log("live", channel=ch, buffer_until=until.isoformat())
     return True
 
 def tiktok_handoff_check():
-    """Hourly: connected TikTok channels still on Buffer go live as soon as TikTok's audit passes."""
+    """Every 6 hours: connected TikTok channels still on Buffer go live as soon as TikTok's audit passes."""
     st = HERE / "creator" / "_handoff_check.txt"
-    if st.exists() and time.time() - float(st.read_text() or 0) < 3600:
+    if st.exists() and time.time() - float(st.read_text() or 0) < 6 * 3600:
         return
     waiting = [k for k, c in CFG["channels"].items() if c["platform"] == "tiktok" and c.get("go_live_after_test")]
     if not waiting or not TOKENS.exists():
