@@ -130,3 +130,5 @@
 {"id": "hay-144-skit-vegan-date@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-22T12:30:25-05:00"}
 {"channel": "haystack-tiktok", "event": "connected", "at": "2026-12-22T13:06:21-05:00"}
 {"channel": "haystack-tiktok", "nickname": "Haystack: SDA Dating App", "buffer_until": "2026-12-31T23:59:00-05:00", "event": "live", "at": "2026-12-22T13:06:22-05:00"}
+{"channel": "reeltalk-tiktok", "event": "connected", "at": "2026-12-22T13:12:10-05:00"}
+{"channel": "reeltalk-tiktok", "nickname": "reeltalk.app", "buffer_until": "2026-12-31T23:59:00-05:00", "event": "live", "at": "2026-12-22T13:12:10-05:00"}
