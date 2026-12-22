@@ -1397,18 +1397,18 @@
    }
   },
   {
-   "id": "ovl-ohp-bodyweight",
+   "id": "ovl-ai-lateral-raise",
    "channel": "overload-tiktok",
    "due": "2026-12-25T12:15:00-05:00",
-   "caption": "What's your overhead press max? Just the number 👇 #gymtok #overheadpress #shoulderday #strength #gymbros",
-   "ai": false,
-   "source": "batch9",
-   "buffer_post": "6b1fdee7067d12b51caf7df7",
+   "caption": "Save this for shoulder day 💪 Wider shoulders come from the side delts. Lateral raises hit them directly: lead with your elbows, stop at shoulder height. What's your go-to shoulder move? Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #lateralraises #shoulderday #sidedelts #gymtips #fitness",
+   "ai": true,
+   "source": "anatomy/ai",
    "kind": "video",
    "media": [
-    "batch9/videos/08-ohp-bodyweight.mp4"
+    "anatomy/videos/ai-lateral-raise.mp4"
    ],
-   "angle": "debate"
+   "angle": "ai-muscle",
+   "replaced": "ovl-ohp-bodyweight"
   },
   {
    "id": "hayfb-151-el-single-christmas",
@@ -1530,24 +1530,18 @@
    "buffer_post": "6b22e4e81ec38a1df235deea"
   },
   {
-   "id": "ovl-c10-first-pullup",
+   "id": "ovl-ai-incline-press",
    "channel": "overload-tiktok",
    "due": "2026-12-27T12:15:00-05:00",
-   "kind": "photos",
+   "kind": "video",
    "media": [
-    "slides/set2/c10-first-pullup/1.jpg",
-    "slides/set2/c10-first-pullup/2.jpg",
-    "slides/set2/c10-first-pullup/3.jpg",
-    "slides/set2/c10-first-pullup/4.jpg",
-    "slides/set2/c10-first-pullup/5.jpg",
-    "slides/set2/c10-first-pullup/6.jpg"
+    "anatomy/videos/ai-incline-press.mp4"
    ],
-   "caption": "How many pull-ups can you do right now? 👇 #gymtok #pullups #backworkout #gymtips #calisthenics",
-   "title": "Can't do a single pull-up? Do this for 6 weeks",
-   "ai": false,
-   "source": "slides/set2",
-   "angle": "save",
-   "hook": "Can't do a single pull-up? Do this for 6 weeks"
+   "caption": "Save this for chest day 💪 A 30° bench put the most work on the upper chest (Rodríguez-Ridao et al. 2020). Front delts and triceps help push. What angle is your bench set to? Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #inclinebench #upperchest #chestday #gymscience #fitness",
+   "ai": true,
+   "source": "anatomy/ai",
+   "angle": "ai-muscle",
+   "replaced": "ovl-c10-first-pullup"
   },
   {
    "id": "hay-65-card-adventist-flirting",
