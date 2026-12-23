@@ -1652,6 +1652,19 @@
    "replaced": "ovl-pullup-rank"
   },
   {
+   "id": "haystack-reddit-20261230",
+   "channel": "haystack-reddit",
+   "due": "2026-12-30T19:40:00-05:00",
+   "kind": "text",
+   "media": [],
+   "caption": "",
+   "reddit": {
+    "title": "Adventist singles: how early do you bring up faith and the Sabbath with someone new?",
+    "body": "Working on a dating app for Adventist singles by myself has me thinking a lot about the first few conversations. Some people say faith and Sabbath-keeping should come up right away so nobody wastes time, while others would rather get to know the person first and let it come up naturally. Both make sense to me, and I'm not sure there's one right answer. When you meet someone new, at what point do you talk about how you keep the Sabbath and what role church plays in your life?",
+    "sr": "u/Ok-Counter-290"
+   }
+  },
+  {
    "id": "ovl-ai-lateral-tips-instagram",
    "channel": "overload-instagram",
    "due": "2027-01-03T12:15:00-05:00",
@@ -1714,6 +1727,21 @@
   {
    "id": "ovl-ai-hammer-tips-instagram",
    "channel": "overload-instagram",
+   "due": "2027-01-04T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/ai-hammer-tips.mp4"
+   ],
+   "caption": "Save this for arm day 💪 Three hammer curl mistakes: swinging the weight, letting your elbows drift forward, cutting the bottom short. Pin your elbows and go all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #forearms #gymtips",
+   "title": null,
+   "ai": true,
+   "first_comment": null,
+   "source": "anatomy",
+   "angle": "ai-muscle"
+  },
+  {
+   "id": "ovl-ai-hammer-tips-facebook",
+   "channel": "overload-facebook",
    "due": "2027-01-04T12:15:00-05:00",
    "kind": "video",
    "media": [
@@ -1850,21 +1878,6 @@
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229ead42d849b43ea9c215"
-  },
-  {
-   "id": "ovl-ai-hammer-tips-facebook",
-   "channel": "overload-facebook",
-   "due": "2027-01-04T12:15:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/ai-hammer-tips.mp4"
-   ],
-   "caption": "Save this for arm day 💪 Three hammer curl mistakes: swinging the weight, letting your elbows drift forward, cutting the bottom short. Pin your elbows and go all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #forearms #gymtips",
-   "title": null,
-   "ai": true,
-   "first_comment": null,
-   "source": "anatomy",
-   "angle": "ai-muscle"
   }
  ]
 }
