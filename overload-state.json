@@ -1,345 +1,350 @@
 {
-  "posted": {
-    "batch5/bench-arch": {
-      "date": "2026-12-13",
-      "time": "7:15 AM",
-      "tiktok": "6b1d4a506424bceeb21b6fe9"
-    },
-    "batch5/bicep-swing": {
-      "date": "2026-12-13",
-      "time": "12:15 PM",
-      "tiktok": "6b1d4a506424bceeb21b6fea"
-    },
-    "batch5/phone-rest": {
-      "date": "2026-12-14",
-      "time": "7:15 AM",
-      "tiktok": "6b1d4a51669944ad5fd68614"
-    },
-    "batch5/plateau-3wk": {
-      "date": "2026-12-14",
-      "time": "12:15 PM",
-      "tiktok": "6b1d4a51669944ad5fd68615"
-    },
-    "batch5/rows-ego": {
-      "date": "2026-12-15",
-      "time": "7:15 AM",
-      "tiktok": "6b1d4a52669944ad5fd68616"
-    },
-    "batch5/water": {
-      "date": "2026-12-15",
-      "time": "12:15 PM",
-      "tiktok": "6b1d4a526424bceeb21b6feb"
-    },
-    "batch5/sore-muscle": {
-      "date": "2026-12-16",
-      "time": "7:15 AM",
-      "tiktok": "6b1d4a52f30f22d706ca30d0"
-    },
-    "batch5/lateral-raise": {
-      "date": "2026-12-16",
-      "time": "12:15 PM",
-      "tiktok": "6b1d4a53eb81417f370ead10"
-    },
-    "batch5/one-big-lift": {
-      "date": "2026-12-17",
-      "time": "7:15 AM",
-      "tiktok": "6b1d4a53669944ad5fd6861b"
-    },
-    "batch5/rest-timer": {
-      "date": "2026-12-17",
-      "time": "12:15 PM",
-      "tiktok": "6b1d4a54f30f22d706ca30d1"
-    },
-    "batch5/deadlift-back": {
-      "date": "2026-12-18",
-      "time": "7:15 AM",
-      "tiktok": "6b1d4a546424bceeb21b6fec"
-    },
-    "batch5/calves": {
-      "date": "2026-12-18",
-      "time": "12:15 PM",
-      "tiktok": "6b1d4a54e4127730e162a297"
-    },
-    "batch5/skip-warmup-set": {
-      "date": "2026-12-19",
-      "time": "7:15 AM",
-      "tiktok": "6b1d4a55669944ad5fd6861d"
-    },
-    "batch5/growth-chart": {
-      "date": "2026-12-19",
-      "time": "12:15 PM",
-      "tiktok": "6b1d4a55669944ad5fd6861e"
-    },
-    "slides/set2/c01-over-40": {
-      "date": "2026-12-13",
-      "time": "8:45 PM",
-      "tiktok": "6b1e95c2bee0e9daaedf32c4"
-    },
-    "slides/set2/c02-pov-ego-rows": {
-      "date": "2026-12-14",
-      "time": "8:45 PM",
-      "tiktok": "6b1f05374e5641fbcce51820"
-    },
-    "slides/set2/c03-chest-week": {
-      "date": "2026-12-15",
-      "time": "8:45 PM",
-      "tiktok": "6b1f056457640054289dcb09"
-    },
-    "slides/set2/c04-skinny-friend": {
-      "date": "2026-12-16",
-      "time": "8:45 PM",
-      "tiktok": "6b1f0565409ff957989189a8"
-    },
-    "slides/set2/c05-30-min-back": {
-      "date": "2026-12-17",
-      "time": "8:45 PM",
-      "tiktok": "6b1f0591409ff957989193f9"
-    },
-    "slides/set2/c06-not-training": {
-      "date": "2026-12-18",
-      "time": "8:45 PM",
-      "tiktok": "6b1f059257640054289dd6de"
-    },
-    "slides/set2/c07-shoulder-press": {
-      "date": "2026-12-19",
-      "time": "8:45 PM",
-      "tiktok": "6b1f05be57640054289de4ab"
-    },
-    "slides/set2/c08-deadlift-back": {
-      "date": "2026-12-20",
-      "time": "8:45 PM",
-      "tiktok": "6b1f05bfcc218f1d97c97ea5"
-    },
-    "batch6/sets-per-session": {
-      "date": "2026-12-20",
-      "time": "7:15 AM",
-      "tiktok": "6b1f05d4cc218f1d97c98271"
-    },
-    "batch6/twice-a-week": {
-      "date": "2026-12-20",
-      "time": "12:15 PM",
-      "tiktok": "6b1f05d55f81751efe2c30ad"
-    },
-    "myth/weekly-sets": {
-      "date": "2026-12-15",
-      "time": "3:00 PM",
-      "tiktok": "6b1fdeedafa6c6f503865b48"
-    },
-    "slides/rank1/bench-180": {
-      "date": "2026-12-16",
-      "time": "3:00 PM",
-      "tiktok": "6b1fdee3afa6c6f5038654e7"
-    },
-    "batch9/cant-bench-225": {
-      "date": "2026-12-21",
-      "time": "7:15 AM",
-      "tiktok": "6b1fdee3bb71b35862b3cc6a"
-    },
-    "slides/rank1/deadlift-180": {
-      "date": "2026-12-21",
-      "time": "12:15 PM",
-      "tiktok": "6b1fdee4bb71b35862b3cc6b"
-    },
-    "batch9/two-sets-failure": {
-      "date": "2026-12-22",
-      "time": "7:15 AM",
-      "tiktok": "6b1fdee4afa6c6f5038654e9"
-    },
-    "slides/rank1/pullup-rank": {
-      "date": "2026-12-22",
-      "time": "12:15 PM",
-      "tiktok": "6b1fdee4067d12b51caf7d68"
-    },
-    "batch9/deadlift-2x": {
-      "date": "2026-12-23",
-      "time": "7:15 AM",
-      "tiktok": "6b1fdee59ed4ec8b39761857"
-    },
-    "slides/rank1/ohp-180": {
-      "date": "2026-12-23",
-      "time": "12:15 PM",
-      "tiktok": "6b1fdee5067d12b51caf7d69"
-    },
-    "batch9/flys-vs-bench": {
-      "date": "2026-12-24",
-      "time": "7:15 AM",
-      "tiktok": "6b1fdee6c7b251fe0d776d66"
-    },
-    "slides/rank1/bench-200": {
-      "date": "2026-12-24",
-      "time": "12:15 PM",
-      "tiktok": "6b1fdee6c7b251fe0d776d75"
-    },
-    "batch9/ten-pullups": {
-      "date": "2026-12-25",
-      "time": "7:15 AM",
-      "tiktok": "6b1fdee7c7b251fe0d776d76"
-    },
-    "batch9/ohp-bodyweight": {
-      "date": "2026-12-25",
-      "time": "12:15 PM",
-      "tiktok": "6b1fdee7067d12b51caf7df7"
-    },
-    "slides/set2/c09-arms-stuck": {
-      "date": "2026-12-21",
-      "time": "8:45 PM",
-      "tiktok": "6b20550dd6af270813129e7d"
-    },
-    "slides/set2/c10-first-pullup": {
-      "date": "2026-12-22",
-      "time": "8:45 PM",
-      "tiktok": "6b21a668c91e8ca82245c98d"
-    },
-    "slides/set2/c11-gym-nerves": {
-      "date": "2026-12-23",
-      "time": "8:45 PM",
-      "tiktok": "6b22f7d2ffc0cf8cfc168a2e"
-    },
-    "batch10/sets-1v3": {
-      "date": "2026-12-18",
-      "time": "9:30 AM",
-      "tiktok": "6b2427cf32d659f724a0cd2e"
-    },
-    "batch10/dp-ladder": {
-      "date": "2026-12-18",
-      "time": "6:30 PM",
-      "tiktok": "6b2427cf6490df8af31ba5f1"
-    },
-    "batch10/squeeze-curl": {
-      "date": "2026-12-19",
-      "time": "9:30 AM",
-      "tiktok": "6b2427d0ba4de161c29b8ef6"
-    },
-    "slides/set4/stall-flag": {
-      "date": "2026-12-19",
-      "time": "6:30 PM",
-      "tiktok": "6b2427d15a85e6ebc5a3ce38"
-    },
-    "batch10/light-heavy": {
-      "date": "2026-12-20",
-      "time": "9:30 AM",
-      "tiktok": "6b2427d15a85e6ebc5a3ce39"
-    },
-    "batch10/reps-or-weight": {
-      "date": "2026-12-20",
-      "time": "6:30 PM",
-      "tiktok": "6b2427d25a85e6ebc5a3ce66"
-    },
-    "batch10/anabolic-window": {
-      "date": "2026-12-21",
-      "time": "9:30 AM",
-      "tiktok": "6b2427d3f37d72205bd8b58e"
-    },
-    "slides/set4/biceps-count": {
-      "date": "2026-12-21",
-      "time": "6:30 PM",
-      "tiktok": "6b2427d55a85e6ebc5a3d08b"
-    },
-    "batch10/soreness-myth": {
-      "date": "2026-12-22",
-      "time": "9:30 AM",
-      "tiktok": "6b2427d5937afc8f8091592f"
-    },
-    "slides/set4/one-more-rep": {
-      "date": "2026-12-22",
-      "time": "6:30 PM",
-      "tiktok": "6b2427d7f37d72205bd8b6cb"
-    },
-    "exp/exp1/slam-protein": {
-      "date": "2026-12-23",
-      "time": "9:30 AM",
-      "tiktok": "6b243c8192cfc3eb97a52210"
-    },
-    "exp/exp1/verdict-cardio": {
-      "date": "2026-12-24",
-      "time": "9:30 AM",
-      "tiktok": "6b243c818cee44eda41cdff5"
-    },
-    "exp/exp1/slam-rest": {
-      "date": "2026-12-26",
-      "time": "9:30 AM",
-      "tiktok": "6b243c828cee44eda41cdff6"
-    },
-    "exp/exp1/pov-holidays": {
-      "date": "2026-12-27",
-      "time": "9:30 AM",
-      "tiktok": "6b243c8214222dcac627610c"
-    },
-    "exp/exp1/verdict-machines": {
-      "date": "2026-12-28",
-      "time": "6:30 PM",
-      "tiktok": "6b243c83b196dd4b84f9a45b"
-    },
-    "exp/exp1/pov-5lb": {
-      "date": "2026-12-30",
-      "time": "9:30 AM",
-      "tiktok": "6b243c83b196dd4b84f9a45c"
-    },
-    "real/h4-stairs": {
-      "date": "2026-12-21",
-      "time": "6:30 PM",
-      "tiktok": "6b287b260a2e7b2b42acfb6c"
-    },
-    "real/h1-notes": {
-      "date": "2026-12-22",
-      "time": "12:15 PM",
-      "tiktok": "6b287b26544619e1604ea5c3"
-    },
-    "real/h2-bench": {
-      "date": "2026-12-23",
-      "time": "12:15 PM",
-      "tiktok": "6b287b260a2e7b2b42acfb82"
-    },
-    "anatomy/map3d-hammer-curl": {
-      "date": "2026-12-21",
-      "time": "12:15 PM",
-      "tiktok": "6b292fcf644a6394c9862075"
-    },
-    "anatomy/map-hammer-curl": {
-      "date": "2026-12-24",
-      "time": "12:15 PM",
-      "tiktok": "6b292fd02ec477cce8d77131"
-    },
-    "anatomy/map-lateral-raise": {
-      "date": "2026-12-25",
-      "time": "12:15 PM",
-      "tiktok": "6b292fd02ace854902e25310"
-    },
-    "anatomy/map-romanian-deadlift": {
-      "date": "2026-12-26",
-      "time": "12:15 PM",
-      "tiktok": "6b292fd02ace854902e25311"
-    },
-    "anatomy/map-incline-press": {
-      "date": "2026-12-27",
-      "time": "12:15 PM",
-      "tiktok": "6b292fd16368d570928893c6"
-    },
-    "anatomy/videos/ai-hammer-tips.mp4": {
-      "date": "2026-12-28",
-      "time": "9:30 AM",
-      "tiktok": "6b2134272de750ba086f0b93"
-    },
-    "chart/videos/01-rep-speed-chart.mp4": {
-      "date": "2026-12-29",
-      "time": "9:30 AM",
-      "tiktok": "6b213428302a407b5659b0f9"
-    },
-    "chart/videos/02-sleep-chart.mp4": {
-      "date": "2026-12-29",
-      "time": "6:30 PM",
-      "tiktok": "6b287b260a2e7b2b42acfb6c"
-    },
-    "anatomy/videos/ai-lateral-tips.mp4": {
-      "date": "2026-12-30",
-      "time": "9:30 AM",
-      "tiktok": "6b287b26544619e1604ea5c3"
-    },
-    "chart/videos/04-frequency-chart.mp4": {
-      "date": "2026-12-30",
-      "time": "6:30 PM",
-      "tiktok": "6b287b260a2e7b2b42acfb82"
-    }
+ "posted": {
+  "batch5/bench-arch": {
+   "date": "2026-12-13",
+   "time": "7:15 AM",
+   "tiktok": "6b1d4a506424bceeb21b6fe9"
   },
-  "note_dec17": "Dec 17, 2026: @overloadlifts cut to 2 posts a day (9:30 AM + 6:30 PM ET). 23 queued posts (14 s+ videos, rank carousels, repeats) moved to Buffer drafts, not deleted; 18 kept and rescheduled Dec 23-31."
+  "batch5/bicep-swing": {
+   "date": "2026-12-13",
+   "time": "12:15 PM",
+   "tiktok": "6b1d4a506424bceeb21b6fea"
+  },
+  "batch5/phone-rest": {
+   "date": "2026-12-14",
+   "time": "7:15 AM",
+   "tiktok": "6b1d4a51669944ad5fd68614"
+  },
+  "batch5/plateau-3wk": {
+   "date": "2026-12-14",
+   "time": "12:15 PM",
+   "tiktok": "6b1d4a51669944ad5fd68615"
+  },
+  "batch5/rows-ego": {
+   "date": "2026-12-15",
+   "time": "7:15 AM",
+   "tiktok": "6b1d4a52669944ad5fd68616"
+  },
+  "batch5/water": {
+   "date": "2026-12-15",
+   "time": "12:15 PM",
+   "tiktok": "6b1d4a526424bceeb21b6feb"
+  },
+  "batch5/sore-muscle": {
+   "date": "2026-12-16",
+   "time": "7:15 AM",
+   "tiktok": "6b1d4a52f30f22d706ca30d0"
+  },
+  "batch5/lateral-raise": {
+   "date": "2026-12-16",
+   "time": "12:15 PM",
+   "tiktok": "6b1d4a53eb81417f370ead10"
+  },
+  "batch5/one-big-lift": {
+   "date": "2026-12-17",
+   "time": "7:15 AM",
+   "tiktok": "6b1d4a53669944ad5fd6861b"
+  },
+  "batch5/rest-timer": {
+   "date": "2026-12-17",
+   "time": "12:15 PM",
+   "tiktok": "6b1d4a54f30f22d706ca30d1"
+  },
+  "batch5/deadlift-back": {
+   "date": "2026-12-18",
+   "time": "7:15 AM",
+   "tiktok": "6b1d4a546424bceeb21b6fec"
+  },
+  "batch5/calves": {
+   "date": "2026-12-18",
+   "time": "12:15 PM",
+   "tiktok": "6b1d4a54e4127730e162a297"
+  },
+  "batch5/skip-warmup-set": {
+   "date": "2026-12-19",
+   "time": "7:15 AM",
+   "tiktok": "6b1d4a55669944ad5fd6861d"
+  },
+  "batch5/growth-chart": {
+   "date": "2026-12-19",
+   "time": "12:15 PM",
+   "tiktok": "6b1d4a55669944ad5fd6861e"
+  },
+  "slides/set2/c01-over-40": {
+   "date": "2026-12-13",
+   "time": "8:45 PM",
+   "tiktok": "6b1e95c2bee0e9daaedf32c4"
+  },
+  "slides/set2/c02-pov-ego-rows": {
+   "date": "2026-12-14",
+   "time": "8:45 PM",
+   "tiktok": "6b1f05374e5641fbcce51820"
+  },
+  "slides/set2/c03-chest-week": {
+   "date": "2026-12-15",
+   "time": "8:45 PM",
+   "tiktok": "6b1f056457640054289dcb09"
+  },
+  "slides/set2/c04-skinny-friend": {
+   "date": "2026-12-16",
+   "time": "8:45 PM",
+   "tiktok": "6b1f0565409ff957989189a8"
+  },
+  "slides/set2/c05-30-min-back": {
+   "date": "2026-12-17",
+   "time": "8:45 PM",
+   "tiktok": "6b1f0591409ff957989193f9"
+  },
+  "slides/set2/c06-not-training": {
+   "date": "2026-12-18",
+   "time": "8:45 PM",
+   "tiktok": "6b1f059257640054289dd6de"
+  },
+  "slides/set2/c07-shoulder-press": {
+   "date": "2026-12-19",
+   "time": "8:45 PM",
+   "tiktok": "6b1f05be57640054289de4ab"
+  },
+  "slides/set2/c08-deadlift-back": {
+   "date": "2026-12-20",
+   "time": "8:45 PM",
+   "tiktok": "6b1f05bfcc218f1d97c97ea5"
+  },
+  "batch6/sets-per-session": {
+   "date": "2026-12-20",
+   "time": "7:15 AM",
+   "tiktok": "6b1f05d4cc218f1d97c98271"
+  },
+  "batch6/twice-a-week": {
+   "date": "2026-12-20",
+   "time": "12:15 PM",
+   "tiktok": "6b1f05d55f81751efe2c30ad"
+  },
+  "myth/weekly-sets": {
+   "date": "2026-12-15",
+   "time": "3:00 PM",
+   "tiktok": "6b1fdeedafa6c6f503865b48"
+  },
+  "slides/rank1/bench-180": {
+   "date": "2026-12-16",
+   "time": "3:00 PM",
+   "tiktok": "6b1fdee3afa6c6f5038654e7"
+  },
+  "batch9/cant-bench-225": {
+   "date": "2026-12-21",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee3bb71b35862b3cc6a"
+  },
+  "slides/rank1/deadlift-180": {
+   "date": "2026-12-21",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee4bb71b35862b3cc6b"
+  },
+  "batch9/two-sets-failure": {
+   "date": "2026-12-22",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee4afa6c6f5038654e9"
+  },
+  "slides/rank1/pullup-rank": {
+   "date": "2026-12-22",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee4067d12b51caf7d68"
+  },
+  "batch9/deadlift-2x": {
+   "date": "2026-12-23",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee59ed4ec8b39761857"
+  },
+  "slides/rank1/ohp-180": {
+   "date": "2026-12-23",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee5067d12b51caf7d69"
+  },
+  "batch9/flys-vs-bench": {
+   "date": "2026-12-24",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee6c7b251fe0d776d66"
+  },
+  "slides/rank1/bench-200": {
+   "date": "2026-12-24",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee6c7b251fe0d776d75"
+  },
+  "batch9/ten-pullups": {
+   "date": "2026-12-25",
+   "time": "7:15 AM",
+   "tiktok": "6b1fdee7c7b251fe0d776d76"
+  },
+  "batch9/ohp-bodyweight": {
+   "date": "2026-12-25",
+   "time": "12:15 PM",
+   "tiktok": "6b1fdee7067d12b51caf7df7"
+  },
+  "slides/set2/c09-arms-stuck": {
+   "date": "2026-12-21",
+   "time": "8:45 PM",
+   "tiktok": "6b20550dd6af270813129e7d"
+  },
+  "slides/set2/c10-first-pullup": {
+   "date": "2026-12-22",
+   "time": "8:45 PM",
+   "tiktok": "6b21a668c91e8ca82245c98d"
+  },
+  "slides/set2/c11-gym-nerves": {
+   "date": "2026-12-23",
+   "time": "8:45 PM",
+   "tiktok": "6b22f7d2ffc0cf8cfc168a2e"
+  },
+  "batch10/sets-1v3": {
+   "date": "2026-12-18",
+   "time": "9:30 AM",
+   "tiktok": "6b2427cf32d659f724a0cd2e"
+  },
+  "batch10/dp-ladder": {
+   "date": "2026-12-18",
+   "time": "6:30 PM",
+   "tiktok": "6b2427cf6490df8af31ba5f1"
+  },
+  "batch10/squeeze-curl": {
+   "date": "2026-12-19",
+   "time": "9:30 AM",
+   "tiktok": "6b2427d0ba4de161c29b8ef6"
+  },
+  "slides/set4/stall-flag": {
+   "date": "2026-12-19",
+   "time": "6:30 PM",
+   "tiktok": "6b2427d15a85e6ebc5a3ce38"
+  },
+  "batch10/light-heavy": {
+   "date": "2026-12-20",
+   "time": "9:30 AM",
+   "tiktok": "6b2427d15a85e6ebc5a3ce39"
+  },
+  "batch10/reps-or-weight": {
+   "date": "2026-12-20",
+   "time": "6:30 PM",
+   "tiktok": "6b2427d25a85e6ebc5a3ce66"
+  },
+  "batch10/anabolic-window": {
+   "date": "2026-12-21",
+   "time": "9:30 AM",
+   "tiktok": "6b2427d3f37d72205bd8b58e"
+  },
+  "slides/set4/biceps-count": {
+   "date": "2026-12-21",
+   "time": "6:30 PM",
+   "tiktok": "6b2427d55a85e6ebc5a3d08b"
+  },
+  "batch10/soreness-myth": {
+   "date": "2026-12-22",
+   "time": "9:30 AM",
+   "tiktok": "6b2427d5937afc8f8091592f"
+  },
+  "slides/set4/one-more-rep": {
+   "date": "2026-12-22",
+   "time": "6:30 PM",
+   "tiktok": "6b2427d7f37d72205bd8b6cb"
+  },
+  "exp/exp1/slam-protein": {
+   "date": "2026-12-23",
+   "time": "9:30 AM",
+   "tiktok": "6b243c8192cfc3eb97a52210"
+  },
+  "exp/exp1/verdict-cardio": {
+   "date": "2026-12-24",
+   "time": "9:30 AM",
+   "tiktok": "6b243c818cee44eda41cdff5"
+  },
+  "exp/exp1/slam-rest": {
+   "date": "2026-12-26",
+   "time": "9:30 AM",
+   "tiktok": "6b243c828cee44eda41cdff6"
+  },
+  "exp/exp1/pov-holidays": {
+   "date": "2026-12-27",
+   "time": "9:30 AM",
+   "tiktok": "6b243c8214222dcac627610c"
+  },
+  "exp/exp1/verdict-machines": {
+   "date": "2026-12-28",
+   "time": "6:30 PM",
+   "tiktok": "6b243c83b196dd4b84f9a45b"
+  },
+  "exp/exp1/pov-5lb": {
+   "date": "2026-12-30",
+   "time": "9:30 AM",
+   "tiktok": "6b243c83b196dd4b84f9a45c"
+  },
+  "real/h4-stairs": {
+   "date": "2026-12-21",
+   "time": "6:30 PM",
+   "tiktok": "6b287b260a2e7b2b42acfb6c"
+  },
+  "real/h1-notes": {
+   "date": "2026-12-22",
+   "time": "12:15 PM",
+   "tiktok": "6b287b26544619e1604ea5c3"
+  },
+  "real/h2-bench": {
+   "date": "2026-12-23",
+   "time": "12:15 PM",
+   "tiktok": "6b287b260a2e7b2b42acfb82"
+  },
+  "anatomy/map3d-hammer-curl": {
+   "date": "2026-12-21",
+   "time": "12:15 PM",
+   "tiktok": "6b292fcf644a6394c9862075"
+  },
+  "anatomy/map-hammer-curl": {
+   "date": "2026-12-24",
+   "time": "12:15 PM",
+   "tiktok": "6b292fd02ec477cce8d77131"
+  },
+  "anatomy/map-lateral-raise": {
+   "date": "2026-12-25",
+   "time": "12:15 PM",
+   "tiktok": "6b292fd02ace854902e25310"
+  },
+  "anatomy/map-romanian-deadlift": {
+   "date": "2026-12-26",
+   "time": "12:15 PM",
+   "tiktok": "6b292fd02ace854902e25311"
+  },
+  "anatomy/map-incline-press": {
+   "date": "2026-12-27",
+   "time": "12:15 PM",
+   "tiktok": "6b292fd16368d570928893c6"
+  },
+  "anatomy/videos/ai-hammer-tips.mp4": {
+   "date": "2026-12-28",
+   "time": "9:30 AM",
+   "tiktok": "6b2134272de750ba086f0b93"
+  },
+  "chart/videos/01-rep-speed-chart.mp4": {
+   "date": "2026-12-29",
+   "time": "9:30 AM",
+   "tiktok": "6b213428302a407b5659b0f9"
+  },
+  "chart/videos/02-sleep-chart.mp4": {
+   "date": "2026-12-29",
+   "time": "6:30 PM",
+   "tiktok": "6b287b260a2e7b2b42acfb6c"
+  },
+  "anatomy/videos/ai-lateral-tips.mp4": {
+   "date": "2026-12-30",
+   "time": "9:30 AM",
+   "tiktok": "6b287b26544619e1604ea5c3"
+  },
+  "chart/videos/04-frequency-chart.mp4": {
+   "date": "2026-12-30",
+   "time": "6:30 PM",
+   "tiktok": "6b287b260a2e7b2b42acfb82"
+  },
+  "chart/videos/01-breaks-chart.mp4": {
+   "date": "2026-12-31",
+   "time": "6:30 PM",
+   "tiktok": "6b1adc53848610c9069f971e"
+  }
+ },
+ "note_dec17": "Dec 17, 2026: @overloadlifts cut to 2 posts a day (9:30 AM + 6:30 PM ET). 23 queued posts (14 s+ videos, rank carousels, repeats) moved to Buffer drafts, not deleted; 18 kept and rescheduled Dec 23-31."
 }

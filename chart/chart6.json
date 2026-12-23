@@ -1,0 +1,58 @@
+{
+ "batch": "chart6",
+ "note": "Dec 23, 2026 daily run: replaces the old-style Dec 31 6:30 PM question post (\"How many days a week are you training in 2027?\"). ElevenLabs credits are at 0 until the reset, so a free chart. Sources checked Dec 23: Ogasawara et al. 2011, Clin Physiol Funct Imaging 31(5):399-404 (PubMed 21771261: 15 untrained men, bench press; 6 wk train, 3 wk off, retrain from week 10; no significant drop in 1RM or CSA after the 3-week break; similar 1RM and CSA gains to continuous training after 15 weeks). Spiering et al. 2021, J Strength Cond Res 35(5):1449-1458 (PubMed 33629972: strength and size maintained up to 32 weeks with 1 session a week and 1 set per exercise if relative load is kept, in younger people).",
+ "videos": [
+  {
+   "id": "breaks-chart",
+   "music": "09-chest-day",
+   "clip": {
+    "id": "100543",
+    "t": 1.5
+   },
+   "title": [
+    "SKIPPED THE GYM",
+    "OVER THE HOLIDAYS?"
+   ],
+   "accent": [
+    92,
+    214,
+    74
+   ],
+   "subtitle": "Training breaks · Ogasawara 2011 · Spiering 2021",
+   "step": 1.4,
+   "rows": [
+    {
+     "label": "3 WEEKS OFF",
+     "value": "NO DROP",
+     "note": "No real loss in bench max or muscle size.",
+     "color": [
+      92,
+      214,
+      74
+     ]
+    },
+    {
+     "label": "BACK AT IT",
+     "value": "CAUGHT UP",
+     "note": "Same gains as nonstop lifting by week 15.",
+     "color": [
+      250,
+      214,
+      56
+     ]
+    },
+    {
+     "label": "BUSY WEEKS",
+     "value": "1X A WEEK",
+     "note": "1 set per lift held gains. Keep the weight heavy.",
+     "color": [
+      255,
+      168,
+      38
+     ]
+    }
+   ],
+   "tiktok": "Save this for your first day back 💪 In a 15-week bench press study (Ogasawara et al. 2011), 3 weeks off didn't cause a real drop in strength or muscle size, and the break group caught up to nonstop lifters. A 2021 review (Spiering et al.) found 1 heavy session a week can hold your gains. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #newyear #gymmotivation #strengthtraining #gymscience"
+  }
+ ]
+}
