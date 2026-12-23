@@ -1,0 +1,493 @@
+{
+ "note": "Batch 19 (Dec 23, 2026): 4 chat skits + 2 animated skits. New situations only (casserole-style matchmaking, abandoned tupperware, speaker lineup, 11-minute text, folding-chair space, broccoli bake). Animated stills reused at most twice; no new AI images. 192 and 193 sped up 1.23x/1.06x to fit 16 s. 194 and 195 dropped.",
+ "approved": true,
+ "app_store_url": "https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+ "videos": [
+  {
+   "id": "192-chat-casserole-nephew",
+   "style": "chat",
+   "angle": "chat",
+   "voice": "eleven:nicole",
+   "music": 659,
+   "chat_name": "Mom",
+   "thread": [
+    {
+     "from": "them",
+     "text": "The pastor's nephew is in town"
+    },
+    {
+     "from": "them",
+     "text": "29. Vegetarian. Owns a house"
+    },
+    {
+     "from": "me",
+     "text": "Mom"
+    },
+    {
+     "from": "them",
+     "text": "No nuts. Serves one"
+    },
+    {
+     "from": "them",
+     "text": "Serves two if you're flexible"
+    },
+    {
+     "from": "me",
+     "text": "MOM"
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "MOM.",
+     "text": "My mom is describing a man like a casserole.",
+     "dur": 1.4,
+     "say": "[deadpan] My mom is describing a man like a casserole.",
+     "voice": "eleven:nicole",
+     "hook": true,
+     "size": 120
+    },
+    {
+     "chat": 1,
+     "dur": 1.3,
+     "say": "The pastor's nephew is in town.",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 2,
+     "dur": 1.3,
+     "say": "Twenty-nine. Vegetarian. Owns a house.",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 3,
+     "dur": 1.3,
+     "say": "[exasperated] Mom.",
+     "voice": "eleven:nicole"
+    },
+    {
+     "chat": 4,
+     "dur": 1.3,
+     "say": "No nuts. Serves one.",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 5,
+     "dur": 1.3,
+     "say": "Serves two if you're flexible.",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 6,
+     "dur": 1.3,
+     "say": "[exasperated] Mom.",
+     "voice": "eleven:nicole"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Tag the mom who sells you like a recipe 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #adventisthumor #christianhumor",
+   "facebook": "Tag the mom who sells you like a recipe 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true,
+   "ai": false
+  },
+  {
+   "id": "193-chat-blue-tupperware",
+   "style": "chat",
+   "angle": "chat",
+   "voice": "eleven:nicole",
+   "music": 616,
+   "chat_name": "Potluck Committee",
+   "thread": [
+    {
+     "from": "them",
+     "text": "Whose blue lid tupperware is in the fridge?"
+    },
+    {
+     "from": "them",
+     "text": "It has been there since June"
+    },
+    {
+     "from": "me",
+     "text": "Nobody touch it"
+    },
+    {
+     "from": "me",
+     "text": "Pastor is praying about it"
+    },
+    {
+     "from": "them",
+     "text": "Adding it to the bulletin"
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "FELLOWSHIP HALL",
+     "text": "The blue-lid tupperware nobody claimed is now a ministry.",
+     "dur": 1.4,
+     "say": "[deadpan] The blue lid tupperware nobody claimed is now a ministry.",
+     "voice": "eleven:nicole",
+     "hook": true,
+     "size": 120
+    },
+    {
+     "chat": 1,
+     "dur": 1.3,
+     "say": "Whose blue lid tupperware is in the church fridge?",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 2,
+     "dur": 1.3,
+     "say": "It has been there since June.",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 3,
+     "dur": 1.3,
+     "say": "Nobody touch it.",
+     "voice": "eleven:nicole"
+    },
+    {
+     "chat": 4,
+     "dur": 1.3,
+     "say": "[serious] Pastor is praying about it.",
+     "voice": "eleven:nicole"
+    },
+    {
+     "chat": 5,
+     "dur": 1.3,
+     "say": "[satisfied] Adding it to the bulletin.",
+     "voice": "eleven:nan"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "What's the oldest thing in YOUR church fridge? 👇😂\n\nSDA humor, Adventist church life, Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventisthumor #adventistlife",
+   "facebook": "What's the oldest thing in your church fridge? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true,
+   "ai": false
+  },
+  {
+   "id": "194-chat-speaker-announced",
+   "style": "chat",
+   "angle": "chat",
+   "voice": "eleven:nicole",
+   "music": 657,
+   "chat_name": "Camp Meeting Crew",
+   "thread": [
+    {
+     "from": "them",
+     "text": "THEY ANNOUNCED THE SPEAKER"
+    },
+    {
+     "from": "me",
+     "text": "IS IT HIM"
+    },
+    {
+     "from": "them",
+     "text": "IT IS HIM"
+    },
+    {
+     "from": "me",
+     "text": "I'm driving six hours"
+    },
+    {
+     "from": "them",
+     "text": "Bringing 14 people from my church"
+    },
+    {
+     "from": "me",
+     "text": "One tent?"
+    },
+    {
+     "from": "them",
+     "text": "One tent"
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "CAMP MEETING",
+     "text": "Camp meeting speaker announced. My group chat is not okay.",
+     "dur": 1.4,
+     "say": "[excited, breathless] Camp meeting speaker announced. My group chat is not okay.",
+     "voice": "eleven:nicole",
+     "hook": true,
+     "size": 120
+    },
+    {
+     "chat": 1,
+     "dur": 1.3,
+     "say": "They announced the speaker!",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 2,
+     "dur": 1.3,
+     "say": "[gasping] Is it him?",
+     "voice": "eleven:nicole"
+    },
+    {
+     "chat": 3,
+     "dur": 1.3,
+     "say": "It is him!",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 4,
+     "dur": 1.3,
+     "say": "I'm driving six hours.",
+     "voice": "eleven:nicole"
+    },
+    {
+     "chat": 5,
+     "dur": 1.3,
+     "say": "Bringing fourteen people from my church.",
+     "voice": "eleven:nan"
+    },
+    {
+     "chat": 6,
+     "dur": 1.3,
+     "say": "One tent?",
+     "voice": "eleven:nicole"
+    },
+    {
+     "chat": 7,
+     "dur": 1.3,
+     "say": "One tent.",
+     "voice": "eleven:nan"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Who would you drive six hours to hear? 👇\n\nAdventist camp meeting humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #campmeeting #adventistlife #adventisthumor",
+   "facebook": "Who would you drive six hours to hear? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true,
+   "ai": false,
+   "dropped": "QA Dec 23: payoff too weak / too long (see haystack/qa/2026-12-23.md)"
+  },
+  {
+   "id": "195-chat-typing-eleven-minutes",
+   "style": "chat",
+   "angle": "chat",
+   "voice": "eleven:nicole",
+   "music": 1081,
+   "chat_name": "Caleb",
+   "thread": [
+    {
+     "from": "them",
+     "text": "Hey!"
+    },
+    {
+     "from": "me",
+     "text": "You were typing for 11 minutes??"
+    },
+    {
+     "from": "them",
+     "text": "Writing and rewriting"
+    },
+    {
+     "from": "them",
+     "text": "Also praying about it a little"
+    },
+    {
+     "from": "me",
+     "text": "About texting me?"
+    },
+    {
+     "from": "them",
+     "text": "About what to say after hey"
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "TYPING...",
+     "text": "He was typing for 11 minutes. He's Adventist. It's a paragraph.",
+     "dur": 1.4,
+     "say": "[dry] He was typing for eleven minutes. He's Adventist. It's a paragraph.",
+     "voice": "eleven:nicole",
+     "hook": true,
+     "size": 120
+    },
+    {
+     "chat": 1,
+     "dur": 1.3,
+     "say": "Hey!",
+     "voice": "eleven:will"
+    },
+    {
+     "chat": 2,
+     "dur": 1.3,
+     "say": "You were typing for eleven minutes?",
+     "voice": "eleven:nicole"
+    },
+    {
+     "chat": 3,
+     "dur": 1.3,
+     "say": "Writing and rewriting.",
+     "voice": "eleven:will"
+    },
+    {
+     "chat": 4,
+     "dur": 1.3,
+     "say": "[sheepish] Also praying about it a little.",
+     "voice": "eleven:will"
+    },
+    {
+     "chat": 5,
+     "dur": 1.3,
+     "say": "About texting me?",
+     "voice": "eleven:nicole"
+    },
+    {
+     "chat": 6,
+     "dur": 1.3,
+     "say": "[warm] About what to say after hey.",
+     "voice": "eleven:will"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "What's the longest you've overthought a text? 👇😅\n\nMarriage-minded SDA singles, Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #datinghumor #sdahumor",
+   "facebook": "What's the longest you've overthought a text? 😅 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true,
+   "ai": false,
+   "dropped": "QA Dec 23: payoff too weak / too long (see haystack/qa/2026-12-23.md)"
+  },
+  {
+   "id": "196-skit-two-chairs",
+   "style": "skit",
+   "angle": "skit",
+   "ai": true,
+   "voice": "eleven:nicole",
+   "music": 1081,
+   "scenes": [
+    {
+     "image": "a-young-adults-two",
+     "move": "left",
+     "dur": 2.2,
+     "text": "\"Is it okay if I sit way over here?\"",
+     "say": "Hey! Is it okay if I sit... way over here?",
+     "voice": "eleven:will",
+     "pos": "top",
+     "speaker": "HIM",
+     "small": "(80 empty chairs. He picked the far wall.)",
+     "hook": true
+    },
+    {
+     "image": "a-young-adults-two",
+     "move": "out",
+     "dur": 2.2,
+     "text": "\"Perfect. Two chairs of space.\"",
+     "say": "[whispering] Perfect. That's two chairs of space.",
+     "voice": "eleven:nicole",
+     "pos": "top",
+     "speaker": "ME"
+    },
+    {
+     "image": "a-young-adults-two",
+     "move": "right",
+     "dur": 2.2,
+     "text": "\"Same. Always.\"",
+     "say": "[relieved] Same. Always.",
+     "voice": "eleven:will",
+     "pos": "top",
+     "speaker": "HIM"
+    },
+    {
+     "image": "a-young-adults-two",
+     "move": "up",
+     "dur": 2.2,
+     "text": "Respecting my space. Marry him.",
+     "say": "[happy sigh] He respects my space. Marry him.",
+     "voice": "eleven:nicole",
+     "pos": "top",
+     "speaker": "ME"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "What's your church personal space rule? 👇😂\n\nAdventist church humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #fellowshiphall #animation",
+   "facebook": "What's your church personal space rule? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
+  },
+  {
+   "id": "197-skit-broccoli-bake",
+   "style": "skit",
+   "angle": "skit",
+   "ai": true,
+   "voice": "eleven:nicole",
+   "music": 1081,
+   "scenes": [
+    {
+     "image": "a-potluck-queen",
+     "move": "left",
+     "dur": 2.2,
+     "text": "\"Is that broccoli bake homemade?\"",
+     "say": "[gasping] Is that broccoli bake homemade?",
+     "voice": "eleven:nan",
+     "pos": "top",
+     "speaker": "AUNTIE",
+     "small": "(every auntie in the fellowship hall turns around)",
+     "hook": true
+    },
+    {
+     "image": "a-potluck-queen",
+     "move": "out",
+     "dur": 2.2,
+     "text": "\"Yes... why?\"",
+     "say": "[nervous] Yes... why?",
+     "voice": "eleven:nicole",
+     "pos": "top",
+     "speaker": "ME"
+    },
+    {
+     "image": "a-potluck-queen",
+     "move": "right",
+     "dur": 2.2,
+     "text": "\"Honey. Are you single?\"",
+     "say": "Honey. Are you single?",
+     "voice": "eleven:nan",
+     "pos": "top",
+     "speaker": "AUNTIE"
+    },
+    {
+     "image": "a-potluck-queen",
+     "move": "up",
+     "dur": 2.2,
+     "text": "Three aunties just booked my wedding",
+     "say": "[sighs] Three aunties just booked my wedding.",
+     "voice": "eleven:nicole",
+     "pos": "top",
+     "speaker": "ME"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "What dish got YOU matchmade? 👇😂\n\nAdventist potluck humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventisthumor #animation",
+   "facebook": "What dish got you matchmade? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
+  }
+ ]
+}
