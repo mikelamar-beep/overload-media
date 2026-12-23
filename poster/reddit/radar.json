@@ -46,17 +46,17 @@
    "status": "replied"
   }
  ],
- "updated": "2026-12-23T01:43+00:00",
+ "updated": "2026-12-23T10:50+00:00",
  "errors": [
   "Overload: every free source failed (arctic-shift, pullpush, reddit-rss)",
   "Haystack: every free source failed (arctic-shift, pullpush, reddit-rss)"
  ],
  "warnings": [
   "Overload: arctic-shift failed for 15 subreddits",
-  "Overload: pullpush answered but had no posts from the last 7 days (stale archive)",
+  "Overload: pullpush failed for 15 subreddits",
   "Overload: reddit-rss failed for 15 subreddits",
   "Haystack: arctic-shift failed for 10 subreddits",
-  "Haystack: pullpush answered but had no posts from the last 7 days (stale archive)",
+  "Haystack: pullpush failed for 10 subreddits",
   "Haystack: reddit-rss failed for 10 subreddits"
  ],
  "sources": {}
