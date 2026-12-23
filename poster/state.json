@@ -1472,5 +1472,23 @@
    "comments": 0,
    "at": 1798045224
   }
+ },
+ "ovl-rep-speed-chart": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-rep-speed-chart@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-23T12:21:09-05:00",
+  "result": {
+   "post_id": "18106189073416759"
+  }
+ },
+ "ovl-rep-speed-chart@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-23T12:21:16-05:00",
+  "result": {
+   "post_id": "1790501278718296"
+  }
  }
 }

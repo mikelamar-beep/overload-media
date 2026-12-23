@@ -149,3 +149,5 @@
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-23T06:50:45-05:00"}
 {"id": "ovl-protein-chart@overload-instagram", "channel": "overload-instagram", "post_id": "17888689539526383", "event": "posted", "at": "2026-12-23T07:21:00-05:00"}
 {"id": "ovl-protein-chart@overload-facebook", "channel": "overload-facebook", "post_id": "1086372981144116", "event": "posted", "at": "2026-12-23T07:21:07-05:00"}
+{"id": "ovl-rep-speed-chart@overload-instagram", "channel": "overload-instagram", "post_id": "18106189073416759", "event": "posted", "at": "2026-12-23T12:21:09-05:00"}
+{"id": "ovl-rep-speed-chart@overload-facebook", "channel": "overload-facebook", "post_id": "1790501278718296", "event": "posted", "at": "2026-12-23T12:21:16-05:00"}
