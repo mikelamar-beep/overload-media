@@ -1599,6 +1599,20 @@
    "replaced": "ovl-c12-rest-days"
   },
   {
+   "id": "hay-192-chat-casserole-nephew",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-28T12:30:00-05:00",
+   "caption": "Tag the mom who sells you like a recipe 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #adventisthumor #christianhumor",
+   "ai": false,
+   "angle": "chat",
+   "source": "haystack/batch-19",
+   "buffer_post": "6b2c225519ced2050a682e79",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-19/192-chat-casserole-nephew.mp4"
+   ]
+  },
+  {
    "id": "hayfb-159-card-sundown-text",
    "channel": "haystack-facebook",
    "due": "2026-12-28T19:30:00-05:00",
@@ -1609,6 +1623,20 @@
    "caption": "Which text would you send? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "source": "haystack/batch-15"
+  },
+  {
+   "id": "hay-197-skit-broccoli-bake",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-28T19:30:00-05:00",
+   "caption": "What dish got YOU matchmade? 👇😂\n\nAdventist potluck humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventisthumor #animation",
+   "ai": true,
+   "angle": "skit",
+   "source": "haystack/batch-19",
+   "buffer_post": "6b2c22550af4bcbb625a9b4f",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-19/197-skit-broccoli-bake.mp4"
+   ]
   },
   {
    "id": "ovl-percent-max-chart",
@@ -1650,6 +1678,46 @@
    ],
    "angle": "chart",
    "replaced": "ovl-pullup-rank"
+  },
+  {
+   "id": "hay-193-chat-blue-tupperware",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-29T12:30:00-05:00",
+   "caption": "What's the oldest thing in YOUR church fridge? 👇😂\n\nSDA humor, Adventist church life, Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventisthumor #adventistlife",
+   "ai": false,
+   "angle": "chat",
+   "source": "haystack/batch-19",
+   "buffer_post": "6b2c2256c060091c448320e9",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-19/193-chat-blue-tupperware.mp4"
+   ]
+  },
+  {
+   "id": "hay-196-skit-two-chairs",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-29T19:30:00-05:00",
+   "caption": "What's your church personal space rule? 👇😂\n\nAdventist church humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #fellowshiphall #animation",
+   "ai": true,
+   "angle": "skit",
+   "source": "haystack/batch-19",
+   "buffer_post": "6b2c22562880381f190be5cc",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-19/196-skit-two-chairs.mp4"
+   ]
+  },
+  {
+   "id": "hayfb-196-skit-two-chairs",
+   "channel": "haystack-facebook",
+   "due": "2026-12-29T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-19/196-skit-two-chairs.mp4"
+   ],
+   "caption": "What's your church personal space rule? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-19"
   },
   {
    "id": "haystack-reddit-20261230",
