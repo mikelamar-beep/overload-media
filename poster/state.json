@@ -1550,5 +1550,23 @@
    "sr": "u/Ok-Counter-290",
    "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1ys8oi7"
   }
+ },
+ "rt-2026-12-23-2030": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "rt-2026-12-23-2030@reeltalk-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-23T20:31:19-05:00",
+  "result": {
+   "post_id": "18123417074170014"
+  }
+ },
+ "rt-2026-12-23-2030@reeltalk-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-23T20:31:28-05:00",
+  "result": {
+   "post_id": "1510467674483884"
+  }
  }
 }
