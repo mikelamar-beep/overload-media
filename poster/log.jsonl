@@ -168,3 +168,6 @@
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-24T01:20:27-05:00"}
 {"id": "ovl-cardio-chart@overload-instagram", "channel": "overload-instagram", "post_id": "17998510656073540", "event": "posted", "at": "2026-12-24T07:20:53-05:00"}
 {"id": "ovl-cardio-chart@overload-facebook", "channel": "overload-facebook", "post_id": "1827409552501424", "event": "posted", "at": "2026-12-24T07:21:03-05:00"}
+{"channel": "overload-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-24T07:30:29-05:00"}
+{"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-24T07:30:30-05:00"}
+{"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-24T07:30:31-05:00"}
