@@ -1491,21 +1491,6 @@
    "source": "haystack/batch-07"
   },
   {
-   "id": "hay-191-vs-settle-this",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-27T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/tight/191-vs-settle-this.mp4"
-   ],
-   "caption": "Be honest, which side is your love life right now? Comment LEFT or RIGHT 👇😅\n\nAdventist dating app for SDA singles, Seventh-day Adventist.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #sdahumor #christiansingles",
-   "ai": false,
-   "source": "haystack/batch-18",
-   "angle": "versus",
-   "hook": "Let's settle this: regular dating apps vs Adventist dating",
-   "buffer_post": "6b287e7ff2c012c1b794df0f"
-  },
-  {
    "id": "ovl-percent-max-chart",
    "channel": "overload-tiktok",
    "due": "2026-12-28T12:15:00-05:00",
@@ -1571,46 +1556,6 @@
    ],
    "angle": "chart",
    "replaced": "ovl-pullup-rank"
-  },
-  {
-   "id": "hay-193-chat-blue-tupperware",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-29T12:30:00-05:00",
-   "caption": "What's the oldest thing in YOUR church fridge? 👇😂\n\nSDA humor, Adventist church life, Seventh-day Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventisthumor #adventistlife",
-   "ai": false,
-   "angle": "chat",
-   "source": "haystack/batch-19",
-   "buffer_post": "6b2c2256c060091c448320e9",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-19/193-chat-blue-tupperware.mp4"
-   ]
-  },
-  {
-   "id": "hay-196-skit-two-chairs",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-29T19:30:00-05:00",
-   "caption": "What's your church personal space rule? 👇😂\n\nAdventist church humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventisthumor #fellowshiphall #animation",
-   "ai": true,
-   "angle": "skit",
-   "source": "haystack/batch-19",
-   "buffer_post": "6b2c22562880381f190be5cc",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-19/196-skit-two-chairs.mp4"
-   ]
-  },
-  {
-   "id": "hayfb-196-skit-two-chairs",
-   "channel": "haystack-facebook",
-   "due": "2026-12-29T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-19/196-skit-two-chairs.mp4"
-   ],
-   "caption": "What's your church personal space rule? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-19"
   },
   {
    "id": "ovl-sleep-chart",
@@ -1691,7 +1636,7 @@
    "media": [
     "haystack/videos/batch-13/130-sou-welcome-back.mp4"
    ],
-   "caption": "Welcome back, Southern! Ten days until Haystack opens: Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
+   "caption": "Welcome back, Southern! Ten days until Haystack opens near Collegedale and Chattanooga: Thursday, Jan 21 at 8 PM ET. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
    "source": "haystack/batch-13"
   },
@@ -1703,7 +1648,7 @@
    "media": [
     "haystack/videos/batch-13/130-sou-welcome-back.mp4"
    ],
-   "caption": "10 days, Southern ⏳ Tag a friend who should be there 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #springsemester",
+   "caption": "10 days, Southern ⏳ Tag a friend who should be there 👇\n\nAdventist dating app for SDA singles near Collegedale and Chattanooga.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #collegedale #chattanooga #springsemester",
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229eab8148cfba390181a5"
@@ -1728,7 +1673,7 @@
    "media": [
     "haystack/videos/batch-13/131-sou-one-week.mp4"
    ],
-   "caption": "One week ⏳ Comment READY if you're in 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "caption": "One week ⏳ Comment READY if you're in 👇\n\nAdventist dating app for SDA singles near Collegedale and Chattanooga.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #collegedale #chattanooga",
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229eabb131f094f19c66f8"
@@ -1741,7 +1686,7 @@
    "media": [
     "haystack/videos/batch-13/132-sou-tomorrow.mp4"
    ],
-   "caption": "Tomorrow night at 8 PM ET, Haystack opens at Southern. Finish your profile tonight so you're ready. Free on the App Store, link in the comments 👇",
+   "caption": "Tomorrow night at 8 PM ET, Haystack opens near Collegedale and Chattanooga. Finish your profile tonight so you're ready. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
    "source": "haystack/batch-13"
   },
@@ -1753,7 +1698,7 @@
    "media": [
     "haystack/videos/batch-13/132-sou-tomorrow.mp4"
    ],
-   "caption": "Tomorrow, 8 PM 👀 Tag who needs to see this 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "caption": "Tomorrow, 8 PM 👀 Tag who needs to see this 👇\n\nAdventist dating app for SDA singles near Collegedale and Chattanooga.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #collegedale #chattanooga",
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229eacb131f094f19c66f9"
@@ -1766,7 +1711,7 @@
    "media": [
     "haystack/videos/batch-13/133-sou-tonight.mp4"
    ],
-   "caption": "Tonight at 8 PM ET, Haystack opens at Southern. Download it today so you're in. Free on the App Store, link in the comments 👇",
+   "caption": "Tonight at 8 PM ET, Haystack opens near Collegedale and Chattanooga. Download it today so you're in. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816 · Countdown: https://haystacksda.com/southern",
    "source": "haystack/batch-13"
   },
@@ -1778,7 +1723,7 @@
    "media": [
     "haystack/videos/batch-13/133-sou-tonight.mp4"
    ],
-   "caption": "TONIGHT, 8 PM 🔔 Send this to your group chat 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "caption": "TONIGHT, 8 PM 🔔 Send this to your group chat 👇\n\nAdventist dating app for SDA singles near Collegedale and Chattanooga.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #collegedale #chattanooga",
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229eac42d849b43ea9c210"
@@ -1791,7 +1736,7 @@
    "media": [
     "haystack/videos/batch-13/134-sou-doors-open.mp4"
    ],
-   "caption": "Southern, Haystack is open! Your stack is live. Say hi to someone new tonight, and share your invite code with a friend. Free on the App Store, link in the comments 👇",
+   "caption": "Haystack is open near Collegedale and Chattanooga! Your stack is live. Say hi to someone new tonight, and share your invite code with a friend. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "source": "haystack/batch-13"
   },
@@ -1803,7 +1748,7 @@
    "media": [
     "haystack/videos/batch-13/134-sou-doors-open.mp4"
    ],
-   "caption": "Southern, we're open 🎉 Share your invite code below 👇\n\nAdventist dating app for SDA singles at Southern.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #southernadventistuniversity #collegedale #sau",
+   "caption": "We're open 🎉 Share your invite code below 👇\n\nAdventist dating app for SDA singles near Collegedale and Chattanooga.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #collegedale #chattanooga",
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229ead42d849b43ea9c215"
