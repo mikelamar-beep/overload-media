@@ -469,8 +469,9 @@
   "151-el-single-christmas": {
    "date": "2026-12-25",
    "time": "07:45",
-   "tiktok": "6b258c5744cf8408dae07172",
-   "facebook": "posthq",
+   "tiktok": null,
+   "facebook": null,
+   "benched": "2026-12-24 pulled after content audit; Buffer draft 6b258c5744cf8408dae07172",
    "tight": true
   },
   "157-card-tier-sabbath-lunch": {
@@ -608,8 +609,9 @@
   "192-chat-casserole-nephew": {
    "date": "2026-12-28",
    "time": "12:30",
-   "tiktok": "6b2c225519ced2050a682e79",
-   "facebook": null
+   "tiktok": null,
+   "facebook": null,
+   "benched": "2026-12-24 pulled after content audit; Buffer draft 6b2c225519ced2050a682e79"
   },
   "197-skit-broccoli-bake": {
    "date": "2026-12-28",
