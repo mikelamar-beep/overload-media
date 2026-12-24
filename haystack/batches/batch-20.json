@@ -1,0 +1,159 @@
+{
+ "note": "Batch 20 (Dec 24, 2026): 2 chat skits (alto first date, mom finds the grandmother). ElevenLabs credits were used up, so Kokoro voices (AI voice, ai true). Ideas not used before.",
+ "approved": true,
+ "app_store_url": "https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+ "videos": [
+  {
+   "id": "198-chat-alto-first-date",
+   "style": "chat",
+   "angle": "chat",
+   "voice": "af_heart",
+   "music": 659,
+   "chat_name": "Bestie",
+   "thread": [
+    {
+     "from": "them",
+     "text": "How was the date??"
+    },
+    {
+     "from": "me",
+     "text": "Great Is Thy Faithfulness. Verse three. He sang alto."
+    },
+    {
+     "from": "them",
+     "text": "Marry him"
+    },
+    {
+     "from": "me",
+     "text": "I'm picking the processional"
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "FIRST DATE",
+     "text": "He sang the alto line. In the car.",
+     "dur": 1.4,
+     "say": "He sang the alto line. In the car.",
+     "voice": "af_heart",
+     "hook": true,
+     "size": 124
+    },
+    {
+     "chat": 1,
+     "dur": 1.0,
+     "say": "How was the date?",
+     "voice": "af_bella"
+    },
+    {
+     "chat": 2,
+     "dur": 1.6,
+     "say": "Great Is Thy Faithfulness. Verse three. He sang alto.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 3,
+     "dur": 0.9,
+     "say": "Marry him.",
+     "voice": "af_bella"
+    },
+    {
+     "chat": 4,
+     "dur": 1.4,
+     "say": "I'm picking the processional.",
+     "voice": "af_heart"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Does he sing alto, or is that a dealbreaker? 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #hymns #adventisthumor #christiansingles",
+   "facebook": "Does he sing alto, or is that a dealbreaker? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true,
+   "ai": true
+  },
+  {
+   "id": "199-chat-mom-grandmother",
+   "style": "chat",
+   "angle": "chat",
+   "voice": "af_heart",
+   "music": 616,
+   "chat_name": "Mom",
+   "thread": [
+    {
+     "from": "them",
+     "text": "Who is the new boy at church?"
+    },
+    {
+     "from": "me",
+     "text": "Mom. His name is Daniel."
+    },
+    {
+     "from": "them",
+     "text": "Is his grandmother Sister Alvarez?"
+    },
+    {
+     "from": "me",
+     "text": "...how"
+    },
+    {
+     "from": "them",
+     "text": "She sat behind us in 1998. Tell Daniel dinner is Sunday"
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "MOM",
+     "text": "Mom vetted him before I knew his last name.",
+     "dur": 1.4,
+     "say": "Mom vetted him before I knew his last name.",
+     "voice": "af_heart",
+     "hook": true,
+     "size": 112
+    },
+    {
+     "chat": 1,
+     "dur": 1.1,
+     "say": "Who is the new boy at church?",
+     "voice": "af_sarah"
+    },
+    {
+     "chat": 2,
+     "dur": 1.1,
+     "say": "Mom. His name is Daniel.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 3,
+     "dur": 1.3,
+     "say": "Is his grandmother Sister Alvarez?",
+     "voice": "af_sarah"
+    },
+    {
+     "chat": 4,
+     "dur": 0.7,
+     "say": "How?",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 5,
+     "dur": 2.0,
+     "say": "She sat behind us in 1998. Tell Daniel dinner is Sunday.",
+     "voice": "af_sarah"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Does your mom know his grandmother too? 😂👇\n\nAdventist humor for SDA singles. Church family intel. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #adventisthumor #christianhumor",
+   "facebook": "Does your mom know his grandmother too? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true,
+   "ai": true
+  }
+ ]
+}
