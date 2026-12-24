@@ -1344,20 +1344,6 @@
    "angle": "hook-split"
   },
   {
-   "id": "ovl-sleep-chart",
-   "channel": "overload-tiktok",
-   "due": "2026-12-25T07:15:00-05:00",
-   "kind": "video",
-   "media": [
-    "chart/videos/02-sleep-chart.mp4"
-   ],
-   "caption": "Save this for rest day 😴 In a small study of 13 adults (Lamon et al. 2021), one night without sleep cut muscle protein synthesis by 18%, raised cortisol 21% and dropped testosterone 24%. Sleep is part of the program. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #sleep #recovery #musclegrowth #gymscience",
-   "ai": false,
-   "angle": "chart",
-   "source": "chart/chart5.json",
-   "replaced": "ovl-ten-pullups"
-  },
-  {
    "id": "overload-reddit-20261225",
    "channel": "overload-reddit",
    "due": "2026-12-25T12:10:00-05:00",
@@ -1427,20 +1413,6 @@
    "replaced": "ovl-c09-arms-stuck"
   },
   {
-   "id": "ovl-creatine-chart",
-   "channel": "overload-tiktok",
-   "due": "2026-12-26T20:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "chart/videos/07-creatine-chart.mp4"
-   ],
-   "caption": "Save this for your next supplement order 🥤 The International Society of Sports Nutrition: load at about 0.3 g/kg a day for 5–7 days, or skip loading and take 3 g a day to fill up in 3–4 weeks. Then 3–5 g daily. Overload (Gym Workout Planner on the App Store) handles the training. #gymtok #creatine #supplements #gymscience #strength",
-   "ai": false,
-   "source": "chart4",
-   "angle": "chart",
-   "replaced": "ovl-c14-january"
-  },
-  {
    "id": "hayfb-152-el-green-flags-church",
    "channel": "haystack-facebook",
    "due": "2026-12-26T21:00:00-05:00",
@@ -1480,18 +1452,18 @@
    "buffer_post": "6b22e4e81ec38a1df235deea"
   },
   {
-   "id": "ovl-ai-incline-press",
+   "id": "ovl-rest-time-chart",
    "channel": "overload-tiktok",
    "due": "2026-12-27T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/ai-incline-press.mp4"
+    "chart/videos/01-rest-time-chart.mp4"
    ],
-   "caption": "Save this for chest day 💪 A 30° bench put the most work on the upper chest (Rodríguez-Ridao et al. 2020). Front delts and triceps help push. What angle is your bench set to? Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #inclinebench #upperchest #chestday #gymscience #fitness",
-   "ai": true,
-   "source": "anatomy/ai",
-   "angle": "ai-muscle",
-   "replaced": "ovl-c10-first-pullup"
+   "caption": "Save this for squat and bench day ⏱️ In an 8-week study (Schoenfeld et al. 2016), resting 3 minutes between sets built more squat and bench strength and more thigh muscle than resting 1 minute. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #resttime #strengthtraining #hypertrophy #gymscience",
+   "ai": false,
+   "angle": "chart",
+   "source": "chart/chart2.json",
+   "replaced": "ovl-c11-gym-nerves"
   },
   {
    "id": "hay-65-card-adventist-flirting",
@@ -1534,32 +1506,18 @@
    "buffer_post": "6b287e7ff2c012c1b794df0f"
   },
   {
-   "id": "ovl-rest-time-chart",
-   "channel": "overload-tiktok",
-   "due": "2026-12-27T20:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "chart/videos/01-rest-time-chart.mp4"
-   ],
-   "caption": "Save this for squat and bench day ⏱️ In an 8-week study (Schoenfeld et al. 2016), resting 3 minutes between sets built more squat and bench strength and more thigh muscle than resting 1 minute. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #resttime #strengthtraining #hypertrophy #gymscience",
-   "ai": false,
-   "angle": "chart",
-   "source": "chart/chart2.json",
-   "replaced": "ovl-c11-gym-nerves"
-  },
-  {
-   "id": "ovl-frequency-chart",
+   "id": "ovl-percent-max-chart",
    "channel": "overload-tiktok",
    "due": "2026-12-28T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "chart/videos/04-frequency-chart.mp4"
+    "chart/videos/05-percent-max-chart.mp4"
    ],
-   "caption": "Save this for planning your split 📅 A meta-analysis (Schoenfeld et al. 2016) found training each muscle twice a week grew more muscle than once a week with the same sets (effect size 0.49 vs 0.30). Overload (Gym Workout Planner on the App Store) picks your exercises and tracks every set. #gymtok #trainingsplit #hypertrophy #gymscience #workoutplan",
+   "caption": "Save this for your next heavy day 🏋️ The NSCA's standard table: 95% of your max is about 2 reps, 90% about 4, 85% about 6, 80% about 8, 75% about 10. Everyone varies a little. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #1rm #strengthtraining #gymtips #powerlifting",
    "ai": false,
    "source": "chart4",
    "angle": "chart",
-   "replaced": "ovl-c12-rest-days"
+   "replaced": "ovl-c13-bench-12wk"
   },
   {
    "id": "hayfb-159-card-sundown-text",
@@ -1586,20 +1544,6 @@
    "media": [
     "haystack/videos/batch-19/197-skit-broccoli-bake.mp4"
    ]
-  },
-  {
-   "id": "ovl-percent-max-chart",
-   "channel": "overload-tiktok",
-   "due": "2026-12-28T20:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "chart/videos/05-percent-max-chart.mp4"
-   ],
-   "caption": "Save this for your next heavy day 🏋️ The NSCA's standard table: 95% of your max is about 2 reps, 90% about 4, 85% about 6, 80% about 8, 75% about 10. Everyone varies a little. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #1rm #strengthtraining #gymtips #powerlifting",
-   "ai": false,
-   "source": "chart4",
-   "angle": "chart",
-   "replaced": "ovl-c13-bench-12wk"
   },
   {
    "id": "overload-reddit-20261229",
@@ -1669,6 +1613,20 @@
    "source": "haystack/batch-19"
   },
   {
+   "id": "ovl-sleep-chart",
+   "channel": "overload-tiktok",
+   "due": "2026-12-30T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "chart/videos/02-sleep-chart.mp4"
+   ],
+   "caption": "Save this for rest day 😴 In a small study of 13 adults (Lamon et al. 2021), one night without sleep cut muscle protein synthesis by 18%, raised cortisol 21% and dropped testosterone 24%. Sleep is part of the program. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #sleep #recovery #musclegrowth #gymscience",
+   "ai": false,
+   "angle": "chart",
+   "source": "chart/chart5.json",
+   "replaced": "ovl-ten-pullups"
+  },
+  {
    "id": "haystack-reddit-20261230",
    "channel": "haystack-reddit",
    "due": "2026-12-30T19:40:00-05:00",
@@ -1680,6 +1638,20 @@
     "body": "Working on a dating app for Adventist singles by myself has me thinking a lot about the first few conversations. Some people say faith and Sabbath-keeping should come up right away so nobody wastes time, while others would rather get to know the person first and let it come up naturally. Both make sense to me, and I'm not sure there's one right answer. When you meet someone new, at what point do you talk about how you keep the Sabbath and what role church plays in your life?",
     "sr": "u/Ok-Counter-290"
    }
+  },
+  {
+   "id": "ovl-creatine-chart",
+   "channel": "overload-tiktok",
+   "due": "2026-12-31T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "chart/videos/07-creatine-chart.mp4"
+   ],
+   "caption": "Save this for your next supplement order 🥤 The International Society of Sports Nutrition: load at about 0.3 g/kg a day for 5–7 days, or skip loading and take 3 g a day to fill up in 3–4 weeks. Then 3–5 g daily. Overload (Gym Workout Planner on the App Store) handles the training. #gymtok #creatine #supplements #gymscience #strength",
+   "ai": false,
+   "source": "chart4",
+   "angle": "chart",
+   "replaced": "ovl-c14-january"
   },
   {
    "id": "ovl-ai-lateral-tips-instagram",
@@ -1705,66 +1677,6 @@
     "anatomy/videos/ai-lateral-tips.mp4"
    ],
    "caption": "Save this for shoulder day 💪 Lateral raises: lead with your elbows, not your hands, stop at shoulder height, go lighter and lower it slowly. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
-   "title": null,
-   "ai": true,
-   "first_comment": null,
-   "source": "anatomy",
-   "angle": "ai-muscle"
-  },
-  {
-   "id": "ovl-ai-incline-tips-instagram",
-   "channel": "overload-instagram",
-   "due": "2027-01-03T20:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/ai-incline-tips.mp4"
-   ],
-   "caption": "Save this for chest day 💪 About 30° put the most work on the upper chest; steeper angles shifted it to the front delts (Rodríguez-Ridao et al. 2020). Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #inclinebench #upperchest #chestday #gymscience",
-   "title": null,
-   "ai": true,
-   "first_comment": null,
-   "source": "anatomy",
-   "angle": "ai-muscle"
-  },
-  {
-   "id": "ovl-ai-incline-tips-facebook",
-   "channel": "overload-facebook",
-   "due": "2027-01-03T20:45:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/ai-incline-tips.mp4"
-   ],
-   "caption": "Save this for chest day 💪 About 30° put the most work on the upper chest; steeper angles shifted it to the front delts (Rodríguez-Ridao et al. 2020). Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #inclinebench #upperchest #chestday #gymscience",
-   "title": null,
-   "ai": true,
-   "first_comment": null,
-   "source": "anatomy",
-   "angle": "ai-muscle"
-  },
-  {
-   "id": "ovl-ai-hammer-tips-instagram",
-   "channel": "overload-instagram",
-   "due": "2027-01-04T12:15:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/ai-hammer-tips.mp4"
-   ],
-   "caption": "Save this for arm day 💪 Three hammer curl mistakes: swinging the weight, letting your elbows drift forward, cutting the bottom short. Pin your elbows and go all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #forearms #gymtips",
-   "title": null,
-   "ai": true,
-   "first_comment": null,
-   "source": "anatomy",
-   "angle": "ai-muscle"
-  },
-  {
-   "id": "ovl-ai-hammer-tips-facebook",
-   "channel": "overload-facebook",
-   "due": "2027-01-04T12:15:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/ai-hammer-tips.mp4"
-   ],
-   "caption": "Save this for arm day 💪 Three hammer curl mistakes: swinging the weight, letting your elbows drift forward, cutting the bottom short. Pin your elbows and go all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #forearms #gymtips",
    "title": null,
    "ai": true,
    "first_comment": null,

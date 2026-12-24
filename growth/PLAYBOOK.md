@@ -23,6 +23,16 @@ Mike: "drop to 2x a day, only the best of the best get posted, pre-posting QA, w
 
 `state.json` entries with `"benched"` were pulled on Dec 21 by this gate; never queue them again without a redesign.
 
+## OVERLOAD: DEC 24, 2026 AUDIT RULES (approved by Mike; override everything older below for Overload)
+1. **One post a day** on each Overload account: 9:30 AM ET on TikTok, 12:15 PM on Instagram and Facebook. No second slot.
+2. Three formats only, in rotation: color charts, AI muscle videos, and **"What's your rank?"** (6-7 s: frame 0 is a loaded bar mid-lift with e.g. "BENCH RANK AT 180 LB", then one standard every 0.8 s using the app's own numbers from `src/engine/extras.ts` STANDARDS in overload-app, then the app card). No stock-footage tips, slideshows, polls, or promos of 14 s or longer.
+3. Never the same rep loop within 7 days, and never the same script twice.
+4. Frame 0 always carries the full hook and isn't near black (`chart/render_chart.py` enforces both). AI videos need a full hook line that stays up ("HAMMER CURLS: NOT JUST BICEPS"), not just the exercise name.
+5. The last 1.5 s is always the app card: `python3 tools/app_endcard.py in.mp4 out.mp4` (charts get it automatically).
+6. TikTok posts: `isBrandOrganic: true` ("your brand"); AI figures also `isAiGenerated: true`.
+7. **On hold until re-made:** `ai-incline-press`, `ai-incline-tips` (at the top the glow sits on the inner upper arm and reads as biceps) and `ai-hammer-tips` (glow disappears in the top half; names mistakes over a perfect rep). In new loops, check that the glow stays on the named muscle for the whole rep and the dumbbells stay in frame.
+8. **Never post** `frequency-chart`: a 25-study review (PubMed 30558493) found no meaningful difference between frequencies when weekly sets are equal.
+
 ## OVERLOAD FORMAT RULES (Mike, Dec 22, 2026): "the AI muscle video and the colorful charts work best"
 **Data:** Buffer metrics, 35 @overloadlifts TikToks, Dec 12-21. Median 139 views, about 40% average watch.
 - **AI muscle video** (`anatomy/compose_ai.py`, 1 post): 619 views in under 24 h, 6.3 s average watch (54% of 11.6 s, the most watch time of any post), 27 likes (4.4% of views, the best like rate).

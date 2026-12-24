@@ -98,20 +98,29 @@ def mark_png(v, k):
     d.text(((W - tw) / 2, 56), t, font=f, fill=(255, 107, 26), anchor="lm")
     p = f"{TMP}/{k}_mark.png"; c.save(p); return p
 
+GRADE = "eq=brightness=-0.08:contrast=1.12:saturation=0.7"
+def first_bright(src, t0, crop):
+    """Frame 0 is the thumbnail and the scroll-stopper: move the clip start on (up to 8 s) until it isn't near black."""
+    for i in range(33):
+        t = round(t0 + i * 0.25, 2)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t), "-i", src, "-vf", f"{crop},{GRADE},scale=32:56,format=gray", "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True).stdout
+        if raw and sum(raw) / len(raw) >= 15: return t
+    sys.exit(f"{src}: no frame bright enough to open on, pick another clip")
+
 def background(v, k, dur):
     c = v["clip"]; src = os.path.join(CLIPS, f"{c['id']}.mp4")
     sw, sh = map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height",
                                       "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip().split(","))
     cw = int(sh * 9 / 16); x = max(0, min(sw - cw, int(sw * c.get("x", 0.5) - cw / 2)))
-    n = int(dur * FPS); o = f"{TMP}/{k}_bg.mp4"
+    n = int(dur * FPS); o = f"{TMP}/{k}_bg.mp4"; t = first_bright(src, c["t"], f"crop={cw}:{sh}:{x}:0")
     vf = (f"crop={cw}:{sh}:{x}:0,scale={W}:{H}:flags=lanczos,setsar=1,fps={FPS},"
           f"scale={int(W*1.06)}:{int(H*1.06)},crop={W}:{H}:'(iw-{W})/2*(1-n/{n})':'(ih-{H})/2*(1-n/{n})',"
-          "eq=brightness=-0.08:contrast=1.12:saturation=0.7,vignette=PI/3.5,format=yuv420p")
-    run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["t"]), "-t", str(dur), "-i", src, "-vf", vf, "-an", "-frames:v", str(n),
+          f"{GRADE},vignette=PI/3.5,format=yuv420p")
+    run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-t", str(dur), "-i", src, "-vf", vf, "-an", "-frames:v", str(n),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", o])
     return o
 
-sys.path.insert(0, os.path.join(ROOT, "library")); import assign  # noqa: E402
+sys.path[:0] = [os.path.join(ROOT, "library"), os.path.join(ROOT, "tools")]; import app_endcard, assign  # noqa: E402
 
 def check_footage(v):
     """Hard rule: any exercise the words name must be what the clip shows (library/clips.json tags)."""
@@ -123,21 +132,22 @@ def check_footage(v):
 def render(v, n):
     check_footage(v)
     k = v["id"]; rows = v["rows"]
-    t0, step, hold = 0.9, v.get("step", 1.25), v.get("hold", 3.2)
-    dur = round(t0 + step * len(rows) + hold, 2)
+    # Headline on frame 0, first row in place by 0.4 s, full chart holds, then 1.5 s of the app (tools/app_endcard.py).
+    t0, step, hold = 0.08, v.get("step", 1.25), v.get("hold", 3.0)
+    chart_end = round(t0 + step * len(rows) + hold, 2); dur = round(chart_end + app_endcard.SEC, 2)
     head, ytop = header_png(v, k)
     inputs = ["-i", background(v, k, dur), "-loop", "1", "-i", head]
     for i, r in enumerate(rows): inputs += ["-loop", "1", "-i", row_png(r, i, k)]
-    inputs += ["-loop", "1", "-i", mark_png(v, k)]
-    # headline pops (scale-free fade) at 0; rows slide in from the left with ease-out, one per step
-    fc = "[1:v]format=rgba,fade=t=in:st=0:d=0.25:alpha=1[h];[0:v][h]overlay=0:0:shortest=1[s0]"
+    inputs += ["-loop", "1", "-i", mark_png(v, k), "-loop", "1", "-i", app_endcard.card(f"{TMP}/{k}_endcard.png")]
+    # headline is there from the first frame (it used to fade in, so every chart opened with no words); rows slide in from the left with ease-out, one per step
+    fc = "[1:v]format=rgba[h];[0:v][h]overlay=0:0:shortest=1[s0]"
     for i in range(len(rows)):
         ts = t0 + step * i; y = ytop + i * (ROW_H + GAP) - 14
         xe = f"if(lt(t,{ts}),-{W},if(lt(t,{ts+0.32}),{X0-20}-({W}+{X0-20})*pow(1-(t-{ts})/0.32,3),{X0-20}))"
         fc += f";[s{i}][{i+2}:v]overlay=x='{xe}':y={y}:enable='gte(t,{ts})'[s{i+1}]"
         last = i + 1
     ym = ytop + len(rows) * (ROW_H + GAP) + 6; tm = t0 + step * len(rows)
-    fc += f";[{len(rows)+2}:v]format=rgba,fade=t=in:st={tm}:d=0.3:alpha=1[m];[s{last}][m]overlay=0:{ym},format=yuv420p[v]"
+    fc += f";[{len(rows)+2}:v]format=rgba,fade=t=in:st={tm}:d=0.3:alpha=1[m];[s{last}][m]overlay=0:{ym}[c];[c][{len(rows)+3}:v]overlay=0:0:enable='gte(t,{chart_end})',format=yuv420p[v]"
     silent = f"{TMP}/{k}_v.mp4"
     run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", fc, "-map", "[v]", "-t", str(dur), "-r", str(FPS),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", silent])
