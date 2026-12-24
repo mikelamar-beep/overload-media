@@ -1558,6 +1558,32 @@
    "replaced": "ovl-pullup-rank"
   },
   {
+   "id": "hay-198-chat-alto-first-date",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-29T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-20/198-chat-alto-first-date.mp4"
+   ],
+   "caption": "Does he sing alto, or is that a dealbreaker? 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #hymns #adventisthumor #christiansingles",
+   "ai": true,
+   "angle": "chat",
+   "source": "haystack/batch-20",
+   "buffer_post": "6b2d7235a2e993389501c8ad"
+  },
+  {
+   "id": "hayfb-198-chat-alto-first-date",
+   "channel": "haystack-facebook",
+   "due": "2026-12-29T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-20/198-chat-alto-first-date.mp4"
+   ],
+   "caption": "Does he sing alto, or is that a dealbreaker? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-20"
+  },
+  {
    "id": "ovl-sleep-chart",
    "channel": "overload-tiktok",
    "due": "2026-12-30T12:15:00-05:00",
