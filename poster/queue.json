@@ -1358,19 +1358,6 @@
    "replaced": "ovl-ten-pullups"
   },
   {
-   "id": "hay-151-el-single-christmas",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-25T07:45:00-05:00",
-   "caption": "Single this Christmas? What are you telling the auntie who asks? 🎄😅👇\n\nFor Seventh-day Adventist singles who are waiting well. Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiansingles #singlechristmas #waitingongod",
-   "ai": false,
-   "source": "haystack/batch-15",
-   "buffer_post": "6b258c5744cf8408dae07172",
-   "kind": "video",
-   "media": [
-    "haystack/videos/tight/151-el-single-christmas.mp4"
-   ]
-  },
-  {
    "id": "overload-reddit-20261225",
    "channel": "overload-reddit",
    "due": "2026-12-25T12:10:00-05:00",
@@ -1396,18 +1383,6 @@
    ],
    "angle": "ai-muscle",
    "replaced": "ovl-ohp-bodyweight"
-  },
-  {
-   "id": "hayfb-151-el-single-christmas",
-   "channel": "haystack-facebook",
-   "due": "2026-12-25T12:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-15/151-el-single-christmas.mp4"
-   ],
-   "caption": "Single this Christmas? Comment AMEN if you needed this 🎄🙏 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-15"
   },
   {
    "id": "hay-157-card-tier-sabbath-lunch",
@@ -1585,20 +1560,6 @@
    "source": "chart4",
    "angle": "chart",
    "replaced": "ovl-c12-rest-days"
-  },
-  {
-   "id": "hay-192-chat-casserole-nephew",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-28T12:30:00-05:00",
-   "caption": "Tag the mom who sells you like a recipe 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistmom #adventisthumor #christianhumor",
-   "ai": false,
-   "angle": "chat",
-   "source": "haystack/batch-19",
-   "buffer_post": "6b2c225519ced2050a682e79",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-19/192-chat-casserole-nephew.mp4"
-   ]
   },
   {
    "id": "hayfb-159-card-sundown-text",
