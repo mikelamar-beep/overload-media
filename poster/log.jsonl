@@ -158,3 +158,5 @@
 {"channel": "overload-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-23T19:10:21-05:00"}
 {"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-23T19:10:22-05:00"}
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-23T19:10:24-05:00"}
+{"id": "hayfb-91-card-would-you-rather", "channel": "haystack-facebook", "post_id": "1200126246031438", "event": "posted", "at": "2026-12-23T19:30:31-05:00"}
+{"id": "hay-85-car-heard-every-sabbath@haystack-instagram", "channel": "haystack-instagram", "kind": "photos", "media": 7, "event": "dry_run_post", "at": "2026-12-23T19:30:31-05:00"}

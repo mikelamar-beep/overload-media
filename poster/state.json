@@ -1516,5 +1516,24 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "hayfb-91-card-would-you-rather": {
+  "status": "posted",
+  "posted_at": "2026-12-23T19:30:31-05:00",
+  "result": {
+   "post_id": "1200126246031438"
+  }
+ },
+ "hay-85-car-heard-every-sabbath": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-85-car-heard-every-sabbath@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-23T19:30:19-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
