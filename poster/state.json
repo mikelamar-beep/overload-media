@@ -1535,5 +1535,14 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "haystack-reddit-20261223": {
+  "status": "posted",
+  "posted_at": "2026-12-23T19:40:34-05:00",
+  "result": {
+   "post_id": "706b6d34-3bbd-4c58-b634-7a2c39e60c3e",
+   "sr": "u/Ok-Counter-290",
+   "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1ys8oi7"
+  }
  }
 }

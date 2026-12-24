@@ -160,3 +160,4 @@
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-23T19:10:24-05:00"}
 {"id": "hayfb-91-card-would-you-rather", "channel": "haystack-facebook", "post_id": "1200126246031438", "event": "posted", "at": "2026-12-23T19:30:31-05:00"}
 {"id": "hay-85-car-heard-every-sabbath@haystack-instagram", "channel": "haystack-instagram", "kind": "photos", "media": 7, "event": "dry_run_post", "at": "2026-12-23T19:30:31-05:00"}
+{"id": "haystack-reddit-20261223", "channel": "haystack-reddit", "post_id": "706b6d34-3bbd-4c58-b634-7a2c39e60c3e", "sr": "u/Ok-Counter-290", "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1ys8oi7", "event": "posted", "at": "2026-12-23T19:40:34-05:00"}
