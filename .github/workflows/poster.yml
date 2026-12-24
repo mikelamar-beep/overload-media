@@ -49,10 +49,11 @@ jobs:
           BUNDLE_SOCIAL_API_KEY: ${{ secrets.BUNDLE_SOCIAL_API_KEY }}
           ACTION: ${{ github.event.inputs.action || 'run' }}
           CHANNEL: ${{ github.event.inputs.channel }}
-          CODE: ${{ github.event.inputs.code }}
           OPTIONS: ${{ github.event.inputs.options }}
           REQUEST: ${{ github.event.inputs.request }}
         run: |
+          # Read the code from the event file, never from env: the log prints a step's env before anything can mask it, and this repo is public.
+          CODE=$(jq -r '.inputs.code // ""' "$GITHUB_EVENT_PATH")
           if [ -n "$CODE" ]; then echo "::add-mask::$CODE"; fi
           rc=0
           case "$ACTION" in
