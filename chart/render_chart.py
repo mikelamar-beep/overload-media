@@ -136,6 +136,7 @@ def render(v, n):
     t0, step, hold = 0.08, v.get("step", 1.25), v.get("hold", 3.0)
     chart_end = round(t0 + step * len(rows) + hold, 2); dur = round(chart_end + app_endcard.SEC, 2)
     head, ytop = header_png(v, k)
+    ytop = v.get("rows_y", ytop)  # rank videos: rows sit low so the lift stays visible above them
     inputs = ["-i", background(v, k, dur), "-loop", "1", "-i", head]
     for i, r in enumerate(rows): inputs += ["-loop", "1", "-i", row_png(r, i, k)]
     inputs += ["-loop", "1", "-i", mark_png(v, k), "-loop", "1", "-i", app_endcard.card(f"{TMP}/{k}_endcard.png")]

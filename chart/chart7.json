@@ -1,0 +1,141 @@
+{
+ "batch": "chart7",
+ "note": "Dec 24, 2026: first \"What's your rank?\" videos (audit format 3). Numbers = Overload's men's STANDARDS (overload-app src/engine/extras.ts, bench 0.75/1/1.5/2 x bodyweight, rounded to 5 lb), mirrored in slides/render_rank.py and matching the Dec 24 audit (180 lb: 135/180/270/360). overload-app was not readable from this run, so the code itself was not re-read. No deadlift video: no library clip shows a full deadlift rep (48167 is a clean to overhead, 47891 a close-up where the bar leaves the frame).",
+ "videos": [
+  {
+   "id": "bench-rank-180",
+   "format": "rank",
+   "music": "09-chest-day",
+   "clip": {
+    "id": "100543",
+    "t": 1.0,
+    "x": 0.55
+   },
+   "title": [
+    "BENCH RANK",
+    "AT 180 LB"
+   ],
+   "accent": [
+    255,
+    107,
+    26
+   ],
+   "title_y": 90,
+   "subtitle": "1-rep max · Overload's strength standards",
+   "step": 0.8,
+   "hold": 1.7,
+   "rows_y": 1080,
+   "rows": [
+    {
+     "label": "NOVICE",
+     "value": "135 LB",
+     "note": "0.75x bodyweight",
+     "color": [
+      91,
+      147,
+      232
+     ]
+    },
+    {
+     "label": "INTERMEDIATE",
+     "value": "180 LB",
+     "note": "1x bodyweight",
+     "color": [
+      76,
+      194,
+      122
+     ]
+    },
+    {
+     "label": "ADVANCED",
+     "value": "270 LB",
+     "note": "1.5x bodyweight",
+     "color": [
+      226,
+      178,
+      58
+     ]
+    },
+    {
+     "label": "ELITE",
+     "value": "360 LB",
+     "note": "2x bodyweight",
+     "color": [
+      255,
+      107,
+      26
+     ]
+    }
+   ],
+   "tiktok": "Save this for bench day 💪 Bench press ranks at 180 lb bodyweight, 1-rep max: novice 135 lb, intermediate 180 lb (your bodyweight), advanced 270 lb, elite 360 lb. Where does yours land? These are the strength standards built into Overload (Gym Workout Planner on the App Store), which tracks every set. #gymtok #benchpress #strengthstandards #powerlifting #gymtips"
+  },
+  {
+   "id": "bench-rank-200",
+   "format": "rank",
+   "music": "05-pr-card",
+   "clip": {
+    "id": "47889",
+    "t": 6.0,
+    "x": 0.47
+   },
+   "title": [
+    "BENCH RANK",
+    "AT 200 LB"
+   ],
+   "accent": [
+    255,
+    107,
+    26
+   ],
+   "title_y": 90,
+   "subtitle": "1-rep max · Overload's strength standards",
+   "step": 0.8,
+   "hold": 1.7,
+   "rows_y": 1080,
+   "rows": [
+    {
+     "label": "NOVICE",
+     "value": "150 LB",
+     "note": "0.75x bodyweight",
+     "color": [
+      91,
+      147,
+      232
+     ]
+    },
+    {
+     "label": "INTERMEDIATE",
+     "value": "200 LB",
+     "note": "1x bodyweight",
+     "color": [
+      76,
+      194,
+      122
+     ]
+    },
+    {
+     "label": "ADVANCED",
+     "value": "300 LB",
+     "note": "1.5x bodyweight",
+     "color": [
+      226,
+      178,
+      58
+     ]
+    },
+    {
+     "label": "ELITE",
+     "value": "400 LB",
+     "note": "2x bodyweight",
+     "color": [
+      255,
+      107,
+      26
+     ]
+    }
+   ],
+   "tiktok": "Save this for bench day 🏋️ Bench press ranks at 200 lb bodyweight, 1-rep max: novice 150 lb, intermediate 200 lb (your bodyweight), advanced 300 lb, elite 400 lb. Where does yours land? These are the strength standards built into Overload (Gym Workout Planner on the App Store), which tracks every set. #gymtok #benchpress #strengthstandards #powerlifting #gymbros",
+   "dropped": "Dec 24: no 200 lb clip shows a clear full bench rep (47889 hides the bar behind the plate, 100544 is too dark at 9:16). Re-shoot before using."
+  }
+ ]
+}

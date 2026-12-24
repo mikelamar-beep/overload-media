@@ -1491,18 +1491,17 @@
    "source": "haystack/batch-07"
   },
   {
-   "id": "ovl-percent-max-chart",
+   "id": "ovl-bench-rank-180",
    "channel": "overload-tiktok",
    "due": "2026-12-28T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "chart/videos/05-percent-max-chart.mp4"
+    "chart/videos/01-bench-rank-180.mp4"
    ],
-   "caption": "Save this for your next heavy day 🏋️ The NSCA's standard table: 95% of your max is about 2 reps, 90% about 4, 85% about 6, 80% about 8, 75% about 10. Everyone varies a little. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #1rm #strengthtraining #gymtips #powerlifting",
+   "caption": "Save this for bench day 💪 Bench press ranks at 180 lb bodyweight, 1-rep max: novice 135 lb, intermediate 180 lb (your bodyweight), advanced 270 lb, elite 360 lb. Where does yours land? These are the strength standards built into Overload (Gym Workout Planner on the App Store), which tracks every set. #gymtok #benchpress #strengthstandards #powerlifting #gymtips",
    "ai": false,
-   "source": "chart4",
-   "angle": "chart",
-   "replaced": "ovl-c13-bench-12wk"
+   "angle": "rank",
+   "source": "chart/chart7.json"
   },
   {
    "id": "hayfb-159-card-sundown-text",
@@ -1611,9 +1610,23 @@
    }
   },
   {
+   "id": "ovl-percent-max-chart",
+   "channel": "overload-tiktok",
+   "due": "2027-01-01T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "chart/videos/05-percent-max-chart.mp4"
+   ],
+   "caption": "Save this for your next heavy day 🏋️ The NSCA's standard table: 95% of your max is about 2 reps, 90% about 4, 85% about 6, 80% about 8, 75% about 10. Everyone varies a little. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #1rm #strengthtraining #gymtips #powerlifting",
+   "ai": false,
+   "source": "chart4",
+   "angle": "chart",
+   "replaced": "ovl-c13-bench-12wk"
+  },
+  {
    "id": "ovl-creatine-chart",
    "channel": "overload-tiktok",
-   "due": "2026-12-31T12:15:00-05:00",
+   "due": "2027-01-02T12:15:00-05:00",
    "kind": "video",
    "media": [
     "chart/videos/07-creatine-chart.mp4"
