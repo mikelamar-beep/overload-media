@@ -116,6 +116,11 @@ def background(v, k, dur):
     vf = (f"crop={cw}:{sh}:{x}:0,scale={W}:{H}:flags=lanczos,setsar=1,fps={FPS},"
           f"scale={int(W*1.06)}:{int(H*1.06)},crop={W}:{H}:'(iw-{W})/2*(1-n/{n})':'(ih-{H})/2*(1-n/{n})',"
           f"{GRADE},vignette=PI/3.5,format=yuv420p")
+    if c.get("fit"):
+        # Whole 16:9 frame as a band (so the bar and the full rep stay in view), over a blurred, darkened cover fill.
+        bh = int(W * sh / sw) // 2 * 2; by = c.get("band_y", 370)
+        vf = (f"fps={FPS},split[a][b];[a]crop={cw}:{sh}:{x}:0,scale={W}:{H},boxblur=20:2,eq=brightness=-0.25:saturation=0.5[bg];"
+              f"[b]scale={W}:{bh}:flags=lanczos,{GRADE}[fg];[bg][fg]overlay=0:{by},setsar=1,vignette=PI/4,format=yuv420p")
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-t", str(dur), "-i", src, "-vf", vf, "-an", "-frames:v", str(n),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", o])
     return o

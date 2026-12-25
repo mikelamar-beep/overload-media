@@ -1815,6 +1815,19 @@
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229ead42d849b43ea9c215"
+  },
+  {
+   "id": "ovl-pullup-rank",
+   "channel": "overload-tiktok",
+   "due": "2026-12-31T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "chart/videos/01-pullup-rank.mp4"
+   ],
+   "caption": "Save this for back day 💪 Pull-up ranks, strict reps in one set: novice 3, intermediate 8, advanced 15, elite 22. Where does yours land? These are the strength standards built into Overload (Gym Workout Planner on the App Store), which tracks every set. #gymtok #pullups #strengthstandards #backday #gymtips",
+   "ai": false,
+   "angle": "rank",
+   "source": "chart/chart8.json"
   }
  ]
 }

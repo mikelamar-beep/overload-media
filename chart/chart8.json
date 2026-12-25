@@ -1,0 +1,75 @@
+{
+ "batch": "chart8",
+ "note": "Dec 25, 2026: \"What's your rank?\" for pull-ups. Numbers = Overload's men's STANDARDS mirrored in slides/render_rank.py (pull-ups 3/8/15/22 reps). That mirror matches the audit's bench and deadlift values exactly; overload-app itself was not readable from this run. Overhead press (52091) was tried and dropped: the bar leaves the top of the frame at lockout, so no full rep is shown. Clip 44410 = pull-ups from behind, bar in frame, hang to chin over bar.",
+ "videos": [
+  {
+   "id": "pullup-rank",
+   "format": "rank",
+   "music": "06-back-day-1hr",
+   "clip": {
+    "id": "44410",
+    "t": 2.0,
+    "x": 0.5,
+    "fit": true,
+    "band_y": 466
+   },
+   "title": [
+    "PULL-UP RANK",
+    "HOW MANY IN A ROW?"
+   ],
+   "accent": [
+    255,
+    107,
+    26
+   ],
+   "title_y": 90,
+   "subtitle": "Strict reps · Overload's strength standards",
+   "step": 0.8,
+   "hold": 1.7,
+   "rows_y": 1080,
+   "rows": [
+    {
+     "label": "NOVICE",
+     "value": "3 REPS",
+     "note": "in one set",
+     "color": [
+      91,
+      147,
+      232
+     ]
+    },
+    {
+     "label": "INTERMEDIATE",
+     "value": "8 REPS",
+     "note": "in one set",
+     "color": [
+      76,
+      194,
+      122
+     ]
+    },
+    {
+     "label": "ADVANCED",
+     "value": "15 REPS",
+     "note": "in one set",
+     "color": [
+      226,
+      178,
+      58
+     ]
+    },
+    {
+     "label": "ELITE",
+     "value": "22 REPS",
+     "note": "in one set",
+     "color": [
+      255,
+      107,
+      26
+     ]
+    }
+   ],
+   "tiktok": "Save this for back day 💪 Pull-up ranks, strict reps in one set: novice 3, intermediate 8, advanced 15, elite 22. Where does yours land? These are the strength standards built into Overload (Gym Workout Planner on the App Store), which tracks every set. #gymtok #pullups #strengthstandards #backday #gymtips"
+  }
+ ]
+}
