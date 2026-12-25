@@ -1,0 +1,309 @@
+{
+ "note": "Batch 21 (Dec 25, 2026): 4 new situations written from 8 ideas. The other four were dropped at the idea stage: camp-meeting speaker chat (repeats 194), mom/membership-transfer chat (repeats the mom-vetting chats 136/192/199), scroll-tired late-night phone skit (no payoff), tent-assignment skit (no payoff). Voices: Kokoro (ElevenLabs credits used up until the monthly reset), so ai true. Animated skits reuse only once-used clean stills (no crucifix, candles or stained glass).",
+ "approved": true,
+ "app_store_url": "https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+ "videos": [
+  {
+   "id": "200-skit-family-tree",
+   "style": "skit",
+   "angle": "skit",
+   "ai": true,
+   "voice": "af_sarah",
+   "music": 1081,
+   "scenes": [
+    {
+     "image": "a-grandma-interview",
+     "move": "in",
+     "dur": 2.0,
+     "text": "\"What's your mother's maiden name?\"",
+     "say": "What's your mother's maiden name?",
+     "voice": "af_sarah",
+     "pos": "top",
+     "speaker": "GRANDMA",
+     "small": "(dessert has not even been served)",
+     "hook": true
+    },
+    {
+     "image": "a-grandma-interview",
+     "move": "left",
+     "dur": 1.2,
+     "text": "\"...Why?\"",
+     "say": "Why?",
+     "voice": "am_michael",
+     "pos": "top",
+     "speaker": "HIM"
+    },
+    {
+     "image": "a-grandma-interview",
+     "move": "right",
+     "dur": 1.5,
+     "text": "\"Humor an old woman.\"",
+     "say": "Humor an old woman.",
+     "voice": "af_sarah",
+     "pos": "top",
+     "speaker": "GRANDMA"
+    },
+    {
+     "image": "a-grandma-interview",
+     "move": "in",
+     "dur": 1.6,
+     "text": "\"Grandma. It's dinner.\"",
+     "say": "Grandma. It's dinner.",
+     "voice": "af_heart",
+     "pos": "top",
+     "speaker": "ME"
+    },
+    {
+     "image": "a-grandma-interview",
+     "move": "out",
+     "dur": 2.2,
+     "text": "\"Good news. You're not cousins.\"",
+     "say": "Good news. You're not cousins.",
+     "voice": "af_sarah",
+     "pos": "top",
+     "speaker": "GRANDMA"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Has your grandma ever checked the family tree before dessert? 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistgrandma #adventisthumor #animation",
+   "facebook": "Has your grandma ever checked the family tree before dessert? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
+  },
+  {
+   "id": "201-skit-prayer-request",
+   "style": "skit",
+   "angle": "skit",
+   "ai": true,
+   "voice": "am_michael",
+   "music": 616,
+   "scenes": [
+    {
+     "image": "a-ss-question",
+     "move": "in",
+     "dur": 2.4,
+     "text": "\"Prayer request: a friend likes someone in this room.\"",
+     "say": "Prayer request. A friend of mine likes someone in this room.",
+     "voice": "am_michael",
+     "pos": "top",
+     "speaker": "HIM",
+     "small": "(Sabbath School. Everyone just looked up.)",
+     "hook": true
+    },
+    {
+     "image": "a-ss-question",
+     "move": "out",
+     "dur": 2.2,
+     "text": "\"Funny. I have a friend with the same request.\"",
+     "say": "Funny. I have a friend with the same prayer request.",
+     "voice": "af_heart",
+     "pos": "top",
+     "speaker": "HER"
+    },
+    {
+     "image": "a-ss-question",
+     "move": "right",
+     "dur": 2.4,
+     "text": "\"I'm writing both of these down.\"",
+     "say": "I'm writing both of these down.",
+     "voice": "af_sarah",
+     "pos": "top",
+     "speaker": "TEACHER"
+    },
+    {
+     "image": "a-ss-question",
+     "move": "up",
+     "dur": 1.8,
+     "text": "The whole class said amen",
+     "say": "The whole class said amen.",
+     "voice": "af_heart",
+     "pos": "top",
+     "speaker": "ME"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "What's the most obvious prayer request you've heard in class? 😂👇\n\nAdventist Sabbath School humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
+   "facebook": "What's the most obvious prayer request you've heard in class? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
+  },
+  {
+   "id": "202-chat-haystack-bowls",
+   "style": "chat",
+   "angle": "chat",
+   "ai": true,
+   "voice": "af_heart",
+   "music": 657,
+   "chat_name": "Naomi",
+   "thread": [
+    {
+     "from": "them",
+     "text": "Did you meet the new guy at church?"
+    },
+    {
+     "from": "me",
+     "text": "Josh? He signed up for haystacks"
+    },
+    {
+     "from": "them",
+     "text": "Is he single?"
+    },
+    {
+     "from": "me",
+     "text": "Toppings in SEPARATE bowls"
+    },
+    {
+     "from": "them",
+     "text": "MARRY HIM"
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "POTLUCK",
+     "text": "He brings haystack toppings in separate bowls.",
+     "dur": 1.4,
+     "say": "He brings haystack toppings in separate bowls.",
+     "voice": "af_heart",
+     "hook": true,
+     "size": 120
+    },
+    {
+     "chat": 1,
+     "dur": 1.2,
+     "say": "Did you meet the new guy at church?",
+     "voice": "af_sarah"
+    },
+    {
+     "chat": 2,
+     "dur": 1.3,
+     "say": "Josh? He signed up for haystacks.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 3,
+     "dur": 0.9,
+     "say": "Is he single?",
+     "voice": "af_sarah"
+    },
+    {
+     "chat": 4,
+     "dur": 1.3,
+     "say": "Toppings in separate bowls.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 5,
+     "dur": 1.2,
+     "say": "Marry him.",
+     "voice": "af_sarah"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Separate bowls or toppings on the beans, which side are you on? 👇😂\n\nAdventist potluck humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventisthumor #christianhumor",
+   "facebook": "Separate bowls or everything on top, which side are you on? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
+  },
+  {
+   "id": "203-chat-newstart-date",
+   "style": "chat",
+   "angle": "chat",
+   "ai": true,
+   "voice": "af_heart",
+   "music": 1081,
+   "chat_name": "Hannah",
+   "thread": [
+    {
+     "from": "them",
+     "text": "How was the date??"
+    },
+    {
+     "from": "me",
+     "text": "He asked if I get enough sunlight"
+    },
+    {
+     "from": "me",
+     "text": "Then water. Then rest. Then fresh air."
+    },
+    {
+     "from": "them",
+     "text": "He's doing NEWSTART on you"
+    },
+    {
+     "from": "me",
+     "text": "He's at the T and I'm nervous"
+    },
+    {
+     "from": "them",
+     "text": "T is Trust. Say yes."
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "FIRST DATE",
+     "text": "He's going down the NEWSTART list. On a first date.",
+     "dur": 1.4,
+     "say": "He's going down the NEWSTART list. On a first date.",
+     "voice": "af_heart",
+     "hook": true,
+     "size": 116
+    },
+    {
+     "chat": 1,
+     "dur": 1.0,
+     "say": "How was the date?",
+     "voice": "af_sarah"
+    },
+    {
+     "chat": 2,
+     "dur": 1.5,
+     "say": "He asked if I get enough sunlight.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 3,
+     "dur": 1.7,
+     "say": "Then water. Then rest. Then fresh air.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 4,
+     "dur": 1.3,
+     "say": "He's doing NEWSTART on you.",
+     "voice": "af_sarah"
+    },
+    {
+     "chat": 5,
+     "dur": 1.4,
+     "say": "He's at the T and I'm nervous.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 6,
+     "dur": 1.4,
+     "say": "T is Trust. Say yes.",
+     "voice": "af_sarah"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Which NEWSTART letter do you skip? 😅👇\n\nAdventist health humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #newstart #adventisthumor #datinghumor",
+   "facebook": "Which NEWSTART letter do you skip? 😅 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true
+  }
+ ]
+}
