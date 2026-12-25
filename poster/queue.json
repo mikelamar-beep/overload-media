@@ -1504,18 +1504,6 @@
    "source": "chart/chart7.json"
   },
   {
-   "id": "hayfb-159-card-sundown-text",
-   "channel": "haystack-facebook",
-   "due": "2026-12-28T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-15/159-card-sundown-text.mp4"
-   ],
-   "caption": "Which text would you send? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-15"
-  },
-  {
    "id": "hay-197-skit-broccoli-bake",
    "channel": "haystack-tiktok",
    "due": "2026-12-28T19:30:00-05:00",
@@ -1528,6 +1516,18 @@
    "media": [
     "haystack/videos/batch-19/197-skit-broccoli-bake.mp4"
    ]
+  },
+  {
+   "id": "hayfb-197-skit-broccoli-bake",
+   "channel": "haystack-facebook",
+   "due": "2026-12-28T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-19/197-skit-broccoli-bake.mp4"
+   ],
+   "caption": "What dish got you matchmade? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-19"
   },
   {
    "id": "overload-reddit-20261229",
@@ -1608,6 +1608,32 @@
     "body": "Working on a dating app for Adventist singles by myself has me thinking a lot about the first few conversations. Some people say faith and Sabbath-keeping should come up right away so nobody wastes time, while others would rather get to know the person first and let it come up naturally. Both make sense to me, and I'm not sure there's one right answer. When you meet someone new, at what point do you talk about how you keep the Sabbath and what role church plays in your life?",
     "sr": "u/Ok-Counter-290"
    }
+  },
+  {
+   "id": "hay-201-skit-prayer-request",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-31T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-21/201-skit-prayer-request.mp4"
+   ],
+   "caption": "What's the most obvious prayer request you've heard in class? 😂👇\n\nAdventist Sabbath School humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
+   "ai": true,
+   "angle": "skit",
+   "source": "haystack/batch-21",
+   "buffer_post": "6b2ec3dc3b7750b7eaad522c"
+  },
+  {
+   "id": "hayfb-201-skit-prayer-request",
+   "channel": "haystack-facebook",
+   "due": "2026-12-31T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/batch-21/201-skit-prayer-request.mp4"
+   ],
+   "caption": "What's the most obvious prayer request you've heard in class? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/batch-21"
   },
   {
    "id": "overload-reddit-20270101",

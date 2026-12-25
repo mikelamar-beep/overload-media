@@ -212,7 +212,8 @@
    "tiktok": "Separate bowls or toppings on the beans, which side are you on? 👇😂\n\nAdventist potluck humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #adventisthumor #christianhumor",
    "facebook": "Separate bowls or everything on top, which side are you on? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "sfx": true
+   "sfx": true,
+   "dropped": "QA Dec 25: opening looks like a recent post (checker WARN)"
   },
   {
    "id": "203-chat-newstart-date",
@@ -303,7 +304,8 @@
    "tiktok": "Which NEWSTART letter do you skip? 😅👇\n\nAdventist health humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #newstart #adventisthumor #datinghumor",
    "facebook": "Which NEWSTART letter do you skip? 😅 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "sfx": true
+   "sfx": true,
+   "dropped": "QA Dec 25: 19.8 s, over the 16 s limit"
   }
  ]
 }
