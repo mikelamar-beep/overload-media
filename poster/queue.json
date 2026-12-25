@@ -1610,6 +1610,19 @@
    }
   },
   {
+   "id": "overload-reddit-20270101",
+   "channel": "overload-reddit",
+   "due": "2027-01-01T12:10:00-05:00",
+   "kind": "text",
+   "media": [],
+   "caption": "",
+   "reddit": {
+    "title": "Starting over on January 1: what would you run for the first 8 weeks back in the gym?",
+    "body": "I'm a solo developer building an iPhone workout planner, and every January I see the same question from people coming back after months off. Some say jump straight into a proven program like a 3-day full body, others say spend a few weeks just showing up with light weights before worrying about progression. I lean toward starting lighter than you think and adding a little weight or a rep every session, but I'd like to hear what actually worked for you. If you were starting from scratch this week, what would your first 8 weeks look like?",
+    "sr": "u/Ok-Counter-290"
+   }
+  },
+  {
    "id": "ovl-percent-max-chart",
    "channel": "overload-tiktok",
    "due": "2027-01-01T12:15:00-05:00",

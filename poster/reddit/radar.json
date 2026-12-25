@@ -44,6 +44,38 @@
    "fit": 85,
    "first_seen": "2026-12-21T13:57+00:00",
    "status": "replied"
+  },
+  {
+   "id": "Overload:1ypmych",
+   "app": "Overload",
+   "url": "https://www.reddit.com/r/workout/comments/1ypmych/how_many_reps_should_you_achieve_before_its_time/",
+   "title": "How many reps should you achieve before it’s time to add more weight?",
+   "subreddit": "workout",
+   "author": "Illustrious-Swing493",
+   "created": "2026-12-20T19:32:24+00:00",
+   "comments": 177,
+   "score": 102,
+   "snippet": "Newbie lifter, benching 145, hit 9 reps; keep going until 10 or add weight? What increments?",
+   "query": "manual (vidIQ Reddit search; radar sources down)",
+   "fit": 0,
+   "first_seen": "2026-12-25T11:55+00:00",
+   "status": "drafted"
+  },
+  {
+   "id": "Overload:1yosgqs",
+   "app": "Overload",
+   "url": "https://www.reddit.com/r/workout/comments/1yosgqs/2_sets_to_failure/",
+   "title": "2 sets to failure",
+   "subreddit": "workout",
+   "author": "Advanced-Glove-7910",
+   "created": "2026-12-19T17:07:55+00:00",
+   "comments": 41,
+   "score": 14,
+   "snippet": "Wants to switch from 3-4 sets of 10-12 to 2 sets to failure; anyone seen gains?",
+   "query": "manual (vidIQ Reddit search; radar sources down)",
+   "fit": 0,
+   "first_seen": "2026-12-25T11:55+00:00",
+   "status": "drafted"
   }
  ],
  "updated": "2026-12-25T11:02+00:00",
