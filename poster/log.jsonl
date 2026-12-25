@@ -190,3 +190,5 @@
 {"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-25T08:00:27-05:00"}
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-25T08:00:27-05:00"}
 {"id": "overload-reddit-20261225", "channel": "overload-reddit", "post_id": "5b3b14c7-c7fa-4cae-9100-75e46c22fb6c", "sr": "u/Ok-Counter-290", "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1ytf1pn", "event": "posted", "at": "2026-12-25T12:10:29-05:00"}
+{"id": "ovl-ai-lateral-raise@overload-instagram", "channel": "overload-instagram", "post_id": "18218454445363592", "event": "posted", "at": "2026-12-25T12:20:50-05:00"}
+{"id": "ovl-ai-lateral-raise@overload-facebook", "channel": "overload-facebook", "post_id": "1211278748079123", "event": "posted", "at": "2026-12-25T12:20:58-05:00"}

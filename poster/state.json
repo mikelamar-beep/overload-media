@@ -1711,5 +1711,23 @@
    "sr": "u/Ok-Counter-290",
    "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1ytf1pn"
   }
+ },
+ "ovl-ai-lateral-raise": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-ai-lateral-raise@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-25T12:20:50-05:00",
+  "result": {
+   "post_id": "18218454445363592"
+  }
+ },
+ "ovl-ai-lateral-raise@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-25T12:20:58-05:00",
+  "result": {
+   "post_id": "1211278748079123"
+  }
  }
 }
