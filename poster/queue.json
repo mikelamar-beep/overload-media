@@ -1424,6 +1424,19 @@
    "angle": "skit"
   },
   {
+   "id": "ovl-3d-hammer-thick",
+   "channel": "overload-tiktok",
+   "due": "2026-12-26T21:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/3d-hammer-thick.mp4"
+   ],
+   "caption": "Save this for arm day 💪 Palms in. The neutral grip makes the brachioradialis, the big muscle on top of your forearm, the main target of a hammer curl (ExRx). Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #hammercurls #forearms #armday #gymtips",
+   "ai": true,
+   "angle": "AI muscle / phone ending",
+   "source": "batch3d"
+  },
+  {
    "id": "hay-90-card-small-church-timeline",
    "channel": "haystack-tiktok",
    "due": "2026-12-26T23:00:00-05:00",
@@ -1437,16 +1450,16 @@
    "buffer_post": "6b22e4e81ec38a1df235deea"
   },
   {
-   "id": "ovl-3d-hammer-thick",
+   "id": "ovl-3d-incline-30",
    "channel": "overload-tiktok",
    "due": "2026-12-27T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/3d-hammer-thick.mp4"
+    "anatomy/videos/3d-incline-30.mp4"
    ],
-   "caption": "Save this for arm day 💪 Palms in. The neutral grip makes the brachioradialis, the big muscle on top of your forearm, the main target of a hammer curl (ExRx). Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #hammercurls #forearms #armday #gymtips",
+   "caption": "Save this for chest day 💪 A 2020 study (Rodríguez-Ridao et al.) measured muscle activity at 0, 15, 30, 45 and 60 degrees. The upper chest was most active at 30. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #inclinepress #upperchest #chestday #gymscience",
    "ai": true,
-   "angle": "AI muscle / phone ending",
+   "angle": "AI muscle / map ending",
    "source": "batch3d"
   },
   {
@@ -1475,16 +1488,16 @@
    "source": "haystack/batch-07"
   },
   {
-   "id": "ovl-3d-incline-30",
+   "id": "ovl-3d-lateral-cable",
    "channel": "overload-tiktok",
    "due": "2026-12-28T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/3d-incline-30.mp4"
+    "anatomy/videos/3d-lateral-cable.mp4"
    ],
-   "caption": "Save this for chest day 💪 A 2020 study (Rodríguez-Ridao et al.) measured muscle activity at 0, 15, 30, 45 and 60 degrees. The upper chest was most active at 30. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #inclinepress #upperchest #chestday #gymscience",
+   "caption": "Save this for shoulder day 💪 24 trained lifters did cable raises with one arm and dumbbells with the other for 8 weeks (Larsen et al. 2025). Side delts grew about the same. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #lateralraises #sidedelts #shoulderday #gymscience",
    "ai": true,
-   "angle": "AI muscle / map ending",
+   "angle": "AI muscle / phone ending",
    "source": "batch3d"
   },
   {
@@ -1527,16 +1540,16 @@
    }
   },
   {
-   "id": "ovl-3d-lateral-cable",
+   "id": "ovl-3d-hammer-how",
    "channel": "overload-tiktok",
    "due": "2026-12-29T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/3d-lateral-cable.mp4"
+    "anatomy/videos/3d-hammer-how.mp4"
    ],
-   "caption": "Save this for shoulder day 💪 24 trained lifters did cable raises with one arm and dumbbells with the other for 8 weeks (Larsen et al. 2025). Side delts grew about the same. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #lateralraises #sidedelts #shoulderday #gymscience",
+   "caption": "Save this for arm day 💪 Hammer curl checklist: palms facing each other, elbows at your sides, all the way up, all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #biceps #gymtips",
    "ai": true,
-   "angle": "AI muscle / phone ending",
+   "angle": "AI muscle / map ending",
    "source": "batch3d"
   },
   {
@@ -1566,16 +1579,16 @@
    "source": "haystack/batch-20"
   },
   {
-   "id": "ovl-3d-hammer-how",
+   "id": "ovl-3d-incline-45",
    "channel": "overload-tiktok",
    "due": "2026-12-30T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/3d-hammer-how.mp4"
+    "anatomy/videos/3d-incline-45.mp4"
    ],
-   "caption": "Save this for arm day 💪 Hammer curl checklist: palms facing each other, elbows at your sides, all the way up, all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #biceps #gymtips",
+   "caption": "Save this for chest day 💪 Past 45 degrees, front delt activity went up and chest activity went down (Rodríguez-Ridao et al. 2020). Around 30 suits the upper chest. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #inclinepress #upperchest #chestday #gymscience",
    "ai": true,
-   "angle": "AI muscle / map ending",
+   "angle": "AI muscle / phone ending",
    "source": "batch3d"
   },
   {
@@ -1592,16 +1605,16 @@
    }
   },
   {
-   "id": "ovl-3d-incline-45",
+   "id": "ovl-3d-lateral-fix",
    "channel": "overload-tiktok",
    "due": "2026-12-31T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/3d-incline-45.mp4"
+    "anatomy/videos/3d-lateral-fix.mp4"
    ],
-   "caption": "Save this for chest day 💪 Past 45 degrees, front delt activity went up and chest activity went down (Rodríguez-Ridao et al. 2020). Around 30 suits the upper chest. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #inclinepress #upperchest #chestday #gymscience",
+   "caption": "Save this for shoulder day 💪 Three lateral raise fixes: lead with your elbows, stop at shoulder height, lower it slowly. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
    "ai": true,
-   "angle": "AI muscle / phone ending",
+   "angle": "AI muscle / map ending",
    "source": "batch3d"
   },
   {
@@ -1644,22 +1657,9 @@
    }
   },
   {
-   "id": "ovl-3d-lateral-fix",
-   "channel": "overload-tiktok",
-   "due": "2027-01-01T12:15:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/3d-lateral-fix.mp4"
-   ],
-   "caption": "Save this for shoulder day 💪 Three lateral raise fixes: lead with your elbows, stop at shoulder height, lower it slowly. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
-   "ai": true,
-   "angle": "AI muscle / map ending",
-   "source": "batch3d"
-  },
-  {
    "id": "ovl-3d-hammer-both",
    "channel": "overload-tiktok",
-   "due": "2027-01-02T12:15:00-05:00",
+   "due": "2027-01-01T12:15:00-05:00",
    "kind": "video",
    "media": [
     "anatomy/videos/3d-hammer-both.mp4"
@@ -1672,7 +1672,7 @@
   {
    "id": "ovl-3d-incline-how",
    "channel": "overload-tiktok",
-   "due": "2027-01-03T12:15:00-05:00",
+   "due": "2027-01-02T12:15:00-05:00",
    "kind": "video",
    "media": [
     "anatomy/videos/3d-incline-how.mp4"
@@ -1685,7 +1685,7 @@
   {
    "id": "ovl-3d-lateral-height",
    "channel": "overload-tiktok",
-   "due": "2027-01-04T12:15:00-05:00",
+   "due": "2027-01-03T12:15:00-05:00",
    "kind": "video",
    "media": [
     "anatomy/videos/3d-lateral-height.mp4"
