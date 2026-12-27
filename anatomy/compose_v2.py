@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """3D muscle videos v2 (Dec 26, 2026). Reads anatomy/batch3d.json. Two endings, for Mike's test:
-  "map"   = the original recovery-map card, then the app card.
-  "phone" = phone rises beside the 3D model with the real app on it -> app fills the screen -> logo card
-            (order copied from the PepLog video Mike sent).
+  "map"   = short: 2 app screens on a phone (the set, then the recovery map), then the logo card.
+  "phone" = walk-through: 5 app screens on a phone (plan, set, rest timer, progress, recovery), then the logo card.
+Mike, Dec 26: the app must always sit on a whole phone, show several screens, and match the exercise in the video.
 Voice: free Kokoro am_michael (KOKORO dir, default /tmp/k), or drop a finished vo/<id>.mp3 in first to use another voice.
     python3 anatomy/compose_v2.py [id ...]   -> anatomy/videos/<id>.mp4
-Phone screens: tools/endcard/phone/*.png, cut from overload-app store/apple/screenshot/en-US/APP_IPHONE_67. Refresh when the app changes."""
+Phone screens: tools/appscreens/<lift>/phone-*.png (see its README). Each batch3d.json entry names its "lift"."""
 import json, os, re, subprocess, sys, math
 from pathlib import Path
 import numpy as np, cv2
@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 R0 = Path(__file__).parent; ROOT = R0.parent; sys.path[:0] = [str(R0), str(ROOT/'tools')]
 import render_map as R, app_endcard as AE
 W, H, FPS = 1080, 1920, 30
-CTA = {'map': 'Overload shows every muscle you hit.', 'phone': "Overload builds your workout, tells you the weight, and shows what's recovered."}
+CTA = {'map': 'Overload shows every muscle you hit.', 'phone': "Overload builds your workout, tells you the weight, and tracks your progress and recovery."}
 CARD = 1.3
 K = os.environ.get('KOKORO', '/tmp/k')
 
@@ -66,21 +66,31 @@ def build(v):
     yy = np.linspace(0,1,H); shade = (255*(1-.5*np.clip(1-yy/.2,0,1)-.35*np.clip((yy-.72)/.28,0,1))).astype(np.uint8); shade = np.repeat(np.repeat(shade[:,None,None],W,1),3,2)
     h1, h2 = txt(v['hook'][0],104,R.WHITE,960), txt(v['hook'][1],104,R.ORANGE,960)
     wi = {}
+    card = logo_card(); PH = 1430; cy0 = 1025
+    at = lambda k,d: next((a for w,a,b in words if a>=Te and re.sub(r'\W','',w.lower()).startswith(k)), Te+d)
     if v['end']=='map':
-        T_main = Tv+.45; vid={'id':v['id'],'title':v['label'],'end_worked':v['worked']}
-        ef = R.endframe(vid, R.end_card(vid), np.zeros((H,W,3),np.float32)+np.array([11,13,16])).astype(np.uint8); card = np.array(Image.open(AE.card('/tmp/ae.png')))
+        t1 = at('every',.7)-.05; T_main = max(Tv+.55, t1+1.3)
+        steps = [(Te-.05,'set','LOG EVERY SET'),(t1,'recovery','SEE EVERY MUSCLE YOU HIT')]
     else:
-        T_main = Tv+.35; card = logo_card()
-        ph = {n: cv2.cvtColor(cv2.imread(str(ROOT/f'tools/endcard/phone/{n}.png'),-1),cv2.COLOR_BGRA2RGBA) for n in ('plan','set','recovery')}
-        find = lambda k,d: next((a for w,a,b in words if a>=Te and re.sub(r'\W','',w.lower()).startswith(k)), Te+d)
-        t2, t3 = find('tells',1.6)-.05, find('shows',3.0)-.05
-        pl = [pill('BUILDS YOUR WORKOUT'), pill('TELLS YOU THE WEIGHT'), pill("SHOWS WHAT'S RECOVERED")]
-        dark = np.zeros((H,W,3),np.uint8); dark[:] = (14,16,18)
-        def phone(n, h, rot=0):
-            p = cv2.resize(ph[n], (int(h*ph[n].shape[1]/ph[n].shape[0]), int(h)), interpolation=cv2.INTER_AREA)
-            if abs(rot)<.05: return p
-            q = int(math.hypot(*p.shape[:2]))+4; M = cv2.getRotationMatrix2D((p.shape[1]/2,p.shape[0]/2),rot,1); M[:,2]+=((q-p.shape[1])/2,(q-p.shape[0])/2)
-            pm = p.astype(np.float32); pm[:,:,:3]*=pm[:,:,3:4]/255; o = cv2.warpAffine(pm,M,(q,q),flags=cv2.INTER_LINEAR); a=np.maximum(o[:,:,3:4],1)/255; o[:,:,:3]=np.minimum(255,o[:,:,:3]/a); return o.astype(np.uint8)
+        t1 = at('tells',1.4)-.05; t2 = at('tracks',2.7)-.05; t3 = max(at('recovery',3.9)-.1, t2+.8); T_main = max(Tv+.6, t3+.95)
+        steps = [(Te-.05,'plan','BUILDS YOUR WORKOUT'),(t1,'set','TELLS YOU THE WEIGHT'),(t1+(t2-t1)*.6,'rest','TIMES YOUR REST'),(t2,'progress','TRACKS YOUR PROGRESS'),(t3,'recovery',"SHOWS WHAT'S RECOVERED")]
+    TAP = {'plan':(.5,.905),'set':(.62,.905)}
+    scr = {n: cv2.cvtColor(cv2.imread(str(ROOT/f"tools/appscreens/{v['lift']}/phone-{n}.png"),-1),cv2.COLOR_BGRA2RGBA) for _,n,_ in steps}
+    k0 = PH/1626; scr = {n: cv2.resize(p,(round(786*k0),PH),interpolation=cv2.INTER_AREA) for n,p in scr.items()}
+    ix,iy,iw,ih = round(31.2*k0)+2, round(26.4*k0)+2, round(723.6*k0)-4, round(1573.2*k0)-4
+    im_ = Image.new('L',(iw*2,ih*2),0); ImageDraw.Draw(im_).rounded_rectangle((0,0,iw*2-1,ih*2-1),2*98*k0,fill=255); im_ = np.array(im_.resize((iw,ih),Image.LANCZOS)).astype(np.float32)[:,:,None]/255
+    pl = [pill(s[2],72) for s in steps]
+    def phone_at(t):
+        i = max(j for j,s in enumerate(steps) if t>=s[0]-1e-6); cur = scr[steps[i][1]]; u = (t-steps[i][0])/.2
+        out = cur.copy()
+        if i and u<1:      # push the next screen in from the right, inside the phone
+            old = scr[steps[i-1][1]]; dx = int(iw*(1-ease(u))); flat = lambda q: (q[iy:iy+ih,ix:ix+iw,:3]*im_+np.array([14,16,18])*(1-im_)).astype(np.uint8); A = flat(old); Bn = flat(cur)
+            m = np.concatenate([A,Bn],1)[:,iw-dx:2*iw-dx]; box = out[iy:iy+ih,ix:ix+iw,:3]; box[:] = (box*(1-im_)+m*im_).astype(np.uint8)
+        nx = steps[i+1][0] if i+1<len(steps) else 1e9
+        if v['end']=='phone' and steps[i][1] in TAP and nx-.32<=t<nx:   # finger tap on the real button
+            q = (t-nx+.32)/.32; x,y = int(TAP[steps[i][1]][0]*out.shape[1]), int(TAP[steps[i][1]][1]*PH); o2 = out.copy()
+            cv2.circle(o2,(x,y),int(58-20*math.sin(math.pi*q)),(255,255,255,255),-1,cv2.LINE_AA); out[:,:,:3] = cv2.addWeighted(o2,.55,out,.45,0)[:,:,:3]
+        return i, out
     T = T_main+CARD; tmp = f"/tmp/{v['id']}.mp4"
     p = subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','19','-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p',tmp],stdin=subprocess.PIPE)
     for i in range(int(T*FPS)):
@@ -97,17 +107,13 @@ def build(v):
                     w = words[c][0].strip('.,?!:').upper(); wi[c] = txt(w,160,R.ORANGE if any(w.startswith(h.upper()) for h in v['hl']) else R.WHITE)
                 s = 1+.12*max(0,1-(t-words[c][1])/.12); im = wi[c] if s==1 else cv2.resize(wi[c],None,fx=s,fy=s)
                 put(f,im,W/2,1480)
-        elif v['end']=='map':
-            k = min(1,(t-Te+.05)/.25); f = cv2.addWeighted(f,1-k,ef,k,0)
         else:
-            u = t-Te+.05; zoom = ease((t-(t2-.35))/.35)
-            f = cv2.addWeighted(f,1-zoom*.999,dark,zoom,0) if zoom>0 else f
-            n = 'plan' if t<t2 else 'set' if t<t3 else 'recovery'
-            hh = 1180+(2316-1180)*zoom; up = ease(u/.4); drift = 0 if t<t2 else (t-(t2 if t<t3 else t3))*26
-            im = phone(n, hh+(0 if zoom<1 else 0), -7*(1-zoom))
-            cx = 735+(540-735)*zoom; cy = (1230+(1-up)*1400)*(1-zoom)+(1095-drift)*zoom
-            put(f,im,cx,cy)
-            q = 0 if t<t2 else 1 if t<t3 else 2; put(f,pl[q],W/2,330 if zoom<.5 else 1560)
+            u = t-Te+.05; k = ease(u/.45)
+            soft = cv2.resize(cv2.GaussianBlur(cv2.resize(f,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),4),(W,H)); f = cv2.addWeighted(f,1-k,cv2.convertScaleAbs(soft,alpha=.6),k,0)
+            i_, im = phone_at(t); rot = -9*(1-k); cy = cy0+(1-k)*1500
+            if abs(rot)>.05:
+                q = int(math.hypot(*im.shape[:2]))+4; Mr = cv2.getRotationMatrix2D((im.shape[1]/2,im.shape[0]/2),rot,1); Mr[:,2]+=((q-im.shape[1])/2,(q-im.shape[0])/2); im = cv2.warpAffine(im,Mr,(q,q),flags=cv2.INTER_LINEAR)
+            put(f,im,W/2,cy); put(f,pl[i_],W/2,215,min(1,u/.2))
         p.stdin.write(f.tobytes())
     p.stdin.close(); p.wait()
     out = R0/'videos'/f"{v['id']}.mp4"

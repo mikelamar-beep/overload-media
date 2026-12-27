@@ -21,7 +21,8 @@
   ],
   "say": "Want thicker forearms? Turn your palms in. Hammer curls hit the brachioradialis, the big muscle on top of your forearm.",
   "z0": 0.9,
-  "quick_top": true
+  "quick_top": true,
+  "lift": "hammer"
  },
  {
   "id": "3d-incline-30",
@@ -46,7 +47,8 @@
    "30",
    "degrees"
   ],
-  "say": "Best incline for upper chest? A 2020 study tested five bench angles. Thirty degrees worked the upper chest hardest."
+  "say": "Best incline for upper chest? A 2020 study tested five bench angles. Thirty degrees worked the upper chest hardest.",
+  "lift": "incline"
  },
  {
   "id": "3d-lateral-cable",
@@ -69,7 +71,8 @@
    "delts",
    "same"
   ],
-  "say": "Cables or dumbbells for side delts? A 2025 study had lifters train one arm with each. Growth was about the same."
+  "say": "Cables or dumbbells for side delts? In a 2025 study, each arm did one. Growth was about the same.",
+  "lift": "lateral"
  },
  {
   "id": "3d-hammer-how",
@@ -93,7 +96,8 @@
   ],
   "say": "Hammer curls, done right. Palms face each other. Elbows at your sides. Curl up, then lower all the way down.",
   "z0": 0.9,
-  "quick_top": true
+  "quick_top": true,
+  "lift": "hammer"
  },
  {
   "id": "3d-incline-45",
@@ -120,7 +124,8 @@
    "30",
    "chest"
   ],
-  "say": "Your incline might be too steep. Past forty five degrees, front delts work harder and your chest works less. Try thirty."
+  "say": "Your incline might be too steep. Past forty five degrees, front delts work harder and your chest works less. Try thirty.",
+  "lift": "incline"
  },
  {
   "id": "3d-lateral-fix",
@@ -143,7 +148,8 @@
    "lighter",
    "slowly"
   ],
-  "say": "Fix your lateral raises. Lead with your elbows, not your hands. Stop at shoulder height. Lower it slowly."
+  "say": "Fix your lateral raises. Lead with your elbows, not your hands. Stop at shoulder height. Lower it slowly.",
+  "lift": "lateral"
  },
  {
   "id": "3d-hammer-both",
@@ -167,7 +173,8 @@
   ],
   "say": "Short on time for arms? Hammer curls work your biceps and your forearms in one move. Keep your palms facing in.",
   "z0": 0.9,
-  "quick_top": true
+  "quick_top": true,
+  "lift": "hammer"
  },
  {
   "id": "3d-incline-how",
@@ -192,7 +199,8 @@
    "30",
    "slowly"
   ],
-  "say": "Incline press for upper chest. Set the bench around thirty degrees. Press up until your arms are straight, then lower slowly."
+  "say": "Incline press for upper chest. Set the bench around thirty degrees. Press up until your arms are straight, then lower slowly.",
+  "lift": "incline"
  },
  {
   "id": "3d-lateral-height",
@@ -215,6 +223,7 @@
    "side",
    "delts"
   ],
-  "say": "How high should lateral raises go? Stop when your arms are level with your shoulders. Then lower them slowly."
+  "say": "How high should lateral raises go? Stop when your arms are level with your shoulders. Then lower them slowly.",
+  "lift": "lateral"
  }
 ]
