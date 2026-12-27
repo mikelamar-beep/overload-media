@@ -1874,5 +1874,17 @@
   "result": {
    "post_id": "1489813519284749"
   }
+ },
+ "hay-65-card-adventist-flirting": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hay-65-card-adventist-flirting@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-27T12:30:19-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
