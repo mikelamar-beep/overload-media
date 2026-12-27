@@ -213,3 +213,5 @@
 {"channel": "overload-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-26T20:50:24-05:00"}
 {"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-26T20:50:25-05:00"}
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-26T20:50:26-05:00"}
+{"id": "hayfb-152-el-green-flags-church", "channel": "haystack-facebook", "post_id": "1688170596119792", "event": "posted", "at": "2026-12-26T21:00:33-05:00"}
+{"id": "hay-139-chat-sundown-date@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-26T21:00:33-05:00"}
