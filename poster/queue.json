@@ -1542,20 +1542,6 @@
    }
   },
   {
-   "id": "ovl-3d-hammer-how",
-   "channel": "overload-tiktok",
-   "due": "2026-12-29T12:15:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/3d-hammer-how.mp4"
-   ],
-   "caption": "Save this for arm day 💪 Hammer curl checklist: palms facing each other, elbows at your sides, all the way up, all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #biceps #gymtips",
-   "ai": true,
-   "angle": "AI muscle / map ending",
-   "source": "batch3d",
-   "buffer_post": "6b1adc0314adb74f92bc8ff5"
-  },
-  {
    "id": "hay-198-chat-alto-first-date",
    "channel": "haystack-tiktok",
    "due": "2026-12-29T19:30:00-05:00",
@@ -1660,20 +1646,6 @@
     "body": "I'm a solo developer building an iPhone workout planner, and every January I see the same question from people coming back after months off. Some say jump straight into a proven program like a 3-day full body, others say spend a few weeks just showing up with light weights before worrying about progression. I lean toward starting lighter than you think and adding a little weight or a rep every session, but I'd like to hear what actually worked for you. If you were starting from scratch this week, what would your first 8 weeks look like?",
     "sr": "u/Ok-Counter-290"
    }
-  },
-  {
-   "id": "ovl-3d-hammer-both",
-   "channel": "overload-tiktok",
-   "due": "2027-01-01T12:15:00-05:00",
-   "kind": "video",
-   "media": [
-    "anatomy/videos/3d-hammer-both.mp4"
-   ],
-   "caption": "Save this for arm day 💪 Short on time? Hammer curls work your biceps, brachialis and forearms in one move. Overload (Gym Workout Planner on the App Store) picks your exercises. #gymtok #hammercurls #armday #forearms #gymtips",
-   "ai": true,
-   "angle": "AI muscle / phone ending",
-   "source": "batch3d",
-   "buffer_post": "6b287b26544619e1604ea5c3"
   },
   {
    "id": "ovl-3d-incline-how",

@@ -88,6 +88,8 @@ def build(v):
             q = (t-nx+.32)/.32; x,y = int(TAP[steps[i][1]][0]*out.shape[1]), int(TAP[steps[i][1]][1]*PH); o2 = out.copy()
             cv2.circle(o2,(x,y),int(58-20*math.sin(math.pi*q)),(255,255,255,255),-1,cv2.LINE_AA); out[:,:,:3] = cv2.addWeighted(o2,.55,out,.45,0)[:,:,:3]
         return i, out
+    # Small whole phone from ~2.6 s, so the app is on screen before the average viewer leaves (audit, Dec 27, 2026).
+    IN_ = min(2.6, Te-1.6); ph_s = cv2.resize(scr[steps[-1 if v['end']=='map' else 1][1]],(round(786*k0*.40),round(PH*.40)),interpolation=cv2.INTER_AREA)
     T = T_main+CARD; tmp = f"/tmp/{v['id']}.mp4"
     p = subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','19','-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p',tmp],stdin=subprocess.PIPE)
     for i in range(int(T*FPS)):
@@ -98,12 +100,13 @@ def build(v):
         f = cv2.warpAffine(clip[order[i%L]],M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE); f = cv2.multiply(f,shade,scale=1/255)
         if t < Te-.05:
             put(f,h1,W/2,205); put(f,h2,W/2,330)
+            if t >= IN_: put(f, ph_s, v.get('px',190)-(1-ease((t-IN_)/.35))*420, v.get('py',1500))
             c = next((j for j in range(len(words)-1,-1,-1) if words[j][1]-.04<=t), None)
             if c is not None:
                 if c not in wi:
                     w = words[c][0].strip('.,?!:').upper(); wi[c] = txt(w,160,R.ORANGE if any(w.startswith(h.upper()) for h in v['hl']) else R.WHITE)
                 s = 1+.12*max(0,1-(t-words[c][1])/.12); im = wi[c] if s==1 else cv2.resize(wi[c],None,fx=s,fy=s)
-                put(f,im,W/2,1480)
+                put(f,im,W/2 if t<IN_ else 690,1480)
         else:
             u = t-Te+.05; k = ease(u/.45)
             soft = cv2.resize(cv2.GaussianBlur(cv2.resize(f,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),4),(W,H)); f = cv2.addWeighted(f,1-k,cv2.convertScaleAbs(soft,alpha=.6),k,0)
