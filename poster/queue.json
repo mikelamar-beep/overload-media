@@ -1437,18 +1437,17 @@
    "buffer_post": "6b22e4e81ec38a1df235deea"
   },
   {
-   "id": "ovl-rest-time-chart",
+   "id": "ovl-3d-hammer-thick",
    "channel": "overload-tiktok",
    "due": "2026-12-27T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "chart/videos/01-rest-time-chart.mp4"
+    "anatomy/videos/3d-hammer-thick.mp4"
    ],
-   "caption": "Save this for squat and bench day ⏱️ In an 8-week study (Schoenfeld et al. 2016), resting 3 minutes between sets built more squat and bench strength and more thigh muscle than resting 1 minute. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #resttime #strengthtraining #hypertrophy #gymscience",
-   "ai": false,
-   "angle": "chart",
-   "source": "chart/chart2.json",
-   "replaced": "ovl-c11-gym-nerves"
+   "caption": "Save this for arm day 💪 Palms in. The neutral grip makes the brachioradialis, the big muscle on top of your forearm, the main target of a hammer curl (ExRx). Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #hammercurls #forearms #armday #gymtips",
+   "ai": true,
+   "angle": "AI muscle / phone ending",
+   "source": "batch3d"
   },
   {
    "id": "hay-65-card-adventist-flirting",
@@ -1476,17 +1475,17 @@
    "source": "haystack/batch-07"
   },
   {
-   "id": "ovl-bench-rank-180",
+   "id": "ovl-3d-incline-30",
    "channel": "overload-tiktok",
    "due": "2026-12-28T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "chart/videos/01-bench-rank-180.mp4"
+    "anatomy/videos/3d-incline-30.mp4"
    ],
-   "caption": "Save this for bench day 💪 Bench press ranks at 180 lb bodyweight, 1-rep max: novice 135 lb, intermediate 180 lb (your bodyweight), advanced 270 lb, elite 360 lb. Where does yours land? These are the strength standards built into Overload (Gym Workout Planner on the App Store), which tracks every set. #gymtok #benchpress #strengthstandards #powerlifting #gymtips",
-   "ai": false,
-   "angle": "rank",
-   "source": "chart/chart7.json"
+   "caption": "Save this for chest day 💪 A 2020 study (Rodríguez-Ridao et al.) measured muscle activity at 0, 15, 30, 45 and 60 degrees. The upper chest was most active at 30. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #inclinepress #upperchest #chestday #gymscience",
+   "ai": true,
+   "angle": "AI muscle / map ending",
+   "source": "batch3d"
   },
   {
    "id": "hay-197-skit-broccoli-bake",
@@ -1528,18 +1527,17 @@
    }
   },
   {
-   "id": "ovl-heavy-vs-light-chart",
+   "id": "ovl-3d-lateral-cable",
    "channel": "overload-tiktok",
    "due": "2026-12-29T12:15:00-05:00",
-   "caption": "Save this for your next session 💪 A meta-analysis (Schoenfeld et al. 2017) found heavy and light loads built the same muscle, while heavy loads (over 60% of your max) built more max strength. Light sets only work if you push them hard. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #hypertrophy #strengthtraining #gymscience #gymtips",
-   "ai": false,
-   "source": "chart4",
    "kind": "video",
    "media": [
-    "chart/videos/03-heavy-vs-light-chart.mp4"
+    "anatomy/videos/3d-lateral-cable.mp4"
    ],
-   "angle": "chart",
-   "replaced": "ovl-pullup-rank"
+   "caption": "Save this for shoulder day 💪 24 trained lifters did cable raises with one arm and dumbbells with the other for 8 weeks (Larsen et al. 2025). Side delts grew about the same. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #lateralraises #sidedelts #shoulderday #gymscience",
+   "ai": true,
+   "angle": "AI muscle / phone ending",
+   "source": "batch3d"
   },
   {
    "id": "hay-198-chat-alto-first-date",
@@ -1568,18 +1566,17 @@
    "source": "haystack/batch-20"
   },
   {
-   "id": "ovl-sleep-chart",
+   "id": "ovl-3d-hammer-how",
    "channel": "overload-tiktok",
    "due": "2026-12-30T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "chart/videos/02-sleep-chart.mp4"
+    "anatomy/videos/3d-hammer-how.mp4"
    ],
-   "caption": "Save this for rest day 😴 In a small study of 13 adults (Lamon et al. 2021), one night without sleep cut muscle protein synthesis by 18%, raised cortisol 21% and dropped testosterone 24%. Sleep is part of the program. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #sleep #recovery #musclegrowth #gymscience",
-   "ai": false,
-   "angle": "chart",
-   "source": "chart/chart5.json",
-   "replaced": "ovl-ten-pullups"
+   "caption": "Save this for arm day 💪 Hammer curl checklist: palms facing each other, elbows at your sides, all the way up, all the way down. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #hammercurls #armday #biceps #gymtips",
+   "ai": true,
+   "angle": "AI muscle / map ending",
+   "source": "batch3d"
   },
   {
    "id": "haystack-reddit-20261230",
@@ -1593,6 +1590,19 @@
     "body": "Working on a dating app for Adventist singles by myself has me thinking a lot about the first few conversations. Some people say faith and Sabbath-keeping should come up right away so nobody wastes time, while others would rather get to know the person first and let it come up naturally. Both make sense to me, and I'm not sure there's one right answer. When you meet someone new, at what point do you talk about how you keep the Sabbath and what role church plays in your life?",
     "sr": "u/Ok-Counter-290"
    }
+  },
+  {
+   "id": "ovl-3d-incline-45",
+   "channel": "overload-tiktok",
+   "due": "2026-12-31T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/3d-incline-45.mp4"
+   ],
+   "caption": "Save this for chest day 💪 Past 45 degrees, front delt activity went up and chest activity went down (Rodríguez-Ridao et al. 2020). Around 30 suits the upper chest. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #inclinepress #upperchest #chestday #gymscience",
+   "ai": true,
+   "angle": "AI muscle / phone ending",
+   "source": "batch3d"
   },
   {
    "id": "hay-201-skit-prayer-request",
@@ -1634,62 +1644,56 @@
    }
   },
   {
-   "id": "ovl-percent-max-chart",
+   "id": "ovl-3d-lateral-fix",
    "channel": "overload-tiktok",
    "due": "2027-01-01T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "chart/videos/05-percent-max-chart.mp4"
+    "anatomy/videos/3d-lateral-fix.mp4"
    ],
-   "caption": "Save this for your next heavy day 🏋️ The NSCA's standard table: 95% of your max is about 2 reps, 90% about 4, 85% about 6, 80% about 8, 75% about 10. Everyone varies a little. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #1rm #strengthtraining #gymtips #powerlifting",
-   "ai": false,
-   "source": "chart4",
-   "angle": "chart",
-   "replaced": "ovl-c13-bench-12wk"
+   "caption": "Save this for shoulder day 💪 Three lateral raise fixes: lead with your elbows, stop at shoulder height, lower it slowly. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
+   "ai": true,
+   "angle": "AI muscle / map ending",
+   "source": "batch3d"
   },
   {
-   "id": "ovl-creatine-chart",
+   "id": "ovl-3d-hammer-both",
    "channel": "overload-tiktok",
    "due": "2027-01-02T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "chart/videos/07-creatine-chart.mp4"
+    "anatomy/videos/3d-hammer-both.mp4"
    ],
-   "caption": "Save this for your next supplement order 🥤 The International Society of Sports Nutrition: load at about 0.3 g/kg a day for 5–7 days, or skip loading and take 3 g a day to fill up in 3–4 weeks. Then 3–5 g daily. Overload (Gym Workout Planner on the App Store) handles the training. #gymtok #creatine #supplements #gymscience #strength",
-   "ai": false,
-   "source": "chart4",
-   "angle": "chart",
-   "replaced": "ovl-c14-january"
+   "caption": "Save this for arm day 💪 Short on time? Hammer curls work your biceps, brachialis and forearms in one move. Overload (Gym Workout Planner on the App Store) picks your exercises. #gymtok #hammercurls #armday #forearms #gymtips",
+   "ai": true,
+   "angle": "AI muscle / phone ending",
+   "source": "batch3d"
   },
   {
-   "id": "ovl-ai-lateral-tips-instagram",
-   "channel": "overload-instagram",
+   "id": "ovl-3d-incline-how",
+   "channel": "overload-tiktok",
    "due": "2027-01-03T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/ai-lateral-tips.mp4"
+    "anatomy/videos/3d-incline-how.mp4"
    ],
-   "caption": "Save this for shoulder day 💪 Lateral raises: lead with your elbows, not your hands, stop at shoulder height, go lighter and lower it slowly. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
-   "title": null,
+   "caption": "Save this for chest day 💪 Incline dumbbell press for upper chest: bench around 30 degrees, press to straight arms, lower with control. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #inclinepress #upperchest #chestday #gymtips",
    "ai": true,
-   "first_comment": null,
-   "source": "anatomy",
-   "angle": "ai-muscle"
+   "angle": "AI muscle / map ending",
+   "source": "batch3d"
   },
   {
-   "id": "ovl-ai-lateral-tips-facebook",
-   "channel": "overload-facebook",
-   "due": "2027-01-03T12:15:00-05:00",
+   "id": "ovl-3d-lateral-height",
+   "channel": "overload-tiktok",
+   "due": "2027-01-04T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/ai-lateral-tips.mp4"
+    "anatomy/videos/3d-lateral-height.mp4"
    ],
-   "caption": "Save this for shoulder day 💪 Lateral raises: lead with your elbows, not your hands, stop at shoulder height, go lighter and lower it slowly. Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
-   "title": null,
+   "caption": "Save this for shoulder day 💪 Stop lateral raises when your arms are level with your shoulders, then lower them slowly. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
    "ai": true,
-   "first_comment": null,
-   "source": "anatomy",
-   "angle": "ai-muscle"
+   "angle": "AI muscle / phone ending",
+   "source": "batch3d"
   },
   {
    "id": "hayfb-130-sou-welcome-back",
@@ -1815,19 +1819,6 @@
    "ai": false,
    "source": "haystack/batch-13",
    "buffer_post": "6b229ead42d849b43ea9c215"
-  },
-  {
-   "id": "ovl-pullup-rank",
-   "channel": "overload-tiktok",
-   "due": "2026-12-31T12:15:00-05:00",
-   "kind": "video",
-   "media": [
-    "chart/videos/01-pullup-rank.mp4"
-   ],
-   "caption": "Save this for back day 💪 Pull-up ranks, strict reps in one set: novice 3, intermediate 8, advanced 15, elite 22. Where does yours land? These are the strength standards built into Overload (Gym Workout Planner on the App Store), which tracks every set. #gymtok #pullups #strengthstandards #backday #gymtips",
-   "ai": false,
-   "angle": "rank",
-   "source": "chart/chart8.json"
   }
  ]
 }

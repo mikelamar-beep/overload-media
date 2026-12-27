@@ -23,6 +23,15 @@ Mike: "drop to 2x a day, only the best of the best get posted, pre-posting QA, w
 
 `state.json` entries with `"benched"` were pulled on Dec 21 by this gate; never queue them again without a redesign.
 
+## OVERLOAD: 3D MUSCLE VIDEOS ONLY (Mike, Dec 26, 2026) — overrides everything below for Overload
+Mike: "The 3d muscle videos on TikTok are performing the best. Pivot all content to that." On all Overload accounts (TikTok, Instagram, Facebook):
+1. **Only 3D muscle videos.** No charts, "What's your rank?", tips or anything else. Still one post a day (9:30 AM ET TikTok, 12:15 PM IG/FB).
+2. **Ending test:** alternate `"end": "phone"` and `"end": "map"` in `anatomy/batch3d.json`, and swap which exercise gets which. Phone = phone rises beside the model with the real app on it, app fills the screen, logo card. Map = recovery map, then app card. After 4 posts of each are 72 h old, compare median views, average watch % and shares; keep the winner and say so.
+3. **How to make one (free):** add an entry to `anatomy/batch3d.json`, run `python3 anatomy/compose_v2.py <id>`, view a frame grid, check every claim against ExRx or a named study. 10-13 s, spoken part under about 22 words, two-line hook on frame 0 that never covers the head.
+4. **Loops ready now:** `hammer-rep-shorts`, `lateral-rep-shorts`, `incline-rep-chest` (the incline glow was fixed on Dec 26 and is off hold; never use `incline-rep-shorts`). Until new loops exist, the same loop needs 2 other videos in between, always with a new script and hook. The 7-day loop rule is back once there are 7 or more loops.
+5. **New loops: Nano Banana still, then Veo or Omni for the motion** (Mike, Dec 26). ElevenLabs is out of credits until Jan 5, 2027; never buy credits. First in line: `anatomy/ai/shoulder-press-still-nb3.png` (Nano Banana 3 still, approved look, needs a Veo rep). Next: the mannequin holding a phone up to the camera with a blank screen, so the real app can be placed on it (Mike's reference: a presenter holding her phone up, then the app full screen, then a logo card).
+6. App facts for endings: only what the real screens in `tools/endcard/phone/` show.
+
 ## OVERLOAD: DEC 24, 2026 AUDIT RULES (approved by Mike; override everything older below for Overload)
 1. **One post a day** on each Overload account: 9:30 AM ET on TikTok, 12:15 PM on Instagram and Facebook. No second slot.
 2. Three formats only, in rotation: color charts, AI muscle videos, and **"What's your rank?"** (6-7 s: frame 0 is a loaded bar mid-lift with e.g. "BENCH RANK AT 180 LB", then one standard every 0.8 s using the app's own numbers from `src/engine/extras.ts` STANDARDS in overload-app, then the app card). No stock-footage tips, slideshows, polls, or promos of 14 s or longer.

@@ -1,0 +1,220 @@
+[
+ {
+  "id": "3d-hammer-thick",
+  "rep": "hammer-rep-shorts",
+  "dy": 275,
+  "end": "phone",
+  "hook": [
+   "THICKER FOREARMS?",
+   "TURN YOUR PALMS IN"
+  ],
+  "music": "01-arms-day.mp4",
+  "worked": [
+   "forearms",
+   "biceps"
+  ],
+  "label": "hammer curls",
+  "hl": [
+   "forearms",
+   "palms",
+   "brachioradialis"
+  ],
+  "say": "Want thicker forearms? Turn your palms in. Hammer curls hit the brachioradialis, the big muscle on top of your forearm.",
+  "z0": 0.9,
+  "quick_top": true
+ },
+ {
+  "id": "3d-incline-30",
+  "rep": "incline-rep-chest",
+  "dy": 60,
+  "end": "map",
+  "hook": [
+   "BEST INCLINE",
+   "FOR UPPER CHEST?"
+  ],
+  "music": "09-chest-day.mp4",
+  "worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "label": "incline press",
+  "hl": [
+   "upper",
+   "chest",
+   "thirty",
+   "30",
+   "degrees"
+  ],
+  "say": "Best incline for upper chest? A 2020 study tested five bench angles. Thirty degrees worked the upper chest hardest."
+ },
+ {
+  "id": "3d-lateral-cable",
+  "rep": "lateral-rep-shorts",
+  "dy": 215,
+  "end": "phone",
+  "hook": [
+   "CABLES OR DUMBBELLS",
+   "FOR SIDE DELTS?"
+  ],
+  "music": "04-shoulder-day.mp4",
+  "worked": [
+   "shoulders"
+  ],
+  "label": "lateral raises",
+  "hl": [
+   "cables",
+   "dumbbells",
+   "side",
+   "delts",
+   "same"
+  ],
+  "say": "Cables or dumbbells for side delts? A 2025 study had lifters train one arm with each. Growth was about the same."
+ },
+ {
+  "id": "3d-hammer-how",
+  "rep": "hammer-rep-shorts",
+  "dy": 275,
+  "end": "map",
+  "hook": [
+   "HAMMER CURLS",
+   "DONE RIGHT"
+  ],
+  "music": "01-arms-day.mp4",
+  "worked": [
+   "forearms",
+   "biceps"
+  ],
+  "label": "hammer curls",
+  "hl": [
+   "palms",
+   "elbows",
+   "slowly"
+  ],
+  "say": "Hammer curls, done right. Palms face each other. Elbows at your sides. Curl up, then lower all the way down.",
+  "z0": 0.9,
+  "quick_top": true
+ },
+ {
+  "id": "3d-incline-45",
+  "rep": "incline-rep-chest",
+  "dy": 60,
+  "end": "phone",
+  "hook": [
+   "YOUR INCLINE MIGHT",
+   "BE TOO STEEP"
+  ],
+  "music": "09-chest-day.mp4",
+  "worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "label": "incline press",
+  "hl": [
+   "steep",
+   "45",
+   "forty",
+   "five",
+   "thirty",
+   "30",
+   "chest"
+  ],
+  "say": "Your incline might be too steep. Past forty five degrees, front delts work harder and your chest works less. Try thirty."
+ },
+ {
+  "id": "3d-lateral-fix",
+  "rep": "lateral-rep-shorts",
+  "dy": 215,
+  "end": "map",
+  "hook": [
+   "FIX YOUR",
+   "LATERAL RAISES"
+  ],
+  "music": "04-shoulder-day.mp4",
+  "worked": [
+   "shoulders"
+  ],
+  "label": "lateral raises",
+  "hl": [
+   "elbows",
+   "shoulder",
+   "height",
+   "lighter",
+   "slowly"
+  ],
+  "say": "Fix your lateral raises. Lead with your elbows, not your hands. Stop at shoulder height. Lower it slowly."
+ },
+ {
+  "id": "3d-hammer-both",
+  "rep": "hammer-rep-shorts",
+  "dy": 275,
+  "end": "phone",
+  "hook": [
+   "BICEPS + FOREARMS",
+   "IN ONE MOVE"
+  ],
+  "music": "01-arms-day.mp4",
+  "worked": [
+   "forearms",
+   "biceps"
+  ],
+  "label": "hammer curls",
+  "hl": [
+   "biceps",
+   "forearms",
+   "one"
+  ],
+  "say": "Short on time for arms? Hammer curls work your biceps and your forearms in one move. Keep your palms facing in.",
+  "z0": 0.9,
+  "quick_top": true
+ },
+ {
+  "id": "3d-incline-how",
+  "rep": "incline-rep-chest",
+  "dy": 60,
+  "end": "map",
+  "hook": [
+   "INCLINE PRESS",
+   "FOR UPPER CHEST"
+  ],
+  "music": "09-chest-day.mp4",
+  "worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "label": "incline press",
+  "hl": [
+   "upper",
+   "chest",
+   "thirty",
+   "30",
+   "slowly"
+  ],
+  "say": "Incline press for upper chest. Set the bench around thirty degrees. Press up until your arms are straight, then lower slowly."
+ },
+ {
+  "id": "3d-lateral-height",
+  "rep": "lateral-rep-shorts",
+  "dy": 215,
+  "end": "phone",
+  "hook": [
+   "LATERAL RAISES:",
+   "HOW HIGH?"
+  ],
+  "music": "04-shoulder-day.mp4",
+  "worked": [
+   "shoulders"
+  ],
+  "label": "lateral raises",
+  "hl": [
+   "high",
+   "level",
+   "shoulders",
+   "side",
+   "delts"
+  ],
+  "say": "How high should lateral raises go? Stop when your arms are level with your shoulders. Then lower them slowly."
+ }
+]
