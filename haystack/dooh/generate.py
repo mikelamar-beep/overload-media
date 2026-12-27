@@ -4,6 +4,7 @@ from gradio_client import Client
 from PIL import Image
 H = Path(__file__).resolve().parent
 c = Client('mcp-tools/FLUX.1-Krea-dev', token=os.environ['HF_TOKEN'], verbose=False)
+(H / 'photos').mkdir(exist_ok=True)
 made = 0
 for p in json.loads((H / 'prompts.json').read_text()):
     out = H / 'photos' / f"{p['id']}.jpg"
