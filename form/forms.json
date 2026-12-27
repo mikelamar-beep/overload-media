@@ -1,0 +1,6 @@
+[{"id":"form-hammer-swing","lift":"hammer","music":"01-arms-day.mp4",
+ "hook":["STOP SWINGING","YOUR HAMMER CURLS"],
+ "say":"Stop swinging your hammer curls. Left: leaning back and throwing your elbows forward lets momentum do the work. Right: stand tall, pin your elbows, and lower it slowly. Overload tracks every set.",
+ "left":[["leaning","LEANING BACK"],["elbows","ELBOWS FLY FORWARD"]],
+ "right":[["stand","STAND TALL"],["pin","ELBOWS PINNED"],["lower","LOWER IT SLOWLY"]],
+ "end":[["overload","set","LOG EVERY SET"],["every","progress","TRACKS YOUR PROGRESS"]]}]
