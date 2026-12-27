@@ -6,7 +6,7 @@ Mike, Dec 26, 2026: "The TikTok videos need to be remade with nano banana veo an
 
 **1. Clips: Google Flow, free (needs Mike's Chrome, signed in; project `374f67d1-d23a-4874-acba-b9f7b5201891`)**
 - Stills: Nano Banana 3, 9:16, x1 = 0 credits. Clip A still = presenter holding a phone whose screen is flat pure green (#00FF00), fingers off the screen. Clip B still = "Exactly the same person", new place, no phone, made with the first still as the reference.
-- Video: Omni 1.2 Flash, Frames mode with the still as the start frame, 720p, 8 s, x1 = 24 credits. 50 free credits a day, no rollover, so 2 clips = 1 video a day. Never buy credits.
+- Video: Omni 1.2 Flash, Frames mode with the still as the start frame, 720p, 8 s, x1 = 24 credits. 50 free credits a day, no rollover, so 2 clips = 1 video a day. Never buy credits. Flow also has a separate daily cap: on Dec 26 a third clip failed with "You've reached your usage limit" even after the credits refreshed.
 - Same voice in both clips: type `@` → Voices. Woman 1 = Callirrhoe. Man 1 = Achird.
 - Prompt: speaks from the first frame, "says exactly: ...", one continuous shot, no zoom, no music, no text, no jewelry; for clip A "holds the phone completely still, the green screen never changes".
 - About 18-21 words per 8 s clip.

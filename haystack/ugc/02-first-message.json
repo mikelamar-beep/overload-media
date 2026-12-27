@@ -1,5 +1,33 @@
-{"id":"ugc-02","scene":"chat","app_caption_y":300,"hook":"You matched. Now\nwhat do you say?",
- "a":{"line":"Matching is the easy part. It's the first message that's hard. So on Haystack, she's already asked you a question.","punch":"first","app_from":"So","tap":"question"},
- "b":{"line":"You answer it, and you're talking. Then tap the calendar and suggest a first date. It's free on the App Store.","show":{"send":"talking","calendar":"calendar","suggest":"suggest"},"face_from":"It's"},
- "card":["Adventist dating app","Free on the App Store"],
- "caption":"What's the best first message you've ever gotten? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistdating #christiandating #firstdate"}
+{
+ "id": "ugc-02",
+ "scene": "chat",
+ "app_caption_y": 300,
+ "hook": "You matched. Now\nwhat do you say?",
+ "a": {
+  "line": "Matching is the easy part. It's the first message that's hard. So on Haystack, she's already asked you a question.",
+  "punch": "first",
+  "app_from": "So",
+  "tap": "question"
+ },
+ "b": {
+  "line": "You answer it, and you're talking. Then tap the calendar and suggest a first date. It's free on the App Store.",
+  "show": {
+   "send": "talking",
+   "calendar": "calendar",
+   "suggest": "suggest"
+  },
+  "face_from": "It's"
+ },
+ "card": [
+  "Adventist dating app",
+  "Free on the App Store"
+ ],
+ "caption": "What's the best first message you've ever gotten? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistdating #christiandating #firstdate",
+ "flow": {
+  "status": "stills done, clips not made (Flow daily limit, Dec 26)",
+  "a_start": "Man holding green screen smartphone",
+  "a_prompt": "@Achird This is the man's voice. Handheld front-camera selfie video he films of himself at his table, a casual TikTok to a friend. He starts speaking immediately at the first frame, looking into the lens, natural lip sync, relaxed conversational American accent, upbeat brisk pace, small head movements, real blinks. He says exactly: \"Matching is the easy part. It's the first message that's hard. So on Haystack, she's already asked you a question.\" He holds the phone completely still beside his face the whole time, the whole phone stays in frame, and its screen stays the same flat solid green, never changing, with no reflections and no fingers over it. Very slight natural handheld camera sway, one continuous shot, no cuts, no zoom. Only his voice and quiet room tone, no music. No on-screen text, no captions, no jewelry.",
+  "b_start": "Man talking on front porch",
+  "b_prompt": "@Achird This is the man's voice. Handheld front-camera selfie video he films of himself on his front porch steps, a casual TikTok to a friend. He starts speaking immediately at the first frame, looking into the lens, natural lip sync, relaxed conversational American accent, upbeat brisk pace, small head movements, real blinks. He says exactly: \"You answer it, and you're talking. Then tap the calendar and suggest a first date. It's free on the App Store.\" One small hand gesture, ends with a warm smile. Very slight natural handheld camera sway, one continuous shot, no cuts, no zoom. Only his voice and quiet room tone, no music. No on-screen text, no captions, no jewelry."
+ }
+}
