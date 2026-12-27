@@ -20,3 +20,16 @@ for n, q in enumerate(job.get('search', [])):
 if found: (H/'stock'/'found.json').write_text(json.dumps(found, indent=1))
 for name, url in job.get('get', {}).items():
     im = Image.open(io.BytesIO(S.get(url, timeout=90).content)).convert('RGB'); im.thumbnail((2880, 2880)); im.save(H/'photos'/f'{name}.jpg', quality=93); print(name, im.size)
+import re
+from urllib.parse import urljoin
+for name, page in job.get('full', {}).items():
+    try:
+        h = S.get(page, timeout=60); t = h.text
+        form = re.search(r'<form[^>]*download[^>]*>.*?</form>', t, re.S | re.I)
+        print(name, h.status_code, len(t), (form.group(0)[:700] if form else re.findall(r'[^"\']*download[^"\']*', t)[:10]))
+        if not form: continue
+        a = re.search(r'action="([^"]*)"', form.group(0)).group(1)
+        d = dict(re.findall(r'name="([^"]+)"[^>]*value="([^"]*)"', form.group(0)))
+        r = S.post(urljoin(page, a), data=d, headers={'Referer': page}, timeout=120)
+        im = Image.open(io.BytesIO(r.content)).convert('RGB'); print(name, im.size); im.thumbnail((2880, 2880)); im.save(H/'photos'/f'{name}.jpg', quality=92)
+    except Exception as e: print(name, 'failed', str(e)[:300])
