@@ -1,5 +1,12 @@
 # TikTok growth playbook: Overload, Haystack + Reel Talk (Dec 13, 2026)
 
+## HAYSTACK FORMAT (Mike, Dec 26, 2026): REALISTIC PRESENTER + REAL APP — overrides the format rules below
+Mike: "The TikTok videos need to be remade with nano banana veo and Omni using real looking people using the app. And showing the app functionality."
+- **Only make this format now:** a realistic AI presenter holds the phone up, the real app goes full screen doing what they say, back to the presenter, 1.1 s logo card. How: `haystack/ugc/README.md`.
+- **Don't make new skits, chat skits, cards or carousels.** Ones already queued stay only until a presenter video replaces them.
+- Early evidence (Buffer, small sample): the Dec 23 realistic presenter video got 121 views and 6.3 s average watch; the skits and cards around it got 63-79 views and 1-2.9 s.
+- The QA gate, stall brake and content rules below still apply. Showing the app inside the video is now wanted.
+
 ## HAYSTACK RULES (Mike, Dec 21, 2026) — override everything below for Haystack
 Mike: "drop to 2x a day, only the best of the best get posted, pre-posting QA, we can't get <100 views a video."
 

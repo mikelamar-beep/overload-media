@@ -1,0 +1,5 @@
+{"id":"ugc-02","scene":"chat","app_caption_y":300,"hook":"You matched. Now\nwhat do you say?",
+ "a":{"line":"Matching is the easy part. It's the first message that's hard. So on Haystack, she's already asked you a question.","punch":"first","app_from":"So","tap":"question"},
+ "b":{"line":"You answer it, and you're talking. Then tap the calendar and suggest a first date. It's free on the App Store.","show":{"send":"talking","calendar":"calendar","suggest":"suggest"},"face_from":"It's"},
+ "card":["Adventist dating app","Free on the App Store"],
+ "caption":"What's the best first message you've ever gotten? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistdating #christiandating #firstdate"}
