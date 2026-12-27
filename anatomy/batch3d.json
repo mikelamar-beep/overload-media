@@ -222,5 +222,79 @@
   ],
   "say": "How high should lateral raises go? Stop when your arms are level with your shoulders. Then lower them slowly.",
   "lift": "lateral"
+ },
+ {
+  "id": "3d-lateral-helpers",
+  "rep": "lateral-rep-shorts",
+  "dy": 215,
+  "end": "map",
+  "hook": [
+   "LATERAL RAISES HIT",
+   "MORE THAN SIDE DELTS"
+  ],
+  "music": "04-shoulder-day.mp4",
+  "worked": [
+   "shoulders"
+  ],
+  "label": "lateral raises",
+  "hl": [
+   "side",
+   "delts",
+   "rotator",
+   "cuff",
+   "traps"
+  ],
+  "say": "Lateral raises target your side delts. But your front delts, your traps and a rotator cuff muscle also help lift your arms.",
+  "lift": "lateral"
+ },
+ {
+  "id": "3d-incline-works",
+  "rep": "incline-rep-chest",
+  "dy": 60,
+  "end": "phone",
+  "hook": [
+   "WHAT INCLINE PRESS",
+   "REALLY WORKS"
+  ],
+  "music": "09-chest-day.mp4",
+  "worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "label": "incline press",
+  "hl": [
+   "upper",
+   "chest",
+   "delts",
+   "triceps"
+  ],
+  "say": "What does the incline press really work? Mostly your upper chest. Your front delts and triceps help push the weight up.",
+  "lift": "incline"
+ },
+ {
+  "id": "3d-incline-volume",
+  "rep": "incline-rep-chest",
+  "dy": 60,
+  "end": "map",
+  "hook": [
+   "MORE SETS,",
+   "MORE MUSCLE?"
+  ],
+  "music": "09-chest-day.mp4",
+  "worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "label": "incline press",
+  "hl": [
+   "sets",
+   "muscle",
+   "more",
+   "2019"
+  ],
+  "say": "More sets, more muscle? In a 2019 study of trained men, muscle grew more as weekly sets went up.",
+  "lift": "incline"
  }
 ]
