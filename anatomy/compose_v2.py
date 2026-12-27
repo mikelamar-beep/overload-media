@@ -56,12 +56,9 @@ def logo_card():
 def build(v):
     mp3, words = voice(v)
     Te = next(a for w,a,b in words if w.lower().startswith('overload')); Tv = words[-1][2]
-    raw = subprocess.run(['ffmpeg','-v','error','-i',str(R0/'ai'/f"{v['rep']}.mp4"),'-vf',f'scale={W}:{H}:flags=lanczos','-r',str(FPS),'-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True,check=True).stdout
+    raw = subprocess.run(['ffmpeg','-v','error','-i',str(R0/'ai'/f"{v['rep']}-loop.mp4"),'-vf',f'scale={W}:{H}:flags=lanczos','-r',str(FPS),'-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True,check=True).stdout
     clip = np.frombuffer(raw,np.uint8).reshape(-1,H,W,3)
-    order = list(range(len(clip)-1))
-    if v.get('quick_top'):   # the glow is hidden at the top of the curl: play that part twice as fast
-        g = [int(((c[::8,::8,0].astype(int)-c[::8,::8,2])>70).sum()) for c in clip]; lim = .35*max(g)
-        order = [j for j in order if g[j]>=lim or j%2==0]
+    order = list(range(len(clip)))   # -loop.mp4 files are 30 fps and seamless (make_loop.py): play every frame once
     L = len(order)
     yy = np.linspace(0,1,H); shade = (255*(1-.5*np.clip(1-yy/.2,0,1)-.35*np.clip((yy-.72)/.28,0,1))).astype(np.uint8); shade = np.repeat(np.repeat(shade[:,None,None],W,1),3,2)
     h1, h2 = txt(v['hook'][0],104,R.WHITE,960), txt(v['hook'][1],104,R.ORANGE,960)

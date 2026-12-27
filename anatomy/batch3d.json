@@ -21,7 +21,6 @@
   ],
   "say": "Want thicker forearms? Turn your palms in. Hammer curls hit the brachioradialis, the big muscle on top of your forearm.",
   "z0": 0.9,
-  "quick_top": true,
   "lift": "hammer"
  },
  {
@@ -96,7 +95,6 @@
   ],
   "say": "Hammer curls, done right. Palms face each other. Elbows at your sides. Curl up, then lower all the way down.",
   "z0": 0.9,
-  "quick_top": true,
   "lift": "hammer"
  },
  {
@@ -173,7 +171,6 @@
   ],
   "say": "Short on time for arms? Hammer curls work your biceps and your forearms in one move. Keep your palms facing in.",
   "z0": 0.9,
-  "quick_top": true,
   "lift": "hammer"
  },
  {
