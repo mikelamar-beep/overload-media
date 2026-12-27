@@ -1812,5 +1812,23 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "ovl-3d-hammer-thick": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-3d-hammer-thick@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-26T21:33:12-05:00",
+  "result": {
+   "post_id": "18117170789237575"
+  }
+ },
+ "ovl-3d-hammer-thick@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-26T21:33:18-05:00",
+  "result": {
+   "post_id": "1238540988743675"
+  }
  }
 }
