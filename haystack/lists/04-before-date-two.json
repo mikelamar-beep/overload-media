@@ -1,0 +1,120 @@
+{
+ "id": "list-04-before-date-two",
+ "hook": [
+  "3 questions",
+  "before date two"
+ ],
+ "music": 657,
+ "lines": [
+  {
+   "part": "hook",
+   "say": "Three questions before date two. The last one tells you everything.",
+   "clip": [
+    45558,
+    2.6,
+    0.55
+   ]
+  },
+  {
+   "part": "item",
+   "number": 1,
+   "label": "Friday night smells",
+   "say": "One, what'd Friday night smell like growing up?",
+   "cap_from": 1,
+   "clip": [
+    42466,
+    0.2,
+    0.62
+   ]
+  },
+  {
+   "part": "item",
+   "number": 2,
+   "label": "First call, good news",
+   "say": "Two, who do you call first with good news?",
+   "cap_from": 1,
+   "clip": [
+    39791,
+    3,
+    0.5
+   ],
+   "tease": "The last one is next"
+  },
+  {
+   "part": "item",
+   "number": 3,
+   "label": "Nobody's watching",
+   "say": "Three, what's your Sabbath like when nobody from church is around?",
+   "cap_from": 1,
+   "clip": [
+    [
+     25026,
+     1,
+     0.5
+    ],
+    [
+     27231,
+     1,
+     0.4,
+     "nobody"
+    ]
+   ],
+   "gap": 0.45
+  },
+  {
+   "part": "app",
+   "say": "On Haystack, her question's already waiting. Answer it, and you're talking.",
+   "gap": 0.7
+  },
+  {
+   "part": "close",
+   "say": "So what's your answer?",
+   "gap": 0.5
+  }
+ ],
+ "app": {
+  "scene": "answer",
+  "match": "woman",
+  "clip": 36803,
+  "clip_tap": 2.5,
+  "opening": "What's your Sabbath like when nobody from church is around?",
+  "chat": [],
+  "taps": [
+   [
+    [
+     "waiting",
+     0.15
+    ],
+    "Answer ›",
+    "finger"
+   ],
+   [
+    [
+     "talking",
+     0.12
+    ],
+    "Send",
+    "dot"
+   ]
+  ],
+  "type": {
+   "text": "Honestly? Hammock, Psalms, long nap.",
+   "from": [
+    "Answer",
+    -0.1
+   ],
+   "to": [
+    "talking",
+    -0.02
+   ]
+  },
+  "reply": [
+   "Okay, that's the right answer 😄",
+   [
+    "talking",
+    1.1
+   ]
+  ]
+ },
+ "caption": "What's your Sabbath like when nobody from church is around? 👇\n\nFirst date questions for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #firstdate #datingquestions"
+}

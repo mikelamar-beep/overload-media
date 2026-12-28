@@ -1,0 +1,515 @@
+[
+  {
+    "id": "creation-walk-7",
+    "picked": true,
+    "on_screen_hook": [
+      "7 finds, 1 Sabbath",
+      "#7 explains the rest"
+    ],
+    "lines": [
+      {
+        "part": "hook",
+        "say": "Seven finds for a Sabbath walk. The last one explains the rest.",
+        "footage": "Couple from behind starting down a wooded trail."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Light",
+        "say": "One, light through the trees.",
+        "footage": "Sunbeams through a forest canopy."
+      },
+      {
+        "part": "item",
+        "number": 2,
+        "label": "Sky in water",
+        "say": "Two, sky in a puddle.",
+        "footage": "Clouds or sky reflected in still water."
+      },
+      {
+        "part": "item",
+        "number": 3,
+        "label": "Mystery flower",
+        "say": "Three, a flower you can't name.",
+        "footage": "Close-up of a wildflower moving in the breeze."
+      },
+      {
+        "part": "item",
+        "number": 4,
+        "label": "Sun in your eyes",
+        "say": "Four, sun in your eyes.",
+        "footage": "Low sun flaring through grass or branches."
+      },
+      {
+        "part": "item",
+        "number": 5,
+        "label": "One bold bird",
+        "say": "Five, one bold bird.",
+        "footage": "Single small bird on a branch or path."
+      },
+      {
+        "part": "item",
+        "number": 6,
+        "label": "Each other",
+        "say": "Six, each other.",
+        "footage": "Couple walking side by side, turning toward each other, from behind or at a distance."
+      },
+      {
+        "part": "item",
+        "number": 7,
+        "label": "A bench",
+        "say": "Seven, a bench. It's creation week, so now you rest.",
+        "footage": "Couple sitting on a park bench facing a view, seen from behind. Hold longest. Flash small labels Day 1 to Day 7 on 'creation week'."
+      },
+      {
+        "part": "app",
+        "say": "On Haystack, tap nature walk. Sent.",
+        "footage": "Real app on a phone in a hand, thumb visible, outdoor daylight background."
+      },
+      {
+        "part": "close",
+        "say": "Who's coming?",
+        "footage": "Same app shot holds, then 1.1 s logo card."
+      }
+    ],
+    "voiceover": "Seven finds for a Sabbath walk. The last one explains the rest. One, light through the trees. Two, sky in a puddle. Three, a flower you can't name. Four, sun in your eyes. Five, one bold bird. Six, each other. Seven, a bench. It's creation week, so now you rest. On Haystack, tap nature walk. Sent. Who's coming?",
+    "word_count": 58,
+    "app_function": "A",
+    "app_action": "Tap the 📅 button in the chat; \"Suggest a first date\" opens; tap \"A Sabbath afternoon nature walk\"; sheet closes and the invitation appears in the chat as a sent message.",
+    "pin_comment": "Go back and check the order. Which day did you catch it?",
+    "caption": "Did you spot the pattern before number seven?\nA Sabbath afternoon date idea for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #dateideas #creation",
+    "avoid_in_footage": "Avoid in every clip: jewelry, alcohol, coffee cups, meat, kissing, candles, crosses, stained glass, faces talking to camera.",
+    "estimated_seconds": 21.1,
+    "why": "The list is a puzzle: the seven finds follow the days of creation in order, and seven reveals it. That gives a reason to rewatch and to send it. Tease and payoff are the same line. All footage is ordinary nature stock."
+  },
+  {
+    "id": "longest-married-4",
+    "picked": true,
+    "on_screen_hook": [
+      "4 Sabbath dates",
+      "#1 takes 4 people"
+    ],
+    "lines": [
+      {
+        "part": "hook",
+        "say": "Four Sabbath dates, and number one takes four people.",
+        "footage": "Couple walking together through a sunny park, from behind."
+      },
+      {
+        "part": "item",
+        "number": 4,
+        "label": "Friday's bread",
+        "say": "Four. Bring Friday's bread to someone who's missed church.",
+        "footage": "Hands wrapping a homemade loaf in a cloth, or a loaf handed over at a door."
+      },
+      {
+        "part": "item",
+        "number": 3,
+        "label": "Baby pictures",
+        "say": "Three. Baby pictures on a blanket.",
+        "footage": "Hands turning pages of an old photo album, ideally on a picnic blanket."
+      },
+      {
+        "part": "item",
+        "number": 2,
+        "label": "Swap hymns",
+        "say": "Two. Split earbuds and swap hymns.",
+        "footage": "Couple on grass sharing one pair of earbuds, side or back view."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Ask how they met",
+        "say": "One. Have lunch with the longest-married couple you know. Ask how they met.",
+        "footage": "Older couple's hands clasped on a table, or an elderly couple laughing over an outdoor meal. Pick hands without rings."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Someday, you two",
+        "say": "Someday somebody's asking you two.",
+        "footage": "Elderly couple walking away hand in hand, match cut to a young couple walking the same way."
+      },
+      {
+        "part": "app",
+        "say": "On Haystack, tap church, then Sabbath lunch. Sent.",
+        "footage": "Real app on a phone in a hand, thumb visible, outdoor daylight background. Hold half a second on the \"You both picked this\" tag. Both sample profiles need this idea picked."
+      },
+      {
+        "part": "close",
+        "say": "Save this one.",
+        "footage": "Same app shot holds, then 1.1 s logo card."
+      }
+    ],
+    "voiceover": "Four Sabbath dates, and number one takes four people. Four. Bring Friday's bread to someone who's missed church. Three. Baby pictures on a blanket. Two. Split earbuds and swap hymns. One. Have lunch with the longest-married couple you know. Ask how they met. Someday somebody's asking you two. On Haystack, tap church, then Sabbath lunch. Sent. Save this one.",
+    "word_count": 60,
+    "app_function": "A",
+    "app_action": "Tap the 📅 button in the chat; \"Suggest a first date\" opens; \"Church, then Sabbath lunch\" sits at the top tagged \"You both picked this\"; tap it; it appears as a sent message.",
+    "pin_comment": "Who's the longest-married couple at your church, and how many years?",
+    "caption": "Who's the longest-married couple at your church?\nFour Sabbath date ideas for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #dateideas #oldlove",
+    "avoid_in_footage": "Avoid in every clip: jewelry, alcohol, coffee cups, meat, kissing, candles, crosses, stained glass, faces talking to camera.",
+    "estimated_seconds": 21.8,
+    "why": "Closest to the client's own '4 Sabbath dates' request. 'Takes four people' is a question viewers need answered, and the payoff is a real feeling plus an easy comment about their own church. 'You both picked this' gets screen time."
+  },
+  {
+    "id": "sabbaths-over-5",
+    "picked": true,
+    "on_screen_hook": [
+      "Sabbath's over",
+      "5 dates for tonight"
+    ],
+    "lines": [
+      {
+        "part": "hook",
+        "say": "Sabbath's over. Five dates for tonight, and number one's painfully Adventist.",
+        "footage": "Sun dropping below the horizon, dusk sky."
+      },
+      {
+        "part": "item",
+        "number": 5,
+        "label": "Find Orion",
+        "say": "Five, find Orion together.",
+        "footage": "Two silhouettes looking up at a starry sky."
+      },
+      {
+        "part": "item",
+        "number": 4,
+        "label": "Popcorn for supper",
+        "say": "Four, popcorn for supper, no apologies.",
+        "footage": "Popcorn popping in a pot or poured into a bowl."
+      },
+      {
+        "part": "item",
+        "number": 3,
+        "label": "Rook. Loser does dishes",
+        "say": "Three, Rook. Loser does dishes.",
+        "footage": "Hands washing dishes together at a sink. Don't show a face-card deck: Rook uses numbered cards."
+      },
+      {
+        "part": "item",
+        "number": 2,
+        "label": "$10 dinner",
+        "say": "Two, ten dollars, one grocery store, cook it.",
+        "footage": "Couple choosing vegetables in a produce aisle, cut to chopping vegetables."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Secret-topping haystacks",
+        "say": "One, haystacks. You each bring a secret topping.",
+        "footage": "Bowls of beans, lettuce, tomato, corn and chips being piled onto a plate. No visible meat."
+      },
+      {
+        "part": "app",
+        "say": "Check what they eat first. It's right on their Haystack profile.",
+        "footage": "Real app on a phone in a hand, thumb visible, warm evening kitchen background."
+      },
+      {
+        "part": "close",
+        "say": "What's your secret topping?",
+        "footage": "Same app shot holds, then 1.1 s logo card."
+      }
+    ],
+    "voiceover": "Sabbath's over. Five dates for tonight, and number one's painfully Adventist. Five, find Orion together. Four, popcorn for supper, no apologies. Three, Rook. Loser does dishes. Two, ten dollars, one grocery store, cook it. One, haystacks. You each bring a secret topping. Check what they eat first. It's right on their Haystack profile. What's your secret topping?",
+    "word_count": 57,
+    "app_function": "B",
+    "app_action": "Open a sample profile, thumb-scroll to the Diet row (reads \"Vegetarian\"), pause, then settle on the First-date ideas chips.",
+    "pin_comment": "Fritos or Doritos under the beans? Choose carefully.",
+    "caption": "What's your secret haystack topping?\nSaturday night date ideas for Adventist singles, after sundown.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #haystacks #saturdaynight #dateideas",
+    "avoid_in_footage": "Avoid in every clip: jewelry, alcohol, coffee cups, meat, kissing, candles, crosses, stained glass, faces talking to camera.",
+    "estimated_seconds": 20.8,
+    "why": "Covers Saturday night, the timing is useful weekly, and Rook, popcorn supper and haystacks are insider details. The topping question is an easy comment. Diet on the profile answers a real problem set up by the last item."
+  },
+  {
+    "id": "before-date-two-3",
+    "picked": true,
+    "on_screen_hook": [
+      "3 questions",
+      "before date two"
+    ],
+    "lines": [
+      {
+        "part": "hook",
+        "say": "Three questions before date two. The last one tells you everything.",
+        "footage": "Couple walking slowly on a path, medium distance, from behind."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Friday night smells",
+        "say": "One, what'd Friday night smell like growing up?",
+        "footage": "Bread coming out of a home oven, steam, warm light."
+      },
+      {
+        "part": "item",
+        "number": 2,
+        "label": "First call, good news",
+        "say": "Two, who do you call first with good news?",
+        "footage": "Person seen from behind pacing outdoors with a phone to their ear."
+      },
+      {
+        "part": "item",
+        "number": 3,
+        "label": "Sabbath, nobody watching",
+        "say": "Three, what's your Sabbath like when nobody from church is around?",
+        "footage": "One person alone on a hillside or lakeshore, back to camera, quiet. Hold longest and drop the music a little."
+      },
+      {
+        "part": "app",
+        "say": "On Haystack, her question's already waiting. Answer it, and you're talking.",
+        "footage": "Real app on a phone in a hand, thumb visible, outdoor daylight background. Set the sample woman's Opening Move to the exact question so the app finishes the sentence."
+      },
+      {
+        "part": "close",
+        "say": "So what's your answer?",
+        "footage": "Same app shot holds, then 1.1 s logo card."
+      }
+    ],
+    "voiceover": "Three questions before date two. The last one tells you everything. One, what'd Friday night smell like growing up? Two, who do you call first with good news? Three, what's your Sabbath like when nobody from church is around? On Haystack, her question's already waiting. Answer it, and you're talking. So what's your answer?",
+    "word_count": 54,
+    "app_function": "D",
+    "app_action": "New chat opens on \"[Name]'s Opening Move\" card with \"What's your Sabbath like when nobody from church is around?\"; tap \"Answer\"; type \"Honestly? Hammock, Psalms, long nap.\"; tap Send; the bubble lands tagged Answering.",
+    "pin_comment": "I'll take honest answers to number three. Naps count.",
+    "caption": "What's your Sabbath like when nobody from church is around?\nFirst date questions for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #firstdate #datingquestions",
+    "avoid_in_footage": "Avoid in every clip: jewelry, alcohol, coffee cups, meat, kissing, candles, crosses, stained glass, faces talking to camera.",
+    "estimated_seconds": 19.7,
+    "why": "Best app handoff: the third question is the one waiting on the phone, and we watch it get answered. Shortest list, so each question has room. Different subject from the other three."
+  },
+  {
+    "id": "skip-the-nap-3",
+    "picked": false,
+    "on_screen_hook": [
+      "3 Sabbath dates",
+      "worth skipping a nap"
+    ],
+    "lines": [
+      {
+        "part": "hook",
+        "say": "Three Sabbath dates worth skipping your nap. Number one comes with date two.",
+        "footage": "Empty hammock swaying between trees."
+      },
+      {
+        "part": "item",
+        "number": 3,
+        "label": "Fill the empty seat",
+        "say": "Three, invite whoever'd eat lunch alone.",
+        "footage": "Friends passing vegetable dishes at an outdoor table."
+      },
+      {
+        "part": "item",
+        "number": 2,
+        "label": "Find the psalm",
+        "say": "Two, read a psalm, then go find that view.",
+        "footage": "Open Bible on grass, cut to a hilltop or lake view."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Trade prayer requests",
+        "say": "One, trade prayer requests. Next Sabbath, ask how it went.",
+        "footage": "Two people writing on small folded notes and swapping them, hands only."
+      },
+      {
+        "part": "app",
+        "say": "For date one, Haystack shows what you both picked. Tap it, sent.",
+        "footage": "Real app on a phone in a hand, thumb visible, outdoor daylight background."
+      },
+      {
+        "part": "close",
+        "say": "So, nap or date?",
+        "footage": "Same app shot holds, then 1.1 s logo card."
+      }
+    ],
+    "voiceover": "Three Sabbath dates worth skipping your nap. Number one comes with date two. Three, invite whoever'd eat lunch alone. Two, read a psalm, then go find that view. One, trade prayer requests. Next Sabbath, ask how it went. For date one, Haystack shows what you both picked. Tap it, sent. So, nap or date?",
+    "word_count": 54,
+    "app_function": "A",
+    "app_action": "Tap the 📅 button in the chat; \"Suggest a first date\" opens; \"A park picnic\" is tagged \"You both picked this\"; tap; it appears as a sent message.",
+    "pin_comment": "Nap or date? No judgment. Okay, a little.",
+    "caption": "Would you skip your Sabbath nap for a date?\nSabbath date ideas for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #dateideas #sabbathnap",
+    "avoid_in_footage": "Avoid in every clip: jewelry, alcohol, coffee cups, meat, kissing, candles, crosses, stained glass, faces talking to camera.",
+    "estimated_seconds": 19.7
+  },
+  {
+    "id": "catch-feelings-5",
+    "picked": false,
+    "on_screen_hook": [
+      "5 things to ask",
+      "before feelings hit"
+    ],
+    "lines": [
+      {
+        "part": "hook",
+        "say": "Five things to find out before you catch feelings. Five's the big one.",
+        "footage": "Two people laughing on a park bench, back or side view."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Thanksgiving vegetarian?",
+        "say": "One, does vegetarian survive Thanksgiving?",
+        "footage": "Vegetable dishes being passed at a big table."
+      },
+      {
+        "part": "item",
+        "number": 2,
+        "label": "Church school?",
+        "say": "Two, church school or public school?",
+        "footage": "Kids with backpacks walking, from behind."
+      },
+      {
+        "part": "item",
+        "number": 3,
+        "label": "Nap or hike",
+        "say": "Three, Sabbath nap or Sabbath hike?",
+        "footage": "Hammock, cut to hiking boots on a trail."
+      },
+      {
+        "part": "item",
+        "number": 4,
+        "label": "Friday at sundown",
+        "say": "Four, what's Friday look like at sundown?",
+        "footage": "Laptop closing, sunset in a window."
+      },
+      {
+        "part": "item",
+        "number": 5,
+        "label": "The Saturday job",
+        "say": "Five, would they turn down a dream job over Saturdays?",
+        "footage": "Person in work clothes standing at a window over a city, from behind."
+      },
+      {
+        "part": "app",
+        "say": "On Haystack, set Sabbath to sundown to sundown. Now it's a dealbreaker.",
+        "footage": "Real app on a phone in a hand, thumb visible, outdoor daylight background."
+      },
+      {
+        "part": "close",
+        "say": "Which one's yours?",
+        "footage": "Same app shot holds, then 1.1 s logo card."
+      }
+    ],
+    "voiceover": "Five things to find out before you catch feelings. Five's the big one. One, does vegetarian survive Thanksgiving? Two, church school or public school? Three, Sabbath nap or Sabbath hike? Four, what's Friday look like at sundown? Five, would they turn down a dream job over Saturdays? On Haystack, set Sabbath to sundown to sundown. Now it's a dealbreaker. Which one's yours?",
+    "word_count": 62,
+    "app_function": "C",
+    "app_action": "Open Filters from the slider icon; under Dealbreakers tap Sabbath: \"Keep it fully, sundown to sundown\"; chip turns on; tap Save.",
+    "pin_comment": "Has anyone actually turned down the Saturday job? Tell it.",
+    "caption": "Would you turn down a dream job that needed Saturdays?\nDating questions for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #datingadvice #dealbreakers",
+    "avoid_in_footage": "Avoid in every clip: jewelry, alcohol, coffee cups, meat, kissing, candles, crosses, stained glass, faces talking to camera.",
+    "estimated_seconds": 22.5
+  },
+  {
+    "id": "potluck-flags-4",
+    "picked": false,
+    "on_screen_hook": [
+      "4 green flags",
+      "only at potluck"
+    ],
+    "lines": [
+      {
+        "part": "hook",
+        "say": "Four green flags you'll only spot at potluck. Wait for the last.",
+        "footage": "Long table of vegetable dishes, hands reaching in."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Kids go first",
+        "say": "One, they let the kids go first.",
+        "footage": "Child being handed a plate, no face needed."
+      },
+      {
+        "part": "item",
+        "number": 2,
+        "label": "Untouched casserole",
+        "say": "Two, they try the casserole nobody's touched.",
+        "footage": "Spoon breaking into a full baking dish."
+      },
+      {
+        "part": "item",
+        "number": 3,
+        "label": "Knows the kitchen crew",
+        "say": "Three, they know the kitchen crew by name.",
+        "footage": "People laughing while serving food, backs or sides."
+      },
+      {
+        "part": "item",
+        "number": 4,
+        "label": "Still stacking chairs",
+        "say": "Four, everyone's gone home, and they're still stacking chairs.",
+        "footage": "Hands stacking folding chairs in a hall."
+      },
+      {
+        "part": "app",
+        "say": "So make it the date. On Haystack, tap church potluck. Sent.",
+        "footage": "Real app on a phone in a hand, thumb visible, outdoor daylight background."
+      },
+      {
+        "part": "close",
+        "say": "Which one gets you?",
+        "footage": "Same app shot holds, then 1.1 s logo card."
+      }
+    ],
+    "voiceover": "Four green flags you'll only spot at potluck. Wait for the last. One, they let the kids go first. Two, they try the casserole nobody's touched. Three, they know the kitchen crew by name. Four, everyone's gone home, and they're still stacking chairs. So make it the date. On Haystack, tap church potluck. Sent. Which one gets you?",
+    "word_count": 58,
+    "app_function": "A",
+    "app_action": "Tap the 📅 button in the chat; \"Suggest a first date\" opens; tap \"A church potluck\"; it appears as a sent message.",
+    "pin_comment": "Tag nobody, but we all just thought of a chair stacker.",
+    "caption": "Which potluck green flag gets you?\nGreen flags for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #potluck #greenflags #churchlife",
+    "avoid_in_footage": "Avoid in every clip: jewelry, alcohol, coffee cups, meat, kissing, candles, crosses, stained glass, faces talking to camera.",
+    "estimated_seconds": 21.1
+  },
+  {
+    "id": "states-away-3",
+    "picked": false,
+    "on_screen_hook": [
+      "They're far away",
+      "3 Sabbath dates"
+    ],
+    "lines": [
+      {
+        "part": "hook",
+        "say": "Three Sabbath dates when they live states away. The last one's the sweetest.",
+        "footage": "Person sitting by a window with a phone, back view."
+      },
+      {
+        "part": "item",
+        "number": 3,
+        "label": "Same sermon",
+        "say": "Three, stream the same sermon and text through it.",
+        "footage": "Hands with a tablet and phone on a couch."
+      },
+      {
+        "part": "item",
+        "number": 2,
+        "label": "Same bread",
+        "say": "Two, bake the same bread Friday, share it Sabbath.",
+        "footage": "Hands kneading dough, cut to a torn loaf."
+      },
+      {
+        "part": "item",
+        "number": 1,
+        "label": "Two sundowns",
+        "say": "One, call when the sun sets at her place. Stay on till it sets at yours.",
+        "footage": "Two different sunsets split top and bottom, one over water and one over hills."
+      },
+      {
+        "part": "app",
+        "say": "On Haystack, tap video call first. Sent.",
+        "footage": "Real app on a phone in a hand, thumb visible, outdoor daylight background."
+      },
+      {
+        "part": "close",
+        "say": "How far would you go?",
+        "footage": "Same app shot holds, then 1.1 s logo card."
+      }
+    ],
+    "voiceover": "Three Sabbath dates when they live states away. The last one's the sweetest. Three, stream the same sermon and text through it. Two, bake the same bread Friday, share it Sabbath. One, call when the sun sets at her place. Stay on till it sets at yours. On Haystack, tap video call first. Sent. How far would you go?",
+    "word_count": 59,
+    "app_function": "A",
+    "app_action": "Tap the 📅 button in the chat; \"Suggest a first date\" opens; tap \"A video call first\"; it appears as a sent message.",
+    "pin_comment": "What's the farthest you'd date? Miles, please.",
+    "caption": "How far away is too far?\nLong-distance Sabbath dates for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #longdistance #dateideas",
+    "avoid_in_footage": "Avoid in every clip: jewelry, alcohol, coffee cups, meat, kissing, candles, crosses, stained glass, faces talking to camera.",
+    "estimated_seconds": 21.4
+  }
+]

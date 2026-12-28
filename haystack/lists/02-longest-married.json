@@ -1,0 +1,156 @@
+{
+ "id": "list-02-longest-married",
+ "hook": [
+  "4 Sabbath dates",
+  "#1 takes 4 people"
+ ],
+ "music": 657,
+ "lines": [
+  {
+   "part": "hook",
+   "say": "Four Sabbath dates, and number one takes four people.",
+   "clip": [
+    22510,
+    3,
+    0.41
+   ]
+  },
+  {
+   "part": "item",
+   "number": 4,
+   "label": "Friday's bread",
+   "say": "Four. Bring Friday's bread to someone who's missed church.",
+   "cap_from": 1,
+   "clip": [
+    43039,
+    1,
+    0.47
+   ]
+  },
+  {
+   "part": "item",
+   "number": 3,
+   "label": "Baby pictures",
+   "say": "Three. Baby pictures on a blanket.",
+   "cap_from": 1,
+   "clip": [
+    4656,
+    3,
+    0.42
+   ]
+  },
+  {
+   "part": "item",
+   "number": 2,
+   "label": "Swap hymns",
+   "say": "Two. Split the earbuds and swap hymns.",
+   "cap_from": 1,
+   "clip": [
+    100777,
+    0,
+    0.47
+   ],
+   "tease": "Number 1 is next"
+  },
+  {
+   "part": "item",
+   "number": 1,
+   "label": "Ask how they met",
+   "say": "One. Have lunch with the longest-married couple you know. Ask how they met.",
+   "cap_from": 1,
+   "clip": [
+    4738,
+    0.3,
+    0.37
+   ],
+   "gap": 0.35
+  },
+  {
+   "part": "item",
+   "number": 1,
+   "label": "Someday, you two",
+   "say": "Someday somebody's asking you two.",
+   "cap_from": 0,
+   "clip": [
+    [
+     44495,
+     3,
+     0.45
+    ],
+    [
+     45857,
+     1,
+     0.45,
+     "asking"
+    ]
+   ],
+   "gap": 0.4
+  },
+  {
+   "part": "app",
+   "say": "On Haystack, open the calendar, tap church, then Sabbath lunch. Sent.",
+   "speed": 1.05,
+   "gap": 0.75
+  },
+  {
+   "part": "close",
+   "say": "Save this one.",
+   "gap": 0.45
+  }
+ ],
+ "app": {
+  "scene": "sheet",
+  "match": "woman",
+  "clip": 36803,
+  "clip_tap": 10.5,
+  "ideas": [
+   "nature-walk",
+   "picnic",
+   "hymn-sing"
+  ],
+  "chat": [
+   [
+    "her",
+    "My grandparents: 61 years 🥹"
+   ],
+   [
+    "me",
+    "SIXTY ONE?? What's the secret"
+   ],
+   [
+    "her",
+    "He still brings her the bulletin."
+   ],
+   [
+    "me",
+    "Okay I need to meet them"
+   ]
+  ],
+  "taps": [
+   [
+    [
+     "calendar",
+     0.05
+    ],
+    "📅",
+    "dot"
+   ],
+   [
+    [
+     "lunch",
+     0.1
+    ],
+    "Church, then Sabbath lunch",
+    "finger"
+   ]
+  ],
+  "reply": [
+   "Grandma's already cooking 😂",
+   [
+    "Sent",
+    0.75
+   ]
+  ]
+ },
+ "caption": "Who's the longest-married couple at your church? 👇\n\nFour Sabbath date ideas for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #dateideas #oldlove"
+}

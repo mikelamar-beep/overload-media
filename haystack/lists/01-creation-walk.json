@@ -1,0 +1,186 @@
+{
+ "id": "list-01-creation-walk",
+ "hook": [
+  "7 finds, 1 Sabbath",
+  "#7 explains the rest"
+ ],
+ "music": 657,
+ "lines": [
+  {
+   "part": "hook",
+   "say": "Seven finds for a Sabbath walk. The last one explains the rest.",
+   "clip": [
+    9128,
+    7.5,
+    0.62
+   ]
+  },
+  {
+   "part": "item",
+   "number": 1,
+   "label": "Light",
+   "say": "One, light through the trees.",
+   "cap_from": 1,
+   "clip": [
+    1709,
+    24,
+    0.55
+   ]
+  },
+  {
+   "part": "item",
+   "number": 2,
+   "label": "Sky in a puddle",
+   "say": "Two, sky in a puddle.",
+   "cap_from": 1,
+   "clip": [
+    2455,
+    3,
+    0.62
+   ]
+  },
+  {
+   "part": "item",
+   "number": 3,
+   "label": "Mystery flower",
+   "say": "Three, a flower you can't name.",
+   "cap_from": 1,
+   "tease": "Look for the pattern",
+   "clip": [
+    20322,
+    4,
+    0.55
+   ]
+  },
+  {
+   "part": "item",
+   "number": 4,
+   "label": "Sun in your eyes",
+   "say": "Four, sun in your eyes.",
+   "cap_from": 1,
+   "tease": "Look for the pattern",
+   "clip": [
+    46762,
+    5,
+    0.5
+   ]
+  },
+  {
+   "part": "item",
+   "number": 5,
+   "label": "One bold bird",
+   "say": "Five, one bold bird.",
+   "cap_from": 1,
+   "clip": [
+    2560,
+    1,
+    0.5
+   ]
+  },
+  {
+   "part": "item",
+   "number": 6,
+   "label": "Each other",
+   "say": "Six, each other.",
+   "cap_from": 1,
+   "gap": 0.3,
+   "clip": [
+    42724,
+    1.5,
+    0.42
+   ]
+  },
+  {
+   "part": "item",
+   "number": 7,
+   "label": "A bench",
+   "say": "Seven, a bench.",
+   "cap_from": 1,
+   "clip": [
+    17901,
+    2,
+    0.76
+   ],
+   "zoom": 1.55,
+   "cy": 1.0
+  },
+  {
+   "part": "item",
+   "number": 7,
+   "label": "Creation week",
+   "say": "It's creation week, so now you rest.",
+   "cap_from": 0,
+   "clip": [
+    41581,
+    0.5,
+    0.66
+   ],
+   "gap": 0.4
+  },
+  {
+   "part": "app",
+   "say": "On Haystack, open the calendar, tap nature walk, sent.",
+   "speed": 1.05,
+   "gap": 0.75
+  },
+  {
+   "part": "close",
+   "say": "Who's coming?",
+   "gap": 0.45
+  }
+ ],
+ "app": {
+  "scene": "sheet",
+  "match": "man",
+  "clip": 9181,
+  "clip_tap": 5.7,
+  "ideas": [
+   "church-lunch",
+   "picnic"
+  ],
+  "chat": [
+   [
+    "me",
+    "Hey Daniel! Duluth Church, right?"
+   ],
+   [
+    "her",
+    "Every week. You're Marietta?"
+   ],
+   [
+    "me",
+    "Yep! Okay, best Sabbath afternoon?"
+   ],
+   [
+    "her",
+    "Outside. Always outside."
+   ]
+  ],
+  "taps": [
+   [
+    [
+     "calendar",
+     0.05
+    ],
+    "📅",
+    "dot"
+   ],
+   [
+    [
+     "walk",
+     0.1
+    ],
+    "A Sabbath afternoon nature walk",
+    "finger"
+   ]
+  ],
+  "reply": [
+   "I'm in 😄 after potluck?",
+   [
+    "sent",
+    0.85
+   ]
+  ]
+ },
+ "caption": "Did you spot the pattern before number seven? 👇\n\nA Sabbath afternoon date idea for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #dateideas #creation"
+}

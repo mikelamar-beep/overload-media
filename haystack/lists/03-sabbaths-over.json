@@ -1,0 +1,130 @@
+{
+ "id": "list-03-sabbaths-over",
+ "hook": [
+  "Sabbath's over",
+  "5 dates for tonight"
+ ],
+ "music": 657,
+ "lines": [
+  {
+   "part": "hook",
+   "say": "Sabbath's over. Five dates for tonight, and number one's painfully Adventist.",
+   "clip": [
+    4629,
+    1,
+    0.66
+   ],
+   "rate": 0.5
+  },
+  {
+   "part": "item",
+   "number": 5,
+   "label": "Find Orion",
+   "say": "Five, find Orion together.",
+   "cap_from": 1,
+   "clip": [
+    23494,
+    8,
+    0.62
+   ]
+  },
+  {
+   "part": "item",
+   "number": 4,
+   "label": "Popcorn supper",
+   "say": "Four, popcorn for supper, no apologies.",
+   "cap_from": 1,
+   "clip": [
+    44591,
+    8,
+    0.5
+   ]
+  },
+  {
+   "part": "item",
+   "number": 3,
+   "label": "Rook. Loser does dishes",
+   "say": "Three, Rook. Loser does dishes.",
+   "cap_from": 1,
+   "clip": [
+    24777,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "part": "item",
+   "number": 2,
+   "label": "$10 dinner",
+   "say": "Two, ten dollars, one grocery store, cook it.",
+   "cap_from": 1,
+   "clip": [
+    [
+     33476,
+     6,
+     0.34
+    ],
+    [
+     47031,
+     1.2,
+     0.25,
+     "cook"
+    ]
+   ],
+   "tease": "Number 1 is next"
+  },
+  {
+   "part": "item",
+   "number": 1,
+   "label": "Haystacks",
+   "say": "One, haystacks. You each bring a secret topping.",
+   "cap_from": 1,
+   "clip": [
+    [
+     21529,
+     1,
+     0.5
+    ],
+    [
+     40530,
+     2,
+     0.55,
+     "secret"
+    ]
+   ],
+   "gap": 0.35
+  },
+  {
+   "part": "app",
+   "say": "Check what they eat first. It's right on their Haystack profile.",
+   "gap": 0.6
+  },
+  {
+   "part": "close",
+   "say": "What's your secret topping?",
+   "gap": 0.45
+  }
+ ],
+ "app": {
+  "scene": "diet",
+  "match": "man",
+  "clip": 36802,
+  "clip_from": 4,
+  "their_ideas": [
+   "potluck",
+   "picnic"
+  ],
+  "at": [
+   [
+    "eat",
+    0.0
+   ],
+   [
+    "profile",
+    0.6
+   ]
+  ],
+  "bio": "Physical therapist, weekend hiker, decent cook."
+ },
+ "caption": "What's your secret haystack topping? 👇\n\nSaturday night date ideas for Adventist singles, after sundown.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #haystacks #saturdaynight #dateideas"
+}

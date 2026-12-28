@@ -1,8 +1,15 @@
 # TikTok growth playbook: Overload, Haystack + Reel Talk (Dec 13, 2026)
 
+## HAYSTACK LIST SERIES (Mike, Dec 28, 2026): make these first
+Mike: "Ideas type content seem to be working the best on TikTok. Lean into more of that… then end with Haystack, showing the app and functionality."
+- **Main format:** numbered list (3, 4, 5 or 7), payoff last, then a real hand using the real app, a question, logo card. How: `haystack/lists/README.md`. The presenter format below is the second choice.
+- Evidence (Buffer, small sample): the "Which one are you guilty of?" list carousel 440 views and 11 shares, "Save this for your next Sabbath" 294, green flags 227; most other posts 60-130.
+- Judge after the first four (Dec 29, 30, 31, Jan 2): views, average watch, shares and saves against the 60-130 range.
+- "Tonight" videos go out Saturday after sundown only.
+
 ## HAYSTACK FORMAT (Mike, Dec 26, 2026): REALISTIC PRESENTER + REAL APP — overrides the format rules below
 Mike: "The TikTok videos need to be remade with nano banana veo and Omni using real looking people using the app. And showing the app functionality."
-- **Only make this format now:** a realistic AI presenter holds the phone up, the real app goes full screen doing what they say, back to the presenter, 1.1 s logo card. How: `haystack/ugc/README.md`.
+- **Second format:** a realistic AI presenter holds the phone up, the real app goes full screen doing what they say, back to the presenter, 1.1 s logo card. How: `haystack/ugc/README.md`.
 - **Don't make new skits, chat skits, cards or carousels.** Ones already queued stay only until a presenter video replaces them.
 - Early evidence (Buffer, small sample): the Dec 23 realistic presenter video got 121 views and 6.3 s average watch; the skits and cards around it got 63-79 views and 1-2.9 s.
 - The QA gate, stall brake and content rules below still apply. Showing the app inside the video is now wanted.
