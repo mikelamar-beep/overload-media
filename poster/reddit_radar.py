@@ -229,7 +229,10 @@ def main():
         fresh.sort(key=lambda l: -l["fit"])
         radar["leads"] += fresh[:TOPICS.get("max_new_per_app", 15)]; added += len(fresh[:TOPICS.get("max_new_per_app", 15)])
     cutoff = (now - dt.timedelta(days=TOPICS["keep_days"])).isoformat()
-    radar["leads"] = sorted([l for l in radar["leads"] if l["first_seen"] >= cutoff],
+    for l in radar["leads"]:   # leads the daily task adds by hand (web search) may lack first_seen/fit/status
+        l.setdefault("first_seen", str(l.get("created") or now.isoformat(timespec="minutes")))
+        l.setdefault("status", "new"); l["fit"] = l.get("fit") or 0
+    radar["leads"] = sorted([l for l in radar["leads"] if str(l["first_seen"]) >= cutoff],
                             key=lambda l: (l["status"] != "new", -l["fit"], -(l.get("comments") or 0), str(l.get("created") or "")))
     radar.update(updated=now.isoformat(timespec="minutes"), errors=errors, warnings=WARN, sources=SOURCES)
     RADAR.write_text(json.dumps(radar, indent=1, ensure_ascii=False) + "\n")
