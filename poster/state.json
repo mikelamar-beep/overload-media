@@ -1913,5 +1913,23 @@
    "comments": 0,
    "at": 1798477220
   }
+ },
+ "ovl-3d-lateral-cable": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-3d-lateral-cable@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-28T12:20:59-05:00",
+  "result": {
+   "post_id": "17900003028684780"
+  }
+ },
+ "ovl-3d-lateral-cable@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-28T12:21:05-05:00",
+  "result": {
+   "post_id": "1204208405498430"
+  }
  }
 }
