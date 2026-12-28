@@ -1718,6 +1718,19 @@
    "buffer_post": "6b317b7a099bea9d0332f392"
   },
   {
+   "id": "overload-reddit-20270105",
+   "channel": "overload-reddit",
+   "due": "2027-01-05T12:10:00-05:00",
+   "kind": "text",
+   "media": [],
+   "caption": "",
+   "reddit": {
+    "title": "Do you log reps in reserve, or just weight and reps?",
+    "body": "I'm building an iPhone workout planner on my own, and one question I keep running into is how much people actually want to log. Weight and reps are the minimum, but some lifters also note how many reps they had left in the tank, which changes what the next session should look like. Others say that's overkill and the numbers already tell you enough. What do you write down for each set, and has logging more ever changed your progress?",
+    "sr": "u/Ok-Counter-290"
+   }
+  },
+  {
    "id": "ovl-3d-lateral-helpers",
    "channel": "overload-tiktok",
    "due": "2027-01-05T12:15:00-05:00",
@@ -1730,6 +1743,19 @@
    "angle": "AI muscle / map ending",
    "source": "batch3d",
    "buffer_post": "6b317b794276e63d63b2eda6"
+  },
+  {
+   "id": "haystack-reddit-20270106",
+   "channel": "haystack-reddit",
+   "due": "2027-01-06T19:40:00-05:00",
+   "kind": "text",
+   "media": [],
+   "caption": "",
+   "reddit": {
+    "title": "Adventist singles: would you date someone who lives hours away or in another conference?",
+    "body": "I'm building a dating app for Seventh-day Adventist singles by myself, and distance comes up constantly. In a small church the pool nearby can be tiny, so plenty of people end up talking to someone hours away or in another conference entirely. Some say it's worth it when the values line up, while others say long distance doesn't work without a plan to close the gap. Would you date another Adventist who lives far away, and how far is too far?",
+    "sr": "u/Ok-Counter-290"
+   }
   }
  ]
 }
