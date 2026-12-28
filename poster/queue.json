@@ -1542,18 +1542,18 @@
    }
   },
   {
-   "id": "ovl-3d-lateral-helpers",
+   "id": "ovl-form-hammer-swing",
    "channel": "overload-tiktok",
    "due": "2026-12-29T12:15:00-05:00",
    "kind": "video",
    "media": [
-    "anatomy/videos/3d-lateral-helpers.mp4"
+    "form/videos/form-hammer-swing.mp4"
    ],
-   "caption": "Save this for shoulder day 💪 Lateral raises target the side delts. The front delts, the supraspinatus (a rotator cuff muscle) and the middle and lower traps assist (Weight Training Guide exercise breakdown). Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #sidedelts #shoulderday #gymtips",
+   "caption": "Save this for arm day 💪 If you have to lean back to get the dumbbells up, momentum is doing the work. Stand tall, keep your elbows by your sides and lower it slowly. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #hammercurls #armday #formcheck #gymtips",
    "ai": true,
-   "angle": "AI muscle / map ending",
-   "source": "batch3d",
-   "buffer_post": "6b317b794276e63d63b2eda6"
+   "angle": "wrong vs better form",
+   "source": "form",
+   "buffer_post": "6b31d1dfda623337d26b3e23"
   },
   {
    "id": "hay-198-chat-alto-first-date",
@@ -1716,6 +1716,20 @@
    "angle": "AI muscle / map ending",
    "source": "batch3d",
    "buffer_post": "6b317b7a099bea9d0332f392"
+  },
+  {
+   "id": "ovl-3d-lateral-helpers",
+   "channel": "overload-tiktok",
+   "due": "2027-01-05T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/3d-lateral-helpers.mp4"
+   ],
+   "caption": "Save this for shoulder day 💪 Lateral raises target the side delts. The front delts, the supraspinatus (a rotator cuff muscle) and the middle and lower traps assist (Weight Training Guide exercise breakdown). Overload (Gym Workout Planner on the App Store) shows every muscle you hit. #gymtok #lateralraises #sidedelts #shoulderday #gymtips",
+   "ai": true,
+   "angle": "AI muscle / map ending",
+   "source": "batch3d",
+   "buffer_post": "6b317b794276e63d63b2eda6"
   }
  ]
 }
