@@ -1556,32 +1556,6 @@
    "buffer_post": "6b31d1dfda623337d26b3e23"
   },
   {
-   "id": "hay-198-chat-alto-first-date",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-29T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-20/198-chat-alto-first-date.mp4"
-   ],
-   "caption": "Does he sing alto, or is that a dealbreaker? 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #hymns #adventisthumor #christiansingles",
-   "ai": true,
-   "angle": "chat",
-   "source": "haystack/batch-20",
-   "buffer_post": "6b2d7235a2e993389501c8ad"
-  },
-  {
-   "id": "hayfb-198-chat-alto-first-date",
-   "channel": "haystack-facebook",
-   "due": "2026-12-29T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-20/198-chat-alto-first-date.mp4"
-   ],
-   "caption": "Does he sing alto, or is that a dealbreaker? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-20"
-  },
-  {
    "id": "ovl-3d-incline-45",
    "channel": "overload-tiktok",
    "due": "2026-12-30T12:15:00-05:00",
@@ -1621,32 +1595,6 @@
    "angle": "AI muscle / map ending",
    "source": "batch3d",
    "buffer_post": "6b1adc53848610c9069f971e"
-  },
-  {
-   "id": "hay-201-skit-prayer-request",
-   "channel": "haystack-tiktok",
-   "due": "2026-12-31T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-21/201-skit-prayer-request.mp4"
-   ],
-   "caption": "What's the most obvious prayer request you've heard in class? 😂👇\n\nAdventist Sabbath School humor for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbathschool #adventisthumor #animation",
-   "ai": true,
-   "angle": "skit",
-   "source": "haystack/batch-21",
-   "buffer_post": "6b2ec3dc3b7750b7eaad522c"
-  },
-  {
-   "id": "hayfb-201-skit-prayer-request",
-   "channel": "haystack-facebook",
-   "due": "2026-12-31T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-21/201-skit-prayer-request.mp4"
-   ],
-   "caption": "What's the most obvious prayer request you've heard in class? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-21"
   },
   {
    "id": "overload-reddit-20270101",
@@ -1816,6 +1764,110 @@
    "source": "buffer-asset/6b3270f9c6937b6ae614e7b9",
    "hook": "you pick, no you pick",
    "angle": "safari"
+  },
+  {
+   "id": "hay-list-01-creation-walk",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-29T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/lists/list-01-creation-walk.mp4"
+   ],
+   "caption": "Did you spot the pattern before number seven? 👇\n\nA Sabbath afternoon date idea for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #dateideas #creation",
+   "ai": true,
+   "angle": "list",
+   "source": "haystack/lists",
+   "buffer_post": "6b32eeaa13c76ae062014347"
+  },
+  {
+   "id": "hayfb-list-01-creation-walk",
+   "channel": "haystack-facebook",
+   "due": "2026-12-29T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/lists/list-01-creation-walk.mp4"
+   ],
+   "caption": "Did you spot the pattern before number seven? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/lists"
+  },
+  {
+   "id": "hay-list-02-longest-married",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-30T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/lists/list-02-longest-married.mp4"
+   ],
+   "caption": "Who's the longest-married couple at your church? 👇\n\nFour Sabbath date ideas for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #dateideas #oldlove",
+   "ai": true,
+   "angle": "list",
+   "source": "haystack/lists",
+   "buffer_post": "6b32eeab6e77178542f98bc5"
+  },
+  {
+   "id": "hayfb-list-02-longest-married",
+   "channel": "haystack-facebook",
+   "due": "2026-12-30T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/lists/list-02-longest-married.mp4"
+   ],
+   "caption": "Who's the longest-married couple at your church? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/lists"
+  },
+  {
+   "id": "hay-list-04-before-date-two",
+   "channel": "haystack-tiktok",
+   "due": "2026-12-31T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/lists/list-04-before-date-two.mp4"
+   ],
+   "caption": "What's your Sabbath like when nobody from church is around? 👇\n\nFirst date questions for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #firstdate #datingquestions",
+   "ai": true,
+   "angle": "list",
+   "source": "haystack/lists",
+   "buffer_post": "6b32eeab5a6ad1030a051a51"
+  },
+  {
+   "id": "hayfb-list-04-before-date-two",
+   "channel": "haystack-facebook",
+   "due": "2026-12-31T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/lists/list-04-before-date-two.mp4"
+   ],
+   "caption": "What's your Sabbath like when nobody from church is around? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/lists"
+  },
+  {
+   "id": "hay-list-03-sabbaths-over",
+   "channel": "haystack-tiktok",
+   "due": "2027-01-02T21:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/lists/list-03-sabbaths-over.mp4"
+   ],
+   "caption": "What's your secret haystack topping? 👇\n\nSaturday night date ideas for Adventist singles, after sundown.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #haystacks #saturdaynight #dateideas",
+   "ai": true,
+   "angle": "list",
+   "source": "haystack/lists",
+   "buffer_post": "6b32eeabb998d6803b0831cd"
+  },
+  {
+   "id": "hayfb-list-03-sabbaths-over",
+   "channel": "haystack-facebook",
+   "due": "2027-01-02T21:00:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/videos/lists/list-03-sabbaths-over.mp4"
+   ],
+   "caption": "What's your secret haystack topping? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/lists"
   }
  ]
 }
