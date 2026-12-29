@@ -1,0 +1,28 @@
+name: radar debug
+on:
+  push:
+    branches: [radar-debug]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install -q requests
+      - shell: python
+        run: |
+          import requests
+          UA={"User-Agent":"PostHQ-radar/1.1 (by u/Ok-Counter-290)"}
+          for u in ["https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Fitness&limit=2",
+                    "https://arctic-shift.photon-reddit.com/api/time_series?key=global/posts&precision=day",
+                    "https://arctic-shift.photon-reddit.com/"]:
+            s=requests.Session(); url=u
+            for i in range(6):
+              r=s.get(url,headers=UA,allow_redirects=False,timeout=60)
+              print(i,r.status_code,url[:120]); print("  hdr",{k:v for k,v in r.headers.items() if k.lower() in("location","set-cookie","server","content-type","cf-ray","refresh")}); print("  body",r.text[:300].replace("\n"," "))
+              if r.status_code not in (301,302,303,307,308): break
+              url=requests.compat.urljoin(url,r.headers["location"])
+            print("cookies",s.cookies.get_dict())
+          print("---- with browser UA, session")
+          s=requests.Session()
+          r=s.get("https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Fitness&limit=2",headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36","Accept":"application/json"},timeout=60)
+          print(r.status_code,r.url,r.text[:300])
+      - run: curl -sSIL --max-redirs 5 "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Fitness&limit=2" | head -60 || true
