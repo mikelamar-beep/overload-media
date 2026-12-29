@@ -258,3 +258,4 @@
 {"channel": "overload-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-29T10:00:31-05:00"}
 {"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-29T10:00:31-05:00"}
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-29T10:00:32-05:00"}
+{"id": "overload-reddit-20261229", "channel": "overload-reddit", "post_id": "31dc4d75-a235-4b6d-9cc1-8d45b2b3991d", "sr": "u/Ok-Counter-290", "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1ywlca0", "event": "posted", "at": "2026-12-29T12:10:29-05:00"}
