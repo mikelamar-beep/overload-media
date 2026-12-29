@@ -1812,6 +1812,20 @@
    "buffer_post": "6b317b794276e63d63b2eda6"
   },
   {
+   "id": "ovl-3d-incline-load",
+   "channel": "overload-tiktok",
+   "due": "2027-01-06T12:15:00-05:00",
+   "kind": "video",
+   "media": [
+    "anatomy/videos/3d-incline-load.mp4"
+   ],
+   "caption": "Save this for chest day 💪 Heavy or light weights? A 2017 meta-analysis of 21 studies (Schoenfeld et al., J Strength Cond Res) found similar muscle growth with light loads (60% of max or less) and heavy loads, with every set taken to failure. Heavy loads still built more max strength. Overload (Gym Workout Planner on the App Store) tells you when to add weight. Model and video made with AI. #gymtok #hypertrophy #chestday #inclinepress #gymscience",
+   "ai": true,
+   "angle": "AI muscle / phone ending",
+   "source": "3d-incline-load",
+   "buffer_post": "6b341d69816c717eb74d84d2"
+  },
+  {
    "id": "haystack-reddit-20270106",
    "channel": "haystack-reddit",
    "due": "2027-01-06T19:40:00-05:00",
