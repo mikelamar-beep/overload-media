@@ -296,5 +296,31 @@
   ],
   "say": "More sets, more muscle? In a 2019 study of trained men, muscle grew more as weekly sets went up.",
   "lift": "incline"
+ },
+ {
+  "id": "3d-incline-load",
+  "rep": "incline-rep-chest",
+  "dy": 60,
+  "end": "phone",
+  "hook": [
+   "HEAVY OR LIGHT",
+   "FOR MORE MUSCLE?"
+  ],
+  "music": "09-chest-day.mp4",
+  "worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "label": "incline press",
+  "hl": [
+   "heavy",
+   "light",
+   "similar",
+   "failure",
+   "21"
+  ],
+  "say": "Heavy or light? A review of 21 studies found similar muscle growth from both, when sets went to failure.",
+  "lift": "incline"
  }
 ]
