@@ -1771,32 +1771,6 @@
    "buffer_post": "6b1d4a55669944ad5fd6861e"
   },
   {
-   "id": "hay-200-skit-family-tree",
-   "channel": "haystack-tiktok",
-   "due": "2027-01-03T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-21/200-skit-family-tree.mp4"
-   ],
-   "caption": "Has your grandma ever checked the family tree before dessert? 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #adventistgrandma #adventisthumor #animation",
-   "ai": true,
-   "angle": "skit",
-   "source": "haystack/batch-21",
-   "buffer_post": "6b340968816c717eb744c3f8"
-  },
-  {
-   "id": "hayfb-200-skit-family-tree",
-   "channel": "haystack-facebook",
-   "due": "2027-01-03T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-21/200-skit-family-tree.mp4"
-   ],
-   "caption": "Has your grandma ever checked the family tree before dessert? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-21"
-  },
-  {
    "id": "ovl-3d-incline-volume",
    "channel": "overload-tiktok",
    "due": "2027-01-04T12:15:00-05:00",
@@ -1809,32 +1783,6 @@
    "angle": "AI muscle / map ending",
    "source": "batch3d",
    "buffer_post": "6b317b7a099bea9d0332f392"
-  },
-  {
-   "id": "hay-204-chat-church-directory",
-   "channel": "haystack-tiktok",
-   "due": "2027-01-04T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-22/204-chat-church-directory.mp4"
-   ],
-   "caption": "Would you ever use the church directory? 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #churchlife #adventisthumor #christiansingles",
-   "ai": true,
-   "angle": "chat",
-   "source": "haystack/batch-22",
-   "buffer_post": "6b3409688c7ad6599fe9981c"
-  },
-  {
-   "id": "hayfb-204-chat-church-directory",
-   "channel": "haystack-facebook",
-   "due": "2027-01-04T19:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "haystack/videos/batch-22/204-chat-church-directory.mp4"
-   ],
-   "caption": "Would you ever use the church directory? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
-   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-   "source": "haystack/batch-22"
   },
   {
    "id": "overload-reddit-20270105",
