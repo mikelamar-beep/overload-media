@@ -1721,51 +1721,6 @@
    "angle": "safari"
   },
   {
-   "id": "rt-2026-12-29-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-29T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b32717cd0dcccfe61321098"
-   ],
-   "caption": "Couples in the wild, ep. 2: 2 a.m. and he's watching ahead 🌙🍿 Search \"Reel Talk couples\" on the App Store. It's free. #couples #movienight #tvshows #whattowatch #couplecomedy",
-   "title": "Couples in the wild, ep. 2",
-   "ai": true,
-   "source": "buffer-asset/6b32717cd0dcccfe61321098",
-   "hook": "2 a.m., he watches the next episode without her",
-   "angle": "safari"
-  },
-  {
-   "id": "rt-2026-12-30-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-30T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b3270f99d8a55e737e6897c"
-   ],
-   "caption": "Couples in the wild, ep. 3: movie night with her parents 🫣🍿 Search \"Reel Talk couples\" on the App Store. It's free. #couples #movienight #inlaws #whattowatch #couplecomedy",
-   "title": "Couples in the wild, ep. 3",
-   "ai": true,
-   "source": "buffer-asset/6b3270f99d8a55e737e6897c",
-   "hook": "movie night with her parents",
-   "angle": "safari"
-  },
-  {
-   "id": "rt-2026-12-31-2030",
-   "channel": "reeltalk-tiktok",
-   "due": "2026-12-31T20:30:00-05:00",
-   "kind": "video",
-   "media": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6952e436995b518a94ea5cd3/6b3270f9c6937b6ae614e7b9"
-   ],
-   "caption": "Couples in the wild, ep. 4: \"you pick.\" \"no, you pick.\" 🐦🍿 Search \"Reel Talk couples\" on the App Store. It's free. #couples #movienight #datenight #whattowatch #couplecomedy",
-   "title": "Couples in the wild, ep. 4",
-   "ai": true,
-   "source": "buffer-asset/6b3270f9c6937b6ae614e7b9",
-   "hook": "you pick, no you pick",
-   "angle": "safari"
-  },
-  {
    "id": "hay-list-01-creation-walk",
    "channel": "haystack-tiktok",
    "due": "2026-12-29T19:30:00-05:00",
