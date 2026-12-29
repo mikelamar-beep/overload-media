@@ -157,7 +157,7 @@
    "app": "Overload",
    "enabled": true,
    "dry_run": false,
-   "daily_cap": 1,
+   "daily_cap": 2,
    "kinds": [
     "video",
     "photos"
