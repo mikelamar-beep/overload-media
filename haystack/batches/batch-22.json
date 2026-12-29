@@ -1,0 +1,149 @@
+{
+ "note": "Batch 22 (Dec 29, 2026): 8 ideas, 2 kept (chat skits; 200 skit is on Jan 3). Dropped at idea stage: accountability-partner date one (no payoff), liked-my-story-during-sermon (weak payoff, repeats 195), potluck dish assignment (repeats 192/193), Pathfinder knot pun (repeats 138), meet-my-parents-bring-a-dish (repeats 199), Sabbath school teacher crush (repeats 141/155). Voices Kokoro (ElevenLabs credits used up until reset ~Jan 5), so ai true.",
+ "approved": true,
+ "app_store_url": "https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+ "videos": [
+  {
+   "id": "204-chat-church-directory",
+   "style": "chat",
+   "angle": "chat",
+   "voice": "af_heart",
+   "music": 1081,
+   "chat_name": "Mom",
+   "thread": [
+    {
+     "from": "me",
+     "text": "I got a cute guy's number from the church directory. Is that weird?"
+    },
+    {
+     "from": "them",
+     "text": "Which page?"
+    },
+    {
+     "from": "me",
+     "text": "...fourteen?"
+    },
+    {
+     "from": "them",
+     "text": "That's how I met your father."
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "TEXT THREAD",
+     "text": "I got his number from the church directory.",
+     "dur": 1.5,
+     "say": "I got his number from the church directory.",
+     "voice": "af_heart",
+     "hook": true,
+     "size": 118
+    },
+    {
+     "chat": 1,
+     "dur": 1.2,
+     "say": "Is that weird?",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 2,
+     "dur": 1.0,
+     "say": "Which page?",
+     "voice": "af_bella"
+    },
+    {
+     "chat": 3,
+     "dur": 1.0,
+     "say": "Fourteen?",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 4,
+     "dur": 1.8,
+     "say": "That's how I met your father.",
+     "voice": "af_bella"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Would you ever use the church directory? 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #churchlife #adventisthumor #christiansingles",
+   "facebook": "Would you ever use the church directory? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true,
+   "ai": true
+  },
+  {
+   "id": "205-chat-praying-for-you",
+   "style": "chat",
+   "angle": "chat",
+   "voice": "af_heart",
+   "music": 659,
+   "chat_name": "Bestie",
+   "thread": [
+    {
+     "from": "me",
+     "text": "He texted me \"Praying for you.\" That's it."
+    },
+    {
+     "from": "them",
+     "text": "Romantic or friend zone?"
+    },
+    {
+     "from": "me",
+     "text": "He's praying for my \"direction.\""
+    },
+    {
+     "from": "them",
+     "text": "Girl. That's the friend zone with a Bible verse."
+    }
+   ],
+   "scenes": [
+    {
+     "card": "gold",
+     "label": "TEXT THREAD",
+     "text": "He texted: Praying for you. That's it.",
+     "dur": 1.5,
+     "say": "He texted: Praying for you. That's it.",
+     "voice": "af_heart",
+     "hook": true,
+     "size": 124
+    },
+    {
+     "chat": 1,
+     "dur": 1.8,
+     "say": "He texted, praying for you. That's it.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 2,
+     "dur": 1.4,
+     "say": "Romantic or friend zone?",
+     "voice": "af_bella"
+    },
+    {
+     "chat": 3,
+     "dur": 1.5,
+     "say": "He's praying for my direction.",
+     "voice": "af_heart"
+    },
+    {
+     "chat": 4,
+     "dur": 2.3,
+     "say": "Girl. That's the friend zone with a Bible verse.",
+     "voice": "af_bella"
+    }
+   ],
+   "end": {
+    "line": "Meet Adventist singles who get it.",
+    "say": "Haystack. Search Haystack Adventist Dating on the App Store."
+   },
+   "tiktok": "Romantic or friend zone? Be honest 😂👇\n\nAdventist humor for SDA singles. Seventh-day Adventist dating app.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #adventisthumor #christiansingles",
+   "facebook": "Romantic or friend zone? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "sfx": true,
+   "ai": true
+  }
+ ]
+}
