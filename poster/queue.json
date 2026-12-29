@@ -1868,6 +1868,19 @@
    "caption": "What's your secret haystack topping? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
    "source": "haystack/lists"
+  },
+  {
+   "id": "overload-reddit-20270108",
+   "channel": "overload-reddit",
+   "due": "2027-01-08T12:10:00-05:00",
+   "kind": "text",
+   "media": [],
+   "caption": "",
+   "reddit": {
+    "title": "How many weeks do you stay on one program before deciding it isn't working?",
+    "body": "I'm building a workout planner on my own, and one thing I keep going back and forth on is how long to give a program. Switch too early and you never see what it would have done; stay too long and you can spend months spinning your wheels. Some people say give anything at least 8 to 12 weeks, others watch whether their main lifts are still going up week to week. What's your rule for when to stick with a program and when to change it?",
+    "sr": "u/Ok-Counter-290"
+   }
   }
  ]
 }
