@@ -2011,5 +2011,23 @@
    "sr": "u/Ok-Counter-290",
    "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1ywlca0"
   }
+ },
+ "ovl-form-hammer-swing": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-form-hammer-swing@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-29T12:21:22-05:00",
+  "result": {
+   "post_id": "17878061124643012"
+  }
+ },
+ "ovl-form-hammer-swing@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-29T12:21:30-05:00",
+  "result": {
+   "post_id": "3038913573126508"
+  }
  }
 }
