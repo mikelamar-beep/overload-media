@@ -247,3 +247,5 @@
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-28T15:40:37-05:00"}
 {"id": "hayfb-197-skit-broccoli-bake", "channel": "haystack-facebook", "post_id": "4676330592635711", "event": "posted", "at": "2026-12-28T19:30:37-05:00"}
 {"id": "hay-197-skit-broccoli-bake@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-28T19:30:37-05:00"}
+{"id": "rt-2026-12-28-2030@reeltalk-instagram", "channel": "reeltalk-instagram", "post_id": "17922247446591306", "event": "posted", "at": "2026-12-28T20:31:08-05:00"}
+{"id": "rt-2026-12-28-2030@reeltalk-facebook", "channel": "reeltalk-facebook", "post_id": "1610902444178599", "event": "posted", "at": "2026-12-28T20:31:17-05:00"}

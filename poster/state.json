@@ -1970,5 +1970,23 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "rt-2026-12-28-2030": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "rt-2026-12-28-2030@reeltalk-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-28T20:31:08-05:00",
+  "result": {
+   "post_id": "17922247446591306"
+  }
+ },
+ "rt-2026-12-28-2030@reeltalk-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-28T20:31:17-05:00",
+  "result": {
+   "post_id": "1610902444178599"
+  }
  }
 }
