@@ -2043,5 +2043,24 @@
    "comments": 0,
    "at": 1798588822
   }
+ },
+ "hay-list-01-creation-walk": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hayfb-list-01-creation-walk": {
+  "status": "posted",
+  "posted_at": "2026-12-29T19:30:35-05:00",
+  "result": {
+   "post_id": "1208976358455558"
+  }
+ },
+ "hay-list-01-creation-walk@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-29T19:30:21-05:00",
+  "dry_run": true,
+  "result": {
+   "note": "dry run"
+  }
  }
 }
