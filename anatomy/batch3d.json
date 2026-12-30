@@ -322,5 +322,28 @@
   ],
   "say": "Heavy or light? A review of 21 studies found similar muscle growth from both, when sets went to failure.",
   "lift": "incline"
+ },
+ {
+  "id": "3d-lateral-wrists",
+  "rep": "lateral-rep-shorts",
+  "dy": 215,
+  "end": "map",
+  "hook": [
+   "LATERAL RAISES:",
+   "WATCH YOUR WRISTS"
+  ],
+  "music": "04-shoulder-day.mp4",
+  "worked": [
+   "shoulders"
+  ],
+  "label": "lateral raises",
+  "hl": [
+   "wrists",
+   "elbows",
+   "shoulder",
+   "level"
+  ],
+  "say": "Lateral raises? Watch your wrists. They shouldn't rise above your elbows. Keep them level as your arms reach shoulder height.",
+  "lift": "lateral"
  }
 ]
