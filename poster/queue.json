@@ -1894,6 +1894,20 @@
         "body": "I'm building a workout planner on my own, and one thing I keep going back and forth on is how long to give a program. Switch too early and you never see what it would have done; stay too long and you can spend months spinning your wheels. Some people say give anything at least 8 to 12 weeks, others watch whether their main lifts are still going up week to week. What's your rule for when to stick with a program and when to change it?",
         "sr": "u/Ok-Counter-290"
       }
+    },
+    {
+      "id": "ovl-3d-lateral-wrists",
+      "channel": "overload-tiktok",
+      "due": "2027-01-07T12:15:00-05:00",
+      "kind": "video",
+      "media": [
+        "anatomy/videos/3d-lateral-wrists.mp4"
+      ],
+      "caption": "Save this for shoulder day 💪 Lateral raises: don't let your wrists rise above your elbows, and stop when your arms are level with your shoulders (WebMD and Muscle & Strength lateral raise guides). Overload (Gym Workout Planner on the App Store) shows every muscle you hit. Model and video made with AI. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
+      "ai": true,
+      "angle": "AI muscle / map ending",
+      "source": "3d-lateral-wrists",
+      "buffer_post": "6b356dec1ce30ac4b71bd2bb"
     }
   ]
 }
