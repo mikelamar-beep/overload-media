@@ -2068,5 +2068,23 @@
   "result": {
    "note": "dry run"
   }
+ },
+ "ovl-3d-incline-45": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-3d-incline-45@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-30T12:21:00-05:00",
+  "result": {
+   "post_id": "18099710483694018"
+  }
+ },
+ "ovl-3d-incline-45@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2026-12-30T12:21:08-05:00",
+  "result": {
+   "post_id": "1196343812942908"
+  }
  }
 }
