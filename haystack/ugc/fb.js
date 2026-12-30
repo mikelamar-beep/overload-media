@@ -14,7 +14,7 @@ Object.assign(D,window.__DOCS||{});
 const subs=new Set(); window.__stamp=(p,ms)=>Object.assign(D[p],{at:new Timestamp(ms)});const ping=()=>setTimeout(()=>subs.forEach(f=>f()),0);
 const res=(v)=>v&&v.__ts?Timestamp.now():v&&v.__union?v.__union:v;
 const put=(path,data,merge)=>{const cur=merge?{...(D[path]||{})}:{};for(const[k,v]of Object.entries(data)){if(k.includes('.')){const[a,b]=k.split('.');cur[a]={...(cur[a]||{}),[b]:res(v)};}else cur[k]=v&&v.__union?[...new Set([...(cur[k]||[]),...v.__union])]:res(v);}D[path]=cur;ping();};
-const snapDoc=(path)=>({id:path.split('/').pop(),exists:()=>path in D,data:()=>D[path],ref:{path}});
+const snapDoc=(path)=>({id:path.split('/').pop(),exists:()=>path in D,data:()=>D[path],ref:{path},metadata:{hasPendingWrites:false}});
 const runQ=(q)=>{let L=Object.keys(D).filter(k=>k.startsWith(q.path+'/')&&k.slice(q.path.length+1).indexOf('/')<0).map(snapDoc);
  for(const c of q.cs||[]){if(c.t==='w')L=L.filter(d=>{const v=d.data()[c.f];return c.o==='=='?v===c.v:c.o==='in'?c.v.includes(v):c.o==='array-contains'?(v||[]).includes(c.v):true;});if(c.t==='o')L.sort((a,b)=>{const x=a.data()[c.f],y=b.data()[c.f];const m=(x?.toMillis?.()??x??0)-(y?.toMillis?.()??y??0);return c.d==='desc'?-m:m;});if(c.t==='l')L=L.slice(0,c.n);}
  return{docs:L,size:L.length,empty:!L.length,forEach:f=>L.forEach(f)};};
@@ -34,7 +34,7 @@ module.exports={Timestamp,
  getDoc:async(r)=>snapDoc(r.path),getDocs:async(q)=>runQ(q),
  setDoc:async(r,d,o)=>put(r.path,d,!!o),updateDoc:async(r,d)=>put(r.path,d,true),deleteDoc:async(r)=>{delete D[r.path];ping();},
  addDoc:async(c,d)=>{const p=c.path+'/m'+(++auto);put(p,d);return{id:'m'+auto,path:p};},
- onSnapshot:(q,f)=>{let last;const run=()=>{const s=q.cs?runQ(q):(q.path.split('/').length%2?runQ(q):snapDoc(q.path));const key=JSON.stringify(s.docs?s.docs.map(d=>[d.id,d.data()]):s.data()||null);if(key!==last){last=key;f(s);}};subs.add(run);setTimeout(run,0);return()=>subs.delete(run);},
+ onSnapshot:(q,...a)=>{const f=a.find(x=>typeof x==='function');let last;const run=()=>{const s=q.cs?runQ(q):(q.path.split('/').length%2?runQ(q):snapDoc(q.path));const key=JSON.stringify(s.docs?s.docs.map(d=>[d.id,d.data()]):s.data()||null);if(key!==last){last=key;f(s);}};subs.add(run);setTimeout(run,0);return()=>subs.delete(run);},
  serverTimestamp:()=>({__ts:1}),arrayUnion:(...v)=>({__union:v}),arrayRemove:()=>({__union:[]}),increment:(n)=>n,deleteField:()=>undefined,
  writeBatch:()=>{const ops=[];const b={set:(r,d,o)=>(ops.push(()=>put(r.path,d,!!o)),b),update:(r,d)=>(ops.push(()=>put(r.path,d,true)),b),delete:(r)=>(ops.push(()=>delete D[r.path]),b),commit:async()=>{ops.forEach(f=>f());ping();}};return b;},
  getFunctions:()=>({}),connectFunctionsEmulator(){},httpsCallable:(f,n)=>async(d)=>{const c=calls[n];if(!c)throw Object.assign(new Error('demo: '+n),{code:'unavailable'});return{data:c(d)};},

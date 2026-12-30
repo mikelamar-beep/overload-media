@@ -1,0 +1,122 @@
+{
+ "id": "list-05-skip-the-nap",
+ "hook": [
+  "3 Sabbath dates",
+  "worth skipping a nap"
+ ],
+ "music": 657,
+ "lines": [
+  {
+   "part": "hook",
+   "say": "Three Sabbath dates worth skipping your nap. Number one comes with date two.",
+   "clip": [
+    48752,
+    3,
+    0.5
+   ]
+  },
+  {
+   "part": "item",
+   "number": 3,
+   "label": "Eat with someone",
+   "say": "Three. Invite whoever would eat lunch alone.",
+   "cap_from": 1,
+   "clip": [
+    40331,
+    0.2,
+    0.2
+   ]
+  },
+  {
+   "part": "item",
+   "number": 2,
+   "label": "Psalm, then a view",
+   "say": "Two. Read a psalm, then go find that view.",
+   "cap_from": 1,
+   "clip": [
+    [
+     48607,
+     2,
+     0.5
+    ],
+    [
+     4897,
+     2,
+     0.5,
+     "view"
+    ]
+   ],
+   "tease": "Number 1 is next"
+  },
+  {
+   "part": "item",
+   "number": 1,
+   "label": "Trade prayer requests",
+   "say": "One. Trade prayer requests. Next Sabbath, ask how it went.",
+   "cap_from": 1,
+   "clip": [
+    22855,
+    2,
+    0.2
+   ],
+   "gap": 0.5
+  },
+  {
+   "part": "app",
+   "say": "On Haystack, open the calendar, tap park picnic. Sent.",
+   "speed": 1.05,
+   "gap": 0.75
+  },
+  {
+   "part": "close",
+   "say": "So, nap or date?",
+   "gap": 0.45
+  }
+ ],
+ "app": {
+  "scene": "sheet",
+  "match": "woman",
+  "clip": 9181,
+  "clip_tap": 5.7,
+  "ideas": [
+   "picnic",
+   "nature-walk"
+  ],
+  "chat": [
+   [
+    "her",
+    "Sabbath afternoon sounds perfect 🌿"
+   ],
+   [
+    "me",
+    "Same! Where should we go?"
+   ]
+  ],
+  "taps": [
+   [
+    [
+     "calendar",
+     0.05
+    ],
+    "📅",
+    "dot"
+   ],
+   [
+    [
+     "picnic",
+     0.1
+    ],
+    "A park picnic",
+    "finger"
+   ]
+  ],
+  "reply": [
+   "I'm in 😄 I'll bring the blanket",
+   [
+    "Sent",
+    0.8
+   ]
+  ]
+ },
+ "caption": "Would you skip your Sabbath nap for a date? 👇\n\nSabbath date ideas for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #dateideas #sabbathnap"
+}
