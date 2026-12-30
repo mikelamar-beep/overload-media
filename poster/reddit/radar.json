@@ -126,6 +126,22 @@
    "status": "drafted"
   },
   {
+   "id": "Overload:1ytixqf",
+   "app": "Overload",
+   "url": "https://www.reddit.com/r/beginnerfitness/comments/1ytixqf/an_exercisefitness_app_you_swear_by/",
+   "title": "An exercise/fitness app you swear by?",
+   "subreddit": "beginnerfitness",
+   "author": "soapymerry",
+   "created": "2026-12-25T20:20:13+00:00",
+   "comments": 84,
+   "score": 11,
+   "snippet": "Turning 30, beginner, wants an app to build an exercise routine and track fitness; willing to pay.",
+   "query": "manual (vidIQ Reddit search; radar sources down)",
+   "fit": 0,
+   "first_seen": "2026-12-30T12:05+00:00",
+   "status": "drafted"
+  },
+  {
    "id": "Haystack:1yvvw2h",
    "app": "Haystack",
    "url": "https://www.reddit.com/r/TrueChristian/comments/1yvvw2h/dating_as_a_christian/",
@@ -174,22 +190,6 @@
    "status": "drafted"
   },
   {
-   "id": "Overload:1ytixqf",
-   "app": "Overload",
-   "url": "https://www.reddit.com/r/beginnerfitness/comments/1ytixqf/an_exercisefitness_app_you_swear_by/",
-   "title": "An exercise/fitness app you swear by?",
-   "subreddit": "beginnerfitness",
-   "author": "soapymerry",
-   "created": "2026-12-25T20:20:13+00:00",
-   "comments": 84,
-   "score": 11,
-   "snippet": "Turning 30, beginner, wants an app to build an exercise routine and track fitness; willing to pay.",
-   "query": "manual (vidIQ Reddit search; radar sources down)",
-   "fit": 0,
-   "first_seen": "2026-12-30T12:05+00:00",
-   "status": "drafted"
-  },
-  {
    "id": "Overload:1ysh0tq",
    "app": "Overload",
    "url": "https://www.reddit.com/r/beginnerfitness/comments/1ysh0tq/what_should_beginners_focus_on_in_their_first/",
@@ -206,7 +206,7 @@
    "status": "drafted"
   }
  ],
- "updated": "2026-12-30T11:13+00:00",
+ "updated": "2026-12-30T21:39+00:00",
  "errors": [
   "Overload: every free source failed (arctic-shift, pullpush, reddit-rss)",
   "Haystack: every free source failed (arctic-shift, pullpush, reddit-rss)"
