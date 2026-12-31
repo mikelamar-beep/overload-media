@@ -297,3 +297,6 @@
 {"id": "ovl-3d-lateral-fix@overload-instagram", "channel": "overload-instagram", "post_id": "18008842415809904", "event": "posted", "at": "2026-12-31T12:20:52-05:00"}
 {"id": "ovl-3d-lateral-fix@overload-facebook", "channel": "overload-facebook", "post_id": "1201546402416468", "event": "posted", "at": "2026-12-31T12:20:58-05:00"}
 {"id": "hayfb-wb-01-three-circles", "channel": "haystack-facebook", "post_id": "1911922306892042", "event": "posted", "at": "2026-12-31T12:30:34-05:00"}
+{"channel": "overload-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T17:20:31-05:00"}
+{"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T17:20:32-05:00"}
+{"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T17:20:33-05:00"}
