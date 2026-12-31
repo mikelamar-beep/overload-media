@@ -345,5 +345,28 @@
   ],
   "say": "Lateral raises? Watch your wrists. They shouldn't rise above your elbows. Keep them level as your arms reach shoulder height.",
   "lift": "lateral"
+ },
+ {
+  "id": "3d-lateral-mistake",
+  "rep": "lateral-rep-shorts",
+  "dy": 215,
+  "end": "phone",
+  "hook": [
+   "STOP MAKING THIS",
+   "LATERAL RAISE MISTAKE"
+  ],
+  "music": "04-shoulder-day.mp4",
+  "worked": [
+   "shoulders"
+  ],
+  "label": "lateral raises",
+  "hl": [
+   "mistake",
+   "heavy",
+   "swinging",
+   "slowly"
+  ],
+  "say": "Stop making this lateral raise mistake. Going too heavy. Pick a weight you can lift without swinging, then lower it slowly.",
+  "lift": "lateral"
  }
 ]
