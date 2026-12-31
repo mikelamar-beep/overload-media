@@ -1,8 +1,93 @@
-[{"id":"tier-chest","lift":"incline","music":"09-chest-day.mp4",
- "hook":["RANKING CHEST LIFTS","WHERE'S FLAT BENCH?"],
- "clips":[
-  {"src":"chest-1-flat","say":"Flat bench. What tier? B tier. B?! Everybody benches. Nobody trains upper chest.","chips":[["FLAT BENCH","B"]],"tail":0.35},
-  {"src":"chest-2-incline","say":"Incline dumbbell press? S tier. Big stretch, hits your upper chest. Cable fly? A tier. Perfect finisher.","chips":[["INCLINE DB PRESS","S"],["CABLE FLY","A"]],"tail":0.3},
-  {"src":"chest-3-bounce","say":"Bouncing the bar off your chest? F tier. That's not a lift. That's a trampoline.","chips":[["BOUNCING THE BAR","F"]],"tail":0.8},
-  {"src":"chest-4-grow","say":"So what actually grows your chest? Beating last week. One more rep, or five more pounds. Log every set.","chips":[],"tail":0.2,"phone":"log"}],
- "end":[["set","LOG EVERY SET"],["progress","SEE IT GO UP"]]}]
+[
+ {
+  "id": "tier-chest",
+  "lift": "incline",
+  "music": "09-chest-day.mp4",
+  "hook": [
+   "RANKING CHEST LIFTS",
+   "WHERE'S FLAT BENCH?"
+  ],
+  "clips": [
+   {
+    "src": "chest-1-flat",
+    "say": "Flat bench. What tier? B tier. B?! Everybody benches. Nobody trains upper chest.",
+    "chips": [
+     [
+      "FLAT BENCH",
+      "B"
+     ]
+    ],
+    "tail": 0.35
+   },
+   {
+    "src": "chest-2-incline",
+    "say": "Incline dumbbell press? S tier. Hits your upper chest. Cable fly? A tier. Now go log it.",
+    "chips": [
+     [
+      "INCLINE DB PRESS",
+      "S"
+     ],
+     [
+      "CABLE FLY",
+      "A"
+     ]
+    ],
+    "tail": 0.2,
+    "phone": "log"
+   }
+  ],
+  "end": [
+   [
+    "set",
+    "LOG EVERY SET"
+   ],
+   [
+    "progress",
+    "SEE IT GO UP"
+   ]
+  ]
+ },
+ {
+  "id": "tier-chest-f",
+  "lift": "incline",
+  "music": "09-chest-day.mp4",
+  "hook": [
+   "RANKING CHEST LIFTS",
+   "ONE GETS AN F"
+  ],
+  "clips": [
+   {
+    "src": "chest-3-bounce",
+    "say": "Dips? A tier. Bouncing the bar off your chest? F tier. That's a trampoline.",
+    "chips": [
+     [
+      "DIPS",
+      "A"
+     ],
+     [
+      "BOUNCING THE BAR",
+      "F"
+     ]
+    ],
+    "tail": 0.8
+   },
+   {
+    "src": "chest-4-grow",
+    "say": "So what actually grows your chest? Beating last week. One more rep, or five more pounds. Log every set.",
+    "chips": [],
+    "tail": 0.2,
+    "phone": "log"
+   }
+  ],
+  "end": [
+   [
+    "set",
+    "LOG EVERY SET"
+   ],
+   [
+    "progress",
+    "SEE IT GO UP"
+   ]
+  ]
+ }
+]
