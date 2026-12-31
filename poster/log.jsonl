@@ -282,3 +282,4 @@
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-30T16:46:25-05:00"}
 {"id": "hayfb-list-02-longest-married", "channel": "haystack-facebook", "post_id": "1736744108154727", "event": "posted", "at": "2026-12-30T19:30:32-05:00"}
 {"id": "hay-list-02-longest-married@haystack-instagram", "channel": "haystack-instagram", "kind": "video", "media": 1, "event": "dry_run_post", "at": "2026-12-30T19:30:32-05:00"}
+{"id": "haystack-reddit-20261230", "channel": "haystack-reddit", "post_id": "79eaa6a6-b93a-40ca-886b-47edde62885a", "sr": "u/Ok-Counter-290", "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1yxqj6k", "event": "posted", "at": "2026-12-30T19:50:28-05:00"}
