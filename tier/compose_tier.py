@@ -10,7 +10,7 @@ from PIL import Image,ImageDraw,ImageFont
 D=pathlib.Path(__file__).resolve().parent; ROOT=D.parent; sys.path.insert(0,str(ROOT/'anatomy'))
 import compose_v2 as C
 W,H,FPS=C.W,C.H,C.FPS; norm=lambda w: re.sub(r'\W','',w.lower())
-COL={'S':(255,107,26),'A':(240,180,41),'B':(92,132,168),'F':(168,44,40)}; ROWS='SABF'; BX,BY,RH,LW=60,130,94,112
+COL={'S':(255,107,26),'A':(240,180,41),'B':(92,132,168),'F':(168,44,40)}; ROWS='SABF'; BX,BY,RH,LW=60,96,88,112
 def chip(t):
     f=ImageFont.truetype(C.R.ANTON,50); w=int(f.getlength(t))+44; im=Image.new('RGBA',(w*2,140),(0,0,0,0)); d=ImageDraw.Draw(im)
     d.rounded_rectangle((0,0,w*2-1,139),24,fill=(245,245,242,255)); d.text((w,70),t,font=ImageFont.truetype(C.R.ANTON,100),fill=(14,16,18,255),anchor='mm'); return np.array(im.resize((w,70),Image.LANCZOS))
