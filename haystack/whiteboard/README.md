@@ -9,3 +9,9 @@ Mike shared a @lacedmedia tier list that ranks both formats S tier: "Try clone v
 - Still 5 credits (Muse Image 2) + 8 s H3 Move 720p, Non Turbo, two takes, 120 credits: both from Suno's Visuals credits. Ask Mike before spending more.
 - The workspace can't download from Suno. Mike saves the take from its suno.com link and attaches it.
 - 01-friday-night takes: https://suno.com/visual/ast_01a2cc54-79ce-7316-a476-e9181a116d2f and https://suno.com/visual/ast_01a2cc54-79c5-7e64-baaa-713feaf74b59
+
+## Rules from Mike (Dec 31, 2026)
+- **Make video in Google Flow, not Suno.** It is signed in (mikelamar@gmail.com, Plus plan) in the Claude app's built-in browser. Credits are monthly now (136 left on Dec 31, reset Jan 31). Stills 0, Omni 1.2 Flash 720p 8 s = 24, Veo 3.1 Lite 8 s = 10. Mike has to press Save in the Mac Save window after a download.
+- Say "the Sabbath" ("That's the Sabbath"), never "that is Sabbath" or "keep Sabbath".
+- A clone video must never look like it recommends the bad advice: make it a real argument, label both sides, put a red X on the bad line, end on the right answer. Friday night is during the Sabbath; Saturday night after sundown is fine.
+- 01-three-circles ends with "Is distance really a dealbreaker when it's your forever?"
