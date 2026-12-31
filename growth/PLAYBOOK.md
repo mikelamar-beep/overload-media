@@ -1,5 +1,8 @@
 # TikTok growth playbook: Overload, Haystack + Reel Talk (Dec 13, 2026)
 
+## HAYSTACK: DON'T CALL OUT AI (Mike, Dec 31, 2026)
+Never write "made with AI" or similar in a Haystack video, caption or comment. Realistic AI video still needs each platform's own label: Buffer `isAiGenerated: true` on TikTok, and `"ai_label": true` on the queue.json entries (Post HQ then sets Instagram's and Facebook's built-in label, and adds a caption line only if the platform refuses it). Never post realistic AI video without that label: TikTok can remove it and Instagram stops recommending it.
+
 ## HAYSTACK LIST SERIES (Mike, Dec 28, 2026): make these first
 Mike: "Ideas type content seem to be working the best on TikTok. Lean into more of that… then end with Haystack, showing the app and functionality."
 - **Main format:** numbered list (3, 4, 5 or 7), payoff last, then a real hand using the real app, a question, logo card. How: `haystack/lists/README.md`. The presenter format below is the second choice.

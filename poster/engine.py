@@ -262,6 +262,26 @@ def tt_post(ch, p, tokens, opts=None):
 
 
 # ---------- Facebook ----------
+AI_LINE = "Video made with AI."
+
+def fb_ai_label(ch, p, page, post_id, token):
+    """Turn on Facebook's own AI label (Graph API v27+, only possible after publishing). If Facebook refuses it,
+    disclose in the caption instead. Never raises: the post is already out, and a retry would double it."""
+    pid = post_id if "_" in str(post_id) else f"{page}_{post_id}"
+    try:
+        r = requests.post(f"https://graph.facebook.com/v27.0/{pid}", timeout=60,
+                          params={"access_token": token, "is_ai_generated": "true"}).json()
+        if r.get("success") is True:
+            log("ai_label", id=p["id"], channel=ch); return
+        log("ai_label_fallback", id=p["id"], channel=ch, error=str(r)[:300])
+        key = "description" if p["kind"] == "video" else "message"
+        r = requests.post(f"{FB}/{post_id}", timeout=60,
+                          params={"access_token": token, key: p["caption"] + "\n\n" + AI_LINE}).json()
+        if r.get("success") is not True:
+            log("ai_label_missing", id=p["id"], channel=ch, error=str(r)[:300])
+    except Exception as e:  # noqa: BLE001
+        log("ai_label_missing", id=p["id"], channel=ch, error=str(e)[:300])
+
 def fb_post(ch, p, tokens):
     t = tokens.get(ch)
     if not t:
@@ -292,6 +312,8 @@ def fb_post(ch, p, tokens):
         if "id" not in r:
             raise RuntimeError(f"Facebook feed post: {r}")
         post_id = r["id"]
+    if p.get("ai_label"):
+        fb_ai_label(ch, p, page, post_id, token)
     if p.get("first_comment"):
         time.sleep(5)
         requests.post(f"{FB}/{post_id}/comments", timeout=60, params={"access_token": token, "message": p["first_comment"]})
@@ -316,7 +338,13 @@ def ig_post(ch, p, tokens):
     ig, token = t["ig_id"], t["page_token"]
     cap = p["caption"][:2200]
     def create(**kw):
-        r = requests.post(f"{FB}/{ig}/media", timeout=60, params={"access_token": token, **kw}).json()
+        label = bool(p.get("ai_label")) and "is_carousel_item" not in kw  # Instagram's own AI label, not a caption line
+        r = requests.post(f"{FB}/{ig}/media", timeout=60, params={"access_token": token, **kw,
+                          **({"is_ai_generated": "true"} if label else {})}).json()
+        if label and "id" not in r and "is_ai_generated" in json.dumps(r):  # label refused: disclose in the caption instead
+            log("ai_label_fallback", id=p["id"], channel=ch, error=str(r)[:300])
+            r = requests.post(f"{FB}/{ig}/media", timeout=60, params={"access_token": token, **kw,
+                              "caption": (kw.get("caption", "")[:2150] + "\n\n" + AI_LINE)}).json()
         if "id" not in r:
             raise RuntimeError(f"Instagram media: {r}")
         return r["id"]
