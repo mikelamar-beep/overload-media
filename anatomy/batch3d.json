@@ -368,5 +368,32 @@
   ],
   "say": "Stop making this lateral raise mistake. Going too heavy. Pick a weight you can lift without swinging, then lower it slowly.",
   "lift": "lateral"
+ },
+ {
+  "id": "3d-incline-rest",
+  "rep": "incline-rep-chest",
+  "dy": 60,
+  "end": "map",
+  "hook": [
+   "REST 1 MINUTE",
+   "OR 3?"
+  ],
+  "music": "09-chest-day.mp4",
+  "worked": [
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "label": "incline press",
+  "hl": [
+   "one",
+   "three",
+   "minutes",
+   "stronger",
+   "bench",
+   "2016"
+  ],
+  "say": "Rest one minute or three? In a 2016 study, trained men who rested three minutes got stronger on bench and squat.",
+  "lift": "incline"
  }
 ]

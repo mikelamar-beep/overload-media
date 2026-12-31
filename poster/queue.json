@@ -1968,7 +1968,7 @@
     {
       "id": "ovl-3d-incline-works",
       "channel": "overload-tiktok",
-      "due": "2027-01-09T12:15:00-05:00",
+      "due": "2027-01-10T12:15:00-05:00",
       "kind": "video",
       "media": [
         "anatomy/videos/3d-incline-works.mp4"
@@ -1982,7 +1982,7 @@
     {
       "id": "ovl-3d-lateral-height",
       "channel": "overload-tiktok",
-      "due": "2027-01-10T12:15:00-05:00",
+      "due": "2027-01-09T12:15:00-05:00",
       "kind": "video",
       "media": [
         "anatomy/videos/3d-lateral-height.mp4"
@@ -1992,6 +1992,19 @@
       "angle": "AI muscle / phone ending",
       "source": "batch3d",
       "buffer_post": "6b1d4a55669944ad5fd6861e"
+    },
+    {
+      "id": "ovl-3d-incline-rest",
+      "channel": "overload-tiktok",
+      "due": "2027-01-08T12:15:00-05:00",
+      "kind": "video",
+      "media": [
+        "anatomy/videos/3d-incline-rest.mp4"
+      ],
+      "caption": "Save this for chest day 💪 Rest 1 minute or 3? In a 2016 study of 21 trained men (Schoenfeld et al., J Strength Cond Res), 3-minute rests between sets built more bench and squat strength over 8 weeks than 1-minute rests. Overload (Gym Workout Planner on the App Store) tracks every set. #gymtok #restperiods #chestday #inclinepress #gymscience",
+      "ai": true,
+      "angle": "AI muscle / map ending",
+      "source": "3d-incline-rest"
     }
   ]
 }
