@@ -1690,30 +1690,30 @@
       "source": "haystack/whiteboard"
     },
     {
-      "id": "hay-list-04-before-date-two",
+      "id": "hay-flow-01-haystack-mountain",
       "channel": "haystack-tiktok",
       "due": "2026-12-31T19:30:00-05:00",
       "kind": "video",
       "media": [
-        "haystack/videos/lists/list-04-before-date-two.mp4"
+        "haystack/flow/videos/haystack-mountain.mp4"
       ],
-      "caption": "What's your Sabbath like when nobody from church is around? 👇\n\nFirst date questions for Adventist singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #sabbath #firstdate #datingquestions",
+      "caption": "Who at your church would be holding the casserole? 👇😂\n\nDating as a Seventh-day Adventist is finding a needle in a haystack.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\nPeople and scene made with AI.\n#sdasingles #adventist #adventistdating #christiandating #needleinahaystack",
       "ai": true,
-      "angle": "list",
-      "source": "haystack/lists",
-      "buffer_post": "6b32eeab5a6ad1030a051a51"
+      "angle": "flow",
+      "source": "haystack/flow",
+      "buffer_post": "6b367896897ea2906623d9a1"
     },
     {
-      "id": "hayfb-list-04-before-date-two",
+      "id": "hayfb-flow-01-haystack-mountain",
       "channel": "haystack-facebook",
       "due": "2026-12-31T19:30:00-05:00",
       "kind": "video",
       "media": [
-        "haystack/videos/lists/list-04-before-date-two.mp4"
+        "haystack/flow/videos/haystack-mountain.mp4"
       ],
-      "caption": "What's your Sabbath like when nobody from church is around? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+      "caption": "Who at your church would be holding the casserole? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇\n\nPeople and scene made with AI.",
       "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
-      "source": "haystack/lists"
+      "source": "haystack/flow"
     },
     {
       "id": "overload-reddit-20270101",

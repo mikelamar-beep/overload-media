@@ -648,7 +648,8 @@
       "date": "2026-12-31",
       "time": "19:30",
       "tiktok": "6b32eeab5a6ad1030a051a51",
-      "facebook": "posthq"
+      "facebook": "posthq",
+      "benched": "2026-12-31 Mike: replaced by flow-01-haystack-mountain; Buffer draft 6b32eeab5a6ad1030a051a51"
     },
     "list-03-sabbaths-over": {
       "date": "2027-01-02",
@@ -674,6 +675,12 @@
       "date": "2027-01-03",
       "time": "19:30",
       "tiktok": "6b35632d2d966fc1e3cc547d",
+      "facebook": "posthq"
+    },
+    "flow-01-haystack-mountain": {
+      "date": "2026-12-31",
+      "time": "19:30",
+      "tiktok": "6b367896897ea2906623d9a1",
       "facebook": "posthq"
     }
   },
