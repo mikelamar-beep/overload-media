@@ -1729,20 +1729,6 @@
       }
     },
     {
-      "id": "ovl-3d-incline-works",
-      "channel": "overload-tiktok",
-      "due": "2027-01-01T12:15:00-05:00",
-      "kind": "video",
-      "media": [
-        "anatomy/videos/3d-incline-works.mp4"
-      ],
-      "caption": "Save this for chest day 💪 Incline dumbbell press: the upper (clavicular) chest is the target, and the front delts and triceps assist (Weight Training Guide exercise breakdown). Overload (Gym Workout Planner on the App Store) picks your exercises. #gymtok #inclinepress #upperchest #chestday #gymtips",
-      "ai": true,
-      "angle": "AI muscle / phone ending",
-      "source": "batch3d",
-      "buffer_post": "6b317b79cd21efd262bc1dfb"
-    },
-    {
       "id": "hay-clone-01-friday-night",
       "channel": "haystack-tiktok",
       "due": "2027-01-01T12:30:00-05:00",
@@ -1825,20 +1811,6 @@
       "caption": "What's your secret haystack topping? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
       "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
       "source": "haystack/lists"
-    },
-    {
-      "id": "ovl-3d-lateral-height",
-      "channel": "overload-tiktok",
-      "due": "2027-01-03T12:15:00-05:00",
-      "kind": "video",
-      "media": [
-        "anatomy/videos/3d-lateral-height.mp4"
-      ],
-      "caption": "Save this for shoulder day 💪 Stop lateral raises when your arms are level with your shoulders, then lower them slowly. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
-      "ai": true,
-      "angle": "AI muscle / phone ending",
-      "source": "batch3d",
-      "buffer_post": "6b1d4a55669944ad5fd6861e"
     },
     {
       "id": "hay-list-05-skip-the-nap",
@@ -1960,6 +1932,62 @@
       "angle": "AI muscle / map ending",
       "source": "3d-lateral-wrists",
       "buffer_post": "6b356dec1ce30ac4b71bd2bb"
+    },
+    {
+      "id": "ovl-tier-chest",
+      "channel": "overload-tiktok",
+      "due": "2027-01-01T12:15:00-05:00",
+      "kind": "video",
+      "media": [
+        "tier/videos/tier-chest.mp4"
+      ],
+      "caption": "Save this for chest day 💪 Incline dumbbell press in S tier, flat bench in B. Where would you put flat bench? Overload (Gym Workout Planner on the App Store) tracks every set. Model and video made with AI. #gymtok #chestday #benchpress #tierlist #gymtips",
+      "ai": true,
+      "angle": "tier interview",
+      "source": "tier",
+      "buffer_post": "6b3676476fcef7f14c9b6eaa"
+    },
+    {
+      "id": "ovl-tier-chest-f",
+      "channel": "overload-tiktok",
+      "due": "2027-01-03T12:15:00-05:00",
+      "kind": "video",
+      "media": [
+        "tier/videos/tier-chest-f.mp4"
+      ],
+      "caption": "Save this for chest day 💪 Dips get an A. Bouncing the bar off your chest gets an F. What actually works: one more rep or five more pounds than last week. Overload (Gym Workout Planner on the App Store) tracks every set. Model and video made with AI. #gymtok #chestday #dips #tierlist #progressiveoverload",
+      "ai": true,
+      "angle": "tier interview",
+      "source": "tier",
+      "buffer_post": "6b3676480ddb17bb3e7edbfb"
+    },
+    {
+      "id": "ovl-3d-incline-works",
+      "channel": "overload-tiktok",
+      "due": "2027-01-09T12:15:00-05:00",
+      "kind": "video",
+      "media": [
+        "anatomy/videos/3d-incline-works.mp4"
+      ],
+      "caption": "Save this for chest day 💪 Incline dumbbell press: the upper (clavicular) chest is the target, and the front delts and triceps assist (Weight Training Guide exercise breakdown). Overload (Gym Workout Planner on the App Store) picks your exercises. #gymtok #inclinepress #upperchest #chestday #gymtips",
+      "ai": true,
+      "angle": "AI muscle / phone ending",
+      "source": "batch3d",
+      "buffer_post": "6b317b79cd21efd262bc1dfb"
+    },
+    {
+      "id": "ovl-3d-lateral-height",
+      "channel": "overload-tiktok",
+      "due": "2027-01-10T12:15:00-05:00",
+      "kind": "video",
+      "media": [
+        "anatomy/videos/3d-lateral-height.mp4"
+      ],
+      "caption": "Save this for shoulder day 💪 Stop lateral raises when your arms are level with your shoulders, then lower them slowly. Overload (Gym Workout Planner on the App Store) tells you when to add weight. #gymtok #lateralraises #shoulderday #sidedelts #gymtips",
+      "ai": true,
+      "angle": "AI muscle / phone ending",
+      "source": "batch3d",
+      "buffer_post": "6b1d4a55669944ad5fd6861e"
     }
   ]
 }

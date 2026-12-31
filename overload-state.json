@@ -396,7 +396,7 @@
    "tiktok": "buffer"
   },
   "anatomy/videos/3d-lateral-height.mp4": {
-   "date": "2027-01-03",
+   "date": "2027-01-10",
    "time": "9:30 AM",
    "tiktok": "buffer"
   },
@@ -406,7 +406,7 @@
    "tiktok": "6b317b794276e63d63b2eda6"
   },
   "anatomy/videos/3d-incline-works.mp4": {
-   "date": "2027-01-01",
+   "date": "2027-01-09",
    "time": "9:30 AM",
    "tiktok": "6b317b79cd21efd262bc1dfb"
   },
@@ -429,6 +429,16 @@
    "date": "2027-01-08",
    "time": "9:30 AM",
    "tiktok": "6b356dec1ce30ac4b71bd2bb"
+  },
+  "tier/videos/tier-chest.mp4": {
+   "date": "2027-01-01",
+   "time": "9:30 AM",
+   "tiktok": "6b3676476fcef7f14c9b6eaa"
+  },
+  "tier/videos/tier-chest-f.mp4": {
+   "date": "2027-01-03",
+   "time": "9:30 AM",
+   "tiktok": "6b3676480ddb17bb3e7edbfb"
   }
  },
  "note_dec17": "Dec 17, 2026: @overloadlifts cut to 2 posts a day (9:30 AM + 6:30 PM ET). 23 queued posts (14 s+ videos, rank carousels, repeats) moved to Buffer drafts, not deleted; 18 kept and rescheduled Dec 23-31."
