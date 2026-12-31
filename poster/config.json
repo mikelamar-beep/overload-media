@@ -170,7 +170,7 @@
    "page_name": "Haystack: SDA Dating App",
    "app": "Haystack",
    "enabled": true,
-   "dry_run": true,
+   "dry_run": false,
    "daily_cap": 6,
    "blackout": "sabbath",
    "kinds": [
@@ -178,7 +178,7 @@
     "photos"
    ],
    "note": "Mirrors every @haystackdatingapp TikTok as a Reel or carousel. Instagram @haystackdatingapp (Business, created Dec 14, 2026 from the Haystack Facebook Page). Goes live by itself after the Connect workflow's test post works.",
-   "go_live_after_test": true
+   "live_since": "2026-12-31T10:39:16-05:00"
   },
   "reeltalk-instagram": {
    "platform": "instagram",

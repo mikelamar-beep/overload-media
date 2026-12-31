@@ -289,3 +289,5 @@
 {"channel": "overload-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T05:00:23-05:00"}
 {"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T05:00:23-05:00"}
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T05:00:24-05:00"}
+{"channel": "haystack-instagram", "event": "connected", "at": "2026-12-31T10:38:34-05:00"}
+{"channel": "haystack-instagram", "test_id": "hay-wb-01-three-circles@haystack-instagram", "post_id": "17919422784286384", "event": "live", "at": "2026-12-31T10:39:16-05:00"}
