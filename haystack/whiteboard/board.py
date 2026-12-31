@@ -8,7 +8,7 @@ HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE+'/../list
 W,H,FPS,SR=1080,1920,30,24000;OUT=sys.argv[1];K=os.environ.get('KOKORO','/tmp/k');SC=os.environ.get('WB_SCREENS','/tmp/c');T='/tmp/wb';os.makedirs(T,exist_ok=True)
 LINES=[('hook','Why does Adventist dating feel impossible?',.1),('a','This circle keeps the Sabbath.',.12),('b','This one wants marriage.',.12),
  ('c','And this one lives near you.',.15),('spot','Your person is this tiny spot.',.35),('grow',"So don't lower your standards. Stretch this circle.",.35),
- ('app','On Haystack, set it to anywhere.',.35),('close','How far would you drive?',.55)]
+ ('app','On Haystack, set it to anywhere.',.35),('close',"Is distance really a dealbreaker when it's your forever?",.55)]
 def voice():
     if os.path.exists(T+'/v.json'):return json.load(open(T+'/v.json'))
     from kokoro_onnx import Kokoro;from faster_whisper import WhisperModel
