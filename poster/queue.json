@@ -1743,6 +1743,32 @@
       "buffer_post": "6b317b79cd21efd262bc1dfb"
     },
     {
+      "id": "hay-clone-01-friday-night",
+      "channel": "haystack-tiktok",
+      "due": "2027-01-01T12:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/whiteboard/videos/clone-01-friday-night.mp4"
+      ],
+      "caption": "Which friend are you: \"it's just dinner\" or \"that's the Sabbath\"? 😂👇\n\nAdventist dating advice: ask for Saturday night, after sundown.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\nModel and video made with AI.\n#sdasingles #adventist #sabbath #adventisthumor #christiandating",
+      "ai": true,
+      "angle": "clone",
+      "source": "haystack/whiteboard",
+      "buffer_post": "6b3674d4e2ea5b48365c0426"
+    },
+    {
+      "id": "hayfb-clone-01-friday-night",
+      "channel": "haystack-facebook",
+      "due": "2027-01-01T12:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/whiteboard/videos/clone-01-friday-night.mp4"
+      ],
+      "caption": "Which friend are you: \"it's just dinner\" or \"that's the Sabbath\"? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇\n\nModel and video made with AI.",
+      "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+      "source": "haystack/whiteboard"
+    },
+    {
       "id": "ovl-3d-incline-how",
       "channel": "overload-tiktok",
       "due": "2027-01-02T12:15:00-05:00",
