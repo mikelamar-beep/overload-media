@@ -3,7 +3,8 @@
 Clips: tier/clips/<src>.mp4, talking clips from Google Flow (Veo 3.1 Lite, 8 s, sound on), all from one start picture. Config: tier/tiers.json.
   python3 tier/compose_tier.py <id>                        -> tier/videos/<id>.mp4 (music) and <id>-voice.mp4 (for TikTok)
   python3 tier/compose_tier.py --still frame.png <id>      -> tier/videos/<id>-preview.png, layout only
-The lifter gives opinions on exercises and never endorses Overload: he isn't a real customer."""
+The lifter gives opinions on exercises and never endorses Overload: he isn't a real customer.
+Never burn an "AI-generated" tag into a video (Mike, Dec 31, 2026). The AI setting on the post itself stays on."""
 import sys,re,json,subprocess,pathlib,cv2,numpy as np
 from PIL import Image,ImageDraw,ImageFont
 D=pathlib.Path(__file__).resolve().parent; ROOT=D.parent; sys.path.insert(0,str(ROOT/'anatomy'))
@@ -28,8 +29,6 @@ def draw(f,t,placed,word,hook):
     if hook is not None:
         C.put(f,hook[0],W/2,1290); C.put(f,hook[1],W/2,1420)
     elif word is not None: C.put(f,word,W/2,1370)
-    C.put(f,AI,W-150,1800,.75)
-_f=ImageFont.truetype(C.AE.INTER_B,30); _i=Image.new('RGBA',(220,50),(0,0,0,0)); ImageDraw.Draw(_i).text((110,25),'AI-generated',font=_f,fill=(255,255,255,255),anchor='mm',stroke_width=2,stroke_fill=(0,0,0,255)); AI=np.array(_i)
 def probe_words(src,say):
     js=D/'words'/f'{src}.json'
     if not js.exists():
