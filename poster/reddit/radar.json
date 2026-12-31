@@ -110,6 +110,22 @@
    "status": "drafted"
   },
   {
+   "id": "Haystack:1yxn380",
+   "app": "Haystack",
+   "url": "https://www.reddit.com/r/dating_advice/comments/1yxn380/how_do_you_avoid_wasting_years_with_someone_who/",
+   "title": "How do you avoid wasting years with someone who isn't serious about marriage?",
+   "subreddit": "dating_advice",
+   "author": "Vmajestic",
+   "created": "2026-12-30T22:18:46+00:00",
+   "comments": 176,
+   "score": 31,
+   "snippet": "How to tell someone genuinely ready for marriage from someone saying what you want to hear.",
+   "query": "manual (vidIQ Reddit search; radar sources down)",
+   "fit": 0,
+   "first_seen": "2026-12-31T12:10+00:00",
+   "status": "drafted"
+  },
+  {
    "id": "Overload:1yv4h67",
    "app": "Overload",
    "url": "https://www.reddit.com/r/workout/comments/1yv4h67/are_workout_apps_actually_worth_using/",
@@ -123,6 +139,22 @@
    "query": "vidiq reddit search (radar down)",
    "fit": 0,
    "first_seen": "2026-12-28T12:05+00:00",
+   "status": "drafted"
+  },
+  {
+   "id": "Haystack:1yukj1w",
+   "app": "Haystack",
+   "url": "https://www.reddit.com/r/ChristianDating/comments/1yukj1w/is_it_over_for_me/",
+   "title": "is it over for me",
+   "subreddit": "ChristianDating",
+   "author": "riri-nyan",
+   "created": "2026-12-27T05:33:09+00:00",
+   "comments": 104,
+   "score": 48,
+   "snippet": "29F, never been in a relationship, no idea how to date or connect.",
+   "query": "manual (vidIQ Reddit search; radar sources down)",
+   "fit": 0,
+   "first_seen": "2026-12-31T12:10+00:00",
    "status": "drafted"
   },
   {
@@ -204,41 +236,9 @@
    "fit": 0,
    "first_seen": "2026-12-30T12:05+00:00",
    "status": "drafted"
-  },
-  {
-   "id": "Haystack:1yukj1w",
-   "app": "Haystack",
-   "url": "https://www.reddit.com/r/ChristianDating/comments/1yukj1w/is_it_over_for_me/",
-   "title": "is it over for me",
-   "subreddit": "ChristianDating",
-   "author": "riri-nyan",
-   "created": "2026-12-27T05:33:09+00:00",
-   "comments": 104,
-   "score": 48,
-   "snippet": "29F, never been in a relationship, no idea how to date or connect.",
-   "query": "manual (vidIQ Reddit search; radar sources down)",
-   "fit": 0,
-   "first_seen": "2026-12-31T12:10+00:00",
-   "status": "drafted"
-  },
-  {
-   "id": "Haystack:1yxn380",
-   "app": "Haystack",
-   "url": "https://www.reddit.com/r/dating_advice/comments/1yxn380/how_do_you_avoid_wasting_years_with_someone_who/",
-   "title": "How do you avoid wasting years with someone who isn't serious about marriage?",
-   "subreddit": "dating_advice",
-   "author": "Vmajestic",
-   "created": "2026-12-30T22:18:46+00:00",
-   "comments": 176,
-   "score": 31,
-   "snippet": "How to tell someone genuinely ready for marriage from someone saying what you want to hear.",
-   "query": "manual (vidIQ Reddit search; radar sources down)",
-   "fit": 0,
-   "first_seen": "2026-12-31T12:10+00:00",
-   "status": "drafted"
   }
  ],
- "updated": "2026-12-31T11:31+00:00",
+ "updated": "2026-12-31T21:31+00:00",
  "errors": [
   "Overload: every free source failed (arctic-shift, pullpush, reddit-rss)",
   "Haystack: every free source failed (arctic-shift, pullpush, reddit-rss)"
