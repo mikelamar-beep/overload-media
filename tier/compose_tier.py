@@ -44,14 +44,25 @@ def build(v,still=None):
         al=[(0,r,chip(n)) for q in v['clips'] for n,r in q['chips']]
         draw(a,9,[],None,hook); draw(b,9,al[:2],C.txt('S TIER.',130,C.R.ORANGE,980),None); draw(c,9,al,C.txt('TRAMPOLINE.',130,C.R.WHITE,980),None)
         cv2.imwrite(str(D/'videos'/f"{v['id']}-preview.png"),cv2.cvtColor(cv2.resize(np.hstack([a,b,c]),None,fx=.5,fy=.5,interpolation=cv2.INTER_AREA),cv2.COLOR_RGB2BGR)); return
-    cuts=[];placed=[];caps=[];t=0;tp=None
+    cuts=[];placed=[];caps=[];covers=[];t=0;tp=None
     for q in v['clips']:
-        ws=probe_words(q['src'],q['say']); print(q['src'],' '.join(w[0] for w in ws)); a=max(0,ws[0][1]-.12); b=min(7.9,ws[-1][2]+q['tail']); j=0
+        ws=[w for w in probe_words(q['src'],q['say']) if w[2]-w[1]>.01]; print(q['src'],' '.join(w[0] for w in ws)); j=0
+        segs=q.get('segs') or [[max(0,ws[0][1]-.12),min(7.9,ws[-1][2]+q['tail'])]]      # segs = parts of the clip to keep (jump cuts)
+        out=[]
+        for a,b in segs:
+            out+=[(w,t+max(0,s-a),t+e-a) for w,s,e in ws if a-.05<=s<b]; cuts.append((q['src'],a,b)); t+=b-a
         for n,r in q['chips']:
-            j=next(i for i in range(j,len(ws)) if norm(ws[i][0])[:1]==r.lower() and (norm(ws[i][0])==r.lower()+'tier' or (norm(ws[i][0])==r.lower() and i+1<len(ws) and norm(ws[i+1][0]).startswith('tier')))); placed.append((t+ws[j][1]-a,r,chip(n))); j+=1
-        for w,s,e in ws: caps.append((t+s-a,w))
-        if q.get('phone'): tp=t+next(s for w,s,e in ws if norm(w).startswith(q['phone']))-a-.1
-        cuts.append((q['src'],a,b)); t+=b-a
+            j=next(i for i in range(j,len(out)) if norm(out[i][0])==r.lower()+'tier' or (norm(out[i][0])==r.lower() and i+1<len(out) and norm(out[i+1][0]).startswith('tier'))); placed.append((out[j][1],r,chip(n))); j+=1
+        k=q.get('cover'); cs=next((s for w,s,e in out if norm(w)==k['from']),None) if k else None      # big words over his mouth when his lips don't match the line
+        if k: covers.append((cs-.06,t,[C.txt(l,z,c,1010) for l,z,c in zip(k['lines'],(170,215),(C.R.WHITE,C.R.ORANGE))]))
+        for w,s,e in out:
+            if cs is None or s<cs-.01: caps.append((s,w))
+        if q.get('phone'): tp=next(s for w,s,e in out if norm(w).startswith(q['phone']))-.1
+    m=[]      # caption "S TIER.", not "S" then "TIER."
+    for s,w in caps:
+        if m and norm(w)=='tier' and norm(m[-1][1]) in('s','a','b','f'): m[-1]=(m[-1][0],m[-1][1]+' '+w)
+        else: m.append((s,w))
+    caps=m
     TE=tp+3.0; T=TE+C.CARD; hook_end=1.5; last=None; tmp=f"/tmp/{v['id']}.mp4"
     def frames():
         nonlocal last
@@ -67,9 +78,13 @@ def build(v,still=None):
         if t>=TE: o.stdin.write(card.tobytes()); continue
         f=fr.copy(); c=next((k for k in range(len(caps)-1,-1,-1) if caps[k][0]-.03<=t),None); w=None
         if c is not None and t<tp:
-            if c not in wi: s=caps[c][1].upper(); wi[c]=C.txt(s,140,C.R.ORANGE if norm(s) in('tier','s','a','b','f','trampoline','upper','chest') else C.R.WHITE,980)
+            if c not in wi: s=caps[c][1].upper(); wi[c]=C.txt(s,140,C.R.ORANGE if norm(s).endswith('tier') or norm(s) in('s','a','b','f','trampoline','upper','chest') else C.R.WHITE,980)
             w=wi[c]
-        draw(f,t,placed,w,hook if t<hook_end else None)
+        cv=next((z for z in covers if z[0]<=t<z[1]),None)
+        draw(f,t,placed,None if cv else w,hook if t<hook_end else None)
+        if cv:
+            u=1+.5*(1-C.ease((t-cv[0])/.16))
+            for im,y in zip(cv[2],(600,800)): C.put(f,cv2.resize(im,None,fx=u,fy=u) if u>1.01 else im,W/2,y)
         if t>=tp:
             k=C.ease((t-tp)/.4); soft=cv2.resize(cv2.GaussianBlur(cv2.resize(f,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),5),(W,H)); f=cv2.addWeighted(f,1-k,cv2.convertScaleAbs(soft,alpha=.45),k,0); j=int(t>=steps[1][0]); C.put(f,scr[j],W/2,1025+(1-k)*1500); C.put(f,pl[j],W/2,215,min(1,(t-steps[j][0])/.2))
         o.stdin.write(f.tobytes())

@@ -69,7 +69,29 @@
       "F"
      ]
     ],
-    "tail": 0.8
+    "tail": 0.2,
+    "segs": [
+     [
+      0,
+      1.36
+     ],
+     [
+      2.72,
+      5.62
+     ],
+     [
+      6.5,
+      7.62
+     ]
+    ],
+    "cover": {
+     "word": "trampoline",
+     "from": "thats",
+     "lines": [
+      "THAT'S A",
+      "TRAMPOLINE"
+     ]
+    }
    },
    {
     "src": "chest-4-grow",
