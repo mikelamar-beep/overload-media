@@ -1664,6 +1664,32 @@
       "buffer_post": "6b1adc53848610c9069f971e"
     },
     {
+      "id": "hay-wb-01-three-circles",
+      "channel": "haystack-tiktok",
+      "due": "2026-12-31T12:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/whiteboard/videos/01-three-circles.mp4"
+      ],
+      "caption": "Is distance really a dealbreaker when it's your forever? 👇\n\nWhy Adventist dating feels impossible, in three circles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #sabbath #longdistance",
+      "ai": true,
+      "angle": "whiteboard",
+      "source": "haystack/whiteboard",
+      "buffer_post": "6b365d625871fb99d5e18a16"
+    },
+    {
+      "id": "hayfb-wb-01-three-circles",
+      "channel": "haystack-facebook",
+      "due": "2026-12-31T12:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/whiteboard/videos/01-three-circles.mp4"
+      ],
+      "caption": "Is distance really a dealbreaker when it's your forever? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+      "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+      "source": "haystack/whiteboard"
+    },
+    {
       "id": "hay-list-04-before-date-two",
       "channel": "haystack-tiktok",
       "due": "2026-12-31T19:30:00-05:00",
