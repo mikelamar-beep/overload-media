@@ -15,3 +15,8 @@ Mike shared a @lacedmedia tier list that ranks both formats S tier: "Try clone v
 - Say "the Sabbath" ("That's the Sabbath"), never "that is Sabbath" or "keep Sabbath".
 - A clone video must never look like it recommends the bad advice: make it a real argument, label both sides, put a red X on the bad line, end on the right answer. Friday night is during the Sabbath; Saturday night after sundown is fine.
 - 01-three-circles ends with "Is distance really a dealbreaker when it's your forever?"
+
+## Jan 1, 2027
+- clone-02-filters (Haystack vs Tinder/Bumble/Hinge, names as plain text, no logos) and clone-03-overload-january. Each: one Flow still (0 credits) + one Omni 1.2 Flash 8 s clip (24 credits). Not posted until Mike approves.
+- Hinge and Bumble DO filter by religion, so only claim the Sabbath filter. Keep each script to about 22 words: the clip skipped "Adventist" in clone-02.
+- SPEC `labels`, `brand: "overload"` set the look; run clone.py from this folder.

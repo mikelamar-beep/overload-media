@@ -1,0 +1,36 @@
+{
+ "brand": "overload",
+ "lines": [
+  [
+   "bad",
+   "Two hours a day, every day!"
+  ],
+  [
+   "good",
+   "Forty-five minutes. Four days."
+  ],
+  [
+   "bad",
+   "Day one, I max out!"
+  ],
+  [
+   "good",
+   "Day one, I log it. Next week, I beat it."
+  ]
+ ],
+ "labels": [
+  "QUITS BY\nFEBRUARY",
+  "STILL HERE\nIN DECEMBER"
+ ],
+ "heads": [
+  280,
+  790
+ ],
+ "label_y": 500,
+ "app_say": "Overload. Beat last week. Every week.",
+ "app": "../../tools/appscreens/incline/phone-set.png",
+ "app_title": [
+  "Beat last week.",
+  "Every week."
+ ]
+}
