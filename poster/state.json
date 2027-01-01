@@ -2258,5 +2258,23 @@
   "result": {
    "post_id": "1547659227214436"
   }
+ },
+ "hay-chart-01-ladies-28": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hayfb-chart-01-ladies-28": {
+  "status": "posted",
+  "posted_at": "2027-01-01T12:30:43-05:00",
+  "result": {
+   "post_id": "1214487194467712"
+  }
+ },
+ "hay-chart-01-ladies-28@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2027-01-01T12:31:25-05:00",
+  "result": {
+   "post_id": "18105717674533572"
+  }
  }
 }
