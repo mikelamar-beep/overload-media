@@ -3,6 +3,9 @@
 ## HAYSTACK: DON'T CALL OUT AI (Mike, Dec 31, 2026)
 Never write "made with AI" or similar in a Haystack video, caption or comment. Realistic AI video still needs each platform's own label: Buffer `isAiGenerated: true` on TikTok, and `"ai_label": true` on the queue.json entries (Post HQ then sets Instagram's and Facebook's built-in label, and adds a caption line only if the platform refuses it). Never post realistic AI video without that label: TikTok can remove it and Instagram stops recommending it.
 
+## HAYSTACK: NO "AUNTIES" (Mike, Jan 1, 2027)
+Never say "auntie", "aunty" or "the aunties" in a Haystack video, caption, on-screen text or AI prompt. Mike: "That's not a thing." Use mom, grandma, the pastor or a married friend. Older drafts that use it (04-potluck-aunties, 74-car-aunt-comebacks, 84-car-auntie-setup and the Buffer drafts) stay benched; don't reschedule or remake them.
+
 ## HAYSTACK LIST SERIES (Mike, Dec 28, 2026): make these first
 Mike: "Ideas type content seem to be working the best on TikTok. Lean into more of that… then end with Haystack, showing the app and functionality."
 - **Main format:** numbered list (3, 4, 5 or 7), payoff last, then a real hand using the real app, a question, logo card. How: `haystack/lists/README.md`. The presenter format below is the second choice.
@@ -101,7 +104,7 @@ Every TikTok, on every account (Overload, Haystack, Reel Talk and any new one), 
   - Haystack (@haystackdatingapp): Sun–Thu 9:30 PM, Fri 10:30 AM (before sundown), Sat 11:45 PM ET. Content: batch items with `"slot": "carousel4"`, rendered with `haystack/carousel.py`, then turned into a video with music by `tools/carousel_to_video.py`.
   - Reel Talk (@reeltalk.app): 7:30 AM ET every day, as a 6-slide hook slideshow **video with music** (Mike's Reel Talk rule: never silent, never image carousels). Made by the Reel Talk daily task with render.js + slides-video.sh.
   - Regular video slots stay as they were (3 a day each).
-- **6-slide "hook → 4-5 points → reveal" format.** Slide 1 hook is about another person plus a conflict or doubt ("When your skinny friend asks...", "When the potluck auntie..."). The app is never named in the hook; it shows up only on the last slide and in the caption. This follows the Larry/Snugly and Cal AI pattern.
+- **6-slide "hook → 4-5 points → reveal" format.** Slide 1 hook is about another person plus a conflict or doubt ("When your skinny friend asks...", "When your church friend..."). The app is never named in the hook; it shows up only on the last slide and in the caption. This follows the Larry/Snugly and Cal AI pattern.
 - **Hook banks:** `growth/hooks-overload.json`, `growth/hooks-haystack.json` (formulas, rules, used ids, queue). Take hooks from the queue and add new ones when fewer than 10 remain.
 - **Tracker:** the "App Growth Tracker" Google Sheet (id 10zfEjobFogBvTSC-SStGuCs2xrwEN2_28JeTSqwUwNY) has a "TikTok Posts" tab: one row per post with app, date, slot, format, angle, hook, views, likes, comments, shares, avg watch time. Daily tasks append new rows and refresh metrics for the last 14 days.
 
