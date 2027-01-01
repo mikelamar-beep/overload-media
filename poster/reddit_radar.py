@@ -92,31 +92,46 @@ def rss(cfg):
     import xml.etree.ElementTree as ET
     ns = {"a": "http://www.w3.org/2005/Atom"}
     out, failed, since = [], [], window_start()
-    for sub in cfg["watch_subreddits"]:
-        time.sleep(3)
-        try:
-            r = requests.get(f"https://www.reddit.com/r/{sub}/new/.rss", params={"limit": 100}, timeout=60, headers=UA)
-            if r.status_code >= 300:
-                raise RuntimeError(r.status_code)
-            feed = ET.fromstring(r.content)
-        except Exception as e:  # noqa: BLE001
-            print("rss", sub, e); failed.append(sub); continue
-        for en in feed.findall("a:entry", ns):
-            link = (en.find("a:link", ns).get("href") or "").split("?")[0]
-            m = re.search(r"/comments/([a-z0-9]+)/", link)
-            when = en.findtext("a:published", "", ns) or en.findtext("a:updated", "", ns)
+    subs = cfg["watch_subreddits"]
+    # Jan 1, 2027: one request per sub got HTTP 429 from GitHub's runners after the first call, so read all
+    # watched subs as one multireddit feed (r/a+b+c), on www then old.reddit.com, waiting out a 429 once.
+    feed, err = None, None
+    for host in ("www.reddit.com", "old.reddit.com"):
+        for attempt in range(2):
             try:
-                if not m or dt.datetime.fromisoformat(when).timestamp() < since:
-                    continue
-            except ValueError:
+                r = requests.get(f"https://{host}/r/{'+'.join(subs)}/new/.rss", params={"limit": 100},
+                                 timeout=60, headers=UA)
+                if r.status_code == 429 and attempt == 0:
+                    time.sleep(min(int(float(r.headers.get("Retry-After", 20) or 20)), 60)); continue
+                if r.status_code >= 300:
+                    raise RuntimeError(f"{host} {r.status_code}")
+                feed = ET.fromstring(r.content)
+                break
+            except Exception as e:  # noqa: BLE001
+                err = e; print("rss", host, e); break
+        if feed is not None:
+            break
+        time.sleep(5)
+    if feed is None:
+        return [], list(subs)
+    for en in feed.findall("a:entry", ns):
+        link = (en.find("a:link", ns).get("href") or "").split("?")[0]
+        m = re.search(r"/comments/([a-z0-9]+)/", link)
+        when = en.findtext("a:published", "", ns) or en.findtext("a:updated", "", ns)
+        try:
+            if not m or dt.datetime.fromisoformat(when).timestamp() < since:
                 continue
-            body = re.sub(r"<[^>]+>", " ", en.findtext("a:content", "", ns))
-            body = re.sub(r"\s+", " ", body.replace("&#32;", " ").replace("&quot;", '"').replace("&amp;", "&")).strip()
-            body = re.sub(r"submitted by .*$", "", body).strip()
-            out.append({"type": "post", "id": m.group(1), "url": link, "title": en.findtext("a:title", "", ns),
-                        "selftext": body, "subreddit": sub,
-                        "author": (en.findtext("a:author/a:name", "", ns) or "").removeprefix("/u/"),
-                        "numComments": None, "score": None, "createdAt": when})
+        except ValueError:
+            continue
+        body = re.sub(r"<[^>]+>", " ", en.findtext("a:content", "", ns))
+        body = re.sub(r"\s+", " ", body.replace("&#32;", " ").replace("&quot;", '"').replace("&amp;", "&")).strip()
+        body = re.sub(r"submitted by .*$", "", body).strip()
+        out.append({"type": "post", "id": m.group(1), "url": link, "title": en.findtext("a:title", "", ns),
+                    "selftext": body, "subreddit": (en.find("a:category", ns).get("term")
+                                                      if en.find("a:category", ns) is not None else
+                                                      (re.search(r"/r/([^/]+)/", link) or [None, ""])[1]),
+                    "author": (en.findtext("a:author/a:name", "", ns) or "").removeprefix("/u/"),
+                    "numComments": None, "score": None, "createdAt": when})
     return out, failed
 
 
