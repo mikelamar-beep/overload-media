@@ -14,6 +14,11 @@
   "af_bella",
   "af_heart"
  ],
+ "lead": 0.35,
+ "idle": [
+  4.5,
+  0.2
+ ],
  "react": [
   [
    4.5,
@@ -21,7 +26,17 @@
   ],
   [
    0.1,
-   1.2
+   1.0
+  ]
+ ],
+ "hold": [
+  [
+   4.5,
+   5.3
+  ],
+  [
+   5.6,
+   6.0
   ]
  ],
  "lines": [
@@ -34,95 +49,125 @@
   ],
   [
    1,
-   "Friday night? That's the Sabbath!",
+   "He's home before sundown on Friday. It's the Sabbath.",
    2.0,
    2.8,
    0.45
   ],
   [
    0,
-   "I told him! He said, \"Isn't that Sunday?\"",
+   "He took me to a shrimp buffet.",
    3.1,
    4.2,
-   0.7
+   0.55
   ],
   [
    1,
-   "Mine keeps the Sabbath. Sundown to sundown.",
+   "He eats clean meats only.",
    4.7,
    5.6,
-   0.5
+   0.45
   ],
   [
    0,
-   "Then he offered to take me out for shrimp.",
-   0.5,
-   1.6,
-   0.6
-  ],
-  [
-   1,
-   "Shrimp? Mine's clean meats only.",
-   2.0,
-   2.8,
-   0.5
-  ],
-  [
-   0,
-   "So I brought up Ellen White. He said, \"Is she single?\"",
+   "He's never heard of Ellen White.",
    5.9,
    7.6,
-   0.95
+   0.55
   ],
   [
    1,
-   "Mine reads her every day.",
-   4.7,
-   5.6,
-   0.6
-  ],
-  [
-   0,
-   "Where are you finding these guys?",
-   3.1,
-   4.2,
+   "He reads Ellen White every day.",
+   2.0,
+   2.8,
    0.45
   ],
   [
+   0,
+   "He's just seeing where things go.",
+   0.5,
+   1.6,
+   0.55
+  ],
+  [
    1,
-   "Haystack. I filtered for all of it.",
-   2.0,
-   2.8,
-   0.4
+   "He's ready to get married.",
+   4.7,
+   5.6,
+   0.45
   ]
  ],
+ "app": {
+  "1": {
+   "shots": [
+    "duo-app/sabbath-0.png",
+    "duo-app/sabbath-1.png"
+   ],
+   "tap": [
+    0.4344401041666667,
+    0.29662162162162165
+   ],
+   "title": [
+    "Filter by",
+    "the Sabbath"
+   ]
+  },
+  "3": {
+   "shots": [
+    "duo-app/diet-0.png",
+    "duo-app/diet-1.png"
+   ],
+   "tap": [
+    0.2671440972222222,
+    0.43986486486486487
+   ],
+   "title": [
+    "Filter by",
+    "diet"
+   ]
+  },
+  "5": {
+   "shots": [
+    "duo-app/ellen-0.png",
+    "duo-app/ellen-1.png"
+   ],
+   "tap": [
+    0.4174045138888889,
+    0.29662162162162165
+   ],
+   "title": [
+    "Filter by",
+    "Ellen White"
+   ]
+  },
+  "7": {
+   "shots": [
+    "duo-app/marriage-0.png",
+    "duo-app/marriage-1.png"
+   ],
+   "tap": [
+    0.45405815972222224,
+    0.29662162162162165
+   ],
+   "title": [
+    "Filter by",
+    "marriage plans"
+   ]
+  }
+ },
  "screens": [
-  "duo-haystack-app1.png",
-  "duo-haystack-app2.png"
+  "duo-app/stack.png",
+  "duo-app/chat.jpg"
  ],
  "titles": [
   [
-   "The Sabbath.",
-   "Clean meats."
+   "See how well",
+   "you align"
   ],
   [
-   "Ellen White.",
-   "It's all a filter."
+   "Then start",
+   "talking"
   ]
  ],
- "app_say": "Haystack. The dating app made for Adventists.",
- "idle": [
-  4.5,
-  0.2
- ],
- "react_at": {
-  "2": [
-   5.7,
-   6.0
-  ],
-  "6": [
-   6.5,
-   7.4
-  ]
- }
+ "app_say": "Haystack. Set your filters. See who aligns. Start talking."
 }

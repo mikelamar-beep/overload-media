@@ -4,6 +4,7 @@ After each line the color moves to the other person for a silent reaction, then 
   python3 duo.py SPEC.json OUT.mp4 [--stills]     run from this folder
 SPEC: {"clip", "labels", "crop":[left x, right x] (0-1, left edge of each half-width crop), "lines":[[side 0|1, text, talk_from, talk_to, pause after], ...],
  "react":[[from,to],[from,to]], "voices":[l,r], "screens":[png,...], "titles":[[a,b],...], "app_say", "brand"}
+Statement mode (Mike: statement, pause, cut, statement, app): "app" per line index {"3":{"shots":[png,...],"tap":[x,y],"ring":[x0,y0,x1,y1],"title":[a,b],"dur":1.6}} cuts to the full-screen app after that line. "lead" = silent beat after each cut.
 Rough cut: free Kokoro voices over reused footage, so lips don't match."""
 import sys,os,json,subprocess
 import numpy as np,cv2,soundfile as sf
@@ -20,9 +21,12 @@ while 1:
     if not ok:break
     F.append(f)
 h0,w0=F[0].shape[:2]
-ev=[];aud=[np.zeros(int(.1*SR))];t=.1
+ev=[];cuts=[];aud=[];t=0;LEAD=S.get('lead',0.3);APP=S.get('app',{})
 for i,(s,txt,a,b,p) in enumerate(S['lines']):
-    x=say(S.get('say',{}).get(str(i),txt),S['voices'][s],S.get('speed',1.1));d=len(x)/SR;ev.append((t,t+d,t+d+p,s,txt,a,b));aud+=[x,np.zeros(int(p*SR))];t+=d+p
+    x=say(S.get('say',{}).get(str(i),txt),S['voices'][s],S.get('speed',1.05));d=len(x)/SR;L=LEAD if i else .1
+    ev.append((t+L,t+L+d,t+L+d+p,s,txt,a,b));aud+=[np.zeros(int(L*SR)),x,np.zeros(int(p*SR))];t+=L+d+p
+    if str(i) in APP:
+        z=APP[str(i)].get('dur',1.6);cuts.append((t,t+z,str(i)));aud+=[np.zeros(int(z*SR))];t+=z
 END=t;x=say(S['app_say'],S.get('app_voice','am_michael'),1.1);AL=max(len(x)/SR+.5,1.7*len(S['screens']));aud+=[np.zeros(int(.25*SR)),x];CARD=1.4;TOT=END+AL+CARD
 sf.write(T+'/v.wav',np.concatenate(aud),SR)
 HW=W//2
@@ -74,23 +78,46 @@ if OV:
     import app_endcard;OC=cv2.imread(app_endcard.card(T+'/card.png'))
 rest=S['react'];tag=Image.new('RGBA',(W,50));ImageDraw.Draw(tag).text((W/4,25),'rough cut',font=D._font('small',30),fill=(255,255,255,170),anchor='mm');TAG=rgba(tag)
 def scene(t):
-    k=max([0]+[i for i,e in enumerate(ev) if t>=e[0]-.001]);a,b,c,s,txt,x,y=ev[k];P=[0,0]
-    if t<b:act=s;P[s]=panel(s,pp(t-a,x,y),0,1.05);P[1-s]=panel(1-s,S.get('idle',[rest[0][0],rest[1][0]])[1-s],1)
-    else:act=1-s;P[1-s]=panel(1-s,pp(t-b,*S.get('react_at',{}).get(str(k),rest[1-s])),0,1.05);P[s]=panel(s,x,1)
+    k=max([0]+[i for i,e in enumerate(ev) if t>=e[0]-(LEAD if i else .1)-.001]);a,b,c,s,txt,x,y=ev[k];P=[0,0]
+    if t<a:act=s;P[s]=panel(s,pp(t-a+LEAD,*rest[s]),0,1.05);P[1-s]=panel(1-s,S.get('idle',[rest[0][0],rest[1][0]])[1-s],1)
+    elif t<b:act=s;P[s]=panel(s,pp(t-a,x,y),0,1.05);P[1-s]=panel(1-s,S.get('idle',[rest[0][0],rest[1][0]])[1-s],1)
+    else:act=s;P[s]=panel(s,pp(t-b,*S.get('hold',rest)[s]),0,1.05);P[1-s]=panel(1-s,S.get('idle',[rest[0][0],rest[1][0]])[1-s],1)
     f=np.hstack(P);cv2.rectangle(f,(HW-5,0),(HW+4,H),(255,255,255),-1)
     for q in(0,1):
         l=LB[q,int(q==act)];put(f,l,HW/2+q*HW-250,LY+110-l.shape[0])
-    if t<b+.12:put(f,CP[k],0,1500-CP[k].shape[0])
+    if a-.02<=t:put(f,CP[k],0,1500-CP[k].shape[0])
     if S.get('rough'):put(f,TAG,0,140)
     return f
+APH={k:[phone(p) for p in v['shots']] for k,v in APP.items()};AHD={k:head(v['title']) for k,v in APP.items()}
+BGC=(18,16,14) if OV else (226,240,248)
+def heady(L):
+    f=D._font('text' if OV else 'display',76);im=Image.new('RGBA',(W,230));d=ImageDraw.Draw(im)
+    for i,l in enumerate(L):d.text((W/2,60+i*92),l,font=f,fill=((255,107,26,255) if i else (255,255,255,255)) if OV else ((38,110,64,255) if i else (42,32,24,255)),anchor='mm')
+    return rgba(im)
+AHD={k:heady(v['title']) for k,v in APP.items()}
+def appshot(t,t0,t1,k):
+    v=APP[k];P=APH[k];u=t-t0;f=np.full((H,W,3),BGC,np.uint8);tp=v.get('tap');at=.55
+    n=(1 if u>=at else 0) if tp and len(P)>1 else min(len(P)-1,int(u/((t1-t0)/len(P))))
+    p=P[n];z=1.0+.035*min(1,u/(t1-t0));q=p if z<1.002 else cv2.resize(p,None,fx=z,fy=z,interpolation=cv2.INTER_LINEAR);X,Y=(W-q.shape[1])/2,430-(z-1)*300
+    e=1-(1-min(1,u/.16))**3;Y+=60*(1-e);put(f,q,X,Y)
+    if not OV:B,top=16,60
+    def pt(x,y):return (X+(x*p.shape[1])*z,Y+(y*p.shape[0])*z) if OV else (X+(B+x*700)*z,Y+(B+top+y*(p.shape[0]-top-2*B))*z)
+    if tp and abs(u-at)<.28:
+        cx,cy=pt(*tp);o=f.copy();cv2.circle(o,(int(cx),int(cy)),int(46-10*(u>at)),(60,60,60),-1,cv2.LINE_AA);f=cv2.addWeighted(o,.4,f,.6,0);cv2.circle(f,(int(cx),int(cy)),46,(255,255,255),4,cv2.LINE_AA)
+    rg=v.get('ring')
+    if rg and u>.3:
+        a,b=pt(rg[0],rg[1]),pt(rg[2],rg[3]);im=Image.new('RGBA',(W,H));ImageDraw.Draw(im).rounded_rectangle((*a,*b),24,outline=(255,107,26,255) if OV else (200,146,46,255),width=8);put(f,rgba(im),0,0,min(1,(u-.3)/.15))
+    put(f,AHD[k],0,170);return f
 def frame(t):
+    for c in cuts:
+        if c[0]<=t<c[1]:return appshot(t,*c)
     if t>=END+AL:return OC if OV else cv2.cvtColor(np.array(D.end_card(t-END-AL).convert('RGB')),cv2.COLOR_RGB2BGR)
     if t<END:return scene(t)
     u=1-(1-min(1,(t-END)/.35))**3;f=cv2.resize(cv2.GaussianBlur(cv2.resize(scene(END-.02),(270,480)),(0,0),8),(W,H));f=cv2.convertScaleAbs(f,alpha=1-.68*u);n=min(len(PH)-1,int((t-END)/(AL/len(PH))))
     put(f,PH[n],(W-PH[n].shape[1])/2,1920+(460-1920)*u);put(f,HD[min(n,len(HD)-1)],0,190,u);return f
 print('conversation',round(END,1),'total',round(TOT,1))
 if '--stills' in sys.argv:
-    ts=[q for e in ev for q in((e[0]+e[1])/2,(e[1]+e[2])/2)]+[END+.6,END+AL-.2,TOT-.3];r=[cv2.resize(frame(x),(270,480),interpolation=cv2.INTER_AREA) for x in ts]
+    ts=sorted([q for e in ev for q in((e[0]+e[1])/2,)]+[c[1]-.15 for c in cuts]+[c[0]+.5 for c in cuts])+[END+.6,END+AL-.2,TOT-.3];r=[cv2.resize(frame(x),(270,480),interpolation=cv2.INTER_AREA) for x in ts]
     while len(r)%8:r.append(r[-1]*0)
     cv2.imwrite(OUT,np.vstack([np.hstack(r[i:i+8]) for i in range(0,len(r),8)]));sys.exit()
 v=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p',T+'/v.mp4'],stdin=subprocess.PIPE)

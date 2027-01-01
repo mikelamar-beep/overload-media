@@ -16,10 +16,25 @@
   "am_puck",
   "am_michael"
  ],
+ "lead": 0.35,
+ "idle": [
+  3.3,
+  0.3
+ ],
  "react": [
   [
-   6.6,
-   7.8
+   3.0,
+   3.4
+  ],
+  [
+   0.3,
+   1.5
+  ]
+ ],
+ "hold": [
+  [
+   3.0,
+   3.4
   ],
   [
    0.3,
@@ -29,87 +44,131 @@
  "lines": [
   [
    0,
-   "Chest day! I'm maxing out again!",
+   "I'll figure out my workout when I get there.",
    0.0,
    1.7,
-   0.5
+   0.55
   ],
   [
    1,
-   "Again? What'd you lift last week?",
+   "My workout's already built.",
    2.1,
    3.3,
-   0.6
+   0.45
   ],
   [
    0,
-   "Uh... I don't know. Heavy?",
+   "I lift the same weight every week.",
    3.7,
    4.7,
-   0.8
+   0.55
   ],
   [
    1,
-   "I did 135 for eight.",
+   "I know exactly what to beat.",
    5.3,
    6.4,
    0.45
   ],
   [
    0,
-   "So what's the plan today?",
-   3.7,
-   4.7,
-   0.4
-  ],
-  [
-   1,
-   "Same weight. Nine reps.",
-   2.1,
-   3.3,
-   0.5
-  ],
-  [
-   0,
-   "One more rep? That's it?",
+   "I trained chest yesterday. I'm hitting it again!",
    0.3,
    1.6,
    0.55
   ],
   [
    1,
-   "One more rep. Then more weight. That's how you grow.",
-   5.3,
-   7.5,
-   0.6
-  ],
-  [
-   0,
-   "How do you remember all that?",
-   3.7,
-   4.7,
+   "I train what's recovered.",
+   2.1,
+   3.3,
    0.45
   ],
   [
+   0,
+   "I rest until I feel like going.",
+   3.7,
+   4.7,
+   0.55
+  ],
+  [
    1,
-   "I don't. My app does.",
+   "Two minutes. Then I go.",
    5.9,
    7.5,
-   0.5
+   0.45
   ]
  ],
- "say": {
-  "3": "I did one thirty five, for eight."
+ "app": {
+  "1": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-plan.png"
+   ],
+   "ring": [
+    0.06,
+    0.36,
+    0.94,
+    0.68
+   ],
+   "title": [
+    "Builds your",
+    "whole workout"
+   ],
+   "dur": 1.7
+  },
+  "3": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-set.png"
+   ],
+   "ring": [
+    0.06,
+    0.29,
+    0.94,
+    0.55
+   ],
+   "title": [
+    "Tells you",
+    "what to beat"
+   ],
+   "dur": 1.7
+  },
+  "5": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-recovery.png"
+   ],
+   "ring": [
+    0.06,
+    0.125,
+    0.94,
+    0.585
+   ],
+   "title": [
+    "Shows what's",
+    "recovered"
+   ],
+   "dur": 1.7
+  },
+  "7": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-rest.png"
+   ],
+   "ring": [
+    0.05,
+    0.795,
+    0.95,
+    0.89
+   ],
+   "title": [
+    "Times",
+    "your rest"
+   ],
+   "dur": 1.7
+  }
  },
  "screens": [
-  "../../tools/appscreens/incline/phone-set.png",
   "../../tools/appscreens/incline/phone-progress.png"
  ],
  "titles": [
-  [
-   "It tells you",
-   "what to beat"
-  ],
   [
    "Beat last week.",
    "Every week."
