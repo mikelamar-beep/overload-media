@@ -110,8 +110,8 @@ def sheet(out):
         s.paste(t.resize((360, 640)), (i * 360, 0))
     s.save(f"/tmp/info_{os.path.basename(out)}.jpg")
 
-SETS, REST, RIR = (os.path.join(HERE, "info", k) for k in ("sets", "rest", "rir"))
-for o in (SETS, REST, RIR): os.makedirs(o, exist_ok=True)
+SETS, REST, RIR, REPS, ADDW, PROT = (os.path.join(HERE, "info", k) for k in ("sets", "rest", "rir", "reps", "addweight", "protein"))
+for o in (SETS, REST, RIR, REPS, ADDW, PROT): os.makedirs(o, exist_ok=True)
 
 # --- 1. How many sets build muscle? (Schoenfeld, Ogborn & Krieger 2017)
 hook(SETS, "100550", 2, 0.35, 1.0, ["How many sets", "build muscle?"], ["Save this chart.", "Swipe \u2192"])
@@ -145,5 +145,36 @@ text_slide(RIR, 3, ["Failure wasn't", "better."], ["A 2023 review of the researc
 app_slide(RIR, ["Overload asks", "\u201cReps left?\u201d"], ["Tap 0 to 4+ after each set,", "so you know how hard you pushed."], ["rest"])
 end(RIR, "Train hard.", "Train smart.")
 
-for o in (SETS, REST, RIR): sheet(o)
+# --- 4. Which rep range? (Schoenfeld, Grgic, Ogborn & Krieger 2017)
+hook(REPS, "23652", 3, 0.5, 1.05, ["Heavy or light:", "which builds muscle?"], ["Both. Here's the chart.", "Swipe \u2192"])
+chart(REPS, 2, ["Pick your", "rep range"], ["What each range is best at"],
+      [(AMB, "1\u20135 reps", "heavy: builds the most strength", ""), (GRN, "6\u201312 reps", "the classic muscle-building range", ""),
+       (GRN, "15\u201330 reps", "builds muscle too, taken close to failure", "")],
+      ["Schoenfeld et al., 2017", "(meta-analysis of 21 studies)"])
+text_slide(REPS, 3, ["Light weights", "grew muscle too."], ["Across 21 studies, light loads (60% of", "your max or less) built about as much", "muscle as heavy loads when every set", "went to failure. Heavy loads still built", "more strength."],
+           ["Schoenfeld, Grgic, Ogborn & Krieger, 2017", "(J Strength Cond Res)"])
+app_slide(REPS, ["Overload sets", "your rep range."], ["Every exercise comes with a target range", "and shows what you did last time."], ["set", "plan"])
+end(REPS, "Any weight.", "All sets count.")
+
+# --- 5. When to add weight (double progression)
+hook(ADDW, "23944", 6.0, 0.73, 1.15, ["When should you", "add weight?"], ["Use the rep ladder.", "Swipe \u2192"])
+chart(ADDW, 2, ["The rep ladder"], ["Same weight until every set hits the top", "of your range (8\u201312 here)"],
+      [(GRY, "Week 1", "135 lb", "8 \u00b7 8 \u00b7 8"), (AMB, "Week 2", "135 lb", "10 \u00b7 9 \u00b7 9"),
+       (GRN, "Week 3", "135 lb: top of the range", "12 \u00b7 12 \u00b7 12"), (OR, "Week 4", "add 5 lb, climb again", "140 \u00d7 8")],
+      ["Known as double progression"])
+text_slide(ADDW, 3, ["Reps first.", "Then weight."], ["1. Pick a rep range, like 8\u201312.", "2. Keep the weight. Add a rep or two", "    each week.", "3. Every set at the top? Add the smallest", "    jump you can and climb again."])
+app_slide(ADDW, ["Overload shows", "what to beat."], ["Last time's reps on every set, and", "your progress over time."], ["set", "progress"])
+end(ADDW, "Beat last week.", "Every week.")
+
+# --- 6. Protein per day (Morton et al. 2018)
+hook(PROT, "100550", 6, 0.35, 1.0, ["How much protein", "do you need?"], ["Here's the chart.", "Swipe \u2192"])
+chart(PROT, 2, ["Protein per day"], ["About 0.7 g per lb of bodyweight"],
+      [(GRN, "150 lb", "bodyweight", "110 g"), (GRN, "180 lb", "bodyweight", "130 g"), (GRN, "200 lb", "bodyweight", "145 g"), (GRN, "220 lb", "bodyweight", "160 g")],
+      ["Morton et al., 2018", "(meta-analysis of 49 studies)"])
+text_slide(PROT, 3, ["More isn't", "always better."], ["In the review, extra muscle from protein", "leveled off around 1.6 g per kg a day", "(about 0.7 g per lb). Aiming for 1 g per lb", "covers almost everyone."],
+           ["Morton et al., 2018", "(British Journal of Sports Medicine)"])
+app_slide(PROT, ["Eat the protein.", "Overload tracks", "the rest."], ["Every set, every PR, and how", "recovered each muscle is."], ["progress", "recovery"])
+end(PROT, "Eat well.", "Lift smarter.")
+
+for o in (SETS, REST, RIR, REPS, ADDW, PROT): sheet(o)
 print("done")
