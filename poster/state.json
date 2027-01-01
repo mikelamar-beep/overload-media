@@ -2231,5 +2231,32 @@
    "saved": 0,
    "at": 1798822833
   }
+ },
+ "overload-reddit-20270101": {
+  "status": "posted",
+  "posted_at": "2027-01-01T12:20:23-05:00",
+  "result": {
+   "post_id": "588404df-5257-486d-9ae4-d18bfedd7801",
+   "sr": "u/Ok-Counter-290",
+   "url": "https://www.reddit.com/user/Ok-Counter-290/comments/1yyzghq"
+  }
+ },
+ "ovl-tier-chest": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-tier-chest@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2027-01-01T12:21:04-05:00",
+  "result": {
+   "post_id": "18128311810933281"
+  }
+ },
+ "ovl-tier-chest@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2027-01-01T12:21:12-05:00",
+  "result": {
+   "post_id": "1547659227214436"
+  }
  }
 }
