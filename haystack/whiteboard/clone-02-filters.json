@@ -1,0 +1,39 @@
+{
+ "lines": [
+  [
+   "bad",
+   "No, not Sunday. Saturday!"
+  ],
+  [
+   "good",
+   "There's a filter for that."
+  ],
+  [
+   "bad",
+   "No, not Amish. Adventist!"
+  ],
+  [
+   "good",
+   "Everyone here gets it."
+  ],
+  [
+   "bad",
+   "No! A haystack is a food!"
+  ]
+ ],
+ "labels": [
+  "TINDER\nBUMBLE\nHINGE",
+  "HAYSTACK"
+ ],
+ "heads": [
+  280,
+  800
+ ],
+ "label_y": 500,
+ "app_say": "Haystack. The dating app with a Sabbath filter. Free on the App Store.",
+ "app": "clone-02-app.png",
+ "app_title": [
+  "Filter by what",
+  "matters to you"
+ ]
+}
