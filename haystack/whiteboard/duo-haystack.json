@@ -1,0 +1,128 @@
+{
+ "rough": 1,
+ "clip": "/tmp/women.mp4",
+ "labels": [
+  "TINDER\nBUMBLE\nHINGE",
+  "HAYSTACK"
+ ],
+ "crop": [
+  0.0,
+  0.5
+ ],
+ "label_y": 490,
+ "voices": [
+  "af_bella",
+  "af_heart"
+ ],
+ "react": [
+  [
+   4.5,
+   5.3
+  ],
+  [
+   0.1,
+   1.2
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   "He asked me out for Friday night.",
+   0.0,
+   1.5,
+   0.55
+  ],
+  [
+   1,
+   "Friday night? That's the Sabbath!",
+   2.0,
+   2.8,
+   0.45
+  ],
+  [
+   0,
+   "I told him! He said, \"Isn't that Sunday?\"",
+   3.1,
+   4.2,
+   0.7
+  ],
+  [
+   1,
+   "Mine keeps the Sabbath. Sundown to sundown.",
+   4.7,
+   5.6,
+   0.5
+  ],
+  [
+   0,
+   "Then he offered to take me out for shrimp.",
+   0.5,
+   1.6,
+   0.6
+  ],
+  [
+   1,
+   "Shrimp? Mine's clean meats only.",
+   2.0,
+   2.8,
+   0.5
+  ],
+  [
+   0,
+   "So I brought up Ellen White. He said, \"Is she single?\"",
+   5.9,
+   7.6,
+   0.95
+  ],
+  [
+   1,
+   "Mine reads her every day.",
+   4.7,
+   5.6,
+   0.6
+  ],
+  [
+   0,
+   "Where are you finding these guys?",
+   3.1,
+   4.2,
+   0.45
+  ],
+  [
+   1,
+   "Haystack. I filtered for all of it.",
+   2.0,
+   2.8,
+   0.4
+  ]
+ ],
+ "screens": [
+  "duo-haystack-app1.png",
+  "duo-haystack-app2.png"
+ ],
+ "titles": [
+  [
+   "The Sabbath.",
+   "Clean meats."
+  ],
+  [
+   "Ellen White.",
+   "It's all a filter."
+  ]
+ ],
+ "app_say": "Haystack. The dating app made for Adventists.",
+ "idle": [
+  4.5,
+  0.2
+ ],
+ "react_at": {
+  "2": [
+   5.7,
+   6.0
+  ],
+  "6": [
+   6.5,
+   7.4
+  ]
+ }
+}

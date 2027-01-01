@@ -1,0 +1,119 @@
+{
+ "rough": 1,
+ "brand": "overload",
+ "icons": 1,
+ "clip": "/tmp/men.mp4",
+ "labels": [
+  "WRONG",
+  "RIGHT"
+ ],
+ "crop": [
+  0.0,
+  0.5
+ ],
+ "label_y": 490,
+ "voices": [
+  "am_puck",
+  "am_michael"
+ ],
+ "react": [
+  [
+   6.6,
+   7.8
+  ],
+  [
+   0.3,
+   1.5
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   "Chest day! I'm maxing out again!",
+   0.0,
+   1.7,
+   0.5
+  ],
+  [
+   1,
+   "Again? What'd you lift last week?",
+   2.1,
+   3.3,
+   0.6
+  ],
+  [
+   0,
+   "Uh... I don't know. Heavy?",
+   3.7,
+   4.7,
+   0.8
+  ],
+  [
+   1,
+   "I did 135 for eight.",
+   5.3,
+   6.4,
+   0.45
+  ],
+  [
+   0,
+   "So what's the plan today?",
+   3.7,
+   4.7,
+   0.4
+  ],
+  [
+   1,
+   "Same weight. Nine reps.",
+   2.1,
+   3.3,
+   0.5
+  ],
+  [
+   0,
+   "One more rep? That's it?",
+   0.3,
+   1.6,
+   0.55
+  ],
+  [
+   1,
+   "One more rep. Then more weight. That's how you grow.",
+   5.3,
+   7.5,
+   0.6
+  ],
+  [
+   0,
+   "How do you remember all that?",
+   3.7,
+   4.7,
+   0.45
+  ],
+  [
+   1,
+   "I don't. My app does.",
+   5.9,
+   7.5,
+   0.5
+  ]
+ ],
+ "say": {
+  "3": "I did one thirty five, for eight."
+ },
+ "screens": [
+  "../../tools/appscreens/incline/phone-set.png",
+  "../../tools/appscreens/incline/phone-progress.png"
+ ],
+ "titles": [
+  [
+   "It tells you",
+   "what to beat"
+  ],
+  [
+   "Beat last week.",
+   "Every week."
+  ]
+ ],
+ "app_say": "Overload. Beat last week. Every week."
+}
