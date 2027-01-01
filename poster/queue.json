@@ -1733,7 +1733,7 @@
     {
       "id": "hay-clone-01-friday-night",
       "channel": "haystack-tiktok",
-      "due": "2027-01-01T12:30:00-05:00",
+      "due": "2027-01-08T12:30:00-05:00",
       "kind": "video",
       "media": [
         "haystack/whiteboard/videos/clone-01-friday-night.mp4"
@@ -1748,7 +1748,7 @@
     {
       "id": "hayfb-clone-01-friday-night",
       "channel": "haystack-facebook",
-      "due": "2027-01-01T12:30:00-05:00",
+      "due": "2027-01-08T12:30:00-05:00",
       "kind": "video",
       "media": [
         "haystack/whiteboard/videos/clone-01-friday-night.mp4"
@@ -1793,7 +1793,7 @@
     {
       "id": "hay-list-03-sabbaths-over",
       "channel": "haystack-tiktok",
-      "due": "2027-01-02T21:00:00-05:00",
+      "due": "2027-01-09T21:00:00-05:00",
       "kind": "video",
       "media": [
         "haystack/videos/lists/list-03-sabbaths-over.mp4"
@@ -1807,7 +1807,7 @@
     {
       "id": "hayfb-list-03-sabbaths-over",
       "channel": "haystack-facebook",
-      "due": "2027-01-02T21:00:00-05:00",
+      "due": "2027-01-09T21:00:00-05:00",
       "kind": "video",
       "media": [
         "haystack/videos/lists/list-03-sabbaths-over.mp4"
@@ -1819,7 +1819,7 @@
     {
       "id": "hay-list-05-skip-the-nap",
       "channel": "haystack-tiktok",
-      "due": "2027-01-03T19:30:00-05:00",
+      "due": "2027-01-10T19:30:00-05:00",
       "kind": "video",
       "media": [
         "haystack/videos/lists/list-05-skip-the-nap.mp4"
@@ -1833,7 +1833,7 @@
     {
       "id": "hayfb-list-05-skip-the-nap",
       "channel": "haystack-facebook",
-      "due": "2027-01-03T19:30:00-05:00",
+      "due": "2027-01-10T19:30:00-05:00",
       "kind": "video",
       "media": [
         "haystack/videos/lists/list-05-skip-the-nap.mp4"
@@ -2006,6 +2006,106 @@
       "angle": "AI muscle / map ending",
       "source": "3d-incline-rest",
       "buffer_post": "6b36bf33897ea2906645e991"
+    },
+    {
+      "id": "hay-chart-01-ladies-28",
+      "channel": "haystack-tiktok",
+      "due": "2027-01-01T12:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/charts/haystack-chart-marriage-age.mp4"
+      ],
+      "caption": "Ladies, 28 and still single? In 1956 you'd have been 8 years late 😂 Send this to your mom 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #stillsingle #christiandating #singlelife",
+      "angle": "chart",
+      "source": "haystack/charts",
+      "buffer_post": "6b37a0d285d68a419c315c4e"
+    },
+    {
+      "id": "hayfb-chart-01-ladies-28",
+      "channel": "haystack-facebook",
+      "due": "2027-01-01T12:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/charts/haystack-chart-marriage-age.mp4"
+      ],
+      "caption": "Ladies, 28 and still single? In 1956 you'd have been 8 years late 😂 Send this to your mom Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+      "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+      "source": "haystack/charts"
+    },
+    {
+      "id": "hay-chart-02-adventist-odds",
+      "channel": "haystack-tiktok",
+      "due": "2027-01-02T21:00:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/charts/haystack-chart-adventist-odds.mp4"
+      ],
+      "caption": "Your odds of meeting an Adventist, 1863 to now. What's your excuse? 😂👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #seventhdayadventist #christiandating #datachart",
+      "angle": "chart",
+      "source": "haystack/charts",
+      "buffer_post": "6b37a0d357624d7ef7bbc7cd"
+    },
+    {
+      "id": "hayfb-chart-02-adventist-odds",
+      "channel": "haystack-facebook",
+      "due": "2027-01-02T21:00:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/charts/haystack-chart-adventist-odds.mp4"
+      ],
+      "caption": "Your odds of meeting an Adventist, 1863 to now. What's your excuse? 😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+      "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+      "source": "haystack/charts"
+    },
+    {
+      "id": "hay-chart-03-guys-30",
+      "channel": "haystack-tiktok",
+      "due": "2027-01-03T19:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/charts/haystack-chart-marriage-age-men.mp4"
+      ],
+      "caption": "Guys, 30 and still single? In 1956 you'd have been 8 years late 😂 Tag a friend who needs this 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #stillsingle #christiandating #singlelife",
+      "angle": "chart",
+      "source": "haystack/charts",
+      "buffer_post": "6b37a0d35491fab3502276e0"
+    },
+    {
+      "id": "hayfb-chart-03-guys-30",
+      "channel": "haystack-facebook",
+      "due": "2027-01-03T19:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/charts/haystack-chart-marriage-age-men.mp4"
+      ],
+      "caption": "Guys, 30 and still single? In 1956 you'd have been 8 years late 😂 Tag a friend who needs this Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+      "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+      "source": "haystack/charts"
+    },
+    {
+      "id": "hay-chart-04-where-couples-meet",
+      "channel": "haystack-tiktok",
+      "due": "2027-01-04T19:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/charts/haystack-chart-where-couples-meet.mp4"
+      ],
+      "caption": "Watch church. Then watch online. Where did your parents meet? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #howwemet #christiandating #datachart",
+      "angle": "chart",
+      "source": "haystack/charts",
+      "buffer_post": "6b37a0da392b2fb2d3af2b59"
+    },
+    {
+      "id": "hayfb-chart-04-where-couples-meet",
+      "channel": "haystack-facebook",
+      "due": "2027-01-04T19:30:00-05:00",
+      "kind": "video",
+      "media": [
+        "haystack/charts/haystack-chart-where-couples-meet.mp4"
+      ],
+      "caption": "Watch church. Then watch online. Where did your parents meet? Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments 👇",
+      "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+      "source": "haystack/charts"
     }
   ]
 }

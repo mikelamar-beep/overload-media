@@ -1,0 +1,81 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:L;src:url(lit.ttf)}@font-face{font-family:I;src:url(InterDisplay-Bold.otf);font-weight:700}@font-face{font-family:I;src:url(InterDisplay-SemiBold.otf);font-weight:600}body{margin:0;background:#000}canvas{display:block}</style><canvas id=c width=1080 height=1920></canvas><script src=data.js></script><script>
+const W=1080,H=1920,g=c.getContext('2d'),GOLD='#F5B84B',CORAL='#F0705C',SKY='#7FB2FF',SL='#64739C',INK='#FFF9EC',MUT='#A9B4D0';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-(1-cl(x))**3,io=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,t)=>a+(b-a)*t;
+const card=new Image;card.src='card.png';const ic=new Image;ic.src='icon.png';
+function T(s,x,y,z,col=INK,f='I',w=700,al='left',a=1){g.globalAlpha=a;g.font=`${w} ${z}px ${f}`;g.textAlign=al;g.fillStyle=col;g.fillText(s,x,y);const m=g.measureText(s).width;g.globalAlpha=1;return m}
+function rich(parts,x,y,z,al='left',a=1,f='L'){g.font=`900 ${z}px ${f}`;const w=parts.reduce((q,p)=>q+g.measureText(p[0]).width,0);let X=al=='center'?x-w/2:x;for(const[p,col]of parts){T(p,X,y,z,col,f,900,'left',a);g.font=`900 ${z}px ${f}`;X+=g.measureText(p).width}}
+function bg(){const q=g.createLinearGradient(0,0,0,H);q.addColorStop(0,'#1C2644');q.addColorStop(1,'#111830');g.fillStyle=q;g.fillRect(0,0,W,H)}
+function pill(x,y,w,h,r){g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
+function endcard(t,t0){if(t<t0)return;const u=out((t-t0)/.35);g.globalAlpha=u;const z=1+.05*(1-u);g.drawImage(card,(W-W*z)/2,(H-H*z)/2,W*z,H*z);g.globalAlpha=1}
+function pw(t,K){for(let i=1;i<K.length;i++)if(t<=K[i][0]){const[a,b]=[K[i-1],K[i]];return lerp(a[1],b[1],cl((t-a[0])/(b[0]-a[0])))}return K.at(-1)[1]}
+function src(s){s.split('\n').forEach((l,i)=>T(l,70,1494+i*28,21,'#8390B3','I',600));logo()}
+function logo(){const x=668,y=1480,z=62;g.save();g.beginPath();g.roundRect(x,y,z,z,15);g.clip();g.drawImage(ic,x,y,z,z);g.restore();T('Haystack',x+z+14,y+47,46,INK,'L',900)}
+function call(list,t,x,y,z=36){for(const[a,b,s]of list){const u=Math.min(out((t-a)/.3),out((b-t)/.25));if(t>a&&t<b)s.split('\n').forEach((l,i)=>T(l,x,y+i*z*1.25-(1-u)*-14,z,INK,'I',600,'left',u))}}
+// ---- A
+const CN={friends:'Friends',family:'Family',work:'Work',bar:'Bar or restaurant',church:'Church',school:'School',college:'College',neighbors:'Neighbors',online:'Online'},CK=Object.keys(CN);
+const AY=[[0,1950],[.25,1950.3],[7.2,1993],[15.6,2021]];const A_END=15.6;
+const metAt=(y,k)=>{const i=cl(Math.floor(y)-1950,0,MET.length-2);return lerp(MET[i][k],MET[i+1][k],cl(y-1950-i))};
+let posA=[];(()=>{const st={};for(let f=0;f<=120*24;f++){const y=pw(f/120,AY),o=[...CK].sort((a,b)=>(metAt(y,b)-(st[b]?.p??0)*.12)-(metAt(y,a)-(st[a]?.p??0)*.12)||(a=='online'?1:-1));o.forEach((k,i)=>{const s=st[k]??={p:i,v:0};const w=17,acc=w*w*(i-s.p)-2*w*s.v;s.v+=acc/120;s.p+=s.v/120});posA.push(Object.fromEntries(CK.map(k=>[k,st[k].p])))}})();
+function A(t){bg();const y=pw(t,AY),fin=io((t-A_END-.5)/.5);
+ const col={church:GOLD,online:CORAL};
+ rich([['Where couples meet',INK]],70,250,88);rich([['Watch ',MUT],['church',GOLD],['. Then watch ',MUT],['online',CORAL],['.',MUT]],70,326,50,'left',1-fin);
+ T(String(Math.round(y)),62,500,168,INK,'I',700);
+ call([[.5,4.0,'Friends and family\nran everything'],[7.3,9.7,'The internet\nshows up'],[13.7,15.2,'Online passes\nfriends'],[15.3,16.2,'And church?']],t,520,436,46);
+ const lead=Math.max(40,...CK.map(k=>metAt(y,k))),X=356,BW=520,RH=100,Y0=560,P=posA[Math.min(posA.length-1,Math.round(t*120))];
+ for(const k of [...CK].sort((a,b)=>(a=='church')-(b=='church')||(a=='online')-(b=='online'))){const v=metAt(y,k),yy=Y0+P[k]*RH;let a=k=='online'?cl((y-1993)/2.5):1;if(k!='church'&&k!='online')a*=1-.8*fin;if(a<=0)continue;
+  g.globalAlpha=a;const w=Math.max(6,v/lead*BW);g.fillStyle=col[k]||SL;
+  if(k=='church'||k=='online'){g.shadowColor=col[k];g.shadowBlur=k=='church'?24+18*fin:20}pill(X,yy+14,w,68,[4,14,14,4]);g.shadowBlur=0;
+  const hi=k in col;T(CN[k],X-22,yy+60,k=='bar'?33:38,hi?INK:'#D5DCEF','I',hi?700:600,'right',a);T(Math.round(v)+'%',X+w+18,yy+63,44,INK,'I',700,'left',a)}
+ src('US couples. Stanford “How Couples Meet”\nsurveys, smoothed by year. Couples could\npick more than one way.');
+ if(fin>0){g.globalAlpha=fin*.0;g.globalAlpha=1;const p=P.church,cy=Y0+p*RH;
+  const u=out((t-A_END-.7)/.35),u2=out((t-A_END-2.5)/.35);
+  g.globalAlpha=u*.94;g.fillStyle='#131B36';g.shadowColor='#000';g.shadowBlur=50;pill(60,682,960,450,40);g.shadowBlur=0;g.globalAlpha=1;
+  rich([['Church shrank to ',INK],['5%.',GOLD]],W/2,786,72,'center',u);rich([['Online grew to ',INK],['52%.',CORAL]],W/2,878,72,'center',u);
+  rich([['Haystack is ',INK],['church people,',GOLD]],W/2,1002,58,'center',u2);rich([['online.',CORAL]],W/2,1084,66,'center',u2)}
+ endcard(t,A_END+5)}
+// ---- B
+const BYK=[[0,1863],[.5,1863],[11.6,2000],[14.4,2025]],B_END=14.4;
+const ratio=y=>{for(let i=1;i<RATIO.length;i++)if(y<=RATIO[i][0]){const a=RATIO[i-1],b=RATIO[i];return Math.exp(lerp(Math.log(a[1]),Math.log(b[1]),(y-a[0])/(b[0]-a[0])))}return 332};
+const h=(i,j,k)=>{let n=Math.imul(i*374761393+j*668265263+k*1274126177|0,1);n=Math.imul(n^n>>>13,1274126177);return((n^n>>>16)>>>0)/4294967296};
+const TN=['#4B5A86','#5D6C99','#7382AD','#8C9AC2'];
+function person(x,y,s,col){g.fillStyle=col;if(s<8){const r=s*.72;g.fillRect(x-r/2,y-r/2,r,r);return}g.beginPath();g.arc(x,y-s*.2,s*.17,0,7);g.fill();g.beginPath();g.roundRect(x-s*.27,y+s*.02,s*.54,s*.38,[s*.25,s*.25,s*.05,s*.05]);g.fill()}
+function B(t){bg();const y=pw(t,BYK),N=ratio(y),top=640,bot=1450,cx=540,cy=1040,s=Math.sqrt(W*(bot-top)/N);
+ g.save();g.beginPath();g.rect(0,top,W,bot-top);g.clip();const ni=Math.ceil(cx/s)+1,nj=Math.ceil((bot-cy)/s)+1,jit=s<8?.5:.10;
+ const dim=1-.55*io((t-B_END-.3)/.5);g.globalAlpha=dim;
+ for(let q=0;q<4;q++){for(let j=-nj;j<=nj;j++)for(let i=-ni;i<=ni;i++){if(Math.floor(h(i,j,3)*4)!=q||(!i&&!j))continue;person(cx+(i+(h(i,j,1)-.5)*jit)*s,cy+(j+(h(i,j,2)-.5)*jit)*s,s,TN[q])}}
+ g.globalAlpha=1;g.restore();
+ const gs=Math.max(34,s*1.25);g.shadowColor=GOLD;g.shadowBlur=36;person(cx,cy,gs,GOLD);g.shadowBlur=0;
+ const ph=(t*.9)%1;g.strokeStyle=GOLD;g.globalAlpha=(1-ph)*.9;g.lineWidth=5;g.beginPath();g.arc(cx,cy,gs*.65+ph*70,0,7);g.stroke();g.globalAlpha=1;
+ rich([['Your odds of meeting',INK]],70,240,80);rich([['an ',INK],['Adventist',GOLD]],70,332,80);
+ T(String(Math.round(y)),70,436,62,MUT,'I',700);
+ call([[0,2.1,'1863: 3,500 members'],[7.5,9.0,'1955: 1 million members'],[14.4,17.5,'24.4 million members']],t,256,430,38);
+ const nn=Math.round(N).toLocaleString('en-US');rich([['1 in ',INK],[nn,GOLD]],70,588,132,'left',1,'I');
+ src('Worldwide. Every dot is one person.\nAdventist church statistics office,\n1863 to 2025.');
+ const u=out((t-B_END-.7)/.35),u2=out((t-B_END-2.3)/.35);if(u>0){g.globalAlpha=u*.95;g.fillStyle='#131B36';g.shadowColor='#000';g.shadowBlur=50;pill(60,1125,960,300,40);g.shadowBlur=0;g.globalAlpha=1;rich([['The best odds in 162 years.',INK]],W/2,1240,64,'center',u);rich([["And you're ",INK],['still single?',GOLD]],W/2,1350,68,'center',u2)}
+ endcard(t,B_END+4.6)}
+// ---- C
+const CYK=[[0,1890],[.9,1896],[5.6,1956],[6.9,1958],[14.6,2026]],C_END=14.6;
+const ageAt=(y,k)=>{for(let i=1;i<AGE.length;i++)if(y<=AGE[i][0]){const a=AGE[i-1],b=AGE[i];return lerp(a[k],b[k],(y-a[0])/(b[0]-a[0]))}return AGE.at(-1)[k]};
+function C(t){late(t,28,2,'women','bride','Ladies',GOLD)}
+function D(t){late(t,30,1,'men','groom','Guys',SKY)}
+function late(t,me,k,who,one,hey,AC){bg();const y=pw(t,CYK),L=130,R=850,top=620,bot=1420,x1=Math.max(1915,y),X=q=>L+(q-1890)/(x1-1890)*(R-L),YY=v=>bot-(v-18)/(32-18)*(bot-top),v=ageAt(y,k),gap=Math.round(me-v),ok=gap<=0;
+ rich([[hey+',',AC]],66,226,128);rich([[me+' and ',INK],['still single?',CORAL]],70,318,76);T(`Typical age American ${who} first marry`,70,366,34,MUT,'I',600);
+ T(String(Math.round(y)),64,544,148,INK,'I',700);
+ const C2=ok?AC:CORAL;T(ok?'Right on time':gap+(gap==1?' year late':' years late'),500,472,66,C2,'L',900);
+ const au=y<1925?'Mom is worried.':y<1985?'Mom called the pastor.':ok?'Mom owes you an apology.':'Mom is calming down.';T(au,502,526,ok?31:33,INK,'I',600);
+ for(const q of[20,25]){g.strokeStyle='rgba(169,180,208,.18)';g.lineWidth=2;g.beginPath();g.moveTo(L,YY(q));g.lineTo(R+30,YY(q));g.stroke();T(String(q),L-22,YY(q)+12,34,MUT,'I',600,'right')}
+ for(let d=1900;d<=2020;d+=20)if(d<=y)T(String(d),X(d),bot+42,28,MUT,'I',600,'center',cl((y-d)/3));
+ const pts=AGE.filter(a=>a[0]<y).map(a=>[a[0],a[k]]);pts.push([y,v]);const hx=X(y),hy=YY(v),my=YY(me);
+ g.save();g.beginPath();g.rect(0,my,W,H);g.clip();g.beginPath();g.moveTo(X(1890),my);pts.forEach(p=>g.lineTo(X(p[0]),YY(p[1])));g.lineTo(hx,my);g.closePath();g.fillStyle='rgba(240,112,92,.20)';g.fill();g.restore();
+ g.strokeStyle=CORAL;g.lineWidth=6;g.setLineDash([20,14]);g.beginPath();g.moveTo(L,my);g.lineTo(hx,my);g.stroke();g.setLineDash([]);T('You, '+me,L,my-22,44,INK,'I',700);
+ if(hy-my>30){g.strokeStyle=CORAL;g.lineWidth=6;g.beginPath();g.moveTo(hx,my);g.lineTo(hx,hy-24);g.stroke()}
+ g.beginPath();pts.forEach((p,i)=>i?g.lineTo(X(p[0]),YY(p[1])):g.moveTo(X(p[0]),YY(p[1])));g.lineJoin=g.lineCap='round';g.strokeStyle=AC;g.lineWidth=11;g.shadowColor=AC;g.shadowBlur=24;g.stroke();g.shadowBlur=0;
+ g.fillStyle='#151D39';g.beginPath();g.arc(hx,hy,23,0,7);g.fill();g.fillStyle=AC;g.beginPath();g.arc(hx,hy,16,0,7);g.fill();
+ T(v.toFixed(1),hx+34,hy+8,58,INK,'I',700);T('typical',hx+36,hy+42,30,INK,'I',600);T(one,hx+36,hy+74,30,INK,'I',600);
+ src('US Census Bureau, median age at first\nmarriage, 1890 to 2026. Half marry\nyounger, half marry older.');
+ const u=out((t-C_END-.6)/.35),u2=out((t-C_END-2.3)/.35);if(u>0){g.globalAlpha=u*.95;g.fillStyle='#131B36';g.shadowColor='#000';g.shadowBlur=50;pill(60,1040,960,390,40);g.shadowBlur=0;g.globalAlpha=1;rich([[hey+', ',AC],['you’re',INK]],W/2,1146,82,'center',u);rich([['right on time.',AC]],W/2,1240,82,'center',u);rich([['Send this to your mom.',INK]],W/2,1368,62,'center',u2)}
+ endcard(t,C_END+4.6)}
+const DUR={A:A_END+6.6,B:B_END+6.2,C:C_END+6.2,D:C_END+6.2},FN={A,B,C,D};
+window.ready=Promise.all([document.fonts.load('900 20px L'),document.fonts.load('700 20px I'),document.fonts.load('600 20px I'),card.decode(),ic.decode()]);
+window.draw=(k,t)=>{FN[k](t)};
+</script>

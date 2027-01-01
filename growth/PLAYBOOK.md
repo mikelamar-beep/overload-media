@@ -3,6 +3,9 @@
 ## HAYSTACK: DON'T CALL OUT AI (Mike, Dec 31, 2026)
 Never write "made with AI" or similar in a Haystack video, caption or comment. Realistic AI video still needs each platform's own label: Buffer `isAiGenerated: true` on TikTok, and `"ai_label": true` on the queue.json entries (Post HQ then sets Instagram's and Facebook's built-in label, and adds a caption line only if the platform refuses it). Never post realistic AI video without that label: TikTok can remove it and Instagram stops recommending it.
 
+## HAYSTACK CHART VIDEOS GO FIRST (Mike, Jan 1, 2027)
+Mike: "Move them up to the front of the queue because what we're doing is not working." Animated data charts (`haystack/charts/`, drawn in code, free) hold Jan 1 to 4, one a day; don't book other Haystack videos on those days. TikTok goes out as a Buffer phone reminder so Mike adds a trending sound; Instagram and Facebook post by themselves. Haystack logo on screen the whole time. If a video is for one gender, say so in the first word ("Ladies," / "Guys,"). Judge on average watch time: 7 s or more means make more.
+
 ## HAYSTACK: NO "AUNTIES" (Mike, Jan 1, 2027)
 Never say "auntie", "aunty" or "the aunties" in a Haystack video, caption, on-screen text or AI prompt. Mike: "That's not a thing." Use mom, grandma, the pastor or a married friend. Older drafts that use it (04-potluck-aunties, 74-car-aunt-comebacks, 84-car-auntie-setup and the Buffer drafts) stay benched; don't reschedule or remake them.
 
