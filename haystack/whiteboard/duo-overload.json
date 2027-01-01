@@ -16,25 +16,21 @@
   "am_puck",
   "am_michael"
  ],
- "lead": 0.35,
+ "lead": 0.45,
  "idle": [
-  3.3,
-  0.3
- ],
- "react": [
   [
-   3.0,
-   3.4
+   2.0,
+   3.3
   ],
   [
-   0.3,
-   1.5
+   0.2,
+   1.6
   ]
  ],
  "hold": [
   [
-   3.0,
-   3.4
+   1.8,
+   3.0
   ],
   [
    0.3,
@@ -47,7 +43,7 @@
    "I'll figure out my workout when I get there.",
    0.0,
    1.7,
-   0.55
+   0.5
   ],
   [
    1,
@@ -61,7 +57,7 @@
    "I lift the same weight every week.",
    3.7,
    4.7,
-   0.55
+   0.5
   ],
   [
    1,
@@ -75,7 +71,7 @@
    "I trained chest yesterday. I'm hitting it again!",
    0.3,
    1.6,
-   0.55
+   0.5
   ],
   [
    1,
@@ -89,7 +85,7 @@
    "I rest until I feel like going.",
    3.7,
    4.7,
-   0.55
+   0.5
   ],
   [
    1,
@@ -104,65 +100,45 @@
    "shots": [
     "../../tools/appscreens/incline/phone-plan.png"
    ],
-   "ring": [
-    0.06,
-    0.36,
-    0.94,
-    0.68
-   ],
-   "title": [
-    "Builds your",
-    "whole workout"
-   ],
-   "dur": 1.7
+   "title": "Workout built for you",
+   "dur": 2.2,
+   "focus": [
+    0.5,
+    0.52
+   ]
   },
   "3": {
    "shots": [
     "../../tools/appscreens/incline/phone-set.png"
    ],
-   "ring": [
-    0.06,
-    0.29,
-    0.94,
-    0.55
-   ],
-   "title": [
-    "Tells you",
-    "what to beat"
-   ],
-   "dur": 1.7
+   "title": "Your target to beat",
+   "dur": 2.2,
+   "focus": [
+    0.5,
+    0.42
+   ]
   },
   "5": {
    "shots": [
     "../../tools/appscreens/incline/phone-recovery.png"
    ],
-   "ring": [
-    0.06,
-    0.125,
-    0.94,
-    0.585
-   ],
-   "title": [
-    "Shows what's",
-    "recovered"
-   ],
-   "dur": 1.7
+   "title": "Recovery map",
+   "dur": 2.2,
+   "focus": [
+    0.5,
+    0.36
+   ]
   },
   "7": {
    "shots": [
     "../../tools/appscreens/incline/phone-rest.png"
    ],
-   "ring": [
-    0.05,
-    0.795,
-    0.95,
-    0.89
-   ],
-   "title": [
-    "Times",
-    "your rest"
-   ],
-   "dur": 1.7
+   "title": "Rest timer",
+   "dur": 2.2,
+   "focus": [
+    0.5,
+    0.84
+   ]
   }
  },
  "screens": [
@@ -174,5 +150,13 @@
    "Every week."
   ]
  ],
- "app_say": "Overload. Beat last week. Every week."
+ "app_say": "Overload. Beat last week. Every week.",
+ "use": [
+  4.95,
+  5.9
+ ],
+ "hand": [
+  590,
+  1340
+ ]
 }

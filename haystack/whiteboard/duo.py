@@ -21,22 +21,47 @@ while 1:
     if not ok:break
     F.append(f)
 h0,w0=F[0].shape[:2]
-ev=[];cuts=[];aud=[];t=0;LEAD=S.get('lead',0.3);APP=S.get('app',{})
+# Smooth timeline (Mike, Jan 1: cuts were rough, app must feel natural). Nothing jumps: color fades between sides, footage dissolves,
+# and the app grows out of the phone in the right person's hand, stays beside them, then goes back into it.
+ev=[];APPS=[];aud=[];seg=[[],[]];t=0;LEAD=S.get('lead',.4);APP=S.get('app',{});N=len(S['lines']);act=[]
 for i,(s,txt,a,b,p) in enumerate(S['lines']):
-    x=say(S.get('say',{}).get(str(i),txt),S['voices'][s],S.get('speed',1.05));d=len(x)/SR;L=LEAD if i else .1
-    ev.append((t+L,t+L+d,t+L+d+p,s,txt,a,b));aud+=[np.zeros(int(L*SR)),x,np.zeros(int(p*SR))];t+=L+d+p
-    if str(i) in APP:
-        z=APP[str(i)].get('dur',1.6);cuts.append((t,t+z,str(i)));aud+=[np.zeros(int(z*SR))];t+=z
-END=t;x=say(S['app_say'],S.get('app_voice','am_michael'),1.1);AL=max(len(x)/SR+.5,1.7*len(S['screens']));aud+=[np.zeros(int(.25*SR)),x];CARD=1.4;TOT=END+AL+CARD
+    x=say(S.get('say',{}).get(str(i),txt),S['voices'][s],S.get('speed',1.05));d=len(x)/SR;L=LEAD if i else .15;k=APP.get(str(i));z=k.get('dur',2.3) if k else 0
+    act.append((t,s));seg[s].append((t+L-.12,a,b,1.0));seg[1-s].append((t,*S['idle'][1-s],.55));ev.append((t+L,t+L+d,s,txt));aud+=[np.zeros(int(L*SR)),x]
+    e=t+L+d
+    if k:seg[s].append((e-.05,*S['use'],.8));APPS.append([e+.12,e+z,str(i)]);aud.append(np.zeros(int(z*SR)));t=e+z
+    else:seg[s].append((e+.05,*S['hold'][s],.7));aud.append(np.zeros(int(p*SR)));t=e+p
+END=t;x=say(S['app_say'],S.get('app_voice','am_michael'),1.1);AL=max(len(x)/SR+.6,1.9*len(S['screens']));aud+=[np.zeros(int(.3*SR)),x];CARD=1.5;TOT=END+AL+CARD
 sf.write(T+'/v.wav',np.concatenate(aud),SR)
 HW=W//2
-def panel(side,ts,gray,z=1.0):
-    f=F[min(len(F)-1,max(0,int(ts*cf)))];cw=w0/2/z;ch=h0/z;x0=S['crop'][side]*w0+(w0/2-cw)/2;y0=(h0-ch)*.45
-    f=cv2.resize(f[int(y0):int(y0+ch),int(x0):int(x0+cw)],(HW,H),interpolation=cv2.INTER_LANCZOS4)
-    if gray:g=cv2.cvtColor(f,cv2.COLOR_BGR2GRAY);f=cv2.convertScaleAbs(cv2.cvtColor(g,cv2.COLOR_GRAY2BGR),alpha=.62)
-    return f
+def src(ts):
+    u=min(len(F)-1.001,max(0,ts*cf));k=int(u);return F[k]
 def pp(u,a,b):
-    L=max(.05,b-a);m=u%(2*L);return a+(m if m<L else 2*L-m)
+    L=max(.05,b-a);m=max(0,u)%(2*L);return a+(m if m<L else 2*L-m)
+sm=lambda x:0. if x<=0 else 1. if x>=1 else x*x*(3-2*x)
+DIS=.3
+DF=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM);FC={}
+def morph(A,B,w,key):      # head turns from one take to the next instead of ghosting
+    if key not in FC:
+        g=[cv2.cvtColor(x,cv2.COLOR_BGR2GRAY) for x in(A,B)];FC.clear();FC[key]=(DF.calc(g[0],g[1],None),DF.calc(g[1],g[0],None))
+    fa,fb=FC[key];h,w_=A.shape[:2];X,Y=np.meshgrid(np.arange(w_,dtype=np.float32),np.arange(h,dtype=np.float32))
+    a=cv2.remap(A,X-fa[...,0]*w,Y-fa[...,1]*w,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);b=cv2.remap(B,X-fb[...,0]*(1-w),Y-fb[...,1]*(1-w),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+    m=sm((w-.3)/.4);return cv2.addWeighted(b,m,a,1-m,0)
+def side(q,t):
+    Q=seg[q];k=max([0]+[i for i,v in enumerate(Q) if t>=v[0]]);v=Q[k]
+    if k and t-v[0]<DIS:
+        o=Q[k-1];x0=max(0,int((S['crop'][q])*w0)-40);x1=min(w0,int((S['crop'][q]+.5)*w0)+40);e0=v[0]
+        A=src(pp((e0-o[0])*o[3],o[1],o[2])).copy();B=src(pp(DIS*v[3],v[1],v[2]));A[:,x0:x1]=morph(A[:,x0:x1].copy(),B[:,x0:x1].copy(),sm((t-e0)/DIS),(q,k));return A
+    return src(pp((t-v[0])*v[3],v[1],v[2]))
+def on(q,t):       # 1 = in color, 0 = grayscale, eased
+    k=max(i for i,v in enumerate(act) if t>=v[0]);cur=float(act[k][1]==q)
+    if k and act[k-1][1]!=act[k][1]:w=sm((t-act[k][0])/.34);return cur*w+(1-cur)*(1-w)
+    return cur
+def panel(q,t):
+    c=on(q,t);f=side(q,t);z=1+.045*c;cw=w0/2/z;ch=h0/z;x0=S['crop'][q]*w0+(w0/2-cw)/2;y0=(h0-ch)*.45
+    M=np.float32([[HW/cw,0,-x0*HW/cw],[0,H/ch,-y0*H/ch]]);f=cv2.warpAffine(f,M,(HW,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+    if c<.999:
+        g=cv2.convertScaleAbs(cv2.cvtColor(cv2.cvtColor(f,cv2.COLOR_BGR2GRAY),cv2.COLOR_GRAY2BGR),alpha=.6);f=cv2.addWeighted(f,c,g,1-c,0)
+    return f
 def rgba(im):return np.array(im).astype(np.float32)[...,[2,1,0,3]]
 def put(f,a,x,y,k=1):
     x,y=int(x),int(y);h,w=a.shape[:2];x0,y0,x1,y1=max(0,x),max(0,y),min(W,x+w),min(H,y+h)
@@ -63,7 +88,7 @@ def capim(txt,side):
     h=len(L)*80+40;im=Image.new('RGBA',(W,h));d=ImageDraw.Draw(im);tw=max(f.getlength(q) for q in L);d.rounded_rectangle((W/2-tw/2-36,0,W/2+tw/2+36,h-1),32,fill=(150,26,26,242) if side==0 else (22,92,52,242))
     for k,q in enumerate(L):d.text((W/2,20+(k+.5)*80),q,font=f,fill='white',anchor='mm')
     return rgba(im)
-CP=[capim(e[4],e[3]) for e in ev]
+CP=[capim(e[3],e[2]) for e in ev]
 def phone(p):
     s=Image.open(p)
     if OV:return rgba(s.convert('RGBA').resize((700,round(s.height*700/s.width)),Image.LANCZOS))
@@ -76,48 +101,73 @@ def head(L):
 HD=[head(x) for x in S['titles']]
 if OV:
     import app_endcard;OC=cv2.imread(app_endcard.card(T+'/card.png'))
-rest=S['react'];tag=Image.new('RGBA',(W,50));ImageDraw.Draw(tag).text((W/4,25),'rough cut',font=D._font('small',30),fill=(255,255,255,170),anchor='mm');TAG=rgba(tag)
+tag=Image.new('RGBA',(W,50));ImageDraw.Draw(tag).text((W/4,25),'rough cut',font=D._font('small',30),fill=(255,255,255,170),anchor='mm');TAG=rgba(tag)
+SHOT={k:[phone(p) for p in v['shots']] for k,v in APP.items()};PW=SHOT[next(iter(SHOT))][0].shape[1];PHH=SHOT[next(iter(SHOT))][0].shape[0]
+def pill(t):
+    f=D._font('text',46);w=f.getlength(t)+76;im=Image.new('RGBA',(W,92));d=ImageDraw.Draw(im);d.rounded_rectangle((W/2-w/2,0,W/2+w/2,91),46,fill=(255,107,26,255) if OV else (38,110,64,255));d.text((W/2,46),t,font=f,fill='white',anchor='mm');return rgba(im)
+PILL={k:pill(v['title']) for k,v in APP.items()};HAND=S['hand']     # where the phone is held, in px on the finished frame
+SIDE=(S.get('phone_x',322),1050,.82);MID=(540,1180,1.0)
+SHA=None
+def place(f,im,cx,cy,sc,k=1,shadow=1):
+    w,h=max(2,int(im.shape[1]*sc)),max(2,int(im.shape[0]*sc));q=cv2.resize(im,(w,h),interpolation=cv2.INTER_AREA if sc<1 else cv2.INTER_LINEAR);x,y=cx-w/2,cy-h/2
+    if shadow and sc>.3:
+        p=int(60*sc);sh=np.zeros((h+2*p,w+2*p,4),np.float32);sh[p:-p,p:-p,3]=q[...,3]*.5;s4=cv2.resize(sh,(sh.shape[1]//8,sh.shape[0]//8));s4=cv2.GaussianBlur(s4,(0,0),max(1,3.2*sc));put(f,cv2.resize(s4,(sh.shape[1],sh.shape[0])),x-p,y-p+18*sc,k)
+    put(f,q,x,y,k)
+mix=lambda a,b,w:tuple(p+(q-p)*w for p,q in zip(a,b))
+eo=lambda x:1-(1-min(1,max(0,x)))**3
+RM=Image.new('L',(PW,PHH),0);ImageDraw.Draw(RM).rounded_rectangle((20,20,PW-21,PHH-21),80,fill=255);RM=(np.array(RM).astype(np.float32)/255)[...,None]
+def push(a,b,q):           # the next screen slides in, like a real phone
+    if q<=0:return a
+    if q>=1:return b
+    I=30 if OV else 16;w=PW-2*I;d=int(w*q);m=a.copy();m[:,I:I+w-d]=a[:,I+d:I+w];m[:,I+w-d:I+w]=b[:,I:I+d];o=a*(1-RM)+m*RM;o[...,3]=a[...,3];return o
+def appover(f,t,a,b,k,last):
+    v=APP[k];P=SHOT[k];u=t-a;IN,OUT=.5,.4;w=eo(u/IN)
+    if not last:w=min(w,1-sm((t-(b-OUT))/OUT))
+    h0_=(HAND[0],HAND[1],.13);cx,cy,sc=mix(h0_,SIDE,w);al=min(1,w/.12)
+    fx=v.get('focus',v.get('tap',[.5,.5]));g=sm((u-.45)/1.1)*.045;cy-=(fx[1]-.5)*PHH*sc*g;sc*=1+g
+    at=.95;tp=v.get('tap')
+    if last:
+        m=sm((t-b)/.55);cx,cy,sc=mix((cx,cy,sc),MID,m)
+    im=P[0]
+    if tp and len(P)>1:
+        q=sm((u-at)/.12);im=P[0] if q<=0 else P[1] if q>=1 else P[0]*(1-q)+P[1]*q
+    if last and t>b+.15:
+        n=min(len(PH)-1,int((t-b-.15)/((AL-.15)/len(PH))));s0=b+.15+n*(AL-.15)/len(PH);q=eo((t-s0-(.25 if n==0 else 0))/.45);prev=(P[-1] if n==0 else PH[n-1]);cur=PH[n]
+        if prev.shape==cur.shape:im=push(prev,cur,q)
+        else:im=cur
+    place(f,im,cx,cy,sc,al)
+    if tp and abs(u-at)<.3:
+        X=cx+((16+tp[0]*700)/PW-.5)*PW*sc;Y=cy+((76+tp[1]*(PHH-92))/PHH-.5)*PHH*sc;r=(34-9*(u>at))*min(1,(.3-abs(u-at))/.12);o=f.copy();cv2.circle(o,(int(X),int(Y)),int(max(1,r)),(70,70,70),-1,cv2.LINE_AA);cv2.addWeighted(o,.45,f,.55,0,f)
+    kp=sm((u-.25)/.25)*(1-sm((t-(b-OUT-.05))/.2));put(f,PILL[k],SIDE[0]-W/2,284+20*(1-sm((u-.25)/.25)),kp)
 def scene(t):
-    k=max([0]+[i for i,e in enumerate(ev) if t>=e[0]-(LEAD if i else .1)-.001]);a,b,c,s,txt,x,y=ev[k];P=[0,0]
-    if t<a:act=s;P[s]=panel(s,pp(t-a+LEAD,*rest[s]),0,1.05);P[1-s]=panel(1-s,S.get('idle',[rest[0][0],rest[1][0]])[1-s],1)
-    elif t<b:act=s;P[s]=panel(s,pp(t-a,x,y),0,1.05);P[1-s]=panel(1-s,S.get('idle',[rest[0][0],rest[1][0]])[1-s],1)
-    else:act=s;P[s]=panel(s,pp(t-b,*S.get('hold',rest)[s]),0,1.05);P[1-s]=panel(1-s,S.get('idle',[rest[0][0],rest[1][0]])[1-s],1)
-    f=np.hstack(P);cv2.rectangle(f,(HW-5,0),(HW+4,H),(255,255,255),-1)
+    f=np.hstack([panel(0,t),panel(1,t)]);app=next((c for c in APPS if c[0]<=t<c[1]),None);last=t>=END
+    if last:app=APPS[-1]
+    cv2.rectangle(f,(HW-4,0),(HW+3,H),(255,255,255),-1)
+    hide=0 if not app else sm((t-app[0]-.1)/.25)*(1 if last or app is APPS[-1] else 1-sm((t-app[1]+.35)/.3))
     for q in(0,1):
-        l=LB[q,int(q==act)];put(f,l,HW/2+q*HW-250,LY+110-l.shape[0])
-    if a-.02<=t:put(f,CP[k],0,1500-CP[k].shape[0])
-    if S.get('rough'):put(f,TAG,0,140)
+        c=on(q,t);x,y=HW/2+q*HW-250,LY+110
+        k=(1-hide) if q==0 else 1
+        put(f,LB[q,0],x,y-LB[q,0].shape[0],k)
+        if c>0:put(f,LB[q,1],x,y-LB[q,1].shape[0],k*c)
+    for i,e in enumerate(ev):
+        z=(ev[i+1][0]-LEAD) if i+1<N else END
+        if str(i) in APP:z=e[1]+.12
+        k=sm((t-e[0]+.1)/.14)*(1-sm((t-z+.02)/.16))
+        if k>0:put(f,CP[i],0,1500-CP[i].shape[0],k)
+    if last:
+        u=sm((t-END)/.5);f=cv2.convertScaleAbs(cv2.addWeighted(f,1-u,cv2.resize(cv2.GaussianBlur(cv2.resize(f,(270,480)),(0,0),9),(W,H)),u,0),alpha=1-.62*u)
+        n=min(len(HD)-1,int((t-END)/(AL/len(HD))));put(f,HD[n],0,170,sm((t-END-n*AL/len(HD)-.2)/.3)*(1-(sm((t-END-(n+1)*AL/len(HD)+.2)/.2) if n+1<len(HD) else 0)))
+    if app:appover(f,t,*app,last or app is APPS[-1])
+    if S.get('rough') and not last:put(f,TAG,0,140)
     return f
-APH={k:[phone(p) for p in v['shots']] for k,v in APP.items()};AHD={k:head(v['title']) for k,v in APP.items()}
-BGC=(18,16,14) if OV else (226,240,248)
-def heady(L):
-    f=D._font('text' if OV else 'display',76);im=Image.new('RGBA',(W,230));d=ImageDraw.Draw(im)
-    for i,l in enumerate(L):d.text((W/2,60+i*92),l,font=f,fill=((255,107,26,255) if i else (255,255,255,255)) if OV else ((38,110,64,255) if i else (42,32,24,255)),anchor='mm')
-    return rgba(im)
-AHD={k:heady(v['title']) for k,v in APP.items()}
-def appshot(t,t0,t1,k):
-    v=APP[k];P=APH[k];u=t-t0;f=np.full((H,W,3),BGC,np.uint8);tp=v.get('tap');at=.55
-    n=(1 if u>=at else 0) if tp and len(P)>1 else min(len(P)-1,int(u/((t1-t0)/len(P))))
-    p=P[n];z=1.0+.035*min(1,u/(t1-t0));q=p if z<1.002 else cv2.resize(p,None,fx=z,fy=z,interpolation=cv2.INTER_LINEAR);X,Y=(W-q.shape[1])/2,430-(z-1)*300
-    e=1-(1-min(1,u/.16))**3;Y+=60*(1-e);put(f,q,X,Y)
-    if not OV:B,top=16,60
-    def pt(x,y):return (X+(x*p.shape[1])*z,Y+(y*p.shape[0])*z) if OV else (X+(B+x*700)*z,Y+(B+top+y*(p.shape[0]-top-2*B))*z)
-    if tp and abs(u-at)<.28:
-        cx,cy=pt(*tp);o=f.copy();cv2.circle(o,(int(cx),int(cy)),int(46-10*(u>at)),(60,60,60),-1,cv2.LINE_AA);f=cv2.addWeighted(o,.4,f,.6,0);cv2.circle(f,(int(cx),int(cy)),46,(255,255,255),4,cv2.LINE_AA)
-    rg=v.get('ring')
-    if rg and u>.3:
-        a,b=pt(rg[0],rg[1]),pt(rg[2],rg[3]);im=Image.new('RGBA',(W,H));ImageDraw.Draw(im).rounded_rectangle((*a,*b),24,outline=(255,107,26,255) if OV else (200,146,46,255),width=8);put(f,rgba(im),0,0,min(1,(u-.3)/.15))
-    put(f,AHD[k],0,170);return f
+def card(t):return OC if OV else cv2.cvtColor(np.array(D.end_card(t).convert('RGB')),cv2.COLOR_RGB2BGR)
 def frame(t):
-    for c in cuts:
-        if c[0]<=t<c[1]:return appshot(t,*c)
-    if t>=END+AL:return OC if OV else cv2.cvtColor(np.array(D.end_card(t-END-AL).convert('RGB')),cv2.COLOR_RGB2BGR)
-    if t<END:return scene(t)
-    u=1-(1-min(1,(t-END)/.35))**3;f=cv2.resize(cv2.GaussianBlur(cv2.resize(scene(END-.02),(270,480)),(0,0),8),(W,H));f=cv2.convertScaleAbs(f,alpha=1-.68*u);n=min(len(PH)-1,int((t-END)/(AL/len(PH))))
-    put(f,PH[n],(W-PH[n].shape[1])/2,1920+(460-1920)*u);put(f,HD[min(n,len(HD)-1)],0,190,u);return f
+    z=END+AL
+    if t<z:return scene(t)
+    u=sm((t-z)/.35);return card(t-z) if u>=1 else cv2.addWeighted(card(t-z),u,scene(z-.01),1-u,0)
 print('conversation',round(END,1),'total',round(TOT,1))
 if '--stills' in sys.argv:
-    ts=sorted([q for e in ev for q in((e[0]+e[1])/2,)]+[c[1]-.15 for c in cuts]+[c[0]+.5 for c in cuts])+[END+.6,END+AL-.2,TOT-.3];r=[cv2.resize(frame(x),(270,480),interpolation=cv2.INTER_AREA) for x in ts]
+    ts=sorted([q for e in ev for q in((e[0]+e[1])/2,)]+[q for c in APPS for q in(c[0]+.14,c[0]+.3,c[0]+.95,c[1]-.5,c[1]-.15)]+[END+.3,END+1,END+AL-.3,TOT-.3]);r=[cv2.resize(frame(x),(270,480),interpolation=cv2.INTER_AREA) for x in ts]
     while len(r)%8:r.append(r[-1]*0)
     cv2.imwrite(OUT,np.vstack([np.hstack(r[i:i+8]) for i in range(0,len(r),8)]));sys.exit()
 v=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p',T+'/v.mp4'],stdin=subprocess.PIPE)

@@ -27,3 +27,5 @@ Mike shared a @lacedmedia tier list that ranks both formats S tier: "Try clone v
 - After each right-side statement, cut to the real app doing that exact thing (`duo_screens.py` films Haystack, `tools/appscreens` has Overload).
 - Never imply Sunday keepers call Sunday the Sabbath (no "Isn't that Sunday?" line).
 - Show him a free rough cut before spending Flow credits.
+- Smooth, never jumpy: color fades between sides, head turns are morphed, and the app grows out of the phone in the right person's hand and stays beside them (no full-screen cutaways until the ending).
+- Avoid words a voice can misread ("buffet" came out like Jimmy Buffett).
