@@ -1,0 +1,181 @@
+{
+ "brand": "overload",
+ "clips": {
+  "A": "clips/overload-jan-A.mp4",
+  "B": "clips/overload-jan-B.mp4",
+  "C": "clips/overload-jan-C.mp4"
+ },
+ "labels": [
+  "WRONG",
+  "RIGHT"
+ ],
+ "hand": [
+  575,
+  1345
+ ],
+ "hook": [
+  [
+   "ONE OF THESE GUYS",
+   0,
+   128,
+   262
+  ],
+  [
+   "QUITS BY FEBRUARY",
+   0.96,
+   146,
+   430
+  ]
+ ],
+ "shots": [
+  {
+   "clip": "B",
+   "in": 0,
+   "out": 2.42,
+   "who": 2
+  },
+  {
+   "clip": "A",
+   "in": 0.36,
+   "out": 2.62,
+   "who": 0,
+   "from": 0.55,
+   "say": "I'll figure out my workout when I get there!"
+  },
+  {
+   "clip": "B",
+   "in": 2.42,
+   "out": 6.62,
+   "who": 1,
+   "say": "I don't even have to think about it! I just click what I want, and how long I have!",
+   "app": "pick",
+   "app_at": 3.74,
+   "hold": [
+    "C",
+    6.35,
+    7.95
+   ]
+  },
+  {
+   "clip": "A",
+   "in": 2.62,
+   "out": 4.56,
+   "who": 0,
+   "say": "I can't remember what I lifted last week!"
+  },
+  {
+   "clip": "C",
+   "in": 0.02,
+   "out": 2.95,
+   "who": 1,
+   "from": 0.28,
+   "say": "I don't have to! It tells me what to beat!",
+   "app": "set",
+   "app_at": 1.25,
+   "hold": [
+    "C",
+    6.4,
+    7.5
+   ],
+   "pre": [
+    "I",
+    0.28
+   ]
+  },
+  {
+   "clip": "A",
+   "in": 4.56,
+   "out": 7.62,
+   "who": 0,
+   "say": "I trained chest yesterday. I'm hitting it again!"
+  },
+  {
+   "clip": "C",
+   "in": 2.95,
+   "out": 7.3,
+   "who": 1,
+   "say": "I don't have to guess! It shows what's ready!",
+   "app": "rec",
+   "app_at": 4.3
+  }
+ ],
+ "apps": {
+  "pick": {
+   "shots": [
+    "../../tools/appscreens/pick/phone-m0.png",
+    "../../tools/appscreens/pick/phone-m1.png",
+    "../../tools/appscreens/pick/phone-t0.png",
+    "../../tools/appscreens/pick/phone-t1.png",
+    "../../tools/appscreens/pick/phone-plan.png"
+   ],
+   "title": "Pick it. Time it. Done.",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "steps": [
+    {
+     "shot": 1,
+     "tap": [
+      0.4576519083969466,
+      0.25143671586715866
+     ],
+     "at": 1.1
+    },
+    {
+     "shot": 2,
+     "push": 1,
+     "at": 1.55
+    },
+    {
+     "shot": 3,
+     "tap": [
+      0.3959709923664122,
+      0.32235073800738007
+     ],
+     "at": 2.5
+    },
+    {
+     "shot": 4,
+     "push": 1,
+     "at": 2.95
+    }
+   ]
+  },
+  "set": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-set.png"
+   ],
+   "title": "Your target to beat",
+   "focus": [
+    0.5,
+    0.42
+   ]
+  },
+  "rec": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-recovery.png"
+   ],
+   "title": "Recovery map",
+   "focus": [
+    0.5,
+    0.36
+   ]
+  }
+ },
+ "screens": [
+  "../../tools/appscreens/incline/phone-progress.png"
+ ],
+ "titles": [
+  [
+   "DON'T QUIT",
+   "BY FEBRUARY."
+  ],
+  [
+   "BEAT LAST WEEK.",
+   "EVERY WEEK."
+  ]
+ ],
+ "end_len": 3.2,
+ "music": "/tmp/hslists/m657.mp3"
+}
