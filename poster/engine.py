@@ -294,9 +294,19 @@ def fb_post(ch, p, tokens):
                            headers={"Authorization": f"OAuth {token}", "file_url": p.get("media_url") or media_url(p["media"][0])}).json()
         if not up.get("success"):
             raise RuntimeError(f"Facebook upload: {up}")
-        fin = requests.post(f"{FB}/{page}/video_reels", timeout=60, params={
-            "access_token": token, "video_id": vid, "upload_phase": "finish", "video_state": "PUBLISHED",
-            "description": p["caption"]}).json()
+        done = {"access_token": token, "video_id": vid, "upload_phase": "finish", "video_state": "PUBLISHED"}
+        if p.get("ai_label"):  # Reels take Facebook's own AI label while publishing (no extra permission needed)
+            fin = requests.post(f"https://graph.facebook.com/v27.0/{page}/video_reels", timeout=60, params={
+                **done, "description": p["caption"], "is_ai_generated": "true"}).json()
+            err = fin.get("error") or {}
+            if err and ("is_ai_generated" in json.dumps(err) or err.get("code") in (3, 10, 100, 200)):  # label or permission refused, nothing published: disclose in the caption
+                log("ai_label_fallback", id=p["id"], channel=ch, error=str(fin)[:300])
+                fin = requests.post(f"{FB}/{page}/video_reels", timeout=60, params={
+                    **done, "description": p["caption"] + "\n\n" + AI_LINE}).json()
+            elif fin.get("success"):
+                log("ai_label_sent", id=p["id"], channel=ch)
+        else:
+            fin = requests.post(f"{FB}/{page}/video_reels", timeout=60, params={**done, "description": p["caption"]}).json()
         if not fin.get("success"):
             raise RuntimeError(f"Facebook publish: {fin}")
         post_id = vid
@@ -312,7 +322,7 @@ def fb_post(ch, p, tokens):
         if "id" not in r:
             raise RuntimeError(f"Facebook feed post: {r}")
         post_id = r["id"]
-    if p.get("ai_label"):
+    if p.get("ai_label") and p["kind"] != "video":  # photo posts can only be labeled after publishing
         fb_ai_label(ch, p, page, post_id, token)
     if p.get("first_comment"):
         time.sleep(5)
