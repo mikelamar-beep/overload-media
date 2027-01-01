@@ -10,7 +10,7 @@
   ],
   [
    "bad",
-   "No, not Amish. Adventist!"
+   "No, not Amish!"
   ],
   [
    "good",
@@ -30,7 +30,7 @@
   800
  ],
  "label_y": 500,
- "app_say": "Haystack. The dating app with a Sabbath filter. Free on the App Store.",
+ "app_say": "Haystack. The Adventist dating app, with a Sabbath filter.",
  "app": "clone-02-app.png",
  "app_title": [
   "Filter by what",

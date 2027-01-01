@@ -54,7 +54,8 @@ def cross(s):
 CH=[];c=[]
 for i,w in enumerate(WD):
     c.append(w)
-    if len(c)==4 or w[1][-1] in '.?!' or i+1==len(WD) or WD[i+1][0]!=w[0]:CH.append(c);c=[]
+    L=' '.join(x[1] for x in c)
+    if len(c)>=6 or len(L)>21 or (len(c)>=4 and w[1][-1]==',') or w[1][-1] in '.?!' or i+1==len(WD) or WD[i+1][0]!=w[0]:CH.append(c);c=[]
 def caps(f,t):
     for i,c in enumerate(CH):
         z=CH[i+1][0][2] if i+1<len(CH) else end
