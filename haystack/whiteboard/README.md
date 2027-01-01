@@ -38,3 +38,7 @@ Mike shared a @lacedmedia tier list that ranks both formats S tier: "Try clone v
 - Hook: big text from the first frame, the second half slams in at 1 second, no labels or line until the hook is over.
 - `say` fixes caption wording, `pre` adds a first word Whisper missed, `app_at` is the clip second when the phone starts to grow, `hold` is the quiet footage of him looking at his phone.
 - Keep true peak below -1 dB (`alimiter ... level=disabled`; its default setting turns the sound back up to 0).
+- `brand: "haystack"` uses Haystack's phone, pills and logo card. Spec: `final-haystack-tinder.json`, video `videos/haystack-tinder-clone.mp4` (TINDER as plain text, never a logo).
+- `other` / `hold_other`: quiet footage for the listener when she mouths along in the speaker's clip. `|` in `say` starts a new caption, `skip` drops a gasp heard as a word.
+- **Always run `--cuts` and look at every cut up close.** Blending two very different poses smears the face for 2 or 3 frames; the editor now makes a clean cut when a face can't blend.
+- Prompts for excited voices that worked: one emotion per line ("squealing with joy, hand on her heart"), "never flat", a one second pause between lines, one 8 s clip with at most 22 words.

@@ -1,0 +1,263 @@
+{
+ "brand": "haystack",
+ "clips": {
+  "1": "clips/haystack-tinder-1.mp4",
+  "2": "clips/haystack-tinder-2.mp4",
+  "3": "clips/haystack-tinder-3.mp4"
+ },
+ "labels": [
+  "TINDER",
+  "HAYSTACK"
+ ],
+ "hand": [
+  735,
+  1300
+ ],
+ "label_y": 452,
+ "hook": [
+  [
+   "WHICH ONE OF US",
+   0,
+   128,
+   210
+  ],
+  [
+   "IS ON TINDER?",
+   0.96,
+   158,
+   368
+  ]
+ ],
+ "shots": [
+  {
+   "clip": "1",
+   "in": 0,
+   "out": 1.95,
+   "who": 2
+  },
+  {
+   "clip": "2",
+   "in": 0.12,
+   "out": 1.98,
+   "who": 0,
+   "from": 0.28,
+   "say": "He asked me out |for Friday night!"
+  },
+  {
+   "clip": "1",
+   "in": 1.95,
+   "out": 4.86,
+   "who": 1,
+   "other": [
+    "3",
+    4.7
+   ],
+   "from": 2.2,
+   "say": "Mine texted me |\"Happy Sabbath\" |at sundown!",
+   "app": "sab",
+   "app_at": 2.75,
+   "hold": [
+    "2",
+    0.35,
+    1.35
+   ],
+   "hold_other": [
+    "1",
+    3.1
+   ]
+  },
+  {
+   "clip": "2",
+   "in": 1.98,
+   "out": 3.75,
+   "who": 0,
+   "say": "He took me out for shrimp!"
+  },
+  {
+   "clip": "1",
+   "in": 4.88,
+   "out": 6.98,
+   "who": 1,
+   "other": [
+    "3",
+    5.0
+   ],
+   "say": "Mine reads |the label on |the marshmallows!",
+   "app": "diet",
+   "app_at": 5.45,
+   "hold": [
+    "2",
+    0.35,
+    1.45
+   ],
+   "hold_other": [
+    "1",
+    3.1
+   ]
+  },
+  {
+   "clip": "2",
+   "in": 3.8,
+   "out": 6.25,
+   "who": 0,
+   "say": "He thinks Ellen White is my roommate!"
+  },
+  {
+   "clip": "3",
+   "in": 0,
+   "out": 1.98,
+   "who": 1,
+   "other": [
+    "3",
+    5.0
+   ],
+   "say": "Mine quoted her |on our first date!",
+   "app": "egw",
+   "app_at": 0.45,
+   "hold": [
+    "2",
+    0.35,
+    1.35
+   ],
+   "hold_other": [
+    "1",
+    3.1
+   ]
+  },
+  {
+   "clip": "3",
+   "in": 1.98,
+   "out": 4.4,
+   "who": 0,
+   "from": 2.6,
+   "say": "WHERE are you |finding these guys?!",
+   "skip": 1,
+   "other": [
+    "2",
+    1.35
+   ]
+  },
+  {
+   "clip": "3",
+   "in": 4.42,
+   "out": 6.4,
+   "who": 1,
+   "say": "Haystack. There's a filter for that.",
+   "app": "mar",
+   "app_at": 4.95,
+   "hold": [
+    "2",
+    0.35,
+    1.5
+   ],
+   "hold_other": [
+    "3",
+    6.4
+   ]
+  }
+ ],
+ "apps": {
+  "sab": {
+   "shots": [
+    "duo-app/sabbath-0.png",
+    "duo-app/sabbath-1.png"
+   ],
+   "title": "Sabbath filter",
+   "focus": [
+    0.4344401041666667,
+    0.29662162162162165
+   ],
+   "steps": [
+    {
+     "shot": 1,
+     "tap": [
+      0.4344401041666667,
+      0.29662162162162165
+     ],
+     "at": 0.95
+    }
+   ]
+  },
+  "diet": {
+   "shots": [
+    "duo-app/diet-0.png",
+    "duo-app/diet-1.png"
+   ],
+   "title": "Diet filter",
+   "focus": [
+    0.2671440972222222,
+    0.43986486486486487
+   ],
+   "steps": [
+    {
+     "shot": 1,
+     "tap": [
+      0.2671440972222222,
+      0.43986486486486487
+     ],
+     "at": 0.95
+    }
+   ]
+  },
+  "egw": {
+   "shots": [
+    "duo-app/ellen-0.png",
+    "duo-app/ellen-1.png"
+   ],
+   "title": "Ellen White filter",
+   "focus": [
+    0.4174045138888889,
+    0.29662162162162165
+   ],
+   "steps": [
+    {
+     "shot": 1,
+     "tap": [
+      0.4174045138888889,
+      0.29662162162162165
+     ],
+     "at": 0.9
+    }
+   ]
+  },
+  "mar": {
+   "shots": [
+    "duo-app/marriage-0.png",
+    "duo-app/marriage-1.png"
+   ],
+   "title": "Marriage filter",
+   "focus": [
+    0.45405815972222224,
+    0.29662162162162165
+   ],
+   "steps": [
+    {
+     "shot": 1,
+     "tap": [
+      0.45405815972222224,
+      0.29662162162162165
+     ],
+     "at": 0.95
+    }
+   ]
+  }
+ },
+ "screens": [
+  "duo-app/stack.png",
+  "duo-app/chat.jpg"
+ ],
+ "titles": [
+  [
+   "See how well",
+   "you align"
+  ],
+  [
+   "Then start",
+   "talking"
+  ]
+ ],
+ "end_len": 3.8,
+ "card": 2.0,
+ "music": "/tmp/hslists/m657.mp3",
+ "music_vol": 0.14
+}
