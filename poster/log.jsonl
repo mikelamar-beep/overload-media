@@ -303,3 +303,6 @@
 {"id": "hayfb-flow-01-haystack-mountain", "channel": "haystack-facebook", "error": "{'error': {'message': '(#100) This app does not have the required permission for this endpoint', 'type': 'OAuthException', 'code': 100, 'fbtrace_id': 'Aqejn2FU75CDCpsv4Q27GmF'}}", "event": "ai_label_fallback", "at": "2026-12-31T19:30:24-05:00"}
 {"id": "hayfb-flow-01-haystack-mountain", "channel": "haystack-facebook", "post_id": "3877139949104043", "event": "posted", "at": "2026-12-31T19:30:31-05:00"}
 {"id": "hay-flow-01-haystack-mountain@haystack-instagram", "channel": "haystack-instagram", "post_id": "18134890793299147", "event": "posted", "at": "2026-12-31T19:32:03-05:00"}
+{"channel": "overload-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T23:30:18-05:00"}
+{"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T23:30:19-05:00"}
+{"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2026-12-31T23:30:19-05:00"}
