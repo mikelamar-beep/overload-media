@@ -2151,6 +2151,113 @@
    "angle": "clone split screen",
    "source": "duo_final",
    "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
+  },
+  {
+   "id": "hay-swipe-01-which-haystack",
+   "channel": "haystack-tiktok",
+   "due": "2027-01-03T12:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/swipes/which-haystack/feed/1.jpg",
+    "haystack/swipes/which-haystack/feed/2.jpg",
+    "haystack/swipes/which-haystack/feed/3.jpg",
+    "haystack/swipes/which-haystack/feed/4.jpg",
+    "haystack/swipes/which-haystack/feed/5.jpg",
+    "haystack/swipes/which-haystack/feed/6.jpg",
+    "haystack/swipes/which-haystack/feed/7.jpg",
+    "haystack/swipes/which-haystack/feed/8.jpg"
+   ],
+   "caption": "Which haystack are you? Comment your number 👇😂\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #haystacks #adventisthumor #christiandating",
+   "angle": "swipe",
+   "source": "haystack/swipes",
+   "buffer_post": "pending"
+  },
+  {
+   "id": "hayfb-swipe-01-which-haystack",
+   "channel": "haystack-facebook",
+   "due": "2027-01-03T12:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/swipes/which-haystack/feed/1.jpg",
+    "haystack/swipes/which-haystack/feed/2.jpg",
+    "haystack/swipes/which-haystack/feed/3.jpg",
+    "haystack/swipes/which-haystack/feed/4.jpg",
+    "haystack/swipes/which-haystack/feed/5.jpg",
+    "haystack/swipes/which-haystack/feed/6.jpg",
+    "haystack/swipes/which-haystack/feed/7.jpg",
+    "haystack/swipes/which-haystack/feed/8.jpg"
+   ],
+   "caption": "Which haystack are you? Comment your number 👇😂 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments.",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/swipes"
+  },
+  {
+   "id": "hay-swipe-02-state-map",
+   "channel": "haystack-tiktok",
+   "due": "2027-01-04T12:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/swipes/state-map/feed/1.jpg",
+    "haystack/swipes/state-map/feed/2.jpg",
+    "haystack/swipes/state-map/feed/3.jpg",
+    "haystack/swipes/state-map/feed/4.jpg"
+   ],
+   "caption": "How many people would you have to meet to find one Adventist? Find your state and tell us your number 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #seventhdayadventist #christiandating #usmap",
+   "angle": "swipe",
+   "source": "haystack/swipes",
+   "buffer_post": "pending"
+  },
+  {
+   "id": "hayfb-swipe-02-state-map",
+   "channel": "haystack-facebook",
+   "due": "2027-01-04T12:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/swipes/state-map/feed/1.jpg",
+    "haystack/swipes/state-map/feed/2.jpg",
+    "haystack/swipes/state-map/feed/3.jpg",
+    "haystack/swipes/state-map/feed/4.jpg"
+   ],
+   "caption": "How many people would you have to meet to find one Adventist? Find your state and tell us your number 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments.",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/swipes"
+  },
+  {
+   "id": "hay-swipe-03-best-places",
+   "channel": "haystack-tiktok",
+   "due": "2027-01-06T19:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/swipes/best-places/feed/1.jpg",
+    "haystack/swipes/best-places/feed/2.jpg",
+    "haystack/swipes/best-places/feed/3.jpg",
+    "haystack/swipes/best-places/feed/4.jpg",
+    "haystack/swipes/best-places/feed/5.jpg",
+    "haystack/swipes/best-places/feed/6.jpg",
+    "haystack/swipes/best-places/feed/7.jpg"
+   ],
+   "caption": "The 5 best places in America to meet an Adventist. Did yours make it? 👇\n\nAdventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #wallawalla #berriensprings #christiandating",
+   "angle": "swipe",
+   "source": "haystack/swipes",
+   "buffer_post": "pending"
+  },
+  {
+   "id": "hayfb-swipe-03-best-places",
+   "channel": "haystack-facebook",
+   "due": "2027-01-06T19:30:00-05:00",
+   "kind": "photos",
+   "media": [
+    "haystack/swipes/best-places/feed/1.jpg",
+    "haystack/swipes/best-places/feed/2.jpg",
+    "haystack/swipes/best-places/feed/3.jpg",
+    "haystack/swipes/best-places/feed/4.jpg",
+    "haystack/swipes/best-places/feed/5.jpg",
+    "haystack/swipes/best-places/feed/6.jpg",
+    "haystack/swipes/best-places/feed/7.jpg"
+   ],
+   "caption": "The 5 best places in America to meet an Adventist. Did yours make it? 👇 Haystack is the dating app for Seventh-day Adventist singles. Free on the App Store, link in the comments.",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816",
+   "source": "haystack/swipes"
   }
  ]
 }
