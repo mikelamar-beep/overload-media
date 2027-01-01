@@ -20,3 +20,10 @@ Mike shared a @lacedmedia tier list that ranks both formats S tier: "Try clone v
 - clone-02-filters (Haystack vs Tinder/Bumble/Hinge, names as plain text, no logos) and clone-03-overload-january. Each: one Flow still (0 credits) + one Omni 1.2 Flash 8 s clip (24 credits). Not posted until Mike approves.
 - Hinge and Bumble DO filter by religion, so only claim the Sabbath filter. Keep each script to about 22 words: the clip skipped "Adventist" in clone-02.
 - SPEC `labels`, `brand: "overload"` set the look; run clone.py from this folder.
+
+## Two-sided format, duo.py (Mike, Jan 1, 2027)
+- Line down the middle. Only the talker is in color, the other side is grayscale.
+- Statement, pause, cut, statement: each line stands alone. Not a back-and-forth argument.
+- After each right-side statement, cut to the real app doing that exact thing (`duo_screens.py` films Haystack, `tools/appscreens` has Overload).
+- Never imply Sunday keepers call Sunday the Sabbath (no "Isn't that Sunday?" line).
+- Show him a free rough cut before spending Flow credits.

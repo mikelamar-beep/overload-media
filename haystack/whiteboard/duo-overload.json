@@ -1,0 +1,178 @@
+{
+ "rough": 1,
+ "brand": "overload",
+ "icons": 1,
+ "clip": "/tmp/men.mp4",
+ "labels": [
+  "WRONG",
+  "RIGHT"
+ ],
+ "crop": [
+  0.0,
+  0.5
+ ],
+ "label_y": 490,
+ "voices": [
+  "am_puck",
+  "am_michael"
+ ],
+ "lead": 0.35,
+ "idle": [
+  3.3,
+  0.3
+ ],
+ "react": [
+  [
+   3.0,
+   3.4
+  ],
+  [
+   0.3,
+   1.5
+  ]
+ ],
+ "hold": [
+  [
+   3.0,
+   3.4
+  ],
+  [
+   0.3,
+   1.5
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   "I'll figure out my workout when I get there.",
+   0.0,
+   1.7,
+   0.55
+  ],
+  [
+   1,
+   "My workout's already built.",
+   2.1,
+   3.3,
+   0.45
+  ],
+  [
+   0,
+   "I lift the same weight every week.",
+   3.7,
+   4.7,
+   0.55
+  ],
+  [
+   1,
+   "I know exactly what to beat.",
+   5.3,
+   6.4,
+   0.45
+  ],
+  [
+   0,
+   "I trained chest yesterday. I'm hitting it again!",
+   0.3,
+   1.6,
+   0.55
+  ],
+  [
+   1,
+   "I train what's recovered.",
+   2.1,
+   3.3,
+   0.45
+  ],
+  [
+   0,
+   "I rest until I feel like going.",
+   3.7,
+   4.7,
+   0.55
+  ],
+  [
+   1,
+   "Two minutes. Then I go.",
+   5.9,
+   7.5,
+   0.45
+  ]
+ ],
+ "app": {
+  "1": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-plan.png"
+   ],
+   "ring": [
+    0.06,
+    0.36,
+    0.94,
+    0.68
+   ],
+   "title": [
+    "Builds your",
+    "whole workout"
+   ],
+   "dur": 1.7
+  },
+  "3": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-set.png"
+   ],
+   "ring": [
+    0.06,
+    0.29,
+    0.94,
+    0.55
+   ],
+   "title": [
+    "Tells you",
+    "what to beat"
+   ],
+   "dur": 1.7
+  },
+  "5": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-recovery.png"
+   ],
+   "ring": [
+    0.06,
+    0.125,
+    0.94,
+    0.585
+   ],
+   "title": [
+    "Shows what's",
+    "recovered"
+   ],
+   "dur": 1.7
+  },
+  "7": {
+   "shots": [
+    "../../tools/appscreens/incline/phone-rest.png"
+   ],
+   "ring": [
+    0.05,
+    0.795,
+    0.95,
+    0.89
+   ],
+   "title": [
+    "Times",
+    "your rest"
+   ],
+   "dur": 1.7
+  }
+ },
+ "screens": [
+  "../../tools/appscreens/incline/phone-progress.png"
+ ],
+ "titles": [
+  [
+   "Beat last week.",
+   "Every week."
+  ]
+ ],
+ "app_say": "Overload. Beat last week. Every week."
+}

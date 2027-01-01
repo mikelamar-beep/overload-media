@@ -1,0 +1,173 @@
+{
+ "rough": 1,
+ "clip": "/tmp/women.mp4",
+ "labels": [
+  "TINDER\nBUMBLE\nHINGE",
+  "HAYSTACK"
+ ],
+ "crop": [
+  0.0,
+  0.5
+ ],
+ "label_y": 490,
+ "voices": [
+  "af_bella",
+  "af_heart"
+ ],
+ "lead": 0.35,
+ "idle": [
+  4.5,
+  0.2
+ ],
+ "react": [
+  [
+   4.5,
+   5.3
+  ],
+  [
+   0.1,
+   1.0
+  ]
+ ],
+ "hold": [
+  [
+   4.5,
+   5.3
+  ],
+  [
+   5.6,
+   6.0
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   "He asked me out for Friday night.",
+   0.0,
+   1.5,
+   0.55
+  ],
+  [
+   1,
+   "He's home before sundown on Friday. It's the Sabbath.",
+   2.0,
+   2.8,
+   0.45
+  ],
+  [
+   0,
+   "He took me to a shrimp buffet.",
+   3.1,
+   4.2,
+   0.55
+  ],
+  [
+   1,
+   "He eats clean meats only.",
+   4.7,
+   5.6,
+   0.45
+  ],
+  [
+   0,
+   "He's never heard of Ellen White.",
+   5.9,
+   7.6,
+   0.55
+  ],
+  [
+   1,
+   "He reads Ellen White every day.",
+   2.0,
+   2.8,
+   0.45
+  ],
+  [
+   0,
+   "He's just seeing where things go.",
+   0.5,
+   1.6,
+   0.55
+  ],
+  [
+   1,
+   "He's ready to get married.",
+   4.7,
+   5.6,
+   0.45
+  ]
+ ],
+ "app": {
+  "1": {
+   "shots": [
+    "duo-app/sabbath-0.png",
+    "duo-app/sabbath-1.png"
+   ],
+   "tap": [
+    0.4344401041666667,
+    0.29662162162162165
+   ],
+   "title": [
+    "Filter by",
+    "the Sabbath"
+   ]
+  },
+  "3": {
+   "shots": [
+    "duo-app/diet-0.png",
+    "duo-app/diet-1.png"
+   ],
+   "tap": [
+    0.2671440972222222,
+    0.43986486486486487
+   ],
+   "title": [
+    "Filter by",
+    "diet"
+   ]
+  },
+  "5": {
+   "shots": [
+    "duo-app/ellen-0.png",
+    "duo-app/ellen-1.png"
+   ],
+   "tap": [
+    0.4174045138888889,
+    0.29662162162162165
+   ],
+   "title": [
+    "Filter by",
+    "Ellen White"
+   ]
+  },
+  "7": {
+   "shots": [
+    "duo-app/marriage-0.png",
+    "duo-app/marriage-1.png"
+   ],
+   "tap": [
+    0.45405815972222224,
+    0.29662162162162165
+   ],
+   "title": [
+    "Filter by",
+    "marriage plans"
+   ]
+  }
+ },
+ "screens": [
+  "duo-app/stack.png",
+  "duo-app/chat.jpg"
+ ],
+ "titles": [
+  [
+   "See how well",
+   "you align"
+  ],
+  [
+   "Then start",
+   "talking"
+  ]
+ ],
+ "app_say": "Haystack. Set your filters. See who aligns. Start talking."
+}
