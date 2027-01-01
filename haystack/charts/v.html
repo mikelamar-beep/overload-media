@@ -58,11 +58,11 @@ const CYK=[[0,1890],[.9,1896],[5.6,1956],[6.9,1958],[14.6,2026]],C_END=14.6;
 const ageAt=(y,k)=>{for(let i=1;i<AGE.length;i++)if(y<=AGE[i][0]){const a=AGE[i-1],b=AGE[i];return lerp(a[k],b[k],(y-a[0])/(b[0]-a[0]))}return AGE.at(-1)[k]};
 function C(t){late(t,28,2,'women','bride','Ladies',GOLD)}
 function D(t){late(t,30,1,'men','groom','Guys',SKY)}
-function late(t,me,k,who,one,hey,AC){bg();const y=pw(t,CYK),L=130,R=850,top=620,bot=1420,x1=Math.max(1915,y),X=q=>L+(q-1890)/(x1-1890)*(R-L),YY=v=>bot-(v-18)/(32-18)*(bot-top),v=ageAt(y,k),gap=Math.round(me-v),ok=gap<=0;
- rich([[hey+',',AC]],66,226,128);rich([[me+' and ',INK],['still single?',CORAL]],70,318,76);T(`Typical age American ${who} first marry`,70,366,34,MUT,'I',600);
- T(String(Math.round(y)),64,544,148,INK,'I',700);
- const C2=ok?AC:CORAL;T(ok?'Right on time':gap+(gap==1?' year late':' years late'),500,472,66,C2,'L',900);
- const au=y<1925?'Mom is worried.':y<1985?'Mom called the pastor.':ok?'Mom owes you an apology.':'Mom is calming down.';T(au,502,526,ok?31:33,INK,'I',600);
+function late(t,me,k,who,one,hey,AC){bg();const y=pw(t,CYK),L=130,R=850,top=740,bot=1420,x1=Math.max(1915,y),X=q=>L+(q-1890)/(x1-1890)*(R-L),YY=v=>bot-(v-18)/(32-18)*(bot-top),v=ageAt(y,k),gap=Math.round(me-v),ok=gap<=0;
+ rich([[hey+',',AC]],66,362,128);rich([[me+' and ',INK],['still single?',CORAL]],70,452,76);T(`Typical age American ${who} first marry`,70,500,34,MUT,'I',600);
+ T(String(Math.round(y)),64,668,148,INK,'I',700);
+ const C2=ok?AC:CORAL;T(ok?'Right on time':gap+(gap==1?' year late':' years late'),500,598,66,C2,'L',900);
+ const au=y<1925?'Mom is worried.':y<1985?'Mom called the pastor.':ok?'Mom owes you an apology.':'Mom is calming down.';T(au,502,652,ok?31:33,INK,'I',600);
  for(const q of[20,25]){g.strokeStyle='rgba(169,180,208,.18)';g.lineWidth=2;g.beginPath();g.moveTo(L,YY(q));g.lineTo(R+30,YY(q));g.stroke();T(String(q),L-22,YY(q)+12,34,MUT,'I',600,'right')}
  for(let d=1900;d<=2020;d+=20)if(d<=y)T(String(d),X(d),bot+42,28,MUT,'I',600,'center',cl((y-d)/3));
  const pts=AGE.filter(a=>a[0]<y).map(a=>[a[0],a[k]]);pts.push([y,v]);const hx=X(y),hy=YY(v),my=YY(me);
