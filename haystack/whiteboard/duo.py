@@ -25,10 +25,12 @@ h0,w0=F[0].shape[:2]
 # and the app grows out of the phone in the right person's hand, stays beside them, then goes back into it.
 ev=[];APPS=[];aud=[];seg=[[],[]];t=0;LEAD=S.get('lead',.4);APP=S.get('app',{});N=len(S['lines']);act=[]
 for i,(s,txt,a,b,p) in enumerate(S['lines']):
-    x=say(S.get('say',{}).get(str(i),txt),S['voices'][s],S.get('speed',1.05));d=len(x)/SR;L=LEAD if i else .15;k=APP.get(str(i));z=k.get('dur',2.3) if k else 0
-    act.append((t,s));seg[s].append((t+L-.12,a,b,1.0));seg[1-s].append((t,*S['idle'][1-s],.55));ev.append((t+L,t+L+d,s,txt));aud+=[np.zeros(int(L*SR)),x]
+    x=say(S.get('say',{}).get(str(i),txt),S['voices'][s],S.get('speed',1.05));d=len(x)/SR;same=i and S['lines'][i-1][0]==s;L=.16 if same else LEAD if i else .15;k=APP.get(str(i));z=k.get('dur',2.3) if k else 0
+    act.append((t,s));seg[s].append((t+L-.12,a,b,1.0))
+    if not same:seg[1-s].append((t,*S['idle'][1-s],.55))
+    ev.append((t+L,t+L+d,s,txt));aud+=[np.zeros(int(L*SR)),x]
     e=t+L+d
-    if k:seg[s].append((e-.05,*S['use'],.8));APPS.append([e+.12,e+z,str(i)]);aud.append(np.zeros(int(z*SR)));t=e+z
+    if k:seg[s].append((e-.05,*S['use'],.8));APPS.append([e-min(k['pre'],d) if k.get('pre') else e+.12,e+z,str(i)]);aud.append(np.zeros(int(z*SR)));t=e+z
     else:seg[s].append((e+.05,*S['hold'][s],.7));aud.append(np.zeros(int(p*SR)));t=e+p
 END=t;x=say(S['app_say'],S.get('app_voice','am_michael'),1.1);AL=max(len(x)/SR+.6,1.9*len(S['screens']));aud+=[np.zeros(int(.3*SR)),x];CARD=1.5;TOT=END+AL+CARD
 sf.write(T+'/v.wav',np.concatenate(aud),SR)
@@ -84,7 +86,10 @@ def capim(txt,side):
         if c and f.getlength(c+' '+w)>860:L.append(c);c=w
         else:c=(c+' '+w).strip()
     L.append(c)
-    if len(L)==2:i=min(range(1,len(ws)),key=lambda i:max(f.getlength(' '.join(ws[:i])),f.getlength(' '.join(ws[i:]))));L=[' '.join(ws[:i]),' '.join(ws[i:])]
+    import re
+    P2=re.split(r'(?<=[.?!]) ',txt)
+    if len(L)>=2 and len(P2)==2 and max(f.getlength(q) for q in P2)<=900:L=P2
+    elif len(L)==2:i=min(range(1,len(ws)),key=lambda i:max(f.getlength(' '.join(ws[:i])),f.getlength(' '.join(ws[i:]))));L=[' '.join(ws[:i]),' '.join(ws[i:])]
     h=len(L)*80+40;im=Image.new('RGBA',(W,h));d=ImageDraw.Draw(im);tw=max(f.getlength(q) for q in L);d.rounded_rectangle((W/2-tw/2-36,0,W/2+tw/2+36,h-1),32,fill=(150,26,26,242) if side==0 else (22,92,52,242))
     for k,q in enumerate(L):d.text((W/2,20+(k+.5)*80),q,font=f,fill='white',anchor='mm')
     return rgba(im)
@@ -124,20 +129,26 @@ def appover(f,t,a,b,k,last):
     v=APP[k];P=SHOT[k];u=t-a;IN,OUT=.5,.4;w=eo(u/IN)
     if not last:w=min(w,1-sm((t-(b-OUT))/OUT))
     h0_=(HAND[0],HAND[1],.13);cx,cy,sc=mix(h0_,SIDE,w);al=min(1,w/.12)
-    fx=v.get('focus',v.get('tap',[.5,.5]));g=sm((u-.45)/1.1)*.045;cy-=(fx[1]-.5)*PHH*sc*g;sc*=1+g
+    fx=v.get('focus',v.get('tap') or [.5,.4]);g=sm((u-.45)/1.1)*.045;cy-=(fx[1]-.5)*PHH*sc*g;sc*=1+g
     at=.95;tp=v.get('tap')
     if last:
         m=sm((t-b)/.55);cx,cy,sc=mix((cx,cy,sc),MID,m)
-    im=P[0]
-    if tp and len(P)>1:
-        q=sm((u-at)/.12);im=P[0] if q<=0 else P[1] if q>=1 else P[0]*(1-q)+P[1]*q
+    st=v.get('steps') or ([dict(shot=1,tap=tp,at=at)] if tp and len(P)>1 else []);im=P[0];cur=P[0]
+    for e in st:
+        nx=P[e['shot']];im=push(cur,nx,eo((u-e['at'])/.4)) if e.get('push') else (cur if u<=e['at'] else nx if u>=e['at']+.12 else cur*(1-sm((u-e['at'])/.12))+nx*sm((u-e['at'])/.12))
+        if u<e['at']+(.4 if e.get('push') else .12):break
+        cur=nx
     if last and t>b+.15:
         n=min(len(PH)-1,int((t-b-.15)/((AL-.15)/len(PH))));s0=b+.15+n*(AL-.15)/len(PH);q=eo((t-s0-(.25 if n==0 else 0))/.45);prev=(P[-1] if n==0 else PH[n-1]);cur=PH[n]
         if prev.shape==cur.shape:im=push(prev,cur,q)
         else:im=cur
     place(f,im,cx,cy,sc,al)
-    if tp and abs(u-at)<.3:
-        X=cx+((16+tp[0]*700)/PW-.5)*PW*sc;Y=cy+((76+tp[1]*(PHH-92))/PHH-.5)*PHH*sc;r=(34-9*(u>at))*min(1,(.3-abs(u-at))/.12);o=f.copy();cv2.circle(o,(int(X),int(Y)),int(max(1,r)),(70,70,70),-1,cv2.LINE_AA);cv2.addWeighted(o,.45,f,.55,0,f)
+    for e in st:
+        if e.get('tap') and abs(u-e['at'])<.3:
+            tx,ty=e['tap'];at=e['at']
+            if OV:X=cx+(tx-.5)*PW*sc;Y=cy+(ty-.5)*PHH*sc
+            else:X=cx+((16+tx*700)/PW-.5)*PW*sc;Y=cy+((76+ty*(PHH-92))/PHH-.5)*PHH*sc
+            r=(36-9*(u>at))*min(1,(.3-abs(u-at))/.12);o=f.copy();cv2.circle(o,(int(X),int(Y)),int(max(1,r)),(225,225,225) if OV else (70,70,70),-1,cv2.LINE_AA);cv2.addWeighted(o,.5,f,.5,0,f)
     kp=sm((u-.25)/.25)*(1-sm((t-(b-OUT-.05))/.2));put(f,PILL[k],SIDE[0]-W/2,284+20*(1-sm((u-.25)/.25)),kp)
 def scene(t):
     f=np.hstack([panel(0,t),panel(1,t)]);app=next((c for c in APPS if c[0]<=t<c[1]),None);last=t>=END
@@ -149,15 +160,15 @@ def scene(t):
         k=(1-hide) if q==0 else 1
         put(f,LB[q,0],x,y-LB[q,0].shape[0],k)
         if c>0:put(f,LB[q,1],x,y-LB[q,1].shape[0],k*c)
-    for i,e in enumerate(ev):
-        z=(ev[i+1][0]-LEAD) if i+1<N else END
-        if str(i) in APP:z=e[1]+.12
-        k=sm((t-e[0]+.1)/.14)*(1-sm((t-z+.02)/.16))
-        if k>0:put(f,CP[i],0,1500-CP[i].shape[0],k)
     if last:
         u=sm((t-END)/.5);f=cv2.convertScaleAbs(cv2.addWeighted(f,1-u,cv2.resize(cv2.GaussianBlur(cv2.resize(f,(270,480)),(0,0),9),(W,H)),u,0),alpha=1-.62*u)
         n=min(len(HD)-1,int((t-END)/(AL/len(HD))));put(f,HD[n],0,170,sm((t-END-n*AL/len(HD)-.2)/.3)*(1-(sm((t-END-(n+1)*AL/len(HD)+.2)/.2) if n+1<len(HD) else 0)))
     if app:appover(f,t,*app,last or app is APPS[-1])
+    for i,e in enumerate(ev):
+        z=(ev[i+1][0]-(.16 if S['lines'][i+1][0]==e[2] else LEAD)) if i+1<N else END
+        if str(i) in APP:z=e[1]+(.45 if APP[str(i)].get('pre') else .12)
+        k=sm((t-e[0]+.1)/.14)*(1-sm((t-z+.02)/.16))
+        if k>0:put(f,CP[i],0,1500-CP[i].shape[0],k)
     if S.get('rough') and not last:put(f,TAG,0,140)
     return f
 def card(t):return OC if OV else cv2.cvtColor(np.array(D.end_card(t).convert('RGB')),cv2.COLOR_RGB2BGR)

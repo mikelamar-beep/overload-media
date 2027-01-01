@@ -47,21 +47,28 @@
   ],
   [
    1,
-   "My workout's already built.",
+   "I don't even have to think about it.",
    2.1,
    3.3,
+   0.05
+  ],
+  [
+   1,
+   "I just click what I want, and how long I have.",
+   5.3,
+   7.5,
    0.45
   ],
   [
    0,
-   "I lift the same weight every week.",
+   "I can't remember what I lifted last week.",
    3.7,
    4.7,
    0.5
   ],
   [
    1,
-   "I know exactly what to beat.",
+   "I don't have to. It tells me what to beat.",
    5.3,
    6.4,
    0.45
@@ -75,69 +82,79 @@
   ],
   [
    1,
-   "I train what's recovered.",
-   2.1,
-   3.3,
-   0.45
-  ],
-  [
-   0,
-   "I rest until I feel like going.",
-   3.7,
-   4.7,
-   0.5
-  ],
-  [
-   1,
-   "Two minutes. Then I go.",
-   5.9,
+   "I don't have to guess. It shows what's ready.",
+   5.3,
    7.5,
    0.45
   ]
  ],
  "app": {
-  "1": {
+  "2": {
    "shots": [
-    "../../tools/appscreens/incline/phone-plan.png"
+    "../../tools/appscreens/pick/phone-m0.png",
+    "../../tools/appscreens/pick/phone-m1.png",
+    "../../tools/appscreens/pick/phone-t0.png",
+    "../../tools/appscreens/pick/phone-t1.png",
+    "../../tools/appscreens/pick/phone-plan.png"
    ],
-   "title": "Workout built for you",
-   "dur": 2.2,
+   "steps": [
+    {
+     "shot": 1,
+     "tap": [
+      0.4576519083969466,
+      0.25143671586715866
+     ],
+     "at": 1.1
+    },
+    {
+     "shot": 2,
+     "push": 1,
+     "at": 1.5
+    },
+    {
+     "shot": 3,
+     "tap": [
+      0.3959709923664122,
+      0.32235073800738007
+     ],
+     "at": 2.3
+    },
+    {
+     "shot": 4,
+     "push": 1,
+     "at": 2.8
+    }
+   ],
+   "title": "Pick it. Time it. Done.",
+   "pre": 9,
+   "dur": 1.9,
    "focus": [
     0.5,
-    0.52
+    0.4
    ]
   },
-  "3": {
+  "4": {
    "shots": [
     "../../tools/appscreens/incline/phone-set.png"
    ],
    "title": "Your target to beat",
-   "dur": 2.2,
+   "pre": 1.2,
+   "dur": 1.5,
    "focus": [
     0.5,
     0.42
    ]
   },
-  "5": {
+  "6": {
    "shots": [
     "../../tools/appscreens/incline/phone-recovery.png"
    ],
    "title": "Recovery map",
-   "dur": 2.2,
+   "pre": 1.2,
+   "dur": 1.5,
    "focus": [
     0.5,
     0.36
-   ]
-  },
-  "7": {
-   "shots": [
-    "../../tools/appscreens/incline/phone-rest.png"
-   ],
-   "title": "Rest timer",
-   "dur": 2.2,
-   "focus": [
-    0.5,
-    0.84
    ]
   }
  },

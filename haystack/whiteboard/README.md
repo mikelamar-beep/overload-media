@@ -29,3 +29,5 @@ Mike shared a @lacedmedia tier list that ranks both formats S tier: "Try clone v
 - Show him a free rough cut before spending Flow credits.
 - Smooth, never jumpy: color fades between sides, head turns are morphed, and the app grows out of the phone in the right person's hand and stays beside them (no full-screen cutaways until the ending).
 - Avoid words a voice can misread ("buffet" came out like Jimmy Buffett).
+- Running punchlines (Mike): Haystack "We have a filter for that." Overload "I don't even have to think about it. I just click what I want, and how long I have." The app rises while the line is said and the tap lands on the words (`pre`, `steps` in the spec).
+- `tools/appscreens/pick.js` films picking muscles and time in Overload.
