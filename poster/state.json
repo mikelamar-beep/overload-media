@@ -2199,5 +2199,23 @@
    "comments": 0,
    "at": 1798761620
   }
+ },
+ "hay-flow-01-haystack-mountain": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "hayfb-flow-01-haystack-mountain": {
+  "status": "posted",
+  "posted_at": "2026-12-31T19:30:31-05:00",
+  "result": {
+   "post_id": "3877139949104043"
+  }
+ },
+ "hay-flow-01-haystack-mountain@haystack-instagram": {
+  "status": "posted",
+  "posted_at": "2026-12-31T19:32:03-05:00",
+  "result": {
+   "post_id": "18134890793299147"
+  }
  }
 }
