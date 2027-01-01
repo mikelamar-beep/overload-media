@@ -6,6 +6,9 @@ Never write "made with AI" or similar in a Haystack video, caption or comment. R
 ## HAYSTACK CHART VIDEOS GO FIRST (Mike, Jan 1, 2027)
 Mike: "Move them up to the front of the queue because what we're doing is not working." Animated data charts (`haystack/charts/`, drawn in code, free) hold Jan 1 to 4, one a day; don't book other Haystack videos on those days. TikTok goes out as a Buffer phone reminder so Mike adds a trending sound; Instagram and Facebook post by themselves. Haystack logo on screen the whole time. If a video is for one gender, say so in the first word ("Ladies," / "Guys,"). Judge on average watch time: 7 s or more means make more.
 
+## HAYSTACK CLONE SPLIT SCREEN, TESTING (Mike, Jan 1, 2027)
+`hay-tinder-clone` (Tinder twin vs Haystack twin, real filters) goes out Jan 5, 7:30 PM ET on TikTok (automatic, own sound), Instagram and Facebook. Approved by Mike, caption included. That day is full: don't book another Haystack video on it. Compare views and watch time with the chart videos once it is 72 h old. How: `haystack/whiteboard/README.md`.
+
 ## HAYSTACK: NO "AUNTIES" (Mike, Jan 1, 2027)
 Never say "auntie", "aunty" or "the aunties" in a Haystack video, caption, on-screen text or AI prompt. Mike: "That's not a thing." Use mom, grandma, the pastor or a married friend. Older drafts that use it (04-potluck-aunties, 74-car-aunt-comebacks, 84-car-auntie-setup and the Buffer drafts) stay benched; don't reschedule or remake them.
 

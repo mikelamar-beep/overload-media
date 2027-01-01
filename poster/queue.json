@@ -2121,6 +2121,36 @@
    "angle": "wrong vs right split screen",
    "source": "duo_final",
    "buffer_post": "6b37d41885d68a419c499d8e"
+  },
+  {
+   "id": "hay-tinder-clone",
+   "channel": "haystack-tiktok",
+   "due": "2027-01-05T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/whiteboard/videos/haystack-tinder-clone.mp4"
+   ],
+   "caption": "Which one are you? 😂👇\n\nHaystack has filters for the Sabbath, diet, Ellen White and marriage. Adventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #sabbath #adventisthumor",
+   "ai": true,
+   "ai_label": true,
+   "angle": "clone split screen",
+   "source": "duo_final",
+   "buffer_post": "6b37e7e057624d7ef7df73f2"
+  },
+  {
+   "id": "hayfb-tinder-clone",
+   "channel": "haystack-facebook",
+   "due": "2027-01-05T19:30:00-05:00",
+   "kind": "video",
+   "media": [
+    "haystack/whiteboard/videos/haystack-tinder-clone.mp4"
+   ],
+   "caption": "Which one are you? 😂👇\n\nHaystack has filters for the Sabbath, diet, Ellen White and marriage. Adventist dating app for SDA singles.\n👉 Free on the App Store: search \"Haystack Adventist Dating\"\n#sdasingles #adventist #christiandating #sabbath #adventisthumor",
+   "ai": true,
+   "ai_label": true,
+   "angle": "clone split screen",
+   "source": "duo_final",
+   "first_comment": "Download Haystack free: https://apps.apple.com/app/haystack-adventist-dating/id6837753816"
   }
  ]
 }
