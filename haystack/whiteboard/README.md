@@ -31,3 +31,10 @@ Mike shared a @lacedmedia tier list that ranks both formats S tier: "Try clone v
 - Avoid words a voice can misread ("buffet" came out like Jimmy Buffett).
 - Running punchlines (Mike): Haystack "We have a filter for that." Overload "I don't even have to think about it. I just click what I want, and how long I have." The app rises while the line is said and the tap lands on the words (`pre`, `steps` in the spec).
 - `tools/appscreens/pick.js` films picking muscles and time in Overload.
+
+## Finished two-sided videos (`duo_final.py`)
+- `python3 duo_final.py final-overload-january.json OUT.mp4 [--stills]` cuts real Flow clips with the actors' own voices. Output: `videos/overload-wrong-right-january.mp4`.
+- Three Veo 3.1 Lite clips (10 credits each), all from the same still, one speaker per clip. Flow goes back to the 24-credit model on every new edit page: check the price before pressing the button.
+- Hook: big text from the first frame, the second half slams in at 1 second, no labels or line until the hook is over.
+- `say` fixes caption wording, `pre` adds a first word Whisper missed, `app_at` is the clip second when the phone starts to grow, `hold` is the quiet footage of him looking at his phone.
+- Keep true peak below -1 dB (`alimiter ... level=disabled`; its default setting turns the sound back up to 0).
