@@ -2304,5 +2304,23 @@
    "saved": 0,
    "at": 1798844419
   }
+ },
+ "ovl-wrong-right-january": {
+  "status": "skipped",
+  "error": "posted by Buffer, not Post HQ"
+ },
+ "ovl-wrong-right-january@overload-instagram": {
+  "status": "posted",
+  "posted_at": "2027-01-01T18:32:50-05:00",
+  "result": {
+   "post_id": "17925692934245294"
+  }
+ },
+ "ovl-wrong-right-january@overload-facebook": {
+  "status": "posted",
+  "posted_at": "2027-01-01T18:33:02-05:00",
+  "result": {
+   "post_id": "1762062891962632"
+  }
  }
 }

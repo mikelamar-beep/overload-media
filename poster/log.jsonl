@@ -320,3 +320,6 @@
 {"channel": "overload-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2027-01-01T18:00:17-05:00"}
 {"channel": "haystack-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2027-01-01T18:00:18-05:00"}
 {"channel": "reeltalk-tiktok", "why": "Content Posting API audit not passed yet (TikTok refuses public posts from this app)", "event": "golive_waiting", "at": "2027-01-01T18:00:19-05:00"}
+{"id": "ovl-wrong-right-january@overload-instagram", "channel": "overload-instagram", "post_id": "17925692934245294", "event": "posted", "at": "2027-01-01T18:32:50-05:00"}
+{"id": "ovl-wrong-right-january@overload-facebook", "channel": "overload-facebook", "event": "ai_label_sent", "at": "2027-01-01T18:33:02-05:00"}
+{"id": "ovl-wrong-right-january@overload-facebook", "channel": "overload-facebook", "post_id": "1762062891962632", "event": "posted", "at": "2027-01-01T18:33:02-05:00"}
